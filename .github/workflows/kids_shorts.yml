@@ -20,13 +20,13 @@ on:
         type: string
         default: "0"
       episodes:
-        description: "generate: how many long story episodes to render"
+        description: "generate: how many long story episodes to render (0 since 2026-11-29: one high-quality video a day — a song or a trip)"
         type: string
-        default: "1"
+        default: "0"
       compilations:
-        description: "generate: how many long compilation videos (made of published Shorts) to render"
+        description: "generate: how many long compilation videos (made of published Shorts) to render (0 since 2026-11-29: one high-quality video a day — a song or a trip)"
         type: string
-        default: "1"
+        default: "0"
       trips:
         description: "generate: trip film (zoo, farm, countries...) — auto = one every 2 days, or a number"
         type: string
