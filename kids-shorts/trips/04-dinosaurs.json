@@ -19,6 +19,36 @@
   {
    "do": [
     {
+     "bg": "museum"
+    },
+    {
+     "show": "trex",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.75
+    },
+    {
+     "title": "Who is that?"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Roar!"
+    ],
+    [
+     "narrator",
+     "Who is that? Let's go to the dinosaur museum and find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
      "bg": "sky"
     },
     {
@@ -42,20 +72,8 @@
    ],
    "say": [
     [
-     "narrator",
-     "Hello, friends! Welcome to Doodle Pals!"
-    ],
-    [
      "penny",
-     "Hi! I'm Penny!"
-    ],
-    [
-     "ellie",
-     "I'm Ellie!"
-    ],
-    [
-     "coco",
-     "And I'm Coco!"
+     "Hi! We're the Doodle Pals!"
     ]
    ]
   },

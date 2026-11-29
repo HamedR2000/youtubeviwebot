@@ -85,10 +85,9 @@ def block(kind, lines, melody, voices, gaps=False, action=None):
 
 
 BAR = 4 * BEAT
-# intro: 4 bars, the pals say what we do
-intro_end = 4 * BAR
-talk('penny', song.get('hello', f"Let's sing the {song['title'].lower()}!"), 0.6)
-talk('ellie', "Clap along with us!", 0.6 + 3.6)
+# intro: 2 bars, one line from Penny
+intro_end = 2 * BAR  # short: the song starts within ~5 s (a strong first 10 seconds keeps viewers)
+talk('penny', song.get('hello', f"Let's sing the {song['title'].lower()}!"), 0.3)
 sections.append({'kind': 'intro', 'start': 0, 'end': round(intro_end, 3)})
 t = intro_end
 CH = song['chorus']; MEL = song['melody']
