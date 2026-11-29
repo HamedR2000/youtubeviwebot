@@ -20,6 +20,36 @@
   {
    "do": [
     {
+     "bg": "sea"
+    },
+    {
+     "show": "octopus",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.75
+    },
+    {
+     "title": "Who lives under the sea?"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splash! Who lives under the sea?"
+    ],
+    [
+     "narrator",
+     "Let's find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
      "bg": "sky"
     },
     {
@@ -43,20 +73,8 @@
    ],
    "say": [
     [
-     "narrator",
-     "Hello, friends! Welcome to Doodle Pals!"
-    ],
-    [
      "penny",
-     "Hi! I'm Penny!"
-    ],
-    [
-     "ellie",
-     "I'm Ellie!"
-    ],
-    [
-     "coco",
-     "And I'm Coco!"
+     "Hi! We're the Doodle Pals!"
     ]
    ]
   },
