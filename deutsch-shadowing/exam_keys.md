@@ -11,3 +11,6 @@
 
 ## Exam 8 — 2026-11-22 (sessions 57–63)
 1c 2a 3d 4b 5c 6a 7d 8b 9a 10c 11b 12d 13a 14c 15d 16b 17a 18c 19b 20d
+
+## Exam 9 — 2026-11-29 (sessions 64–70)
+1a 2c 3b 4d 5a 6c 7b 8d 9c 10a 11d 12b 13c 14a 15b 16d 17c 18a 19d 20b
