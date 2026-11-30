@@ -23,7 +23,7 @@ OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 UA = {'User-Agent': 'DoodlePalsSoundFetcher/1.0 (educational kids videos)'}
 API = 'https://commons.wikimedia.org/w/api.php'
-REJECT = re.compile(r'\b(man|men|woman|human|person|imitat\w*|mimic\w*|impression|voice actor|toy|cartoon|synth\w*|music|song by)\b', re.I)
+REJECT = re.compile(r'\b(man|men|woman|human|person|imitat\w*|mimic\w*|impression|voice actor|toy|cartoon|synth\w*|music|song by|pronunciation|thunder|rain|storm|traffic|speech)\b|^file:[a-z]{2,3}(-[a-z]{2})?-', re.I)  # also dictionary pronunciations ('En-au-quack...') and mixed scenes
 FREE = re.compile(r'^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*)', re.I)
 
 # key: (search query, words one of which must be in the file title)
@@ -32,21 +32,21 @@ SOUNDS = {
     'monkey': ('monkey call', ['monkey', 'chimpanzee', 'macaque']), 'cow': ('cow moo', ['cow', 'bos taurus', 'cattle']),
     'pig': ('pig grunting|domestic pig|Sus scrofa domesticus|piglet', ['pig', 'sus scrofa', 'swine', 'piglet']), 'sheep': ('sheep bleat', ['sheep', 'ovis']),
     'horse': ('horse whinny|horse neigh|Equus caballus', ['horse', 'equus', 'whinny', 'neigh']), 'chicken': ('chicken hen cluck', ['chicken', 'hen', 'gallus']),
-    'rooster': ('rooster crowing', ['rooster', 'cock', 'gallus']), 'duck': ('duck quack', ['duck', 'anas', 'mallard']),
+    'rooster': ('rooster crowing', ['rooster', 'cock', 'gallus']), 'duck': ('mallard duck quacking|duck quacking|Anas platyrhynchos', ['duck', 'anas', 'mallard']),
     'dog': ('dog bark', ['dog', 'bark']), 'cat': ('cat meow', ['cat', 'meow', 'felis']),
     'frog': ('frog croak', ['frog', 'rana', 'croak']), 'owl': ('owl hoot', ['owl', 'strix', 'bubo']),
     'bee': ('bee buzzing', ['bee', 'apis']), 'goat': ('goat bleat', ['goat', 'capra']),
     'donkey': ('donkey bray', ['donkey', 'equus asinus']), 'wolf': ('wolf howl', ['wolf', 'canis lupus']),
-    'bird': ('songbird singing', ['bird', 'song', 'turdus', 'robin', 'blackbird']), 'bear': ('bear growl', ['bear', 'ursus']),
-    'snake': ('snake hiss', ['snake', 'hiss']), 'penguin': ('penguin call', ['penguin', 'spheniscus', 'aptenodytes']),
-    'whale': ('humpback whale song', ['whale']), 'seagull': ('seagull call', ['gull', 'larus']),
+    'bird': ('blackbird song|robin song|bird singing|Turdus merula', ['bird', 'song', 'turdus', 'robin', 'blackbird']), 'bear': ('bear growl', ['bear', 'ursus']),
+    'snake': ('snake hissing|snake hiss|hissing', ['snake', 'hiss']), 'penguin': ('penguin call', ['penguin', 'spheniscus', 'aptenodytes']),
+    'whale': ('humpback whale song', ['whale']), 'seagull': ('herring gull call|seagull|gull calls', ['gull', 'larus']),
     # effects
-    'clap': ('applause clapping', ['applause', 'clap']), 'splash': ('water splash', ['splash']),
-    'bubbles': ('bubbles underwater', ['bubble']), 'whoosh': ('whoosh swoosh', ['whoosh', 'swoosh', 'swish']),
-    'pop': ('pop cork', ['pop', 'cork']), 'bell': ('bell ding', ['bell']), 'car_horn': ('car horn', ['horn']),
+    'clap': ('applause clapping', ['applause', 'clap']), 'splash': ('water splash|splashing water|splash', ['splash']),
+    'bubbles': ('bubbling water|bubbles underwater|bubbles', ['bubble']), 'whoosh': ('whoosh|swoosh|woosh|swish', ['whoosh', 'swoosh', 'swish']),
+    'pop': ('cork pop|bubble pop|pop sound', ['pop', 'cork']), 'bell': ('bicycle bell|small bell ring|bell ding|hand bell', ['bell']), 'car_horn': ('car horn|horn honk|bus horn|klaxon', ['horn']),
     'train': ('train whistle', ['train', 'whistle']), 'knock': ('knocking door', ['knock']),
-    'footsteps': ('footsteps', ['footstep', 'steps', 'walking']), 'crunch': ('crunch apple bite', ['crunch', 'bite', 'apple']),
-    'drum': ('drum roll', ['drum']), 'kids_cheer': ('children cheering', ['children', 'kids', 'cheer']),
+    'footsteps': ('footsteps|walking footsteps|steps on wood', ['footstep', 'steps', 'walking']), 'crunch': ('eating apple|apple bite|crunching', ['crunch', 'bite', 'apple']),
+    'drum': ('drum roll', ['drum']), 'kids_cheer': ('children cheering|kids cheering|children laughing', ['children', 'kids', 'cheer']),
 }
 
 
