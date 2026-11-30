@@ -6,12 +6,16 @@ For each sound key: search Commons audio files, keep only free licences that all
 (CC BY / BY-SA need the credit in the video description).
 
 Usage: python3 tools/fetch_sounds.py <out_dir>
+Sounds already in <out_dir> (with credits.json) are kept; only missing ones are searched. Requests are slow and retried
+(Commons answers 429 when asked too fast). Recordings of people imitating animals are rejected.
 """
 import json
 import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -19,14 +23,15 @@ OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 UA = {'User-Agent': 'DoodlePalsSoundFetcher/1.0 (educational kids videos)'}
 API = 'https://commons.wikimedia.org/w/api.php'
+REJECT = re.compile(r'\b(man|men|woman|human|person|imitat\w*|mimic\w*|impression|voice actor|toy|cartoon|synth\w*|music|song by)\b', re.I)
 FREE = re.compile(r'^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*)', re.I)
 
 # key: (search query, words one of which must be in the file title)
 SOUNDS = {
-    'lion': ('lion roar', ['lion', 'panthera leo']), 'elephant': ('elephant trumpet', ['elephant']),
+    'lion': ('Panthera leo roar|lion roaring|lion roar', ['lion', 'panthera leo']), 'elephant': ('elephant trumpet', ['elephant']),
     'monkey': ('monkey call', ['monkey', 'chimpanzee', 'macaque']), 'cow': ('cow moo', ['cow', 'bos taurus', 'cattle']),
-    'pig': ('pig oink grunt', ['pig', 'sus', 'swine']), 'sheep': ('sheep bleat', ['sheep', 'ovis']),
-    'horse': ('horse neigh whinny', ['horse', 'equus']), 'chicken': ('chicken hen cluck', ['chicken', 'hen', 'gallus']),
+    'pig': ('pig grunting|domestic pig|Sus scrofa domesticus|piglet', ['pig', 'sus scrofa', 'swine', 'piglet']), 'sheep': ('sheep bleat', ['sheep', 'ovis']),
+    'horse': ('horse whinny|horse neigh|Equus caballus', ['horse', 'equus', 'whinny', 'neigh']), 'chicken': ('chicken hen cluck', ['chicken', 'hen', 'gallus']),
     'rooster': ('rooster crowing', ['rooster', 'cock', 'gallus']), 'duck': ('duck quack', ['duck', 'anas', 'mallard']),
     'dog': ('dog bark', ['dog', 'bark']), 'cat': ('cat meow', ['cat', 'meow', 'felis']),
     'frog': ('frog croak', ['frog', 'rana', 'croak']), 'owl': ('owl hoot', ['owl', 'strix', 'bubo']),
@@ -45,16 +50,27 @@ SOUNDS = {
 }
 
 
+def fetch(url, timeout=60):
+    for attempt in range(6):  # Commons rate-limits: back off and retry
+        try:
+            time.sleep(1.5)
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == 5:
+                raise
+            time.sleep(10 * (attempt + 1))
+
+
 def api(params):
-    url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json'})
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-        return json.load(r)
+    return json.loads(fetch(API + '?' + urllib.parse.urlencode({**params, 'format': 'json'}), 30))
 
 
-def candidates(query):
+def candidates(queries):
+  for query in queries.split('|'):
     d = api({'action': 'query', 'generator': 'search', 'gsrsearch': f'{query} filetype:audio', 'gsrnamespace': 6, 'gsrlimit': 30,
              'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime'})
-    for p in (d.get('query') or {}).get('pages', {}).values():
+    for p in sorted((d.get('query') or {}).get('pages', {}).values(), key=lambda p: p.get('index', 99)):
         ii = (p.get('imageinfo') or [{}])[0]
         meta = ii.get('extmetadata') or {}
         lic = (meta.get('LicenseShortName') or {}).get('value', '')
@@ -62,13 +78,19 @@ def candidates(query):
                'artist': re.sub('<[^>]+>', '', (meta.get('Artist') or {}).get('value', '')).strip(), 'size': ii.get('size') or 0, 'index': p.get('index', 99)}
 
 
-credits = {}
+cred_file = os.path.join(OUT, 'credits.json')
+credits = json.load(open(cred_file)) if os.path.exists(cred_file) else {}
+for k in [k for k, v in credits.items() if REJECT.search(v['title'])]:  # e.g. 'Man grunts like pig'
+    print(f"{k}: dropping {credits[k]['title']} (an imitation)"); credits.pop(k)
+    if os.path.exists(os.path.join(OUT, k + '.wav')): os.remove(os.path.join(OUT, k + '.wav'))
 for key, (query, words) in SOUNDS.items():
+    if key in credits and os.path.exists(os.path.join(OUT, key + '.wav')):
+        continue
     best = None
     try:
-        for c in sorted(candidates(query), key=lambda c: c['index']):
+        for c in candidates(query):
             t = c['title'].lower()
-            if not c['url'] or not FREE.match(c['license'] or '') or not any(w in t for w in words):
+            if not c['url'] or not FREE.match(c['license'] or '') or not any(w in t for w in words) or REJECT.search(c['title']):
                 continue
             if c['duration'] and not 0.5 <= c['duration'] <= 120:
                 continue
@@ -81,8 +103,8 @@ for key, (query, words) in SOUNDS.items():
         print(f'{key}: no free recording found'); continue
     raw = os.path.join(OUT, key + '.src')
     try:
-        with urllib.request.urlopen(urllib.request.Request(best['url'], headers=UA), timeout=60) as r, open(raw, 'wb') as f:
-            f.write(r.read())
+        with open(raw, 'wb') as f:
+            f.write(fetch(best['url']))
         wav = os.path.join(OUT, key + '.wav')
         # the loudest 2.5 s: ffmpeg finds it via astats per 0.25 s window
         loud = subprocess.run(['ffmpeg', '-hide_banner', '-i', raw, '-af', 'aresample=22050,asetnsamples=5512,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level', '-f', 'null', '-'],
@@ -100,5 +122,5 @@ for key, (query, words) in SOUNDS.items():
         print(f"{key}: {best['title']} [{best['license']}] from {start:.1f}s")
     except Exception as e:
         print(f'{key}: download/convert failed: {e}')
-json.dump(credits, open(os.path.join(OUT, 'credits.json'), 'w'), indent=1)
+json.dump(credits, open(cred_file, 'w'), indent=1)
 print(f'{len(credits)}/{len(SOUNDS)} sounds')
