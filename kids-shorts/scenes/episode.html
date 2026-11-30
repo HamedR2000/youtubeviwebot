@@ -23,6 +23,7 @@
     <clipPath id="win2"><rect x="140" y="-300" width="190" height="150" rx="26"/></clipPath>
     <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#5A3A5A" flood-opacity="0.2"/></filter>
   </defs>
+  <g id="cam">
   <g id="bgSky"></g>
   <g id="bgParty"></g>
   <g id="bgRoad"></g>
@@ -36,6 +37,7 @@
   <g id="chars"></g>
   <g id="pennyDraw"></g>
   <g id="confetti"></g>
+  </g>
   <g id="titleG" filter="url(#sh)"><rect id="titleBox" rx="44" fill="#FFFFFF"/><text id="titleT" x="960" y="118" text-anchor="middle" font-size="68" fill="#FF6B6B"></text></g>
   <g id="subG"><rect id="subBox" rx="30" fill="#FFFFFF" opacity="0.93"/><text id="subT" x="960" y="1036" text-anchor="middle" font-size="50" font-weight="600" style="font-weight:600"></text></g>
 </svg>
@@ -264,7 +266,7 @@ function setup(timeline) {
   const conf = [];
   for (const c of confs) for (let i = 0; i < 70; i++) conf.push({ t: c.t + (i % 10) * 0.12, d: c.d, x: (i * 137.5) % W, sp: 160 + (i * 53) % 140, rot: i * 37, col: COLORS[i % 7], g: el('rect', { width: 22, height: 12, rx: 3, fill: COLORS[i % 7] }, $('confetti')) });
   for (const k of ['penny', 'ellie', 'coco']) (chars[k] ||= []);
-  S = { chars, props, draws, titles, bgs, conf, pulses, points, erases, lines, charG: {} };
+  S = { chars, props, draws, titles, bgs, conf, pulses, points, erases, lines, charG: {}, beatStarts: TL.beats.map(b => b.start) };
   for (const k of ['coco', 'ellie', 'penny']) S.charG[k] = el('g', {}, $('chars'));
   window.DURATION = TL.duration;
   render(0);
@@ -286,6 +288,11 @@ function charState(name, t) {
 }
 
 function render(t) {
+  // slow drift and zoom of the whole picture (titles and captions stay put), a small push-in on every new beat
+  const beatT = (S.beatStarts || []).filter(b => b <= t).pop() || 0;
+  const push = 1 + 0.035 * Math.exp(-(t - beatT) * 1.8);
+  const z = (1.06 + 0.02 * Math.sin(t * 0.21)) * push, cx = 960 + Math.sin(t * 0.13) * 25, cy = 540 + Math.sin(t * 0.17) * 12; // z >= 1.04 so the drift never shows an edge
+  $('cam').setAttribute('transform', `translate(${cx} ${cy}) scale(${z}) translate(-960 -540)`);
   const bg = last(S.bgs, t);
   const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
@@ -345,7 +352,7 @@ function render(t) {
     p.g.style.display = shown ? '' : 'none';
     if (!shown) continue;
     let k = easeBack(prog(t, p.t, p.t + 0.45));
-    let hop = -Math.abs(Math.sin((t - p.t) * 2.4 + (p.idx || 0))) * 8;
+    let hop = -Math.abs(Math.sin((t - p.t) * 2.4 + (p.idx || 0))) * 16;
     const pulse = S.pulses.find(u => u.id === p.id && t >= u.t && t < u.end);
     if (pulse) hop = -Math.abs(Math.sin((t - pulse.t) * 5 + (p.idx || 0) * 0.8)) * 26;
     const pt = S.points.find(u => u.id === p.id && u.idx === p.idx && t >= u.t && t < u.end);
@@ -354,7 +361,8 @@ function render(t) {
     let op = 1;
     if (er) op = er.on ? 1 - prog(t, er.t + 0.3, er.t + 1.2) : prog(t, er.t + 1.6, er.t + 2.4);
     p.g.style.opacity = op;
-    p.g.setAttribute('transform', `translate(${p.x * W} ${p.y * H + hop}) scale(${p.s * k})`);
+    const sway = Math.sin((t - p.t) * 1.9 + (p.idx || 0)) * 4;
+    p.g.setAttribute('transform', `translate(${p.x * W} ${p.y * H + hop}) rotate(${sway}) scale(${p.s * k})`);
     const tint = p.tints ? last(p.tints, t) : null;
     const tp = p.inner.querySelector('.tintable');
     if (tp && tint) tp.setAttribute('fill', tint.col);

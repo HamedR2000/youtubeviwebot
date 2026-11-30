@@ -56,7 +56,7 @@ sections, words, talks, clips = [], [], [], []
 
 
 def talk(who, text, at):
-    x = say(text, VOICE[who], 0.95)
+    x = say(text, VOICE[who], 1.05)
     clips.append((at, 0.9 * x)); talks.append({'who': who, 'text': text, 'start': round(at, 3), 'dur': round(len(x) / SR, 3)})
     return len(x) / SR
 

@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 
 SR = 44100
 VOICES = {'narrator': 'af_heart', 'penny': 'af_sky', 'ellie': 'af_bella', 'coco': 'bf_lily', 'animal': 'am_puck'}
-SPEED = {'narrator': 0.92, 'penny': 0.95, 'ellie': 1.0, 'coco': 0.95, 'animal': 0.85}
+SPEED = {'narrator': 1.02, 'penny': 1.05, 'ellie': 1.08, 'coco': 1.03, 'animal': 0.9}  # lively pace: viewers left slow videos within 30 s
 
 ep = json.load(open(sys.argv[1]))
 out_dir = sys.argv[2]
@@ -39,21 +39,22 @@ t = 0.6
 clips, beats, sfx, song = [], [], [], []
 for b in ep['beats']:
     start = t
-    gap = b.get('gap', 0.35)
+    gap = min(b.get('gap', 0.35), 0.22)
     lines = []
     lt = start + 0.35
     for item in b['say']:
         who, text = item[0], item[1]
         shown = item[2] if len(item) > 2 else text  # subtitle text when it differs from what is spoken (e.g. letter names)
         if who == 'pause':  # silent wait for the child to answer
-            lines.append({'who': 'pause', 'text': '', 'start': round(lt, 3), 'dur': float(text)})
-            lt += float(text) + gap
+            wait = round(float(text) * 0.7, 2)  # the child still gets time to answer, but less dead air
+            lines.append({'who': 'pause', 'text': '', 'start': round(lt, 3), 'dur': wait})
+            lt += wait + gap
             continue
         c = say(who, text)
         lines.append({'who': who, 'text': shown, 'start': round(lt, 3), 'dur': round(len(c) / SR, 3)})
         clips.append((lt, c))
         lt += len(c) / SR + gap
-    end = max(lt + 0.4, start + b.get('min', 0))
+    end = max(lt + 0.25, start + b.get('min', 0))
     acts = []
     for a in b.get('do', []):
         a = dict(a); a['t'] = round(start, 3); a['end'] = round(end, 3)
@@ -115,7 +116,7 @@ while t0 < DUR:
         add(music, marimba(ch[0] - 12 + (7 if b_ % 2 else 0), 0.6, 0.12), t0 + b_ * beat)
         add(music, marimba(melody[(k * 4 + b_) % 32], 0.8, 0.1), t0 + b_ * beat)
     t0 += 4 * beat; k += 1
-gain = np.full(N, 0.45)
+gain = np.full(N, 0.62)  # music always there (silence loses viewers)
 for a, b in song:  # music comes up for the sing-along
     gain[int(a * SR): int(b * SR)] = 1.0
 
