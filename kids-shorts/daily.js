@@ -84,7 +84,14 @@ function episodeMetadata(ep) {
 }
 
 // trips (every 2 days): the Doodle Pals visit a place (zoo, farm, aquarium, countries...)
-function tripMetadata(ep) {
+// real recorded sounds used in a video -> attribution lines (CC BY / BY-SA need them; PD/CC0 credited too, it is free)
+function soundCredits(sounds) {
+  if (!sounds || !sounds.length) return [];
+  return ['', '🔊 Real sounds from Wikimedia Commons:',
+    ...sounds.map(s => `${s.name}: "${s.title.replace(/^File:/, '').replace(/\.\w+$/, '')}"${s.artist ? ' by ' + s.artist : ''} (${s.license}) ${s.page}`)];
+}
+
+function tripMetadata(ep, sounds) {
   return {
     title: `${ep.title} ${ep.emoji} ${ep.learn[0].replace(/\b[a-z]/g, c => c.toUpperCase())} for Kids | Doodle Pals`.slice(0, 100),
     description: [
@@ -95,6 +102,8 @@ function tripMetadata(ep) {
       '',
       'Grown-ups: move along together — roar, waddle and count with your little one! 💛',
       '',
+      ...soundCredits(sounds),
+      '',
       tags(...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
     ].join('\n'),
     tags: ['field trip for kids', 'virtual field trip', 'kids cartoon', 'learn english for kids', 'preschool learning', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
@@ -104,7 +113,7 @@ function tripMetadata(ep) {
 }
 
 // songs (every 2 days, on the days without a trip): routines, home, drawing, places
-function songMetadata(sg) {
+function songMetadata(sg, sounds) {
   return {
     title: `${sg.title} ${sg.emoji} | Doodle Pals Songs for Kids`.slice(0, 100),
     description: [
@@ -114,6 +123,8 @@ function songMetadata(sg) {
       'An original Doodle Pals song in simple English for kids aged 2–6, with the words on screen. At the end it is your turn — sing the missing words!',
       '',
       'Grown-ups: sing it together at the right moment of the day (bath time, tooth brushing, ...) — routines are easier with a song! 💛',
+      '',
+      ...soundCredits(sounds),
       '',
       tags(...(sg.hashtags || []).slice(0, 2), 'doodlepals'),
     ].join('\n'),
@@ -422,7 +433,7 @@ function metadata(t) {
     withOutro(mp4, 'landscape');
     await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
     console.log(`[trip] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
-    batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...tripMetadata(ep) });
+    batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...tripMetadata(ep, tl.sounds) });
     used['trip:' + ep.id] = DATE;
   }
   // song (16:9): '--songs auto' makes one every 2 days, on the days without a trip film (the owner's choice)
@@ -447,7 +458,7 @@ function metadata(t) {
     withOutro(mp4, 'landscape');
     await renderThumbnail(sg, mp4.replace(/\.mp4$/, '.jpg'), browser);
     console.log(`[song] ${sg.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
-    batch.push({ id: sg.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...songMetadata(sg) });
+    batch.push({ id: sg.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...songMetadata(sg, tl.sounds) });
     used['song:' + sg.id] = DATE;
   }
   // compilation videos (16:9) made of already-published Shorts of one category

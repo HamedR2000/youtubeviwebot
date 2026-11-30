@@ -34,14 +34,59 @@ def say(who, text):
     return x / (np.max(np.abs(x)) + 1e-9) * 0.9
 
 
+# ---- real recorded sounds (free-licensed, from the `sounds` release; see tools/fetch_sounds.py) ----
+SOUNDS_DIR = os.environ.get('SOUNDS_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sounds'))
+CREDITS = json.load(open(os.path.join(SOUNDS_DIR, 'credits.json'))) if os.path.exists(os.path.join(SOUNDS_DIR, 'credits.json')) else {}
+used_sounds = set()
+BLOCKED = {'footsteps', 'pop', 'whoosh'}  # editor review: scary scream / a song / a synth — never play these
+# what an animal line says -> which real recording plays instead of a voice imitating it
+ANIMAL_WORDS = [('cock-a-doodle', 'rooster'), ('roar', 'lion'), ('moo', 'cow'), ('oink', 'pig'), ('baa', 'sheep'), ('neigh', 'horse'),
+                ('cluck', 'chicken'), ('quack', 'duck'), ('woof', 'dog'), ('meow', 'cat'), ('ribbit', 'frog'), ('hoo', 'owl'),
+                ('buzz', 'bee'), ('maa', 'goat'), ('hee-haw', 'donkey'), ('howl', 'wolf'), ('tweet', 'bird'), ('grrr', 'bear'),
+                ('hiss', 'snake'), ('pawoo', 'elephant'), ('ooh ooh', 'monkey'), ('honk', 'penguin'), ('choo', 'train'), ('squawk', 'seagull')]
+
+
+def real(name, max_len=None, rate=1.0):
+    """A recorded sound as float array at SR (None when the library does not have it)."""
+    f = os.path.join(SOUNDS_DIR, name + '.wav')
+    if name in BLOCKED or not os.path.exists(f): return None
+    with wave.open(f) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64) / 32768
+        if w.getnchannels() == 2: x = x.reshape(-1, 2).mean(1)
+        sr = w.getframerate()
+    n = int(len(x) * SR / sr / rate)  # rate < 1 = slower and deeper (a T. rex is a big, slow lion)
+    x = np.interp(np.linspace(0, len(x) - 1, n), np.arange(len(x)), x)
+    if max_len and len(x) > max_len * SR:
+        x = x[: int(max_len * SR)]
+        fl = int(0.25 * SR); x[-fl:] *= np.linspace(1, 0, fl)
+    used_sounds.add(name)
+    return x / (np.max(np.abs(x)) + 1e-9)
+
+
+def animal_clip(text, props):
+    low = text.lower()
+    for word, name in ANIMAL_WORDS:
+        if word in low:
+            rate = 0.72 if name == 'lion' and any('rex' in p for p in props) else 1.0
+            c = real(name, max_len=2.0, rate=rate)
+            if c is not None:  # match the voices by loudness (RMS), not by peak: a roar is dense, a moo is thin
+                return np.clip(c * 0.14 / (np.sqrt(np.mean(c ** 2)) + 1e-9), -0.95, 0.95)
+    return None
+
+
+# a short real sound when the place changes (kept quiet: it sets the scene, the voices lead)
+BG_SOUND = {'sea': 'splash', 'road': 'car_horn', 'farm': 'rooster', 'zoo': 'kids_cheer', 'museum': 'footsteps'}
+
 # ---- timeline ----
 t = 0.6
 clips, beats, sfx, song = [], [], [], []
+last_props = []
 for b in ep['beats']:
     start = t
     gap = min(b.get('gap', 0.35), 0.22)
     lines = []
     lt = start + 0.35
+    shown_props = [a['show'] for a in b.get('do', []) if 'show' in a] + last_props
     for item in b['say']:
         who, text = item[0], item[1]
         shown = item[2] if len(item) > 2 else text  # subtitle text when it differs from what is spoken (e.g. letter names)
@@ -50,7 +95,8 @@ for b in ep['beats']:
             lines.append({'who': 'pause', 'text': '', 'start': round(lt, 3), 'dur': wait})
             lt += wait + gap
             continue
-        c = say(who, text)
+        c = animal_clip(text, shown_props) if who == 'animal' else None
+        if c is None: c = say(who, text)
         lines.append({'who': who, 'text': shown, 'start': round(lt, 3), 'dur': round(len(c) / SR, 3)})
         clips.append((lt, c))
         lt += len(c) / SR + gap
@@ -68,13 +114,15 @@ for b in ep['beats']:
         if 'show' in a: sfx.append(('pop', start + 0.1))
         if 'knock' in a: sfx.append(('knock', start + 0.1))
         if 'erase' in a: sfx.append(('scribble', start + 0.2, 1.2))
-        if 'confetti' in a: sfx.append(('sparkle', start + 0.1))
+        if 'confetti' in a: sfx.append(('sparkle', start + 0.1)); sfx.append(('real', start + 0.15, 'clap', 0.5))
+        if 'bg' in a and a['bg'] in BG_SOUND: sfx.append(('real', start + 0.1, BG_SOUND[a['bg']], 0.35))
         if 'song' in a: song.append((start, end))
         acts.append(a)
+    if any('show' in a for a in b.get('do', [])): last_props = [a['show'] for a in b['do'] if 'show' in a]
     beats.append({'start': round(start, 3), 'end': round(end, 3), 'lines': lines, 'do': acts})
     t = end
 DUR = t + 1.5
-json.dump({'id': ep['id'], 'title': ep['title'], 'duration': round(DUR, 3), 'beats': beats}, open(os.path.join(out_dir, 'timeline.json'), 'w'), indent=1)
+TL = {'id': ep['id'], 'title': ep['title'], 'duration': round(DUR, 3), 'beats': beats}
 
 # ---- music bed: gentle marimba loop, louder during the song ----
 N = int(SR * DUR)
@@ -132,7 +180,13 @@ for e in sfx:
     elif kind == 'sparkle':
         for i, n in enumerate([84, 88, 91, 96]): add(fx, marimba(n, 0.6, 0.1), at + i * 0.07)
     elif kind == 'knock':
-        for i in range(3): add(fx, KNOCK, at + i * 0.25)
+        k = real('knock', max_len=1.2)
+        if k is not None: add(fx, k * 0.6, at)
+        else:
+            for i in range(3): add(fx, KNOCK, at + i * 0.25)
+    elif kind == 'real':
+        k = real(e[2], max_len=2.0)
+        if k is not None: add(fx, k * e[3], at)
     elif kind == 'scribble':
         L = int(e[2] * SR); x = rng.standard_normal(L)
         x = np.convolve(x, np.ones(6) / 6, mode='same') - np.convolve(x, np.ones(60) / 60, mode='same')
@@ -147,6 +201,8 @@ mix = music / (np.max(np.abs(music)) + 1e-9) * 0.5 * gain * duck + fx + voice
 fade = np.ones(N); fl = int(1.5 * SR); fade[-fl:] = np.linspace(1, 0, fl)
 mix = mix * fade
 mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.92
+TL['sounds'] = [dict(CREDITS[n], name=n) for n in sorted(used_sounds) if n in CREDITS]  # for the credits in the description
+json.dump(TL, open(os.path.join(out_dir, 'timeline.json'), 'w'), indent=1)
 pcm = (np.stack([mix, mix], axis=1) * 32767).astype(np.int16)
 with wave.open(os.path.join(out_dir, 'audio.wav'), 'wb') as w:
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())

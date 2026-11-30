@@ -97,6 +97,13 @@ jobs:
           base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
           [ -f kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
           [ -f voices-v1.0.bin ] || curl -sSL -o voices-v1.0.bin $base/voices-v1.0.bin
+      - name: Download real sound library (free-licensed, from the sounds release)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p sounds
+          gh release download sounds --repo "$GITHUB_REPOSITORY" --dir sounds --clobber || echo "no sound library yet — synthetic fallbacks"
+          ls sounds | wc -l
       - name: Render batch
         id: render
         run: |
