@@ -13,7 +13,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install ffmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - name: Fetch and clean the recordings
+      - name: Keep the sounds already collected
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: mkdir -p sounds && (gh release download sounds --dir sounds || true)
+      - name: Fetch and clean the missing recordings
         run: python3 tools/fetch_sounds.py sounds
       - name: Publish to the 'sounds' Release
         env:
