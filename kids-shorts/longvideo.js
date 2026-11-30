@@ -26,7 +26,7 @@ async function buildEpisode(episodeFile, outFile, { fps = 30, preview = null, br
     }
   } else {
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-',
-      '-i', path.join(work, 'audio.wav'), '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
+      '-i', path.join(work, 'audio.wav'), '-vf', 'eq=saturation=1.18:contrast=1.04', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', '17', '-pix_fmt', 'yuv420p',
       '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '192k', '-shortest', outFile], { stdio: ['pipe', 'inherit', 'inherit'] });
     const frames = Math.round(timeline.duration * fps);
     for (let i = 0; i < frames; i++) {
