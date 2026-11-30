@@ -10,7 +10,7 @@
     const b = Math.max(0.08, blink);
     const eye = x => `<g transform="translate(${x} 0) scale(1 ${b})">
         <ellipse rx="19" ry="23" fill="#FFFFFF" stroke="${INK}" stroke-width="5"/>
-        <ellipse cx="2" cy="-1" rx="12" ry="15" fill="${INK}"/><circle cx="6" cy="-7" r="5" fill="#FFFFFF"/><circle cx="-2" cy="5" r="2.4" fill="#FFFFFF"/></g>`;
+        <ellipse cx="2" cy="-1" rx="13" ry="16" fill="#2E86DE"/><ellipse cx="2" cy="0" rx="8" ry="10" fill="${INK}"/><circle cx="7" cy="-7" r="5" fill="#FFFFFF"/><circle cx="-3" cy="6" r="2.4" fill="#FFFFFF"/></g>`;
     return `<g transform="translate(0 ${y}) scale(${s})">
       ${eye(-22)}${eye(22)}
       <path d="M -36 -32 Q -24 -40 -12 -33 M 12 -33 Q 24 -40 36 -32" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
