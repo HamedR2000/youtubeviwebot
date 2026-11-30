@@ -1,0 +1,104 @@
+"""Collect real sound recordings for the videos from Wikimedia Commons (run in CI: the build servers have open internet).
+
+For each sound key: search Commons audio files, keep only free licences that allow use in monetised videos
+(public domain, CC0, CC BY, CC BY-SA), take the best match by title, convert to a short clean mono WAV
+(the loudest ~2.5 s, trimmed, faded, normalised) and record the source and licence in credits.json
+(CC BY / BY-SA need the credit in the video description).
+
+Usage: python3 tools/fetch_sounds.py <out_dir>
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.parse
+import urllib.request
+
+OUT = sys.argv[1]
+os.makedirs(OUT, exist_ok=True)
+UA = {'User-Agent': 'DoodlePalsSoundFetcher/1.0 (educational kids videos)'}
+API = 'https://commons.wikimedia.org/w/api.php'
+FREE = re.compile(r'^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*)', re.I)
+
+# key: (search query, words one of which must be in the file title)
+SOUNDS = {
+    'lion': ('lion roar', ['lion', 'panthera leo']), 'elephant': ('elephant trumpet', ['elephant']),
+    'monkey': ('monkey call', ['monkey', 'chimpanzee', 'macaque']), 'cow': ('cow moo', ['cow', 'bos taurus', 'cattle']),
+    'pig': ('pig oink grunt', ['pig', 'sus', 'swine']), 'sheep': ('sheep bleat', ['sheep', 'ovis']),
+    'horse': ('horse neigh whinny', ['horse', 'equus']), 'chicken': ('chicken hen cluck', ['chicken', 'hen', 'gallus']),
+    'rooster': ('rooster crowing', ['rooster', 'cock', 'gallus']), 'duck': ('duck quack', ['duck', 'anas', 'mallard']),
+    'dog': ('dog bark', ['dog', 'bark']), 'cat': ('cat meow', ['cat', 'meow', 'felis']),
+    'frog': ('frog croak', ['frog', 'rana', 'croak']), 'owl': ('owl hoot', ['owl', 'strix', 'bubo']),
+    'bee': ('bee buzzing', ['bee', 'apis']), 'goat': ('goat bleat', ['goat', 'capra']),
+    'donkey': ('donkey bray', ['donkey', 'equus asinus']), 'wolf': ('wolf howl', ['wolf', 'canis lupus']),
+    'bird': ('songbird singing', ['bird', 'song', 'turdus', 'robin', 'blackbird']), 'bear': ('bear growl', ['bear', 'ursus']),
+    'snake': ('snake hiss', ['snake', 'hiss']), 'penguin': ('penguin call', ['penguin', 'spheniscus', 'aptenodytes']),
+    'whale': ('humpback whale song', ['whale']), 'seagull': ('seagull call', ['gull', 'larus']),
+    # effects
+    'clap': ('applause clapping', ['applause', 'clap']), 'splash': ('water splash', ['splash']),
+    'bubbles': ('bubbles underwater', ['bubble']), 'whoosh': ('whoosh swoosh', ['whoosh', 'swoosh', 'swish']),
+    'pop': ('pop cork', ['pop', 'cork']), 'bell': ('bell ding', ['bell']), 'car_horn': ('car horn', ['horn']),
+    'train': ('train whistle', ['train', 'whistle']), 'knock': ('knocking door', ['knock']),
+    'footsteps': ('footsteps', ['footstep', 'steps', 'walking']), 'crunch': ('crunch apple bite', ['crunch', 'bite', 'apple']),
+    'drum': ('drum roll', ['drum']), 'kids_cheer': ('children cheering', ['children', 'kids', 'cheer']),
+}
+
+
+def api(params):
+    url = API + '?' + urllib.parse.urlencode({**params, 'format': 'json'})
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        return json.load(r)
+
+
+def candidates(query):
+    d = api({'action': 'query', 'generator': 'search', 'gsrsearch': f'{query} filetype:audio', 'gsrnamespace': 6, 'gsrlimit': 30,
+             'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime'})
+    for p in (d.get('query') or {}).get('pages', {}).values():
+        ii = (p.get('imageinfo') or [{}])[0]
+        meta = ii.get('extmetadata') or {}
+        lic = (meta.get('LicenseShortName') or {}).get('value', '')
+        yield {'title': p['title'], 'url': ii.get('url'), 'page': ii.get('descriptionurl'), 'license': lic, 'duration': ii.get('duration') or 0,
+               'artist': re.sub('<[^>]+>', '', (meta.get('Artist') or {}).get('value', '')).strip(), 'size': ii.get('size') or 0, 'index': p.get('index', 99)}
+
+
+credits = {}
+for key, (query, words) in SOUNDS.items():
+    best = None
+    try:
+        for c in sorted(candidates(query), key=lambda c: c['index']):
+            t = c['title'].lower()
+            if not c['url'] or not FREE.match(c['license'] or '') or not any(w in t for w in words):
+                continue
+            if c['duration'] and not 0.5 <= c['duration'] <= 120:
+                continue
+            if c['size'] > 25e6:
+                continue
+            best = c; break
+    except Exception as e:  # one failing search must not stop the others
+        print(f'{key}: search failed: {e}')
+    if not best:
+        print(f'{key}: no free recording found'); continue
+    raw = os.path.join(OUT, key + '.src')
+    try:
+        with urllib.request.urlopen(urllib.request.Request(best['url'], headers=UA), timeout=60) as r, open(raw, 'wb') as f:
+            f.write(r.read())
+        wav = os.path.join(OUT, key + '.wav')
+        # the loudest 2.5 s: ffmpeg finds it via astats per 0.25 s window
+        loud = subprocess.run(['ffmpeg', '-hide_banner', '-i', raw, '-af', 'aresample=22050,asetnsamples=5512,astats=metadata=1:reset=1,ametadata=print:key=lavfi.astats.Overall.RMS_level', '-f', 'null', '-'],
+                              capture_output=True, text=True).stderr
+        levels = [float(x) for x in re.findall(r'RMS_level=(-?[0-9.]+|-inf)', loud) if x != '-inf']
+        start = 0.0
+        if levels:
+            win = 10  # 10 x 0.25 s = 2.5 s
+            sums = [sum(levels[i:i + win]) for i in range(max(1, len(levels) - win + 1))]
+            start = max(0, sums.index(max(sums)) * 0.25 - 0.1)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', f'{start:.2f}', '-t', '2.6', '-i', raw, '-ac', '1', '-ar', '44100',
+                        '-af', 'highpass=f=60,afade=t=in:d=0.02,afade=t=out:st=2.3:d=0.3,loudnorm=I=-16:TP=-1.5', wav], check=True)
+        os.remove(raw)
+        credits[key] = {k: best[k] for k in ('title', 'page', 'license', 'artist')}
+        print(f"{key}: {best['title']} [{best['license']}] from {start:.1f}s")
+    except Exception as e:
+        print(f'{key}: download/convert failed: {e}')
+json.dump(credits, open(os.path.join(OUT, 'credits.json'), 'w'), indent=1)
+print(f'{len(credits)}/{len(SOUNDS)} sounds')
