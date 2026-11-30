@@ -134,7 +134,7 @@ function render(t) {
     const g = S.charG[name], x = [170, 400, 610][k], sc = [0.85, 1.25, 0.95][k];
     const hop = -onBeat * (singing ? 34 : 14), lean = Math.sin(bt * Math.PI + k) * 6;
     const blink = ((t + k * 0.7) % 3.3) > 3.18 ? 0.15 : 1;
-    g.innerHTML = window.CHARACTERS[name]({ blink });
+    g.innerHTML = window.CHARACTERS[name]({ blink, wave: singing ? Math.sin(bt * Math.PI + k) : 0.2 * Math.sin(t * 1.5 + k) });
     g.setAttribute('transform', `translate(${x} ${990 + hop}) rotate(${lean}) scale(${sc})`);
   }
   $('foam').setAttribute('transform', `translate(0 ${Math.sin(t * 2) * 4}) scale(${1 + onBeat * 0.03} 1)`);
