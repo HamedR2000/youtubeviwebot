@@ -66,7 +66,7 @@ const SPEAKER = { narrator: '#5B4A7A', penny: '#E08A00', ellie: '#E0457B', coco:
 const COLORS = ['#FF6B6B', '#FF9F1C', '#FFD23F', '#4CB944', '#4D96FF', '#9B5DE5', '#F15BB5'];
 const FACE = (mouth = true) => {
   const eye = x => `<g transform="translate(${x} -40)"><ellipse rx="42" ry="50" fill="#FFFFFF" stroke="#3B2B4F" stroke-width="10"/>
-    <ellipse cx="4" cy="2" rx="27" ry="33" fill="#3B2B4F"/><circle cx="14" cy="-12" r="11" fill="#fff"/><circle cx="-6" cy="14" r="5" fill="#fff"/></g>`;
+    <ellipse cx="4" cy="2" rx="28" ry="34" fill="#2E86DE"/><ellipse cx="4" cy="4" rx="17" ry="21" fill="#3B2B4F"/><circle cx="15" cy="-12" r="11" fill="#fff"/><circle cx="-7" cy="15" r="5" fill="#fff"/></g>`;
   return `<ellipse cx="-160" cy="60" rx="44" ry="28" fill="#FF8FA3" opacity="0.75"/><ellipse cx="160" cy="60" rx="44" ry="28" fill="#FF8FA3" opacity="0.75"/>
   ${eye(-95)}${eye(95)}` + (mouth ? '<path d="M -55 75 Q 0 150 55 75 Z" fill="#E63946" stroke="#3B2B4F" stroke-width="12" stroke-linejoin="round"/><ellipse cx="0" cy="112" rx="22" ry="12" fill="#FF8FA3"/>' : '');
 };
@@ -281,6 +281,20 @@ function setup(timeline) {
   for (const c of confs) for (let i = 0; i < 70; i++) conf.push({ t: c.t + (i % 10) * 0.12, d: c.d, x: (i * 137.5) % W, sp: 160 + (i * 53) % 140, rot: i * 37, col: COLORS[i % 7], g: el('rect', { width: 22, height: 12, rx: 3, fill: COLORS[i % 7] }, $('confetti')) });
   for (const k of ['penny', 'ellie', 'coco']) (chars[k] ||= []);
   S = { chars, props, draws, titles, bgs, conf, pulses, points, erases, lines, charG: {}, beatStarts: TL.beats.map(b => b.start) };
+  // camera shots, one per spoken line: the talking pal (close), the thing we look at (medium), or the whole scene
+  S.shots = []; let n = 0;
+  for (const l of lines) {
+    const pal = ['penny', 'ellie', 'coco'].includes(l.who);
+    const prop = props.filter(p => p.t <= l.start + 0.2 && !(p.hideT && p.hideT <= l.start)).pop();
+    let shot = { t: l.start, kind: 'wide' };
+    const single = prop && !props.some(q => q !== prop && q.t <= l.start && !(q.hideT && q.hideT <= l.start) && q.id !== prop.id);
+    // something on show: stay on it (the pal only gets a close-up when asking the child something); otherwise the talking pal
+    if (single && (!pal || !/\?\s*$/.test(l.text)) && n % 4 !== 3) shot = { t: l.start, kind: 'prop', prop };
+    else if (pal && n % 3 !== 2) shot = { t: l.start, kind: 'pal', who: l.who };
+    const prev = S.shots[S.shots.length - 1];
+    if (!prev || prev.kind !== shot.kind || prev.who !== shot.who || prev.prop !== shot.prop) { if (!prev || l.start - prev.t > 1.8) S.shots.push(shot); }
+    n++;
+  }
   for (const k of ['coco', 'ellie', 'penny']) S.charG[k] = el('g', { filter: 'url(#depth)' }, $('chars'));
   window.DURATION = TL.duration;
   render(0);
@@ -303,10 +317,15 @@ function charState(name, t) {
 
 function render(t) {
   // slow drift and zoom of the whole picture (titles and captions stay put), a small push-in on every new beat
-  const beatT = (S.beatStarts || []).filter(b => b <= t).pop() || 0;
-  const push = 1 + 0.035 * Math.exp(-(t - beatT) * 1.8);
-  const z = (1.06 + 0.02 * Math.sin(t * 0.21)) * push, cx = 960 + Math.sin(t * 0.13) * 25, cy = 540 + Math.sin(t * 0.17) * 12; // z >= 1.04 so the drift never shows an edge
-  $('cam').setAttribute('transform', `translate(${cx} ${cy}) scale(${z}) translate(-960 -540)`);
+  // camera: hard cut to the current shot, then a slow push-in; the framed point is clamped so no edge ever shows
+  const shot = last(S.shots, t) || { t: 0, kind: 'wide' };
+  let px = 960, py = 540, z = 1.06;
+  const onRoad0 = (last(S.bgs, t) || {}).bg === 'road';
+  if (!onRoad0 && shot.kind === 'pal') { const st = charState(shot.who, t); if (st) { px = st.x * W; py = 700; z = 1.75; } }
+  else if (!onRoad0 && shot.kind === 'prop' && !(shot.prop.hideT && t >= shot.prop.hideT)) { px = shot.prop.x * W; py = shot.prop.y * H + 40; z = 1.4; }
+  z *= 1 + 0.03 * prog(t, shot.t, shot.t + 4) + 0.01 * Math.sin(t * 0.21);
+  px = clamp(px + Math.sin(t * 0.13) * 12, 960 / z, W - 960 / z); py = clamp(py + Math.sin(t * 0.17) * 8, 540 / z, H - 540 / z);
+  $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
   const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
