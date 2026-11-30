@@ -1,0 +1,1244 @@
+{
+ "id": "town-01-welcome",
+ "title": "Welcome to Doodle Town!",
+ "emoji": "🏘️",
+ "episode": 1,
+ "series": "Doodle Town",
+ "blurb": "The Doodle Pals visit Doodle Town and meet Rory the Ruler, Gigi the Glue, Pip the Paintbrush, little Tiny — and cheeky Smudge, who splats ink on the town sign!",
+ "learn": [
+  "tall and short",
+  "big and small",
+  "counting to 5",
+  "colors",
+  "saying sorry"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "learncolors",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "show": "townsign",
+     "id": "hooksign",
+     "x": 0.5,
+     "y": 0.48,
+     "s": 0.85
+    },
+    {
+     "enter": "smudge",
+     "x": 0.84
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Who is that?"
+    },
+    {
+     "cam": {
+      "x": 0.62,
+      "y": 0.55,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Hee hee! A nice clean sign..."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "inkblot",
+     "id": "hookblot",
+     "x": 0.47,
+     "y": 0.41,
+     "s": 0.5
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "cam": {
+      "x": 0.55,
+      "y": 0.45,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Splat!"
+    ],
+    [
+     "narrator",
+     "Oh no! Who made a mess? Let's find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "smudge"
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ],
+    [
+     "coco",
+     "Today we are going somewhere new!"
+    ],
+    [
+     "ellie",
+     "Where are we going?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To Doodle Town!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Lots of friends in Doodle Town! Beep beep, here we go!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Welcome to Doodle Town!"
+    },
+    {
+     "move": "penny",
+     "x": 0.14
+    },
+    {
+     "move": "ellie",
+     "x": 0.28
+    },
+    {
+     "move": "coco",
+     "x": 0.42
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "We are here! Welcome to Doodle Town!"
+    ],
+    [
+     "ellie",
+     "Wow! Look at the big clock!"
+    ],
+    [
+     "narrator",
+     "Ding, dong!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "sfx": "bell"
+    },
+    {
+     "title": "The bakery"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "And look! A bakery! Yummy!"
+    ],
+    [
+     "penny",
+     "Let's count the cookies!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Count the cookies!"
+    },
+    {
+     "count": {
+      "id": "cookie",
+      "art": "circle-cookie",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.42,
+      "s": 0.32
+     }
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five cookies! Yum, yum, yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "cookie"
+    },
+    {
+     "title": "Who is coming?"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look! Somebody is coming!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "rory",
+     "x": 0.64
+    },
+    {
+     "title": "Rory the Ruler"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Hello! I'm Rory the Ruler. I measure things!"
+    ],
+    [
+     "rory",
+     "Long and short, big and small. I can measure them all!"
+    ],
+    [
+     "penny",
+     "Hi, Rory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "tiny",
+     "x": 0.82
+    },
+    {
+     "title": "Tiny"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Hi! I'm Tiny! I'm little, but I'm growing!"
+    ],
+    [
+     "rory",
+     "Look! I am tall. Tiny is short!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Tall or short?"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.72,
+      "y": 0.6,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is tall? Can you point?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! Rory is tall!"
+    ],
+    [
+     "narrator",
+     "Who is short?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "tiny",
+     "Me! I am short! Hee hee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big or small?"
+    },
+    {
+     "show": "circle-ball",
+     "id": "bigball",
+     "x": 0.33,
+     "y": 0.36,
+     "s": 0.5
+    },
+    {
+     "show": "circle-ball",
+     "id": "smallball",
+     "x": 0.53,
+     "y": 0.47,
+     "s": 0.25
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Now look at these balls!"
+    ],
+    [
+     "narrator",
+     "Which ball is big?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "This one! The big ball!"
+    ],
+    [
+     "narrator",
+     "Which ball is small?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "tiny",
+     "The small ball! Just like me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "bigball"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Big and small. Very good!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "bigball"
+    },
+    {
+     "hide": "smallball"
+    },
+    {
+     "exit": "rory"
+    },
+    {
+     "exit": "tiny"
+    },
+    {
+     "enter": "gigi",
+     "x": 0.64
+    },
+    {
+     "title": "Gigi the Glue"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Hello, friends! I'm Gigi the Glue."
+    ],
+    [
+     "gigi",
+     "I stick things together. Squish!"
+    ],
+    [
+     "coco",
+     "Hi, Gigi!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "title": "Pip the Paintbrush"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "And I'm Pip the Paintbrush! I love colors!"
+    ],
+    [
+     "pip",
+     "Splish, splash! Paint, paint, paint!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "penny",
+     "x": 0.08
+    },
+    {
+     "move": "ellie",
+     "x": 0.21
+    },
+    {
+     "move": "coco",
+     "x": 0.34
+    },
+    {
+     "enter": "rory",
+     "x": 0.47
+    },
+    {
+     "move": "gigi",
+     "x": 0.6
+    },
+    {
+     "move": "pip",
+     "x": 0.73
+    },
+    {
+     "enter": "tiny",
+     "x": 0.87
+    },
+    {
+     "title": "New friends!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at all our new friends! How many? Let's count!"
+    ],
+    [
+     "rory",
+     "One!"
+    ],
+    [
+     "gigi",
+     "Two!"
+    ],
+    [
+     "pip",
+     "Three!"
+    ],
+    [
+     "tiny",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four new friends! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "confetti": 3
+    },
+    {
+     "title": "1, 2, 3, 4!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Come on, everybody! Let's go and see the town sign!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "exit": "rory"
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "exit": "pip"
+    },
+    {
+     "exit": "tiny"
+    },
+    {
+     "move": "penny",
+     "x": 0.1
+    },
+    {
+     "move": "ellie",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.82
+    },
+    {
+     "show": "townsign",
+     "id": "sign",
+     "x": 0.5,
+     "y": 0.48,
+     "s": 0.85
+    },
+    {
+     "title": "The town sign"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Here it is! Doodle Town!"
+    ],
+    [
+     "ellie",
+     "It has all the colors of the rainbow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Splat!"
+    },
+    {
+     "count": {
+      "id": "blot",
+      "art": "inkblot",
+      "n": 3,
+      "x0": 0.4,
+      "dx": 0.1,
+      "y": 0.41,
+      "s": 0.3,
+      "label": false
+     },
+     "sfx": "splash"
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "mood": "ellie",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.45,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splat! One!"
+    ],
+    [
+     "narrator",
+     "Splat! Two!"
+    ],
+    [
+     "narrator",
+     "Splat! Three!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Oh no!"
+    },
+    {
+     "pulse": "blot"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Oh no! Look at the sign!"
+    ],
+    [
+     "ellie",
+     "Three ink spots! Who did this?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "smudge",
+     "x": 0.93
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Smudge!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Hee hee! It was me! I'm Smudge!"
+    ],
+    [
+     "smudge",
+     "Splat, splat, splat! Ink is fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "mood": "penny",
+     "m": "sad"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Smudge, the sign was so pretty."
+    ],
+    [
+     "penny",
+     "Now it is all messy. That's not nice."
+    ],
+    [
+     "smudge",
+     "Oh... I'm sorry. I just wanted to play."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What can we do?"
+    },
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "mood": "ellie",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What can we do? How can we fix the sign?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "gigi",
+     "x": 0.34
+    },
+    {
+     "enter": "pip",
+     "x": 0.67
+    },
+    {
+     "title": "Let's fix it!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Don't worry! We can fix it together!"
+    ],
+    [
+     "ellie",
+     "I'm an eraser! I can erase the ink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "blot"
+    },
+    {
+     "title": "Rub, rub, rub!"
+    },
+    {
+     "cam": {
+      "x": 0.42,
+      "y": 0.5,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Rub, rub, rub!"
+    ],
+    [
+     "narrator",
+     "The ink is gone! Thank you, Ellie!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "sign"
+    },
+    {
+     "title": "Colors!"
+    },
+    {
+     "count": {
+      "id": "pot",
+      "art": "paintpot",
+      "n": 3,
+      "x0": 0.38,
+      "dx": 0.12,
+      "y": 0.52,
+      "s": 0.5,
+      "label": false
+     },
+     "tint": {
+      "id": "pot",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF"
+      ]
+     }
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.52,
+      "z": 1.55
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Red paint!"
+    ],
+    [
+     "pip",
+     "Yellow paint!"
+    ],
+    [
+     "pip",
+     "Blue paint!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "point": {
+      "id": "pot",
+      "items": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        3
+       ],
+       [
+        2,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "title": "What color?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.52,
+      "z": 1.55
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this one?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red! Great job!"
+    ],
+    [
+     "narrator",
+     "And this one?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ],
+    [
+     "narrator",
+     "And this one?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blue! You know your colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "pot"
+    },
+    {
+     "show": "townsign",
+     "id": "sign2",
+     "x": 0.5,
+     "y": 0.48,
+     "s": 0.85
+    },
+    {
+     "pulse": "sign2"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "title": "All better!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Splish, splash! All done!"
+    ],
+    [
+     "narrator",
+     "Wow! The sign looks beautiful again!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I'm sorry I made a mess. Can I help too?"
+    ],
+    [
+     "penny",
+     "Of course, Smudge! Friends help each other."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "title": "Friends!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Yay! Thank you, friends!"
+    ],
+    [
+     "narrator",
+     "When we make a mess, we say sorry and we help clean up."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Your turn!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it like Smudge? Say: I'm sorry!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Great! And now say: Can I help?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "smudge",
+     "Yes! You are a good friend!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Let's dance!"
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.18
+    },
+    {
+     "move": "gigi",
+     "x": 0.3
+    },
+    {
+     "enter": "rory",
+     "x": 0.42
+    },
+    {
+     "move": "pip",
+     "x": 0.54
+    },
+    {
+     "enter": "tiny",
+     "x": 0.66
+    },
+    {
+     "move": "coco",
+     "x": 0.78
+    },
+    {
+     "move": "smudge",
+     "x": 0.91
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 10
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A party in the park! Everybody, let's dance!"
+    ],
+    [
+     "narrator",
+     "Jump! One, two, three, jump!"
+    ],
+    [
+     "narrator",
+     "Clap your hands! Clap, clap, clap!"
+    ],
+    [
+     "narrator",
+     "Stomp your feet! Stomp, stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "Now spin around! Wheee!"
+    ],
+    [
+     "narrator",
+     "And wiggle, wiggle, wiggle!"
+    ]
+   ],
+   "min": 20
+  },
+  {
+   "do": [
+    {
+     "title": "New friends!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we met new friends in Doodle Town!"
+    ],
+    [
+     "rory",
+     "Rory!"
+    ],
+    [
+     "gigi",
+     "Gigi!"
+    ],
+    [
+     "pip",
+     "Pip!"
+    ],
+    [
+     "tiny",
+     "Tiny!"
+    ],
+    [
+     "smudge",
+     "And Smudge!"
+    ],
+    [
+     "narrator",
+     "We counted, we learned tall and short, big and small, and we named colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "square-present",
+     "id": "box",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.55
+    },
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! A big box! What is inside?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "box"
+    },
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Bye bye, friends!"
+    ],
+    [
+     "smudge",
+     "See you soon! Hee hee!"
+    ]
+   ]
+  }
+ ]
+}

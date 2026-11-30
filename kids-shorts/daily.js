@@ -112,6 +112,27 @@ function tripMetadata(ep, sounds) {
   };
 }
 
+// Doodle Town series: title says the episode number so viewers can follow the order
+function seriesMetadata(ep, sounds) {
+  return {
+    title: `${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`.slice(0, 100),
+    description: [
+      `${ep.title} ${ep.emoji} Doodle Town, episode ${ep.episode}! ${ep.blurb}`,
+      '',
+      `🎯 What your child learns: ${ep.learn.join(', ')}.`,
+      'Meet the friends of Doodle Town: Penny the Pencil, Ellie the Eraser, Coco the Crayon, Rory the Ruler, Gigi the Glue, Pip the Paintbrush, little Tiny — and cheeky Smudge! Gentle, original 2D animation in simple English for kids aged 2–6.',
+      '',
+      'Grown-ups: answer the questions together and talk about the small lesson of the day. 💛',
+      ...soundCredits(sounds),
+      '',
+      tags(...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+    ].join('\n'),
+    tags: ['doodle town', 'kids cartoon', 'cartoon for toddlers', 'preschool cartoon', 'learn english for kids', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
+    categoryId: '27',
+    madeForKids: true,
+  };
+}
+
 // songs (every 2 days, on the days without a trip): routines, home, drawing, places
 function songMetadata(sg, sounds) {
   return {
@@ -417,10 +438,19 @@ function metadata(t) {
       used['episode:' + ep.id] = DATE;
     } else { console.log('[episode] no unused episode script left — write a new one in episodes/'); break; }
   }
-  // trip film (16:9): '--trips auto' makes one when the last trip is 2+ days old (the owner's choice since 2026-11-27: every 2 days)
+  // ONE long video a day (owner's choice), rotating song -> trip -> Doodle Town episode: in 'auto' mode the kind
+  // that has waited longest goes next (a kind with no unused script left is skipped). Doodle Town starts 2026-12-02.
   const TRIPS = flag('--trips', '0'), tripDir = path.join(__dirname, 'trips');
-  const lastTrip = Object.entries(used).filter(([k]) => k.startsWith('trip:')).map(([, d]) => d).sort().pop() || '';
-  const tripDue = TRIPS === 'auto' ? (!lastTrip || (Date.parse(DATE.slice(0, 10)) - Date.parse(lastTrip.slice(0, 10))) / 864e5 >= 2 ? 1 : 0) : Number(TRIPS) || 0;
+  const SERIES_START = '2026-12-02', today = DATE.slice(0, 10);
+  const lastOf = pre => Object.entries(used).filter(([k]) => k.startsWith(pre)).map(([, d]) => d).sort().pop() || '';
+  const unusedIn = (dir, pre) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && !used[pre + JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).id]).sort() : [];
+  const kinds = [['song', 'song:', 'songs'], ['trip', 'trip:', 'trips'], ['series', 'series:', 'series']]
+    .filter(([k]) => k !== 'series' || today >= SERIES_START)
+    .map(([k, pre, dir]) => ({ k, last: lastOf(pre).slice(0, 10), left: unusedIn(path.join(__dirname, dir), pre).length }));
+  const madeToday = kinds.some(x => x.last === today);
+  const autoKind = madeToday ? null : (kinds.filter(x => x.left).sort((a, b) => (a.last || '0').localeCompare(b.last || '0'))[0] || {}).k;
+  console.log('[daily] long-video rotation:', kinds.map(x => `${x.k} last=${x.last || 'never'} left=${x.left}`).join(', '), '->', autoKind || 'none');
+  const tripDue = TRIPS === 'auto' ? (autoKind === 'trip' ? 1 : 0) : Number(TRIPS) || 0;
   for (let k = 0; k < tripDue; k++) {
     const next = fs.existsSync(tripDir) && fs.readdirSync(tripDir).filter(f => f.endsWith('.json') && !used['trip:' + JSON.parse(fs.readFileSync(path.join(tripDir, f), 'utf8')).id]).sort()[0];
     if (!next) { console.log('[trip] no unused trip script left — write a new one in trips/'); break; }
@@ -438,8 +468,7 @@ function metadata(t) {
   }
   // song (16:9): '--songs auto' makes one every 2 days, on the days without a trip film (the owner's choice)
   const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs');
-  const lastSong = Object.entries(used).filter(([k]) => k.startsWith('song:')).map(([, d]) => d).sort().pop() || '';
-  const songDue = SONGS === 'auto' ? (!tripDue && (!lastSong || (Date.parse(DATE.slice(0, 10)) - Date.parse(lastSong.slice(0, 10))) / 864e5 >= 2) ? 1 : 0) : Number(SONGS) || 0;
+  const songDue = SONGS === 'auto' ? (autoKind === 'song' ? 1 : 0) : Number(SONGS) || 0;
   for (let k = 0; k < songDue; k++) {
     const next = fs.existsSync(songDir) && fs.readdirSync(songDir).filter(f => f.endsWith('.json') && !used['song:' + JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id]).sort()[0];
     if (!next) { console.log('[song] no unused song left — write a new one in songs/'); break; }
@@ -460,6 +489,24 @@ function metadata(t) {
     console.log(`[song] ${sg.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: sg.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...songMetadata(sg, tl.sounds) });
     used['song:' + sg.id] = DATE;
+  }
+  // Doodle Town (16:9 cartoon series, every 3rd day): the eight friends in their town, one small problem per episode
+  const SERIES = flag('--series', '0'), seriesDir = path.join(__dirname, 'series');
+  const seriesDue = SERIES === 'auto' ? (autoKind === 'series' ? 1 : 0) : Number(SERIES) || 0;
+  for (let k = 0; k < seriesDue; k++) {
+    const next = unusedIn(seriesDir, 'series:')[0];
+    if (!next) { console.log('[series] no unused Doodle Town episode left — write a new one in series/'); break; }
+    const ep = JSON.parse(fs.readFileSync(path.join(seriesDir, next), 'utf8'));
+    const mp4 = path.join(OUT, `${ep.id}.mp4`), t0 = Date.now();
+    const tl = await buildEpisode(path.join(seriesDir, next), mp4, { browser });
+    const lines = tl.beats.flatMap(b => b.lines).filter(l => l.who !== 'pause' && l.text).map(l => ({ text: l.text, start: l.start, end: l.start + l.dur }));
+    writeSrt(mp4.replace(/\.mp4$/, '.srt'), withOutroSubs(lines, tl.duration));
+    fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
+    withOutro(mp4, 'landscape');
+    await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
+    console.log(`[series] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...seriesMetadata(ep, tl.sounds) });
+    used['series:' + ep.id] = DATE;
   }
   // compilation videos (16:9) made of already-published Shorts of one category
   const COMPS = Number(flag('--compilations', 1));

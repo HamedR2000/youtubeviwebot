@@ -28,11 +28,15 @@ on:
         type: string
         default: "0"
       trips:
-        description: "generate: trip film (zoo, farm, countries...) — auto = one every 2 days, or a number"
+        description: "generate: trip film (zoo, farm, countries...) — auto = daily rotation song/trip/Doodle Town, or a number"
         type: string
         default: "auto"
       songs:
-        description: "generate: kids song video — auto = one every 2 days on the days without a trip, or a number"
+        description: "generate: kids song video — auto = daily rotation song/trip/Doodle Town, or a number"
+        type: string
+        default: "auto"
+      series:
+        description: "generate: Doodle Town episode — auto = daily rotation song/trip/Doodle Town, or a number"
         type: string
         default: "auto"
       outro:
@@ -109,7 +113,7 @@ jobs:
         run: |
           DATE="${{ inputs.date }}"; DATE="${DATE:-$(date -u +%F)}"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
-          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --date "$DATE" --out out
+          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --date "$DATE" --out out
       - name: Publish Release for review
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
