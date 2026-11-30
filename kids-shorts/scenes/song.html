@@ -18,6 +18,17 @@
   <defs>
     <pattern id="tiles" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="#CDEBFF"/><rect x="4" y="4" width="112" height="112" rx="14" fill="#E2F4FF"/></pattern>
     <radialGradient id="bub" cx="0.35" cy="0.3" r="0.7"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.6" stop-color="#E8F7FF" stop-opacity="0.55"/><stop offset="1" stop-color="#B9E4FF" stop-opacity="0.35"/></radialGradient>
+    <filter id="depth" x="-15%" y="-15%" width="130%" height="135%" color-interpolation-filters="sRGB">
+      <!-- rounded, lit look that keeps the crisp outline: a thin light rim top-left, a soft shade bottom-right, a drop shadow -->
+      <feMorphology in="SourceAlpha" operator="erode" radius="6" result="inside"/>
+      <feGaussianBlur in="inside" stdDeviation="6" result="b"/>
+      <feOffset in="b" dx="-9" dy="-12" result="o1"/><feComposite in="inside" in2="o1" operator="out" result="edgeDark"/>
+      <feFlood flood-color="#2A1B4A" flood-opacity="0.22"/><feComposite in2="edgeDark" operator="in" result="shade"/>
+      <feOffset in="b" dx="8" dy="10" result="o2"/><feComposite in="inside" in2="o2" operator="out" result="edgeLight"/>
+      <feFlood flood-color="#FFFFFF" flood-opacity="0.38"/><feComposite in2="edgeLight" operator="in" result="light"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="sb"/><feOffset in="sb" dx="0" dy="16" result="so"/><feFlood flood-color="#2A1B4A" flood-opacity="0.22"/><feComposite in2="so" operator="in" result="drop"/>
+      <feMerge><feMergeNode in="drop"/><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/><feMergeNode in="light"/></feMerge>
+    </filter>
     <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#2A4A6A" flood-opacity="0.2"/></filter>
   </defs>
   <g id="bg"></g>
@@ -90,7 +101,8 @@ function setup(timeline) {
   (BUILD[TL.bg] || buildBath)();
   // the pals stand on the left and dance on the beat
   S = { charG: {}, bubbles: [], lines: [] };
-  for (const [k, name] of ['penny', 'ellie', 'coco'].entries()) S.charG[name] = el('g', {}, $('chars'));
+  for (const [k, name] of ['penny', 'ellie', 'coco'].entries()) S.charG[name] = el('g', { filter: 'url(#depth)' }, $('chars'));
+  $('tub').setAttribute('filter', 'url(#depth)');
   S.bubbles = Array.from({ length: 26 }, (_, i) => ({ g: el('circle', { r: 16 + (i * 7) % 30, fill: 'url(#bub)', stroke: '#B9E4FF', 'stroke-width': 3 }, $('bubbles')),
     x: 820 + (i * 137) % 1000, sp: 60 + (i * 31) % 70, ph: (i * 0.37) % 1 }));
   // lyric lines: group the words by (section, line)
