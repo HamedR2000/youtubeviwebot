@@ -142,6 +142,33 @@ for sec in sections:
         b += BAR; k += 1
 for w in words:  # a soft bell doubles the tune (and plays the child's missing words)
     add(music, tone(hz(w['note']), min(w['dur'], 1.2), 0.07 if not w['gap'] else 0.12, 3, (1, 0.2, 0.05)), w['start'])
+# real recorded sounds (free-licensed library, see tools/fetch_sounds.py): applause when the child has sung
+SOUNDS_DIR = os.environ.get('SOUNDS_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sounds'))
+cf = os.path.join(SOUNDS_DIR, 'credits.json')
+CREDITS = json.load(open(cf)) if os.path.exists(cf) else {}
+used_sounds = []
+
+
+def real(name, max_len=2.0):
+    f = os.path.join(SOUNDS_DIR, name + '.wav')
+    if not os.path.exists(f): return None
+    with wave.open(f) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float64) / 32768
+        if w.getnchannels() == 2: x = x.reshape(-1, 2).mean(1)
+        sr = w.getframerate()
+    x = np.interp(np.linspace(0, len(x) - 1, int(len(x) * SR / sr)), np.arange(len(x)), x)[: int(max_len * SR)]
+    fl = int(0.3 * SR); x[-fl:] *= np.linspace(1, 0, fl)
+    if name not in used_sounds: used_sounds.append(name)
+    return x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * 0.1
+
+
+cl = real('clap', 2.5)
+if cl is not None: add(voc, cl, talks[-1]['start'] - 0.2 if talks else DUR - 3)  # "great singing!" gets real applause
+if song.get('bg') == 'bath':
+    sp = real('splash', 1.2)
+    if sp is not None:
+        for sec in sections:
+            if sec['kind'] == 'verse': add(voc, sp * 0.6, max(0, sec['start'] - BAR - 0.1))
 for at, c in clips:
     add(voc, c, at)
 env = np.convolve(np.abs(voc) > 0.02, np.ones(int(0.2 * SR)) / int(0.2 * SR), mode='same')
@@ -152,5 +179,6 @@ with wave.open(os.path.join(out_dir, 'audio.wav'), 'wb') as wv:
     wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(SR)
     wv.writeframes((np.stack([mix, mix], 1) * 32767).astype(np.int16).tobytes())
 json.dump({'id': song['id'], 'title': song['title'], 'emoji': song.get('emoji', '🎵'), 'banner': song.get('banner', 'Sing along!'), 'bg': song.get('bg', 'bath'), 'duration': round(DUR, 3), 'beat': BEAT,
-           'sections': sections, 'words': words, 'talks': talks}, open(os.path.join(out_dir, 'timeline.json'), 'w'), indent=1)
+           'sections': sections, 'words': words, 'talks': talks,
+           'sounds': [dict(CREDITS[n], name=n) for n in used_sounds if n in CREDITS]}, open(os.path.join(out_dir, 'timeline.json'), 'w'), indent=1)
 print(f"{song['id']}: {DUR:.1f}s, {len(words)} words")
