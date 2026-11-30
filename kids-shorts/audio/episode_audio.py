@@ -13,8 +13,10 @@ import numpy as np
 from kokoro_onnx import Kokoro
 
 SR = 44100
-VOICES = {'narrator': 'af_heart', 'penny': 'af_sky', 'ellie': 'af_bella', 'coco': 'bf_lily', 'animal': 'am_puck'}
-SPEED = {'narrator': 1.02, 'penny': 1.05, 'ellie': 1.08, 'coco': 1.03, 'animal': 0.9}  # lively pace: viewers left slow videos within 30 s
+VOICES = {'narrator': 'af_heart', 'penny': 'af_sky', 'ellie': 'af_bella', 'coco': 'bf_lily', 'animal': 'am_fenrir',
+          # Doodle Town friends: each voice clearly different (measured pitch: Tiny highest, Smudge lowest)
+          'rory': 'bm_george', 'gigi': 'bf_emma', 'pip': 'am_eric', 'tiny': 'bf_alice', 'smudge': 'am_puck'}
+SPEED = {'narrator': 1.02, 'penny': 1.05, 'ellie': 1.08, 'coco': 1.03, 'animal': 0.9, 'rory': 1.0, 'gigi': 1.0, 'pip': 1.1, 'tiny': 1.05, 'smudge': 1.05}  # lively pace: viewers left slow videos within 30 s
 
 ep = json.load(open(sys.argv[1]))
 out_dir = sys.argv[2]
@@ -75,7 +77,7 @@ def animal_clip(text, props):
 
 
 # a short real sound when the place changes (kept quiet: it sets the scene, the voices lead)
-BG_SOUND = {'sea': 'splash', 'road': 'car_horn', 'farm': 'rooster', 'zoo': 'kids_cheer', 'museum': 'footsteps'}
+BG_SOUND = {'sea': 'splash', 'road': 'car_horn', 'farm': 'rooster', 'zoo': 'kids_cheer', 'museum': 'footsteps', 'town': 'bell', 'park': 'bird'}
 
 # ---- timeline ----
 t = 0.6
@@ -106,6 +108,8 @@ for b in ep['beats']:
         a = dict(a); a['t'] = round(start, 3); a['end'] = round(end, 3)
         if 'count' in a or 'tint' in a:  # one pop / colour per spoken line
             a['times'] = [ln['start'] for ln in lines]
+            if 'count' in a and a.get('sfx'):  # a real sound with every new item (e.g. splat, splat, splat)
+                for tt in a['times'][: a['count']['n']]: sfx.append(('real', tt + 0.05, a['sfx'], 0.5))
             for tt in a['times'][: (a.get('count') or a.get('tint')).get('n', len(lines))]:
                 sfx.append(('pop' if 'count' in a else 'sparkle', tt))
         if 'draw' in a:
@@ -116,6 +120,7 @@ for b in ep['beats']:
         if 'erase' in a: sfx.append(('scribble', start + 0.2, 1.2))
         if 'confetti' in a: sfx.append(('sparkle', start + 0.1)); sfx.append(('real', start + 0.15, 'clap', 0.5))
         if 'bg' in a and a['bg'] in BG_SOUND: sfx.append(('real', start + 0.1, BG_SOUND[a['bg']], 0.35))
+        if 'sfx' in a and 'count' not in a: sfx.append(('real', start + 0.1, a['sfx'], 0.5))  # any beat can ask for a real sound
         if 'song' in a: song.append((start, end))
         acts.append(a)
     if any('show' in a for a in b.get('do', [])): last_props = [a['show'] for a in b['do'] if 'show' in a]

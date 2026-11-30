@@ -5,16 +5,34 @@
 (function () {
   const INK = '#3B2B4F';
   const OL = `stroke="${INK}" stroke-width="8" stroke-linejoin="round"`;
+  // expressions for the series: brows + mouth per mood (eyes stay big and friendly in every mood)
+  const BROWS = {
+    happy: 'M -36 -32 Q -24 -40 -12 -33 M 12 -33 Q 24 -40 36 -32',
+    joy: 'M -36 -36 Q -24 -46 -12 -38 M 12 -38 Q 24 -46 36 -36',
+    sad: 'M -36 -30 Q -24 -32 -12 -42 M 12 -42 Q 24 -32 36 -30',
+    surprised: 'M -36 -44 Q -24 -54 -12 -46 M 12 -46 Q 24 -54 36 -44',
+    cheeky: 'M -36 -40 Q -24 -36 -12 -32 M 12 -36 Q 24 -46 36 -40',
+    worried: 'M -36 -32 Q -24 -34 -12 -42 M 12 -42 Q 24 -34 36 -32',
+  };
+  const M_ = (d, fill = '#E63946') => `<path d="${d}" fill="${fill}" stroke="${INK}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const MOUTHS = {
+    happy: M_('M -12 30 Q 0 44 12 30 Z'),
+    joy: M_('M -20 26 Q 0 58 20 26 Z') + '<path d="M -10 44 Q 0 52 10 44" fill="#FF8FA3"/>',
+    sad: M_('M -12 40 Q 0 28 12 40', 'none'),
+    surprised: '<ellipse cx="0" cy="36" rx="10" ry="13" fill="#E63946" stroke="#3B2B4F" stroke-width="5"/>',
+    cheeky: M_('M -14 32 Q 4 46 18 26', 'none'),
+    worried: M_('M -12 38 Q -6 32 0 38 Q 6 44 12 38', 'none'),
+  };
   // big cartoon eyes: white, a large dark pupil looking slightly up, two highlights, eyebrows; blink squashes them
-  const face = (y, s = 1, blink = 1) => {
+  const face = (y, s = 1, blink = 1, mood = 'happy') => {
     const b = Math.max(0.08, blink);
     const eye = x => `<g transform="translate(${x} 0) scale(1 ${b})">
         <ellipse rx="19" ry="23" fill="#FFFFFF" stroke="${INK}" stroke-width="5"/>
         <ellipse cx="2" cy="-1" rx="13" ry="16" fill="#2E86DE"/><ellipse cx="2" cy="0" rx="8" ry="10" fill="${INK}"/><circle cx="7" cy="-7" r="5" fill="#FFFFFF"/><circle cx="-3" cy="6" r="2.4" fill="#FFFFFF"/></g>`;
     return `<g transform="translate(0 ${y}) scale(${s})">
       ${eye(-22)}${eye(22)}
-      <path d="M -36 -32 Q -24 -40 -12 -33 M 12 -33 Q 24 -40 36 -32" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
-      <path d="M -12 30 Q 0 44 12 30 Z" fill="#E63946" stroke="${INK}" stroke-width="5" stroke-linejoin="round"/>
+      <path d="${BROWS[mood] || BROWS.happy}" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>
+      ${(MOUTHS[mood] || MOUTHS.happy)}
       <ellipse cx="-38" cy="24" rx="10" ry="6.5" fill="#FF8FA3" opacity="0.85"/><ellipse cx="38" cy="24" rx="10" ry="6.5" fill="#FF8FA3" opacity="0.85"/>
     </g>`;
   };
@@ -39,7 +57,7 @@
       <rect x="-40" y="-380" width="80" height="284" rx="9" fill="#FFC93C" ${OL}/><rect x="-36" y="-376" width="22" height="276" fill="#FFB020" opacity="0.6"/>
       <rect x="10" y="-370" width="10" height="250" rx="5" fill="#FFFFFF" opacity="0.35"/>
       <rect x="-42" y="-412" width="84" height="36" rx="7" fill="#C9CED6" ${OL}/><rect x="-42" y="-466" width="84" height="60" rx="24" fill="#FF8FA3" ${OL}/>
-      ${face(-282, 0.95, o.blink ?? 1)}
+      ${face(-282, 0.95, o.blink ?? 1, o.mood)}
     </g>`;
   };
 
@@ -57,7 +75,7 @@
         <rect x="-99" y="-120" width="198" height="78" rx="12" fill="#4D96FF" ${OL}/>
         <rect x="-95" y="-116" width="190" height="16" fill="#7AB2FF"/>
         <text x="0" y="-66" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" font-family="Fredoka, sans-serif">ELLIE</text>
-        ${face(-182, 1.05, o.blink ?? 1)}
+        ${face(-182, 1.05, o.blink ?? 1, o.mood)}
       </g>
     </g>`;
   };
@@ -76,12 +94,106 @@
         <rect x="-41" y="-300" width="82" height="14" fill="${c}" opacity="0.6"/><rect x="-41" y="-84" width="82" height="14" fill="${c}" opacity="0.6"/>
         <path d="M -41 -250 Q 0 -230 41 -250" fill="none" stroke="${c}" stroke-width="6" opacity="0.5"/>
         <rect x="18" y="-350" width="9" height="330" rx="4" fill="#FFFFFF" opacity="0.3"/>
-        ${face(-205, 0.95, o.blink ?? 1)}
+        ${face(-205, 0.95, o.blink ?? 1, o.mood)}
         <text x="0" y="-110" text-anchor="middle" font-size="26" font-weight="700" fill="${c}" font-family="Fredoka, sans-serif">COCO</text>
       </g>
     </g>`;
   };
 
-  const C = { penny, ellie, coco };
+
+  // ---- Doodle Town friends (2026-12) ----
+  // Rory the Ruler — tall and exact, a little bossy but kind (big/small, long/short)
+  const rory = (o = {}) => {
+    const w = o.wave || 0;
+    const ticks = Array.from({ length: 15 }, (_, i) => `<path d="M -48 ${-430 + i * 26} h ${i % 2 ? 16 : 28}" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>`).join('');
+    return `
+    <g>
+      ${legs(-60, 30)}
+      ${arm(-52, -250, -1, w)}${arm(52, -250, 1, -w)}
+      <g transform="translate(0 -40)">
+        <rect x="-52" y="-440" width="104" height="440" rx="12" fill="#F4A259" ${OL}/>
+        <rect x="-48" y="-436" width="22" height="432" fill="#F7B977" opacity="0.8"/>
+        ${ticks}
+        <rect x="26" y="-430" width="10" height="420" rx="5" fill="#FFFFFF" opacity="0.3"/>
+        ${face(-330, 0.95, o.blink ?? 1, o.mood)}
+        <text x="6" y="-120" text-anchor="middle" font-size="28" font-weight="700" fill="${INK}" font-family="Fredoka, sans-serif" transform="rotate(-90 6 -120)">RORY</text>
+      </g>
+    </g>`;
+  };
+
+  // Gigi the Glue — calm and kind, she fixes things (friendship, teamwork)
+  const gigi = (o = {}) => {
+    const w = o.wave || 0;
+    return `
+    <g>
+      ${legs(-60, 44)}
+      ${arm(-88, -170, -1, w)}${arm(88, -170, 1, -w)}
+      <g transform="translate(0 -40)">
+        <path d="M -14 -380 L 0 -420 L 14 -380 Z" fill="#FF9F1C" ${OL}/>
+        <rect x="-44" y="-384" width="88" height="62" rx="16" fill="#FF9F1C" ${OL}/>
+        <rect x="-36" y="-376" width="16" height="46" rx="6" fill="#FFBF69" opacity="0.9"/>
+        <path d="M -90 -280 Q -90 -322 -50 -322 H 50 Q 90 -322 90 -280 V -24 Q 90 0 66 0 H -66 Q -90 0 -90 -24 Z" fill="#F1F7FF" ${OL}/>
+        <path d="M -84 -270 Q -84 -314 -50 -314 H -20 V -10 H -60 Q -84 -10 -84 -30 Z" fill="#DCEBFF"/>
+        <rect x="-92" y="-130" width="184" height="74" rx="10" fill="#2EC4B6" ${OL}/>
+        <text x="0" y="-80" text-anchor="middle" font-size="34" font-weight="700" fill="#fff" font-family="Fredoka, sans-serif">GIGI</text>
+        <path d="M 54 -310 q 8 30 0 46 q -8 -16 0 -46" fill="#FFFFFF" opacity="0.7"/>
+        ${face(-222, 1.05, o.blink ?? 1, o.mood)}
+      </g>
+    </g>`;
+  };
+
+  // Pip the Paintbrush — bouncy artist, splashes colour everywhere (colours, mixing)
+  const pip = (o = {}) => {
+    const c = o.color || '#3A86FF', w = o.wave || 0;
+    return `
+    <g>
+      ${legs(-60, 30)}
+      ${arm(-50, -230, -1, w)}${arm(50, -230, 1, -w)}
+      <g transform="translate(0 -40)">
+        <path d="M -44 -400 Q -60 -470 -20 -500 Q -4 -460 0 -520 Q 12 -460 26 -505 Q 64 -470 44 -400 Z" fill="#C68B59" ${OL}/>
+        <path d="M -40 -420 Q -50 -470 -18 -488 Q -2 -452 2 -500 Q 14 -452 24 -490 Q 54 -464 40 -420 Q 0 -404 -40 -420 Z" fill="${c}"/>
+        <rect x="-48" y="-410" width="96" height="70" rx="10" fill="#C9CED6" ${OL}/>
+        <path d="M -44 -380 H 44" stroke="${INK}" stroke-width="4" opacity="0.5"/>
+        <rect x="-46" y="-344" width="92" height="344" rx="34" fill="#E63946" ${OL}/>
+        <rect x="-38" y="-336" width="18" height="320" rx="9" fill="#FF6B6B" opacity="0.8"/>
+        <circle cx="22" cy="-60" r="7" fill="${c}"/><circle cx="-14" cy="-120" r="5" fill="#FFC93C"/>
+        ${face(-270, 0.95, o.blink ?? 1, o.mood)}
+      </g>
+    </g>`;
+  };
+
+  // Tiny — the littlest crayon, still learning (the 2-3 year olds see themselves in him)
+  const tiny = (o = {}) => {
+    const c = o.color || '#FF8C42', w = o.wave || 0;
+    return `
+    <g>
+      ${legs(-46, 24)}
+      ${arm(-46, -130, -1, w)}${arm(46, -130, 1, -w)}
+      <g transform="translate(0 -30)">
+        <path d="M -46 -180 L 0 -240 L 46 -180 Z" fill="${c}" ${OL}/>
+        <rect x="-48" y="-184" width="96" height="184" rx="18" fill="${c}" ${OL}/>
+        <rect x="-44" y="-64" width="88" height="50" fill="#FFF3D6"/>
+        <rect x="-44" y="-64" width="88" height="10" fill="${c}" opacity="0.6"/>
+        <text x="0" y="-26" text-anchor="middle" font-size="22" font-weight="700" fill="${c}" font-family="Fredoka, sans-serif">TINY</text>
+        <rect x="20" y="-176" width="8" height="150" rx="4" fill="#FFFFFF" opacity="0.3"/>
+        ${face(-120, 0.9, o.blink ?? 1, o.mood)}
+      </g>
+    </g>`;
+  };
+
+  // Smudge — a cheeky ink blot (never scary: soft blue, big friendly eyes); messes things up, then says sorry
+  const smudge = (o = {}) => {
+    const w = o.wave || 0, t = o.t || 0, wob = Math.sin(t * 3) * 6;
+    return `
+    <g>
+      ${arm(-96, -120, -1, w)}${arm(96, -120, 1, -w)}
+      <path d="M -100 -10 Q -130 -60 -104 -130 Q -120 -200 -60 -230 Q ${-10 + wob} -270 50 -232 Q 120 -210 108 -140 Q 136 -70 100 -14 Q 70 8 40 -4 Q 0 14 -40 -2 Q -76 10 -100 -10 Z" fill="#4361EE" ${OL}/>
+      <path d="M -80 -150 Q -90 -200 -50 -214 Q -20 -224 0 -214 Q -50 -196 -60 -150 Z" fill="#6C8BFF" opacity="0.9"/>
+      <path d="M 70 -8 q 8 30 0 40 q -8 -10 0 -40 M -60 -4 q 6 22 0 30 q -6 -8 0 -30" fill="#4361EE" stroke="${INK}" stroke-width="5"/>
+      ${face(-120, 1.1, o.blink ?? 1, o.mood || 'cheeky')}
+    </g>`;
+  };
+
+  const C = { penny, ellie, coco, rory, gigi, pip, tiny, smudge };
   if (typeof module !== 'undefined') module.exports = C; else window.CHARACTERS = C;
 })();
