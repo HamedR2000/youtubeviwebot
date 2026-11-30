@@ -1,0 +1,24 @@
+name: Kids Sounds (real recordings from Wikimedia Commons)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: kids-shorts
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Fetch and clean the recordings
+        run: python3 tools/fetch_sounds.py sounds
+      - name: Publish to the 'sounds' Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete sounds --yes --cleanup-tag 2>/dev/null || true
+          gh release create sounds sounds/*.wav sounds/credits.json --prerelease --title "Doodle Pals sound library" \
+            --notes "Real recordings from Wikimedia Commons (free licences; see credits.json). Used by the video builds."
