@@ -63,9 +63,31 @@ function buildBath() {
       <g id="duck" transform="translate(180 -90)">${DUCK}</g></g>`;
 }
 
+// playroom (Clean Up, Get Dressed...): a toy box takes the tub's place; 'foam' = the toys on top, 'duck' = a bouncing ball
+function buildPlayroom() {
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#FFF1D9"/>
+    ${Array.from({ length: 16 }, (_, i) => `<rect x="${i * 120}" y="0" width="56" height="880" fill="#FFE6BF" opacity="0.7"/>`).join('')}
+    <rect x="0" y="880" width="${W}" height="200" fill="#C68B59"/><rect x="0" y="880" width="${W}" height="14" fill="#A9744F"/>
+    <ellipse cx="1150" cy="985" rx="520" ry="60" fill="#7FD3FF" opacity="0.6"/>
+    <g transform="translate(400 470)"><rect x="-150" y="-130" width="300" height="260" rx="20" fill="#BDE8FF" stroke="#FFFFFF" stroke-width="20"/>
+      <path d="M 0 -130 V 130 M -150 0 H 150" stroke="#FFFFFF" stroke-width="14"/><circle cx="70" cy="-60" r="34" fill="#FFD23F"/></g>
+    <g transform="translate(1660 540)"><rect x="-200" y="0" width="400" height="22" rx="8" fill="#A9744F" ${O}/>
+      <rect x="-170" y="-90" width="60" height="90" rx="8" fill="#FF6B6B" ${O}/><rect x="-100" y="-110" width="50" height="110" rx="8" fill="#4D96FF" ${O}/><rect x="-40" y="-80" width="56" height="80" rx="8" fill="#4CB944" ${O}/>
+      <circle cx="100" cy="-50" r="50" fill="#FFD23F" ${O}/><path d="M 160 0 L 190 -100 L 120 -60 Z" fill="#9B5DE5" ${O}/></g>`;
+  $('tub').innerHTML = `<g transform="translate(1280 760)">
+      <g id="foam">${[[-300, -40, '#FF6B6B'], [-150, -70, '#4D96FF'], [0, -40, '#FFD23F'], [150, -80, '#4CB944'], [300, -45, '#9B5DE5']].map(([x, y, c], i) =>
+        i % 2 ? `<rect x="${x - 55}" y="${y - 55}" width="110" height="110" rx="14" fill="${c}" ${O}/><text x="${x}" y="${y + 22}" text-anchor="middle" font-size="64" fill="#FFFFFF">${'ABC'[i % 3]}</text>`
+              : `<circle cx="${x}" cy="${y}" r="58" fill="${c}" ${O}/>`).join('')}</g>
+      <rect x="-420" y="-10" width="840" height="240" rx="30" fill="#FF9F1C" ${O}/>
+      <rect x="-420" y="-10" width="840" height="60" rx="20" fill="#E07A00" ${O}/>
+      <text x="0" y="150" text-anchor="middle" font-size="84" fill="#FFFFFF" stroke="#3B2B4F" stroke-width="8" paint-order="stroke">TOYS</text>
+      <g id="duck" transform="translate(180 -90)"><circle r="60" fill="#FF6B6B" ${O}/><path d="M -60 0 H 60 M 0 -60 V 60" stroke="#FFFFFF" stroke-width="12"/></g></g>`;
+}
+const BUILD = { bath: buildBath, playroom: buildPlayroom };
+
 function setup(timeline) {
   TL = timeline;
-  buildBath();
+  (BUILD[TL.bg] || buildBath)();
   // the pals stand on the left and dance on the beat
   S = { charG: {}, bubbles: [], lines: [] };
   for (const [k, name] of ['penny', 'ellie', 'coco'].entries()) S.charG[name] = el('g', {}, $('chars'));
@@ -105,6 +127,7 @@ function render(t) {
   }
   $('foam').setAttribute('transform', `translate(0 ${Math.sin(t * 2) * 4}) scale(${1 + onBeat * 0.03} 1)`);
   $('duck').setAttribute('transform', `translate(${180 + Math.sin(t * 0.8) * 160} ${-90 - onBeat * 18}) rotate(${Math.sin(t * 1.6) * 10})`);
+  $('bubbles').style.display = TL.bg === 'bath' ? '' : 'none';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', 720 - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
