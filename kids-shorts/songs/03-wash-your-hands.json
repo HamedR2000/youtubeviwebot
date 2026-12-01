@@ -1,10 +1,10 @@
 {
  "id": "song-03-wash-your-hands",
  "title": "Wash Your Hands Song",
- "emoji": "\ud83e\uddfc",
+ "emoji": "🧼",
  "bpm": 104,
  "key": -3,
- "bg": "bath",
+ "bg": "sink",
  "hello": "Let's wash our hands! Sing with me!",
  "bye": "Clean hands! Well done! Bye bye!",
  "banner": "Wash, wash, wash!",
@@ -314,5 +314,6 @@
     60
    ]
   ]
- }
+ },
+ "prop": "soap"
 }

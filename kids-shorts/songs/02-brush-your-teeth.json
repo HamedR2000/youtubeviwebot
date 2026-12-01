@@ -1,10 +1,10 @@
 {
  "id": "song-02-brush-your-teeth",
  "title": "Brush Your Teeth Song",
- "emoji": "\ud83e\udea5",
+ "emoji": "🪥",
  "bpm": 100,
  "key": 2,
- "bg": "bath",
+ "bg": "sink",
  "hello": "It's time to brush our teeth! Let's sing!",
  "bye": "Sparkly clean teeth! Great job! Bye bye!",
  "banner": "Brush, brush, brush!",
@@ -293,5 +293,6 @@
     60
    ]
   ]
- }
+ },
+ "prop": "toothbrush"
 }

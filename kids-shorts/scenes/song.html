@@ -94,7 +94,39 @@ function buildPlayroom() {
       <text x="0" y="150" text-anchor="middle" font-size="84" fill="#FFFFFF" stroke="#3B2B4F" stroke-width="8" paint-order="stroke">TOYS</text>
       <g id="duck" transform="translate(180 -90)"><circle r="60" fill="#FF6B6B" ${O}/><path d="M -60 0 H 60 M 0 -60 V 60" stroke="#FFFFFF" stroke-width="12"/></g></g>`;
 }
-const BUILD = { bath: buildBath, playroom: buildPlayroom };
+// sink (Brush Your Teeth, Wash Your Hands): a vanity with a mirror and a tap; 'foam' = bubbles in the basin,
+// 'duck' = the prop: a giant toothbrush scrubbing a smiling tooth (TL.prop 'toothbrush') or a soap bar
+function buildSink() {
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="url(#tiles)"/>
+    <rect x="0" y="880" width="${W}" height="200" fill="#B9DDF5"/><rect x="0" y="880" width="${W}" height="14" fill="#9ACBEA"/>
+    <g transform="translate(1280 420)"><rect x="-300" y="-170" width="600" height="300" rx="60" fill="#BDE8FF" stroke="#FFFFFF" stroke-width="22"/>
+      <path d="M -220 -90 Q -170 -140 -100 -125" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 150 60 L 230 -20" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" opacity="0.6"/></g>
+    <g transform="translate(1760 640)"><rect x="-70" y="-10" width="140" height="22" rx="8" fill="#FFFFFF" ${O}/>
+      <rect x="-50" y="-110" width="64" height="100" rx="14" fill="#7FD3FF" ${O}/><path d="M -36 -110 L -44 -190 M -10 -110 L 4 -185" stroke="#3B2B4F" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="-44" cy="-196" r="12" fill="#FF6B6B" ${O}/><circle cx="4" cy="-192" r="12" fill="#4CB944" ${O}/>
+      <rect x="28" y="-80" width="36" height="70" rx="10" fill="#F15BB5" ${O}/></g>`;
+  const prop = TL.prop === 'toothbrush'
+    ? `<g id="duck"><g transform="translate(-230 -135) scale(1.3)"><path d="M -95 -70 Q -100 -130 -45 -125 Q 0 -110 45 -125 Q 100 -130 95 -70 Q 90 0 70 60 Q 55 120 30 70 Q 0 20 -30 70 Q -55 120 -70 60 Q -90 0 -95 -70 Z" fill="#FFFFFF" ${O}/>
+          <circle cx="-35" cy="-60" r="11" fill="#3B2B4F"/><circle cx="35" cy="-60" r="11" fill="#3B2B4F"/><circle cx="-31" cy="-64" r="4" fill="#fff"/><circle cx="39" cy="-64" r="4" fill="#fff"/>
+          <path d="M -26 -25 Q 0 0 26 -25" fill="none" stroke="#3B2B4F" stroke-width="9" stroke-linecap="round"/><ellipse cx="-62" cy="-30" rx="14" ry="8" fill="#FF8FA3" opacity="0.8"/><ellipse cx="62" cy="-30" rx="14" ry="8" fill="#FF8FA3" opacity="0.8"/>
+          <path d="M 60 -105 l 8 -18 l 8 18 l 18 8 l -18 8 l -8 18 l -8 -18 l -18 -8 Z" fill="#FFD23F" id="sparkle"/></g>
+        <g id="brush" transform="translate(-195 -370) scale(1 -1)"><rect x="0" y="-22" width="330" height="44" rx="22" fill="#4D96FF" ${O}/><rect x="40" y="-22" width="70" height="44" rx="10" fill="#9B5DE5" ${O}/>
+          <rect x="-90" y="-26" width="110" height="52" rx="12" fill="#FFFFFF" ${O}/>
+          ${[-75, -50, -25, 0].map(x => `<rect x="${x}" y="-70" width="18" height="48" rx="6" fill="${x % 50 ? '#7FD3FF' : '#FFFFFF'}" ${O}/>`).join('')}
+          <path d="M -80 -78 Q -55 -100 -30 -82 Q -5 -100 15 -80" fill="#FFFFFF" stroke="#7FD3FF" stroke-width="10" stroke-linecap="round"/></g></g>`
+    : `<g id="duck"><g id="brush" transform="translate(-200 -110)"><rect x="-110" y="-60" width="220" height="120" rx="50" fill="#FF9FCB" ${O}/>
+          <text x="0" y="22" text-anchor="middle" font-size="58" fill="#FFFFFF" stroke="#3B2B4F" stroke-width="6" paint-order="stroke">SOAP</text></g><g id="sparkle"></g></g>`;
+  $('tub').innerHTML = `<g transform="translate(1280 760)">
+      <rect x="-430" y="40" width="860" height="200" rx="26" fill="#FFB86B" ${O}/>
+      <rect x="-60" y="90" width="120" height="110" rx="12" fill="#FFD9A8" ${O}/><circle cx="-300" cy="140" r="14" fill="#3B2B4F"/><circle cx="300" cy="140" r="14" fill="#3B2B4F"/>
+      <path d="M -460 -10 H 460 L 420 50 H -420 Z" fill="#FFFFFF" ${O}/>
+      <rect x="-30" y="-120" width="60" height="110" rx="18" fill="#C9CED6" ${O}/><path d="M 0 -110 Q 0 -170 90 -165 L 90 -130" fill="none" stroke="#C9CED6" stroke-width="34" stroke-linecap="round"/>
+      <path d="M 0 -110 Q 0 -170 90 -165 L 90 -130" fill="none" stroke="#3B2B4F" stroke-width="44" stroke-linecap="round" opacity="0" />
+      <g id="foam">${Array.from({ length: 8 }, (_, i) => `<circle cx="${80 + i * 40}" cy="${-20 - (i % 3) * 12}" r="${26 + (i % 3) * 7}" fill="url(#bub)" stroke="#B9E4FF" stroke-width="4"/>`).join('')}</g>
+      ${prop}</g>`;
+}
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink };
 
 function setup(timeline) {
   TL = timeline;
@@ -138,8 +170,15 @@ function render(t) {
     g.setAttribute('transform', `translate(${x} ${990 + hop}) rotate(${lean}) scale(${sc})`);
   }
   $('foam').setAttribute('transform', `translate(0 ${Math.sin(t * 2) * 4}) scale(${1 + onBeat * 0.03} 1)`);
-  $('duck').setAttribute('transform', `translate(${180 + Math.sin(t * 0.8) * 160} ${-90 - onBeat * 18}) rotate(${Math.sin(t * 1.6) * 10})`);
-  $('bubbles').style.display = TL.bg === 'bath' ? '' : 'none';
+  if (TL.bg === 'sink') {
+    // the prop scrubs side to side, twice per beat while singing; the tooth bounces and sparkles on the beat
+    const sc = singing ? Math.sin(bt * Math.PI * 2) : Math.sin(t * 2) * 0.3;
+    $('brush').setAttribute('transform', TL.prop === 'toothbrush' ? `translate(${-195 + sc * 45} ${-370 + Math.abs(sc) * 8}) rotate(${sc * 3}) scale(1 -1)`
+                                                               : `translate(${-200 + sc * 70} ${-110 - onBeat * 16}) rotate(${sc * 8})`);
+    $('duck').setAttribute('transform', `translate(0 ${-onBeat * 12})`);
+    $('sparkle').setAttribute('opacity', 0.3 + 0.7 * onBeat);
+  } else $('duck').setAttribute('transform', `translate(${180 + Math.sin(t * 0.8) * 160} ${-90 - onBeat * 18}) rotate(${Math.sin(t * 1.6) * 10})`);
+  $('bubbles').style.display = TL.bg === 'playroom' ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', 720 - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
