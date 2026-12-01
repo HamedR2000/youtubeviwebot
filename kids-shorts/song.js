@@ -25,13 +25,13 @@ async function buildSong(songFile, outFile, { fps = 30, preview = null, browser 
   if (preview) {
     for (const t of preview) { await page.evaluate(x => window.render(x), t); await page.screenshot({ path: outFile.replace(/\.mp4$/, `-${t}s.png`) }); }
   } else {
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-', '-i', wav,
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', short ? 'mjpeg' : 'png', '-i', '-', '-i', wav,
       '-vf', 'eq=saturation=1.18:contrast=1.04', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', '17', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-af', (short ? `atrim=0:${end},afade=t=out:st=${(end - 1.7).toFixed(2)}:d=1.7,` : '') + 'loudnorm=I=-14:TP=-1.0:LRA=9', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', '-shortest', outFile],
       { stdio: ['pipe', 'inherit', 'inherit'] });
     const frames = Math.round(end * fps);
     for (let i = 0; i < frames; i++) {
       await page.evaluate(x => window.render(x), i / fps);
-      const buf = await page.screenshot({ type: 'png' });
+      const buf = await page.screenshot(short ? { type: 'jpeg', quality: 95 } : { type: 'png' });  // 9:16 PNG frames were 2 s each in CI
       if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
       if (i % 900 === 0) console.log(`  frame ${i}/${frames}`);
     }
