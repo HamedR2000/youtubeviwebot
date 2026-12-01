@@ -77,7 +77,7 @@ def animal_clip(text, props):
 
 
 # a short real sound when the place changes (kept quiet: it sets the scene, the voices lead)
-BG_SOUND = {'sea': 'splash', 'road': 'car_horn', 'farm': 'rooster', 'zoo': 'kids_cheer', 'museum': 'footsteps', 'town': 'bell', 'park': 'bird'}
+BG_SOUND = {'sea': 'splash', 'road': 'car_horn', 'farm': 'rooster', 'zoo': 'kids_cheer', 'museum': 'footsteps', 'town': 'bell', 'park': 'bird', 'beach': 'waves'}
 
 # ---- timeline ----
 t = 0.6

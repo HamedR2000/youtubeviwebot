@@ -46,7 +46,15 @@ SOUNDS = {
     'pop': ('cork pop|bubble pop|pop sound', ['pop', 'cork']), 'bell': ('bicycle bell|small bell ring|bell ding|hand bell', ['bell']), 'car_horn': ('car horn|horn honk|bus horn|klaxon', ['horn']),
     'train': ('train whistle', ['train', 'whistle']), 'knock': ('knocking door', ['knock']),
     'footsteps': ('footsteps|walking footsteps|steps on wood', ['footstep', 'steps', 'walking']), 'crunch': ('eating apple|apple bite|crunching', ['crunch', 'bite', 'apple']),
-    'drum': ('drum roll', ['drum']), 'kids_cheer': ('children cheering|kids cheering|children laughing', ['children', 'kids', 'cheer']),
+    'drum': ('drum roll', ['drum']),
+    # Doodle Town: things fall, break, get fixed, waves at the beach
+    'crash': ('wooden blocks falling|toy blocks falling|wood crash|blocks collapse|crash', ['block', 'crash', 'fall', 'collapse', 'wood']),
+    'glass_break': ('glass breaking|glass shatter|breaking glass', ['glass', 'break', 'shatter']),
+    'hammer': ('hammering nail|hammer hitting|hammer', ['hammer', 'nail']),
+    'squish': ('squelch|squish|slime squish|mud squelch', ['squelch', 'squish', 'slime', 'mud']),
+    'paper': ('paper tearing|unwrapping paper|paper rustle|gift unwrapping', ['paper', 'tear', 'unwrap', 'rustle']),
+    'waves': ('ocean waves beach|sea waves|waves on beach|surf', ['wave', 'surf', 'beach', 'ocean', 'sea']),
+    'boing': ('spring boing|boing|jaw harp twang', ['boing', 'spring', 'twang']), 'kids_cheer': ('children cheering|kids cheering|children laughing', ['children', 'kids', 'cheer']),
 }
 
 
