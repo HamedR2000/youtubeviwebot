@@ -103,7 +103,7 @@ talk('penny', "Now you sing! Fill in the words!", t + 0.3)
 t += 2 * BAR
 block('chorus', CH, MEL['chorus'], ('penny', 'ellie', 'coco'), gaps=True)
 talk('coco', song.get('bye', "Great singing! See you next time!"), t + 0.3)
-t += 3 * BAR
+t += 2 * BAR  # end soon after the goodbye: no long silent tail
 DUR = t + 1.0
 
 # ---- backing track ----
@@ -164,8 +164,8 @@ def real(name, max_len=2.0):
 
 cl = real('clap', 2.5)
 if cl is not None: add(voc, cl, talks[-1]['start'] - 0.2 if talks else DUR - 3)  # "great singing!" gets real applause
-if song.get('bg') == 'bath':
-    sp = real('splash', 1.2)
+if song.get('bg') in ('bath', 'sink'):
+    sp = real('splash' if song.get('bg') == 'bath' else 'bubbles', 1.2)
     if sp is not None:
         for sec in sections:
             if sec['kind'] == 'verse': add(voc, sp * 0.6, max(0, sec['start'] - BAR - 0.1))
@@ -178,7 +178,7 @@ mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.92
 with wave.open(os.path.join(out_dir, 'audio.wav'), 'wb') as wv:
     wv.setnchannels(2); wv.setsampwidth(2); wv.setframerate(SR)
     wv.writeframes((np.stack([mix, mix], 1) * 32767).astype(np.int16).tobytes())
-json.dump({'id': song['id'], 'title': song['title'], 'emoji': song.get('emoji', '🎵'), 'banner': song.get('banner', 'Sing along!'), 'bg': song.get('bg', 'bath'), 'duration': round(DUR, 3), 'beat': BEAT,
+json.dump({'id': song['id'], 'title': song['title'], 'emoji': song.get('emoji', '🎵'), 'banner': song.get('banner', 'Sing along!'), 'bg': song.get('bg', 'bath'), 'prop': song.get('prop'), 'duration': round(DUR, 3), 'beat': BEAT,
            'sections': sections, 'words': words, 'talks': talks,
            'sounds': [dict(CREDITS[n], name=n) for n in used_sounds if n in CREDITS]}, open(os.path.join(out_dir, 'timeline.json'), 'w'), indent=1)
 print(f"{song['id']}: {DUR:.1f}s, {len(words)} words")

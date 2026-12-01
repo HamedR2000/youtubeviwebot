@@ -1,0 +1,1013 @@
+{
+ "id": "town-02-mystery-box",
+ "title": "The Mystery Box!",
+ "emoji": "🎁",
+ "episode": 2,
+ "series": "Doodle Town",
+ "blurb": "A big box arrives in the park! The friends take turns to open it, find shapes and build a tower — until Smudge goes too fast. Crash!",
+ "learn": [
+  "shapes",
+  "counting to 5",
+  "taking turns",
+  "feelings",
+  "tall and small"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "learnshapes",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "square-present",
+     "id": "hookbox",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.6
+    },
+    {
+     "pulse": "hookbox"
+    },
+    {
+     "sfx": "knock"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.52,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Knock, knock! Something is in the box!"
+    ],
+    [
+     "narrator",
+     "What can it be? Let's find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.1
+    },
+    {
+     "enter": "ellie",
+     "x": 0.24
+    },
+    {
+     "enter": "tiny",
+     "x": 0.38
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.76
+    },
+    {
+     "enter": "smudge",
+     "x": 0.9
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Lots of friends in Doodle Town! Let's play in Doodle Town!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "square-present",
+     "id": "box",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.6
+    },
+    {
+     "move": "penny",
+     "x": 0.08
+    },
+    {
+     "move": "ellie",
+     "x": 0.2
+    },
+    {
+     "move": "tiny",
+     "x": 0.32
+    },
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "move": "gigi",
+     "x": 0.8
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "title": "A big box!"
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! The big box! It is here!"
+    ],
+    [
+     "penny",
+     "Is it a ball?"
+    ],
+    [
+     "ellie",
+     "Is it a cake?"
+    ],
+    [
+     "rory",
+     "Is it a ruler, like me?"
+    ],
+    [
+     "smudge",
+     "Is it ink? Hee hee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What do you think?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.52,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What do you think is inside?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Hmm! Good idea!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "move": "smudge",
+     "x": 0.66
+    },
+    {
+     "title": "Me first!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Me first! Me first! I want to open it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "title": "Take turns"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Wait, Smudge! Let's take turns."
+    ],
+    [
+     "penny",
+     "Taking turns is fair. Everybody gets a turn!"
+    ],
+    [
+     "smudge",
+     "Okay... I can wait."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How big is it?"
+    },
+    {
+     "move": "rory",
+     "x": 0.62
+    },
+    {
+     "cam": {
+      "x": 0.56,
+      "y": 0.55,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "First, let me measure the box!"
+    ],
+    [
+     "rory",
+     "It is big! It is as tall as Tiny!"
+    ],
+    [
+     "tiny",
+     "Wow! A big, big box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "title": "Your turn!"
+    },
+    {
+     "pulse": "box"
+    },
+    {
+     "sfx": "paper"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "My turn! Pull the ribbon!"
+    ],
+    [
+     "ellie",
+     "My turn! Open the top!"
+    ],
+    [
+     "smudge",
+     "My turn? Yay! Peek inside!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "box"
+    },
+    {
+     "title": "Shapes!"
+    },
+    {
+     "count": {
+      "id": "shape",
+      "art": [
+       "block-circle",
+       "block-square",
+       "block-triangle",
+       "block-star"
+      ],
+      "n": 4,
+      "x0": 0.29,
+      "dx": 0.14,
+      "y": 0.42,
+      "s": 0.85,
+      "label": false
+     },
+     "sfx": "boing"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A circle!"
+    ],
+    [
+     "narrator",
+     "A square!"
+    ],
+    [
+     "narrator",
+     "A triangle!"
+    ],
+    [
+     "narrator",
+     "And a star!"
+    ],
+    [
+     "tiny",
+     "Toy blocks! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "point": {
+      "id": "shape",
+      "items": [
+       [
+        3,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        2,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Which shape?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Where is the star? Can you point?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! The star!"
+    ],
+    [
+     "narrator",
+     "Where is the circle?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Here it is! Round, round circle!"
+    ],
+    [
+     "narrator",
+     "And where is the triangle?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Great job! One, two, three sides!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "shape"
+    },
+    {
+     "title": "Shapes are everywhere!"
+    },
+    {
+     "count": {
+      "id": "hunt",
+      "art": [
+       "circle-sun",
+       "square-window",
+       "triangle-tree"
+      ],
+      "n": 3,
+      "x0": 0.3,
+      "dx": 0.2,
+      "y": 0.42,
+      "s": 0.4,
+      "label": false
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.48,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The sun is a circle!"
+    ],
+    [
+     "narrator",
+     "The window is a square!"
+    ],
+    [
+     "narrator",
+     "And the tree is a triangle!"
+    ],
+    [
+     "penny",
+     "Shapes are everywhere! What shapes can you see at home?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "hunt"
+    },
+    {
+     "title": "Let's build a tower!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Let's build a tall tower! One block each!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "1, 2, 3, 4, 5!"
+    },
+    {
+     "count": {
+      "id": "tower",
+      "art": "block-square",
+      "n": 5,
+      "x0": 0.5,
+      "dy": -0.115,
+      "y": 0.82,
+      "s": 0.55,
+      "label": false
+     },
+     "tint": {
+      "id": "tower",
+      "colors": [
+       "#FF6B6B",
+       "#FF9F1C",
+       "#FFD23F",
+       "#4CB944",
+       "#4D96FF"
+      ]
+     },
+     "sfx": "knock"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "One!"
+    ],
+    [
+     "ellie",
+     "Two!"
+    ],
+    [
+     "tiny",
+     "Three!"
+    ],
+    [
+     "rory",
+     "Four!"
+    ],
+    [
+     "gigi",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five blocks! What a tall tower!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "So tall!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.15
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "It is taller than me!"
+    ],
+    [
+     "rory",
+     "Let me measure it. Wow! Very tall!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "move": "smudge",
+     "x": 0.58
+    },
+    {
+     "title": "Too fast!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "My turn! My turn! Quick, quick, quick!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "tumble": "tower"
+    },
+    {
+     "sfx": "crash"
+    },
+    {
+     "title": "CRASH!"
+    },
+    {
+     "mood": "smudge",
+     "m": "surprised"
+    },
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "cam": {
+      "x": 0.55,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Oh no! Crash!"
+    ],
+    [
+     "tiny",
+     "Our tower! It fell down!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "title": "Oops!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Oops! I'm sorry! I was too fast."
+    ],
+    [
+     "narrator",
+     "How does Tiny feel? Is Tiny happy, or sad?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Tiny feels sad."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "tiny",
+     "m": "happy"
+    },
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "title": "Let's try again!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Don't worry! We can build it again, together."
+    ],
+    [
+     "gigi",
+     "And Smudge, you can help! Slowly, slowly."
+    ],
+    [
+     "smudge",
+     "Slowly, slowly. I can do it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "tower"
+    },
+    {
+     "title": "Count with us!"
+    },
+    {
+     "count": {
+      "id": "tower2",
+      "art": [
+       "block-square",
+       "block-square",
+       "block-square",
+       "block-square",
+       "block-star"
+      ],
+      "n": 5,
+      "x0": 0.5,
+      "dy": -0.115,
+      "y": 0.82,
+      "s": 0.55,
+      "label": false
+     },
+     "tint": {
+      "id": "tower2",
+      "colors": [
+       "#FF6B6B",
+       "#FF9F1C",
+       "#FFD23F",
+       "#4CB944",
+       "#FFD23F"
+      ]
+     },
+     "sfx": "knock"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One, red!"
+    ],
+    [
+     "narrator",
+     "Two, orange!"
+    ],
+    [
+     "narrator",
+     "Three, yellow!"
+    ],
+    [
+     "narrator",
+     "Four, green!"
+    ],
+    [
+     "smudge",
+     "And the yellow star on top! Slowly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "tower2"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "title": "We did it!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "We did it! Thank you, Smudge!"
+    ],
+    [
+     "smudge",
+     "Hooray! Slow and careful is better!"
+    ],
+    [
+     "narrator",
+     "When we take turns and go slowly, we can build big things together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Tower dance!"
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "pip",
+     "x": 0.56
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.18
+    },
+    {
+     "move": "tiny",
+     "x": 0.3
+    },
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "move": "gigi",
+     "x": 0.8
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 8
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's do the tower dance!"
+    ],
+    [
+     "narrator",
+     "Stand up tall, like a tower! Stretch, stretch, stretch!"
+    ],
+    [
+     "narrator",
+     "Now get small, small, small!"
+    ],
+    [
+     "narrator",
+     "Up tall again! Wobble, wobble..."
+    ],
+    [
+     "narrator",
+     "And fall down! Crash! Ha ha ha!"
+    ],
+    [
+     "narrator",
+     "Spin around like a wheel! Wheee!"
+    ],
+    [
+     "narrator",
+     "Clap, clap! Stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "One more time! Up tall, and jump!"
+    ]
+   ],
+   "min": 24
+  },
+  {
+   "do": [
+    {
+     "title": "Shapes!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we found shapes: a circle, a square, a triangle and a star!"
+    ],
+    [
+     "narrator",
+     "We counted five blocks, and we learned to take turns."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.3,
+      "y": 0.6,
+      "z": 1.6
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Next time, I will plant a tiny seed! What will grow?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Bye bye, friends!"
+    ],
+    [
+     "smudge",
+     "Bye bye! Slowly, slowly! Hee hee!"
+    ]
+   ]
+  }
+ ]
+}

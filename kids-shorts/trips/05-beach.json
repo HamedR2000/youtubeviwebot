@@ -1,0 +1,1286 @@
+{
+ "id": "trip-05-beach",
+ "title": "Let's Go to the Beach!",
+ "emoji": "🏖️",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "beach",
+  "sun safety",
+  "beach animals",
+  "counting",
+  "colors"
+ ],
+ "hashtags": [
+  "beach",
+  "beachday",
+  "fieldtrip"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "beach"
+    },
+    {
+     "show": "crab",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.58,
+     "s": 0.7
+    },
+    {
+     "title": "Who is walking on the sand?"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Snip, snap! Who is walking on the sand?"
+    ],
+    [
+     "narrator",
+     "Let's go to the beach and find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to the beach!"
+    ],
+    [
+     "coco",
+     "Sand, sun and waves! Hooray!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "Let's go to the beach!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to the beach!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "I can see the sea! It's so blue!"
+    ],
+    [
+     "penny",
+     "We are here!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "beach"
+    },
+    {
+     "title": "The beach!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen! Can you hear the waves? Whoosh, whoosh!"
+    ],
+    [
+     "coco",
+     "Let's play in the sand!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "The sun is hot!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The sun is very hot today! What do we need?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sunhat",
+     "id": "hat",
+     "x": 0.46,
+     "y": 0.5,
+     "s": 0.7
+    },
+    {
+     "title": "A sun hat!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sun hat! It keeps the sun off our heads."
+    ],
+    [
+     "penny",
+     "And sun cream on our skin! Rub, rub, rub!"
+    ],
+    [
+     "narrator",
+     "And lots of water to drink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "hat"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you put on your sun hat? Pat, pat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Ready for the sun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we build with sand?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What do we build with sand?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sandcastle",
+     "id": "s0",
+     "x": 0.46,
+     "y": 0.6,
+     "s": 0.95
+    },
+    {
+     "title": "A sandcastle!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sandcastle!"
+    ],
+    [
+     "narrator",
+     "We fill a bucket with wet sand."
+    ],
+    [
+     "narrator",
+     "Then we turn it over. Tap, tap! A tower!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you dig in the sand? Dig, dig, dig!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great digging!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sandcastle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we build with sand?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A big sandcastle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who says squawk?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who says squawk?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "seagull",
+     "id": "s1",
+     "x": 0.46,
+     "y": 0.48,
+     "s": 0.7
+    },
+    {
+     "title": "It's a seagull!"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Squawk! Squawk!"
+    ],
+    [
+     "narrator",
+     "It's a seagull!"
+    ],
+    [
+     "narrator",
+     "Seagulls fly over the sea."
+    ],
+    [
+     "narrator",
+     "They like to eat fish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you flap your wings like a seagull?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Flap, flap! You can fly!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: seagull!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do seagulls fly?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Over the sea!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who walks sideways?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who walks sideways?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "crab",
+     "id": "s2",
+     "x": 0.46,
+     "y": 0.58,
+     "s": 0.7
+    },
+    {
+     "title": "It's a crab!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's a crab!"
+    ],
+    [
+     "narrator",
+     "Crabs walk sideways on the sand."
+    ],
+    [
+     "narrator",
+     "They have two big claws. Snip, snap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you walk sideways like a crab?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Snip, snap! Sideways!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: crab!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How does a crab walk?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sideways!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What can we find in the sand?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What can we find in the sand?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shell",
+     "id": "s3",
+     "x": 0.46,
+     "y": 0.56,
+     "s": 0.6
+    },
+    {
+     "title": "A seashell!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A seashell!"
+    ],
+    [
+     "narrator",
+     "Seashells are little homes for sea animals."
+    ],
+    [
+     "narrator",
+     "Hold one to your ear. Can you hear the sea?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you pick up a shell? Look, look!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "You found one!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: seashell!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we find seashells?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the sand!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Count the starfish!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look on the sand! Starfish! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "star-starfish",
+      "n": 5,
+      "x0": 0.24,
+      "dx": 0.13,
+      "y": 0.74,
+      "s": 0.24
+     }
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five starfish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many starfish?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Super counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Beach ball!"
+    },
+    {
+     "show": "circle-ball",
+     "id": "ball",
+     "x": 0.46,
+     "y": 0.45,
+     "s": 0.55
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! A beach ball! It has lots of colors!"
+    ],
+    [
+     "narrator",
+     "Can you find red?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And blue?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And yellow?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great job! Let's throw it! Whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "crab",
+     "id": "m0",
+     "x": 0.25,
+     "y": 0.45,
+     "s": 0.3
+    },
+    {
+     "show": "shell",
+     "id": "m1",
+     "x": 0.46,
+     "y": 0.45,
+     "s": 0.3
+    },
+    {
+     "show": "sandcastle",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.45,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the crab, the shell and the sandcastle."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The seashell! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Beach moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's move like the beach!"
+    ],
+    [
+     "narrator",
+     "Be a big wave! Up, up, and splash!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Walk sideways like a crab!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Flap like a seagull!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great moving!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Beach song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the beach song!"
+    ],
+    [
+     "narrator",
+     "Splash, splash, the waves are blue!"
+    ],
+    [
+     "narrator",
+     "A crab, a shell, a seagull too!"
+    ],
+    [
+     "narrator",
+     "We dig the sand and build up high!"
+    ],
+    [
+     "narrator",
+     "We love the beach, oh my, oh my!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Splash, splash, the waves are blue!"
+    ],
+    [
+     "narrator",
+     "A crab, a shell, a seagull too!"
+    ],
+    [
+     "narrator",
+     "We dig the sand and build up high!"
+    ],
+    [
+     "narrator",
+     "We love the beach, oh my, oh my!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see at the beach today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "sandcastle",
+     "id": "r0",
+     "x": 0.46,
+     "y": 0.6,
+     "s": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A sandcastle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "crab",
+     "id": "r1",
+     "x": 0.46,
+     "y": 0.58,
+     "s": 0.62
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A crab! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "seagull",
+     "id": "r2",
+     "x": 0.46,
+     "y": 0.48,
+     "s": 0.62
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A seagull! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "shell",
+     "id": "r3",
+     "x": 0.46,
+     "y": 0.56,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A seashell! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, beach!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What a fun trip!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing at the beach?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the sandcastle!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}

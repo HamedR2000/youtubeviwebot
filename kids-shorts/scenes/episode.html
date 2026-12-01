@@ -44,6 +44,7 @@
   <g id="bgMuseum"></g>
   <g id="bgTown"></g>
   <g id="bgPark"></g>
+  <g id="bgBeach"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -81,7 +82,26 @@ const FACE = (mouth = true) => {
 };
 const O = { stroke: '#3B2B4F', 'stroke-width': 16, 'stroke-linejoin': 'round' };
 const EXTRA_ART = {
+  // ---- beach ----
+  seagull: { back: [['path', { d: 'M -40 -40 Q -200 -230 -330 -150 Q -210 -110 -120 10 Z', fill: '#C9CED6', ...O }]],
+    fill: [['path', { d: 'M -230 40 Q -200 -90 -40 -100 Q 60 -170 150 -110 Q 200 -70 190 -20 Q 120 120 -60 110 Q -170 100 -230 40 Z', fill: '#FFFFFF', ...O }]],
+    front: [['path', { d: 'M 40 -40 Q 120 -260 290 -200 Q 200 -130 140 20 Z', fill: '#DDE2EA', ...O }], ['path', { d: 'M 180 -80 L 300 -55 L 185 -35 Z', fill: '#FFB627', ...O }],
+      ['path', { d: 'M -60 108 V 180 M 20 105 V 180', stroke: '#FFB627', 'stroke-width': 14, 'stroke-linecap': 'round' }],
+      ['circle', { cx: 120, cy: -95, r: 22, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 6 }], ['circle', { cx: 126, cy: -95, r: 12, fill: '#3B2B4F' }], ['circle', { cx: 130, cy: -100, r: 5, fill: '#FFFFFF' }]], face: null },
+  sandcastle: { back: [], fill: [['path', { d: 'M -230 160 V -20 H -150 V -80 H -110 V -20 H -40 V -170 H 0 V -210 H 40 V -170 H 40 V -20 H 110 V -80 H 150 V -20 H 230 V 160 Z', fill: '#F2C66D', ...O }]],
+    front: [['rect', { x: -40, y: 50, width: 80, height: 110, rx: 40, fill: '#C9963A', ...O }], ['path', { d: 'M 0 -210 V -300 L 70 -275 L 0 -250', fill: '#FF6B6B', stroke: '#3B2B4F', 'stroke-width': 10, 'stroke-linejoin': 'round' }],
+      ...[-190, -120, 120, 190].map(x => ['circle', { cx: x, cy: 60, r: 10, fill: '#C9963A' }])], face: { y: -60, s: 0.45 } },
+  shell: { back: [], fill: [['path', { d: 'M 0 140 L -180 -10 Q -170 -160 0 -170 Q 170 -160 180 -10 Z', fill: '#FFB3C8', ...O }]],
+    front: [...[-120, -60, 0, 60, 120].map(x => ['path', { d: `M 0 140 L ${x} -160`, stroke: '#E98AA6', 'stroke-width': 12, 'stroke-linecap': 'round' }]), ['path', { d: 'M -60 140 H 60 L 30 180 H -30 Z', fill: '#FFB3C8', ...O }]], face: { y: -20, s: 0.5 } },
+  sunhat: { back: [], fill: [['ellipse', { cx: 0, cy: 40, rx: 280, ry: 70, fill: '#FFD23F', ...O }]],
+    front: [['path', { d: 'M -150 40 Q -150 -150 0 -150 Q 150 -150 150 40 Z', fill: '#FFD23F', ...O }], ['path', { d: 'M -148 -10 Q 0 20 148 -10 V 30 Q 0 60 -148 30 Z', fill: '#FF6B6B' }]], face: null },
   // ---- Doodle Town ----
+  // toy blocks (the fill is tintable, so one shape can be any colour)
+  'block-square': { back: [], fill: [['rect', { x: -110, y: -110, width: 220, height: 220, rx: 26, fill: '#FF6B6B', ...O }]],
+    front: [['rect', { x: -84, y: -86, width: 60, height: 22, rx: 11, fill: '#FFFFFF', opacity: 0.6 }]], face: null },
+  'block-circle': { back: [], fill: [['circle', { r: 115, fill: '#4D96FF', ...O }]], front: [['ellipse', { cx: -46, cy: -54, rx: 34, ry: 18, fill: '#FFFFFF', opacity: 0.6 }]], face: null },
+  'block-triangle': { back: [], fill: [['path', { d: 'M 0 -120 L 125 105 L -125 105 Z', fill: '#4CB944', ...O }]], front: [['path', { d: 'M -10 -70 L -50 0', stroke: '#FFFFFF', 'stroke-width': 16, 'stroke-linecap': 'round', opacity: 0.6 }]], face: null },
+  'block-star': { back: [], fill: [['path', { d: 'M 0 -125 L 36 -40 L 125 -38 L 56 20 L 80 110 L 0 60 L -80 110 L -56 20 L -125 -38 L -36 -40 Z', fill: '#FFD23F', ...O }]], front: [], face: null },
   townsign: { back: [['rect', { x: -22, y: 0, width: 44, height: 330, rx: 12, fill: '#A0673A', ...O }]],
     fill: [['rect', { x: -330, y: -190, width: 660, height: 230, rx: 40, fill: '#FFF3D6', ...O }]],
     front: [...['#FF6B6B', '#FF9F1C', '#FFD23F', '#4CB944', '#4D96FF', '#9B5DE5'].map((c, i) => ['rect', { x: -300 + i * 100, y: -170, width: 100, height: 22, fill: c }]),
@@ -274,6 +294,17 @@ function buildTown() {
     <rect x="0" y="795" width="${W}" height="90" fill="#F3E3C3" ${ol}/>${Array.from({ length: 16 }, (_, i) => `<path d="M ${i * 130} 800 V 880" stroke="#D9C39A" stroke-width="5"/>`).join('')}
     ${flowers(450, 760, 3)}${flowers(1150, 760, 3)}
     <rect x="0" y="880" width="${W}" height="200" fill="#8C92A3"/><rect x="0" y="880" width="${W}" height="12" fill="#6E7385"/>`;
+  $('bgBeach').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1700" cy="160" r="95" fill="#FFD23F"/><circle cx="1700" cy="160" r="140" fill="#FFD23F" opacity="0.25"/>${cloud(260, 150, 1.1)}${cloud(1050, 100, 0.85)}
+    <rect x="0" y="560" width="${W}" height="260" fill="#3FA9F5"/><rect x="0" y="560" width="${W}" height="40" fill="#2B8FE0"/>
+    <g id="beachWaves">${[0, 1].map(k => `<path transform="translate(${k * 1920} 0)" d="M 0 720 ${Array.from({ length: 12 }, (_, i) => `q 40 -36 80 0 q 40 36 80 0`).join(' ')} V 800 H 0 Z" fill="#7FD3FF"/>`).join('')}
+      ${[0, 1].map(k => `<path transform="translate(${k * 1920} 0)" d="M 0 780 ${Array.from({ length: 12 }, (_, i) => `q 40 -26 80 0 q 40 26 80 0`).join(' ')}" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>`).join('')}</g>
+    <path d="M 0 800 C 400 770 1000 830 1920 790 L 1920 1080 L 0 1080 Z" fill="#F7DFA0" ${ol}/>
+    ${Array.from({ length: 40 }, (_, i) => `<circle cx="${(i * 197) % W}" cy="${850 + (i * 61) % 200}" r="4" fill="#E2C27A"/>`).join('')}
+    <g transform="translate(1560 830)"><rect x="-8" y="-330" width="16" height="340" rx="6" fill="#FFFFFF" ${ol}/>
+      ${[0, 1, 2, 3, 4, 5].map(i => `<path d="M 0 -330 L ${-210 + i * 70} -230 L ${-140 + i * 70} -230 Z" fill="${i % 2 ? '#FFFFFF' : '#FF6B6B'}" stroke="${I}" stroke-width="6" stroke-linejoin="round"/>`).join('')}
+      <path d="M -210 -230 Q -175 -205 -140 -230 Q -105 -205 -70 -230 Q -35 -205 0 -230 Q 35 -205 70 -230 Q 105 -205 140 -230 Q 175 -205 210 -230" fill="none" stroke="${I}" stroke-width="6"/></g>
+    <rect x="1380" y="880" width="300" height="110" rx="14" fill="#4D96FF" ${ol}/>${[0, 1, 2].map(i => `<rect x="${1380 + 40 + i * 90}" y="880" width="40" height="110" fill="#FFFFFF" opacity="0.8"/>`).join('')}
+    <g transform="translate(240 900)"><path d="M -60 0 L -46 -110 H 46 L 60 0 Z" fill="#FF9F1C" ${ol}/><path d="M -40 -110 Q 0 -190 40 -110" fill="none" stroke="${I}" stroke-width="8"/></g>`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -304,7 +335,7 @@ function setup(timeline) {
   TL = timeline;
   buildBackgrounds(); buildTown();
   for (const id of ['draws', 'props', 'chars', 'confetti']) $(id).innerHTML = '';
-  const cams = [], moods = {}, chars = {}, props = [], draws = [], titles = [], bgs = [], clears = [], confs = [], pulses = [], points = [], erases = [], lines = [];
+  const tumbles = [], cams = [], moods = {}, chars = {}, props = [], draws = [], titles = [], bgs = [], clears = [], confs = [], pulses = [], points = [], erases = [], lines = [];
   for (const b of TL.beats) {
     for (const l of b.lines) if (l.who !== 'pause') lines.push(l);
     for (const a of b.do) {
@@ -320,7 +351,8 @@ function setup(timeline) {
       if (a.point) for (const [idx, li] of a.point.items) points.push({ id: a.point.id, idx, t: b.lines[li].start, end: b.lines[li].start + 1.6 });
       for (const k of ['enter', 'move', 'exit']) if (a[k]) (chars[a[k]] ||= []).push({ t: a.t, kind: k, x: a.x });
       if (a.show) props.push({ id: a.id, art: a.show, x: a.x, y: a.y, s: a.s, t: a.t + 0.1, n: 0 });
-      if (a.count) { const c = a.count; for (let i = 0; i < c.n; i++) props.push({ id: c.id, art: c.art, x: c.x0 + i * c.dx, y: c.y, s: c.s, t: a.times[i], n: c.label === false ? 0 : i + 1, idx: i }); }
+      if (a.tumble) tumbles.push({ id: a.tumble, t: a.t });  // a tower falls over (crash!)
+      if (a.count) { const c = a.count; for (let i = 0; i < c.n; i++) props.push({ id: c.id, art: Array.isArray(c.art) ? c.art[i % c.art.length] : c.art, x: c.x0 + i * (c.dx || 0), y: c.y + i * (c.dy || 0), s: c.s, t: a.times[i], n: c.label === false ? 0 : i + 1, idx: i }); }
       if (a.tint) a.tint.colors.forEach((col, i) => { const p = props.filter(p => p.id === a.tint.id)[i]; if (p) (p.tints ||= []).push({ t: a.times[i], col }); });
       if (a.hide) { props.filter(p => p.id === a.hide).forEach(p => p.hideT = a.t); draws.filter(d => d.id === a.hide).forEach(d => d.hideT = a.t); }
       if (a.draw) draws.push({ id: a.id, key: a.draw, x: a.x, y: a.y, s: a.s, t: a.t + 0.3, dur: a.dur });
@@ -342,7 +374,7 @@ function setup(timeline) {
   const conf = [];
   for (const c of confs) for (let i = 0; i < 70; i++) conf.push({ t: c.t + (i % 10) * 0.12, d: c.d, x: (i * 137.5) % W, sp: 160 + (i * 53) % 140, rot: i * 37, col: COLORS[i % 7], g: el('rect', { width: 22, height: 12, rx: 3, fill: COLORS[i % 7] }, $('confetti')) });
   for (const k of CAST) (chars[k] ||= []);
-  S = { cams, moods, chars, props, draws, titles, bgs, conf, pulses, points, erases, lines, charG: {}, beatStarts: TL.beats.map(b => b.start) };
+  S = { tumbles, cams, moods, chars, props, draws, titles, bgs, conf, pulses, points, erases, lines, charG: {}, beatStarts: TL.beats.map(b => b.start) };
   // camera shots, one per spoken line: the talking pal (close), the thing we look at (medium), or the whole scene
   S.shots = []; let n = 0;
   for (const l of lines) {
@@ -392,7 +424,7 @@ function render(t) {
   px = clamp(px + Math.sin(t * 0.13) * 12, 960 / z, W - 960 / z); py = clamp(py + Math.sin(t * 0.17) * 8, 540 / z, H - 540 / z);
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
@@ -405,6 +437,7 @@ function render(t) {
   }
   $('bus').style.display = onRoad ? '' : 'none';
   $('chars').style.display = onRoad ? 'none' : '';
+  if (cur === 'beach') $('beachWaves').setAttribute('transform', `translate(${-((t * 40) % 160)} ${Math.sin(t * 1.4) * 8})`);
   if (cur === 'sea') [...$('seaBubbles').children].forEach((c, i) => c.setAttribute('cy', H - ((t * (60 + i * 7) + i * 97) % (H + 60))));
   const sc = document.getElementById('skyClouds'); if (sc) sc.setAttribute('transform', `translate(${Math.sin(t * 0.2) * 40} 0)`);
 
@@ -461,7 +494,13 @@ function render(t) {
     if (er) op = er.on ? 1 - prog(t, er.t + 0.3, er.t + 1.2) : prog(t, er.t + 1.6, er.t + 2.4);
     p.g.style.opacity = op;
     const sway = Math.sin((t - p.t) * 1.9 + (p.idx || 0)) * 4;
-    p.g.setAttribute('transform', `translate(${p.x * W} ${p.y * H + hop}) rotate(${sway}) scale(${p.s * k})`);
+    let fx = 0, fy = 0, frot = 0;
+    const tb = S.tumbles.find(u => u.id === p.id && t >= u.t && (!p.hideT || u.t < p.hideT) && u.t >= p.t);
+    if (tb) {  // fall to the ground, each piece its own way, then lie still
+      const dt = Math.min(t - tb.t, 0.9), side = (p.idx || 0) % 2 ? 1 : -1, ground = 0.86 * H - p.y * H;
+      fy = Math.min(ground, 1400 * dt * dt); fx = side * (60 + (p.idx || 0) * 45) * dt / 0.9; frot = side * Math.min(80, dt * 160); hop = 0;
+    }
+    p.g.setAttribute('transform', `translate(${p.x * W + fx} ${p.y * H + hop + fy}) rotate(${sway + frot}) scale(${p.s * k})`);
     const tint = p.tints ? last(p.tints, t) : null;
     const tp = p.inner.querySelector('.tintable');
     if (tp && tint) tp.setAttribute('fill', tint.col);
