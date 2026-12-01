@@ -1,0 +1,1121 @@
+{
+ "id": "town-03-tinys-garden",
+ "title": "Tiny's Garden!",
+ "emoji": "🌻",
+ "episode": 3,
+ "series": "Doodle Town",
+ "blurb": "Tiny plants five little seeds. The friends give them soil, water and sun — but Smudge wants flowers NOW! Can Smudge learn to wait?",
+ "learn": [
+  "how plants grow",
+  "counting to 5",
+  "colors",
+  "patience and waiting",
+  "helping friends"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "learncolors",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "seed",
+     "id": "hookseed",
+     "x": 0.52,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "pulse": "hookseed"
+    },
+    {
+     "enter": "tiny",
+     "x": 0.36
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "title": "A tiny seed!"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.62,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! A tiny seed. Tiny, just like me!"
+    ],
+    [
+     "narrator",
+     "What will it grow into? Let's find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "tiny"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.1
+    },
+    {
+     "enter": "ellie",
+     "x": 0.24
+    },
+    {
+     "enter": "tiny",
+     "x": 0.38
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.76
+    },
+    {
+     "enter": "smudge",
+     "x": 0.9
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Lots of friends in Doodle Town! Let's play in Doodle Town!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "enter": "pip",
+     "x": 0.5
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.24
+    },
+    {
+     "move": "rory",
+     "x": 0.78
+    },
+    {
+     "move": "gigi",
+     "x": 0.87
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Tiny's garden"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "I want to grow a garden! With my tiny seeds!"
+    ],
+    [
+     "penny",
+     "A garden! We can help!"
+    ],
+    [
+     "pip",
+     "With lots of colors! Splish, splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What do seeds need?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.52,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What does a seed need to grow? What do you think?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "gigi",
+     "Seeds need soil, water and sun!"
+    ],
+    [
+     "narrator",
+     "Soil, water and sun! Say it with me: soil, water, sun!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "exit": "pip"
+    },
+    {
+     "title": "Dig, dig, dig!"
+    },
+    {
+     "count": {
+      "id": "hole",
+      "art": "soilhole",
+      "n": 5,
+      "x0": 0.33,
+      "dx": 0.085,
+      "y": 0.86,
+      "s": 0.42,
+      "label": false
+     },
+     "sfx": "crunch"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.62,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Let me measure. One hole here, and one hole there!"
+    ],
+    [
+     "narrator",
+     "Dig! One!"
+    ],
+    [
+     "narrator",
+     "Dig! Two!"
+    ],
+    [
+     "narrator",
+     "Dig! Three!"
+    ],
+    [
+     "narrator",
+     "Dig! Four!"
+    ],
+    [
+     "narrator",
+     "Dig! Five! Five little holes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Count the seeds!"
+    },
+    {
+     "count": {
+      "id": "seed",
+      "art": "seed",
+      "n": 5,
+      "x0": 0.33,
+      "dx": 0.085,
+      "y": 0.83,
+      "s": 0.3,
+      "label": false
+     },
+     "sfx": "knock"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.62,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "One seed in each hole. Count with me!"
+    ],
+    [
+     "tiny",
+     "One!"
+    ],
+    [
+     "tiny",
+     "Two!"
+    ],
+    [
+     "tiny",
+     "Three!"
+    ],
+    [
+     "tiny",
+     "Four!"
+    ],
+    [
+     "tiny",
+     "Five! Five tiny seeds!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "seed"
+    },
+    {
+     "title": "Soil on top"
+    },
+    {
+     "pulse": "hole"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.62,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Now we cover them with soil. Pat, pat, pat!"
+    ],
+    [
+     "narrator",
+     "Can you pat your legs? Pat, pat, pat!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "wateringcan",
+     "id": "can",
+     "x": 0.42,
+     "y": 0.6,
+     "s": 0.85
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "title": "Water!"
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.15
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Here is some water! Splish, splash!"
+    ],
+    [
+     "narrator",
+     "Drink, little seeds! Drink, drink, drink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "can"
+    },
+    {
+     "show": "circle-sun",
+     "id": "sun",
+     "x": 0.22,
+     "y": 0.3,
+     "s": 0.4
+    },
+    {
+     "pulse": "sun"
+    },
+    {
+     "title": "Sun!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "And the sun is warm and bright!"
+    ],
+    [
+     "narrator",
+     "Soil, water, sun! Now the seeds can grow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "move": "smudge",
+     "x": 0.7
+    },
+    {
+     "title": "Grow! Grow!"
+    },
+    {
+     "cam": {
+      "x": 0.55,
+      "y": 0.6,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Grow! Grow now! Hurry up, seeds!"
+    ],
+    [
+     "narrator",
+     "Look! Is it a flower now?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No! Not yet. Seeds grow slowly."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "title": "Waiting is hard"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "But I want flowers now!"
+    ],
+    [
+     "penny",
+     "We have to wait, Smudge. Waiting is hard, but we can do it!"
+    ],
+    [
+     "narrator",
+     "Let's wait with Smudge. Count slowly with me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "title": "1... 2... 3... 4... 5..."
+    },
+    {
+     "cam": {
+      "x": 0.8,
+      "y": 0.55,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One..."
+    ],
+    [
+     "narrator",
+     "Two..."
+    ],
+    [
+     "narrator",
+     "Three..."
+    ],
+    [
+     "narrator",
+     "Four..."
+    ],
+    [
+     "narrator",
+     "Five..."
+    ],
+    [
+     "smudge",
+     "I'm waiting... I'm waiting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "sun"
+    },
+    {
+     "title": "The next day..."
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "sfx": "bird"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Good night, little seeds!"
+    ],
+    [
+     "narrator",
+     "And the next day... tweet, tweet! Good morning!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "count": {
+      "id": "sprout",
+      "art": "sprout",
+      "n": 5,
+      "x0": 0.33,
+      "dx": 0.085,
+      "y": 0.8,
+      "s": 0.45,
+      "label": false
+     },
+     "sfx": "boing"
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "title": "Sprouts!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! Pop!"
+    ],
+    [
+     "tiny",
+     "Pop!"
+    ],
+    [
+     "tiny",
+     "Pop!"
+    ],
+    [
+     "tiny",
+     "Pop!"
+    ],
+    [
+     "tiny",
+     "Pop! Little green sprouts!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What color?"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color are the sprouts?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Green! Green leaves!"
+    ],
+    [
+     "smudge",
+     "They are growing! Slowly, slowly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "wateringcan",
+     "id": "can2",
+     "x": 0.42,
+     "y": 0.6,
+     "s": 0.85
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "show": "circle-sun",
+     "id": "sun2",
+     "x": 0.22,
+     "y": 0.3,
+     "s": 0.4
+    },
+    {
+     "title": "Every day"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Can I help? I can water them. Gently!"
+    ],
+    [
+     "gigi",
+     "Yes, Smudge! Water and sun, every day."
+    ],
+    [
+     "narrator",
+     "Days and days go by..."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "exit": "gigi"
+    },
+    {
+     "hide": "can2"
+    },
+    {
+     "hide": "sprout"
+    },
+    {
+     "title": "Flowers!"
+    },
+    {
+     "count": {
+      "id": "flower",
+      "art": "flower",
+      "n": 5,
+      "x0": 0.33,
+      "dx": 0.085,
+      "y": 0.74,
+      "s": 0.5,
+      "label": false
+     },
+     "tint": {
+      "id": "flower",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF",
+       "#9B5DE5",
+       "#FF9F1C"
+      ]
+     },
+     "sfx": "bell"
+    },
+    {
+     "enter": "pip",
+     "x": 0.87
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "A red flower!"
+    ],
+    [
+     "pip",
+     "A yellow flower!"
+    ],
+    [
+     "pip",
+     "A blue flower!"
+    ],
+    [
+     "pip",
+     "A purple flower!"
+    ],
+    [
+     "pip",
+     "An orange flower!"
+    ],
+    [
+     "tiny",
+     "My garden! Flowers! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "point": {
+      "id": "flower",
+      "items": [
+       [
+        2,
+        0
+       ],
+       [
+        0,
+        3
+       ],
+       [
+        3,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Which flower?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Where is the blue flower? Can you point?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! The blue flower!"
+    ],
+    [
+     "narrator",
+     "Where is the red flower?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Here it is! Red!"
+    ],
+    [
+     "narrator",
+     "And where is the purple flower?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Great job! You know your colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "How many flowers? Let's count!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five!"
+    ],
+    [
+     "rory",
+     "Five flowers! One for every seed!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-bee",
+     "id": "bee",
+     "x": 0.78,
+     "y": 0.35,
+     "s": 0.3
+    },
+    {
+     "pulse": "bee"
+    },
+    {
+     "title": "Who is that?"
+    },
+    {
+     "mood": "smudge",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.62,
+      "y": 0.45,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Buzz, buzz!"
+    ],
+    [
+     "narrator",
+     "Who is that? A bee! The bee loves flowers too!"
+    ],
+    [
+     "smudge",
+     "Hello, bee! Hee hee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "bee"
+    },
+    {
+     "title": "Good things take time"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Waiting was hard. But the flowers are so pretty!"
+    ],
+    [
+     "tiny",
+     "Thank you, friends! And thank you for waiting, Smudge!"
+    ],
+    [
+     "narrator",
+     "Seeds need soil, water and sun. And we need to wait. Good things take time!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Garden dance!"
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "move": "pip",
+     "x": 0.56
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.18
+    },
+    {
+     "move": "tiny",
+     "x": 0.3
+    },
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "enter": "gigi",
+     "x": 0.8
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 8
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's do the garden dance!"
+    ],
+    [
+     "narrator",
+     "Be a tiny seed. Curl up small, small, small!"
+    ],
+    [
+     "narrator",
+     "Now grow, grow, grow! Up, up, up!"
+    ],
+    [
+     "narrator",
+     "Stretch your leaves up high! Reach for the sun!"
+    ],
+    [
+     "narrator",
+     "Open like a flower! Ta-da!"
+    ],
+    [
+     "narrator",
+     "Wiggle like a bee! Buzz, buzz, buzz!"
+    ],
+    [
+     "narrator",
+     "Clap, clap! Stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "One more time! Grow up tall, and jump!"
+    ]
+   ],
+   "min": 24
+  },
+  {
+   "do": [
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we planted five seeds. We gave them soil, water and sun."
+    ],
+    [
+     "narrator",
+     "We found red, yellow, blue, purple and orange flowers. And we learned to wait!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "paintpot",
+     "id": "pot",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.45
+    },
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.5,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Oh no! My red paint is gone! Where is it?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "pot"
+    },
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Bye bye, friends!"
+    ],
+    [
+     "smudge",
+     "Bye bye! Wait for it... hee hee!"
+    ]
+   ]
+  }
+ ]
+}

@@ -82,6 +82,23 @@ const FACE = (mouth = true) => {
 };
 const O = { stroke: '#3B2B4F', 'stroke-width': 16, 'stroke-linejoin': 'round' };
 const EXTRA_ART = {
+  // ---- garden (Doodle Town ep 3) ----
+  seed: { back: [], fill: [['path', { d: 'M 0 -110 Q 90 -40 80 40 Q 70 110 0 110 Q -70 110 -80 40 Q -90 -40 0 -110 Z', fill: '#B5835A', ...O }]],
+    front: [['ellipse', { cx: -30, cy: -30, rx: 16, ry: 30, fill: '#D9A77E', transform: 'rotate(20 -30 -30)' }]], face: { y: 40, s: 0.5 } },
+  soilhole: { back: [], fill: [['path', { d: 'M -150 60 Q -140 -20 0 -30 Q 140 -20 150 60 Z', fill: '#8B5A3C', ...O }]],
+    front: [['ellipse', { cx: 0, cy: 10, rx: 60, ry: 18, fill: '#4A2C1C' }], ['circle', { cx: -100, cy: 30, r: 8, fill: '#A9744F' }], ['circle', { cx: 95, cy: 35, r: 7, fill: '#A9744F' }]], face: null },
+  sprout: { back: [['path', { d: 'M 0 60 Q -6 -20 0 -90', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 26, 'stroke-linecap': 'round' }], ['path', { d: 'M 0 60 Q -6 -20 0 -90', fill: 'none', stroke: '#4CB944', 'stroke-width': 12, 'stroke-linecap': 'round' }]],
+    fill: [['path', { d: 'M 0 -80 Q -40 -170 -130 -150 Q -110 -60 0 -80 Z M 0 -80 Q 40 -170 130 -150 Q 110 -60 0 -80 Z', fill: '#6BD36B', ...O }]],
+    front: [['path', { d: 'M -150 110 Q -140 40 0 30 Q 140 40 150 110 Z', fill: '#8B5A3C', ...O }]], face: { y: -125, x: -62, s: 0.32 } },
+  flower: { back: [['path', { d: 'M 0 -60 Q 10 60 0 180', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 28, 'stroke-linecap': 'round' }], ['path', { d: 'M 0 -60 Q 10 60 0 180', fill: 'none', stroke: '#4CB944', 'stroke-width': 14, 'stroke-linecap': 'round' }],
+      ['path', { d: 'M 4 90 Q 70 20 130 50 Q 80 120 4 90 Z', fill: '#6BD36B', ...O }], ['path', { d: 'M 2 120 Q -70 60 -125 95 Q -70 160 2 120 Z', fill: '#6BD36B', ...O }]],
+    fill: [['path', { d: 'M 25 -120 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 M -15 -51 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 M -95 -51 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 M -135 -120 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 M -95 -189 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 M -15 -189 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0', fill: '#FF6B6B', ...O }]],
+    front: [['circle', { cx: 0, cy: -120, r: 62, fill: '#FFD23F', ...O }]], face: { y: -120, s: 0.4 } },
+  wateringcan: { back: [['path', { d: 'M 90 -10 L 230 -110', stroke: '#3B2B4F', 'stroke-width': 40, 'stroke-linecap': 'round' }], ['path', { d: 'M 90 -10 L 230 -110', stroke: '#2EC4B6', 'stroke-width': 24, 'stroke-linecap': 'round' }],
+      ['path', { d: 'M -60 -90 Q 0 -190 60 -90', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 30 }], ['path', { d: 'M -60 -90 Q 0 -190 60 -90', fill: 'none', stroke: '#2EC4B6', 'stroke-width': 16 }]],
+    fill: [['rect', { x: -120, y: -90, width: 220, height: 190, rx: 40, fill: '#2EC4B6', ...O }]],
+    front: [['ellipse', { cx: 238, cy: -118, rx: 30, ry: 18, fill: '#2EC4B6', ...O, transform: 'rotate(-35 238 -118)' }],
+      ...[[270, -80], [290, -40], [255, -30], [300, 0], [270, 15]].map(([cx, cy]) => ['circle', { cx, cy, r: 10, fill: '#7FD3FF' }])], face: { y: 10, x: -10, s: 0.5 } },
   // ---- beach ----
   seagull: { back: [['path', { d: 'M -40 -40 Q -200 -230 -330 -150 Q -210 -110 -120 10 Z', fill: '#C9CED6', ...O }]],
     fill: [['path', { d: 'M -230 40 Q -200 -90 -40 -100 Q 60 -170 150 -110 Q 200 -70 190 -20 Q 120 120 -60 110 Q -170 100 -230 40 Z', fill: '#FFFFFF', ...O }]],
