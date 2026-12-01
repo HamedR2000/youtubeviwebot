@@ -147,10 +147,13 @@ for n, v in enumerate(videos):
     pub = berlin_today(v['schedule']) if v.get('schedule') and args.privacy == 'public' else publish_at
     if pub and pub != publish_at:
         print(f"  {v['id']}: goes public at {v['schedule']} Berlin ({pub})")
+    # a Short cut from a long video links to it (the long one is uploaded first, see the sort above)
+    full = next((r['url'] for r in results if r['id'] == v.get('fullOf')), None)
+    desc = v['description'].replace('{{FULL_URL}}', full or 'on the Doodle Pals channel')
     body = {
         'snippet': {
             'title': v['title'][:100],
-            'description': v['description'],
+            'description': desc,
             'tags': v['tags'],
             'categoryId': v.get('categoryId', '27'),
             'defaultLanguage': 'en',
