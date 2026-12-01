@@ -134,6 +134,28 @@ function seriesMetadata(ep, sounds) {
 }
 
 // songs (every 2 days, on the days without a trip): routines, home, drawing, places
+// the vertical Short cut from a song: points to the full song ({{FULL_URL}} is filled in by upload.py)
+function songShortMetadata(sg, sounds) {
+  const hook = String(Array.isArray(sg.chorus) ? sg.chorus[0] : sg.title).replace(/[,.!]+$/, '');
+  return {
+    title: `${hook}! ${sg.emoji} #shorts`.slice(0, 100),
+    description: [
+      `${hook}! ${sg.emoji} Sing along with Penny, Ellie and Coco from Doodle Pals.`,
+      '',
+      `🎯 What your child learns: ${sg.learn.join(', ')}.`,
+      '',
+      `🎵 Watch the full ${sg.title}: {{FULL_URL}}`,
+      '',
+      ...soundCredits(sounds),
+      '',
+      tags('shorts', ...(sg.hashtags || []).slice(0, 2), 'doodlepals'),
+    ].join('\n'),
+    tags: ['kids songs', `${sg.title.toLowerCase()}`, 'songs for toddlers', 'sing along', ...sg.learn, 'Doodle Pals', 'shorts'],
+    categoryId: '10',
+    madeForKids: true,
+  };
+}
+
 function songMetadata(sg, sounds) {
   return {
     title: `${sg.title} ${sg.emoji} | Doodle Pals Songs for Kids`.slice(0, 100),
@@ -467,7 +489,7 @@ function metadata(t) {
     used['trip:' + ep.id] = DATE;
   }
   // song (16:9): '--songs auto' makes one every 2 days, on the days without a trip film (the owner's choice)
-  const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs');
+  const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs'), shortQueue = [];
   const songDue = SONGS === 'auto' ? (autoKind === 'song' ? 1 : 0) : Number(SONGS) || 0;
   for (let k = 0; k < songDue; k++) {
     const next = fs.existsSync(songDir) && fs.readdirSync(songDir).filter(f => f.endsWith('.json') && !used['song:' + JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id]).sort()[0];
@@ -489,6 +511,29 @@ function metadata(t) {
     console.log(`[song] ${sg.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: sg.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...songMetadata(sg, tl.sounds) });
     used['song:' + sg.id] = DATE;
+    shortQueue.push(sg.id);
+  }
+  // a vertical Short from the start of each new song (the owner's choice, 2026-12-01): it sends Shorts viewers to the
+  // full song. '--short-of <song id>' makes one for an older, already published song ('--full-url' = its YouTube link).
+  if (flag('--short-of', '')) shortQueue.push(flag('--short-of', ''));
+  for (const id of shortQueue) {
+    const file = fs.readdirSync(songDir).filter(f => f.endsWith('.json')).find(f => JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id === id);
+    if (!file) { console.log('[short] no song with id', id); continue; }
+    const sg = JSON.parse(fs.readFileSync(path.join(songDir, file), 'utf8'));
+    const mp4 = path.join(OUT, `short-${sg.id}.mp4`), t0 = Date.now();
+    const tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true });
+    const lines = [];
+    for (const sec of tl.sections) for (let li = 0; li < (sec.lines || []).length; li++) {
+      const ws = tl.words.filter(w => w.section === tl.sections.indexOf(sec) && w.line === tl.sections.indexOf(sec) * 10 + li);
+      if (ws.length && ws[0].start < tl.duration) lines.push({ text: ws.map(w => w.text).join(' '), start: ws[0].start, end: Math.min(tl.duration, ws[ws.length - 1].start + ws[ws.length - 1].dur) });
+    }
+    for (const t of tl.talks) if (t.start < tl.duration - 0.5) lines.push({ text: t.text, start: t.start, end: Math.min(tl.duration, t.start + t.dur) });
+    writeSrt(mp4.replace(/\.mp4$/, '.srt'), lines.sort((a, b) => a.start - b.start));
+    fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
+    console.log(`[short] ${sg.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    const meta = songShortMetadata(sg, tl.sounds);
+    if (flag('--full-url', '') && id === flag('--short-of', '')) meta.description = meta.description.replace('{{FULL_URL}}', flag('--full-url', ''));
+    batch.push({ id: 'short-' + sg.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), long: false, fullOf: sg.id, ...meta });
   }
   // Doodle Town (16:9 cartoon series, every 3rd day): the eight friends in their town, one small problem per episode
   const SERIES = flag('--series', '0'), seriesDir = path.join(__dirname, 'series');

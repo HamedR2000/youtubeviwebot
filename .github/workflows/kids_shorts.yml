@@ -56,6 +56,14 @@ on:
         type: choice
         options: [public, unlisted, private]
         default: public
+      short_of:
+        description: "generate: also make a vertical Short of this older song id (e.g. song-02-brush-your-teeth); new songs get one automatically"
+        type: string
+        default: ""
+      full_url:
+        description: "generate: YouTube link of the full song for the short_of Short's description"
+        type: string
+        default: ""
       publish_at:
         description: "publish: HH:MM Berlin time when public videos go live today (empty = immediately, the owner's choice)"
         type: string
@@ -113,7 +121,7 @@ jobs:
         run: |
           DATE="${{ inputs.date }}"; DATE="${DATE:-$(date -u +%F)}"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
-          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --date "$DATE" --out out
+          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --short-of "${{ inputs.short_of }}" --full-url "${{ inputs.full_url }}" --date "$DATE" --out out
       - name: Publish Release for review
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

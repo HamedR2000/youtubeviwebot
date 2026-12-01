@@ -198,7 +198,8 @@ function render(t) {
   const next = TL.sections.find(s => s.start > t);
   const pre = next && next.kind === 'verse' && next.start - t < 2.4;
   $('titleT').textContent = pre ? next.action : banner;
-  const tw = Math.max(420, $('titleT').textContent.length * 40 + 140);
+  const fsT = Math.min(70, (W - 180) / Math.max(1, $('titleT').textContent.length * 0.57)); $('titleT').setAttribute('font-size', fsT);
+  const tw = Math.max(420, $('titleT').textContent.length * fsT * 0.57 + 140);
   $('titleBox').setAttribute('x', CX - tw / 2); $('titleBox').setAttribute('y', 40); $('titleBox').setAttribute('width', tw); $('titleBox').setAttribute('height', 104);
   $('titleT').setAttribute('fill', pre || sec.kind === 'verse' ? '#F15BB5' : sec.gaps ? '#FF9F1C' : '#4D96FF');
   $('titleG').setAttribute('transform', `translate(${CX} 92) scale(${1 + onBeat * 0.04}) translate(${-CX} -92)`);
