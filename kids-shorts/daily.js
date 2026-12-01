@@ -136,7 +136,9 @@ function seriesMetadata(ep, sounds) {
 // songs (every 2 days, on the days without a trip): routines, home, drawing, places
 // the vertical Short cut from a song: points to the full song ({{FULL_URL}} is filled in by upload.py)
 function songShortMetadata(sg, sounds) {
-  const hook = String(Array.isArray(sg.chorus) ? sg.chorus[0] : sg.title).replace(/[,.!]+$/, '');
+  // chorus lines are [[word, beats], ...]: the first line, as text, is the hook ('Brush, brush, brush your teeth')
+  const line = Array.isArray(sg.chorus) && Array.isArray(sg.chorus[0]) ? sg.chorus[0].map(w => (Array.isArray(w) ? w[0] : w)).join(' ') : sg.title;
+  const hook = line.replace(/[,.!]+$/, '');
   return {
     title: `${hook}! ${sg.emoji} #shorts`.slice(0, 100),
     description: [

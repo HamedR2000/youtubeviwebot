@@ -33,6 +33,11 @@ done = json.load(open(up_file)) if os.path.exists(up_file) else []
 skip |= {d['id'] for d in done}
 # long episodes first: if YouTube's daily upload limit is hit, the most valuable video is already up
 videos = sorted((v for v in batch['videos'] if v['id'] not in skip), key=lambda v: not v.get('long'))
+# metadata fixes for a rendered batch (a Release cannot always be edited): meta_overrides.json {"<date>/<id>": {"title": ...}}
+ov_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta_overrides.json')
+overrides = json.load(open(ov_file)) if os.path.exists(ov_file) else {}
+for v in videos:
+    v.update(overrides.get(f"{batch['date']}/{v['id']}", {}))
 if args.only_playlists or args.only_thumbnails:
     videos = []
 # scheduled release: upload as private with publishAt (YouTube flips it to public at that time)
