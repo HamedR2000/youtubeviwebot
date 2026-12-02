@@ -137,7 +137,8 @@ function episodeShortMetadata(ep, sounds, kind) {
 
 function seriesMetadata(ep, sounds) {
   return {
-    title: `${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`.slice(0, 100),
+    // the skill parents search for goes in the title (top videos on the channel are all one-skill learning videos)
+    title: (ep.skill ? `${ep.title} ${ep.emoji} ${ep.skill} | Doodle Town Ep ${ep.episode}` : `${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`).slice(0, 100),
     description: [
       `${ep.title} ${ep.emoji} Doodle Town, episode ${ep.episode}! ${ep.blurb}`,
       '',
