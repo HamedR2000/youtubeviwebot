@@ -53,6 +53,8 @@
   <g id="confetti"></g>
   </g>
   <g id="titleG" filter="url(#sh)"><rect id="titleBox" rx="44" fill="#FFFFFF"/><text id="titleT" x="960" y="118" text-anchor="middle" font-size="68" fill="#FF6B6B"></text></g>
+  <g id="endG" style="display:none"><rect x="-440" y="-150" width="880" height="300" rx="60" fill="#FFFFFF" filter="url(#sh)"/>
+    <text y="-20" text-anchor="middle" font-size="70" fill="#F15BB5">Watch the full episode!</text><text y="80" text-anchor="middle" font-size="58" fill="#4D96FF">on Doodle Pals 🎬</text></g>
   <g id="subG"><rect id="subBox" rx="30" fill="#FFFFFF" opacity="0.93"/><text id="subT" x="960" y="1036" text-anchor="middle" font-size="50" font-weight="600" style="font-weight:600"></text></g>
 </svg>
 <script>
@@ -65,6 +67,9 @@ const easeInOut = k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2
 const easeBack = k => { const c = 1.9; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
 const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
 const W = 1920, H = 1080, BASE = 990;
+// vertical Short (9:16, ?v=1): the same 1920x1080 world, seen through a phone-shaped camera that follows the action
+const V = new URLSearchParams(location.search).has('v'), VW = 1080, VH = 1920;
+if (V) { document.body.style.width = VW + 'px'; document.body.style.height = VH + 'px'; const sv = document.getElementById('s'); sv.setAttribute('width', VW); sv.setAttribute('height', VH); sv.setAttribute('viewBox', `0 0 ${VW} ${VH}`); }
 const SPEAKER = { narrator: '#5B4A7A', penny: '#E08A00', ellie: '#E0457B', coco: '#8A4FD6', animal: '#2E9E5B',
   rory: '#C76A12', gigi: '#14907F', pip: '#D62839', tiny: '#E8651A', smudge: '#3A50D9' };
 // everyone who can stand on stage (Doodle Town series added five friends); size on screen per character
@@ -426,6 +431,25 @@ function charState(name, t) {
   return { x: lerp(from ?? x, x, k), moving: k < 1 && from !== x, enterT };
 }
 
+function vTarget(t) {
+  // the phone sees ~1/4 of the world: follow the newest thing on show (a count pans along its row), the talking pal,
+  // and the script's own framing; keep two of them in shot when they are close enough
+  const VIS = VW / 2.05;
+  const line = S.lines.find(l => t >= l.start - 0.3 && t < l.start + l.dur + 0.3);
+  const st = line && CAST.includes(line.who) ? charState(line.who, t) : null, sx = st ? st.x * W : null;
+  const vis = S.props.filter(p => p.t <= t && !(p.hideT && p.hideT <= t));
+  const newest = vis.reduce((a, p) => (!a || p.t > a.t ? p : a), null);
+  const forced = S.cams.find(c => t >= c.t && t < c.end);
+  const pair = (f, other, preferF) => other == null ? f : Math.abs(f - other) < VIS * 0.75 ? (f + other) / 2 : (preferF ? f : other);
+  if (newest && t - newest.t < 8) return pair(newest.x * W, sx, true);
+  if (forced && forced.kind === 'fixed') return pair(forced.x * W, sx, false);
+  if (sx != null) return sx;
+  if (vis.length) return vis.reduce((a, p) => a + p.x, 0) / vis.length * W;
+  return W / 2;
+}
+// end card of a Short: k = 0..1 (set by the renderer for the last seconds)
+window.endCard = k => { const g = $('endG'); g.style.display = k > 0 ? '' : 'none'; if (k > 0) g.setAttribute('transform', `translate(${V ? VW / 2 : 960} ${V ? 820 : 540}) scale(${easeBack(Math.min(1, k))})`); };
+
 function render(t) {
   // slow drift and zoom of the whole picture (titles and captions stay put), a small push-in on every new beat
   // camera: hard cut to the current shot, then a slow push-in; the framed point is clamped so no edge ever shows
@@ -439,6 +463,13 @@ function render(t) {
   else if (!onRoad0 && shot.kind === 'prop' && !(shot.prop.hideT && t >= shot.prop.hideT)) { px = shot.prop.x * W; py = shot.prop.y * H + 40; z = 1.4; }
   z *= 1 + 0.03 * prog(t, shot.t, shot.t + 4) + 0.01 * Math.sin(t * 0.21);
   px = clamp(px + Math.sin(t * 0.13) * 12, 960 / z, W - 960 / z); py = clamp(py + Math.sin(t * 0.17) * 8, 540 / z, H - 540 / z);
+  if (V) {
+    // phone camera: fills the height, follows what matters (smoothed over half a second so it pans, not jumps)
+    const zv = 2.05 * Math.max(1, 1 + (z - 1.06) * 0.25);  // closer than full height: the pals and props live in the lower world
+    let sx = 0; for (let i = 0; i < 6; i++) sx += vTarget(Math.max(0, t - i * 0.1)); sx /= 6;
+    const vx = clamp(sx, VW / 2 / zv, W - VW / 2 / zv), vy = clamp(Math.max(py, 640), VH / 2 / zv, H - VH / 2 / zv);
+    $('cam').setAttribute('transform', `translate(${VW / 2} ${VH / 2}) scale(${zv}) translate(${-vx} ${-vy})`);
+  } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
   const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach' }, cur = bg ? bg.bg : 'sky';
@@ -537,18 +568,31 @@ function render(t) {
   if (tt) {
     $('titleT').textContent = tt.text;
     const k = easeBack(prog(t, tt.t, tt.t + 0.5));
-    const w = Math.max(360, tt.text.length * 38 + 120);
-    $('titleBox').setAttribute('x', 960 - w / 2); $('titleBox').setAttribute('y', 40); $('titleBox').setAttribute('width', w); $('titleBox').setAttribute('height', 104);
+    const CXT = V ? VW / 2 : 960, TY = V ? 150 : 40, fsT = V ? Math.min(68, 900 / Math.max(1, tt.text.length * 0.56)) : 68;
+    $('titleT').setAttribute('font-size', fsT); $('titleT').setAttribute('x', CXT); $('titleT').setAttribute('y', TY + 78);
+    const w = Math.max(360, tt.text.length * fsT * 0.56 + 120);
+    $('titleBox').setAttribute('x', CXT - w / 2); $('titleBox').setAttribute('y', TY); $('titleBox').setAttribute('width', w); $('titleBox').setAttribute('height', 104);
     $('titleT').setAttribute('fill', COLORS[S.titles.indexOf(tt) % 7] === '#FFD23F' ? '#FF9F1C' : COLORS[S.titles.indexOf(tt) % 7]);
-    $('titleG').setAttribute('transform', `translate(960 92) scale(${k}) translate(-960 -92)`);
+    $('titleG').setAttribute('transform', `translate(${CXT} ${TY + 52}) scale(${k}) translate(${-CXT} ${-TY - 52})`);
     $('titleG').style.display = '';
   } else $('titleG').style.display = 'none';
 
   // subtitles (who is speaking + what)
   if (line) {
-    const text = line.text, w = Math.min(1800, text.length * 26 + 100);
-    $('subT').textContent = text; $('subT').setAttribute('fill', SPEAKER[line.who] || '#3B2B4F');
+    const text = line.text;
+    $('subT').setAttribute('fill', SPEAKER[line.who] || '#3B2B4F');
+    if (V) {  // under the title, in the sky (the pals stand in the lower half), up to two lines
+      let rows = [text];
+      if (text.length > 30) { const ws = text.split(' '); let best = 1, bd = 1e9; for (let i = 1; i < ws.length; i++) { const d = Math.abs(ws.slice(0, i).join(' ').length - ws.slice(i).join(' ').length); if (d < bd) { bd = d; best = i; } } rows = [ws.slice(0, best).join(' '), ws.slice(best).join(' ')]; }
+      const fsS = Math.min(56, 960 / (Math.max(...rows.map(r => r.length)) * 0.52)), w = Math.max(...rows.map(r => r.length)) * fsS * 0.52 + 80, hh = rows.length * fsS * 1.2 + 34, y0 = 285;
+      $('subT').setAttribute('font-size', fsS); $('subT').setAttribute('x', VW / 2); $('subT').setAttribute('y', y0 + 17 + fsS);
+      $('subT').innerHTML = rows.map((r, i) => `<tspan x="${VW / 2}" dy="${i ? fsS * 1.2 : 0}">${r.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</tspan>`).join('');
+      $('subBox').setAttribute('x', VW / 2 - w / 2); $('subBox').setAttribute('y', y0); $('subBox').setAttribute('width', w); $('subBox').setAttribute('height', hh);
+    } else {
+    const w = Math.min(1800, text.length * 26 + 100);
+    $('subT').textContent = text;
     $('subBox').setAttribute('x', 960 - w / 2); $('subBox').setAttribute('y', 982); $('subBox').setAttribute('width', w); $('subBox').setAttribute('height', 74);
+    }
     $('subG').style.display = '';
   } else $('subG').style.display = 'none';
 }

@@ -113,6 +113,28 @@ function tripMetadata(ep, sounds) {
 }
 
 // Doodle Town series: title says the episode number so viewers can follow the order
+// the vertical Short cut from a trip film or a Doodle Town episode ({{FULL_URL}} is filled in by upload.py)
+function episodeShortMetadata(ep, sounds, kind) {
+  const name = kind === 'series' ? `Doodle Town Ep ${ep.episode}` : 'Doodle Pals';
+  return {
+    title: `${ep.title} ${ep.emoji} ${name} #shorts`.slice(0, 100),
+    description: [
+      `${ep.title} ${ep.emoji} ${ep.blurb || ''}`.trim(),
+      '',
+      `🎯 What your child learns: ${ep.learn.join(', ')}.`,
+      '',
+      `🎬 Watch the full ${kind === 'series' ? 'episode' : 'video'}: {{FULL_URL}}`,
+      '',
+      ...soundCredits(sounds),
+      '',
+      tags('shorts', ...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+    ].join('\n'),
+    tags: ['kids cartoon', 'cartoon for kids', 'learning for toddlers', ...ep.learn, 'Doodle Pals', 'shorts'],
+    categoryId: '27',
+    madeForKids: true,
+  };
+}
+
 function seriesMetadata(ep, sounds) {
   return {
     title: `${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`.slice(0, 100),
@@ -466,6 +488,21 @@ function metadata(t) {
   // that has waited longest goes next (a kind with no unused script left is skipped). Doodle Town starts 2026-12-02.
   const TRIPS = flag('--trips', '0'), tripDir = path.join(__dirname, 'trips');
   const SERIES_START = '2026-12-02', today = DATE.slice(0, 10);
+  // a vertical Short from each new trip film / Doodle Town episode (hook + the first part after the theme song)
+  async function episodeShort(file, ep, kind) {
+    const mp4 = path.join(OUT, `short-${ep.id}.mp4`), t0 = Date.now();
+    const tl = await buildEpisode(file, mp4, { browser, short: true });
+    const subs = [];
+    let o = 0;
+    for (const [f, e] of tl.segs) {
+      for (const l of tl.beats.flatMap(b => b.lines)) if (l.who !== 'pause' && l.text && l.start >= f - 0.01 && l.start < e) subs.push({ text: l.text, start: o + l.start - f, end: o + Math.min(e, l.start + l.dur) - f });
+      o += e - f;
+    }
+    writeSrt(mp4.replace(/\.mp4$/, '.srt'), subs);
+    fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
+    console.log(`[short] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    batch.push({ id: 'short-' + ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), long: false, fullOf: ep.id, ...episodeShortMetadata(ep, tl.sounds, kind) });
+  }
   const lastOf = pre => Object.entries(used).filter(([k]) => k.startsWith(pre)).map(([, d]) => d).sort().pop() || '';
   const unusedIn = (dir, pre) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && !used[pre + JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).id]).sort() : [];
   const kinds = [['song', 'song:', 'songs'], ['trip', 'trip:', 'trips'], ['series', 'series:', 'series']]
@@ -489,6 +526,7 @@ function metadata(t) {
     console.log(`[trip] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...tripMetadata(ep, tl.sounds) });
     used['trip:' + ep.id] = DATE;
+    try { await episodeShort(path.join(tripDir, next), ep, 'trip'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
   // song (16:9): '--songs auto' makes one every 2 days, on the days without a trip film (the owner's choice)
   const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs'), shortQueue = [];
@@ -523,7 +561,7 @@ function metadata(t) {
     if (!file) { console.log('[short] no song with id', id); continue; }
     const sg = JSON.parse(fs.readFileSync(path.join(songDir, file), 'utf8'));
     const mp4 = path.join(OUT, `short-${sg.id}.mp4`), t0 = Date.now();
-    const tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true });
+    let tl; try { tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true }); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); continue; }
     const lines = [];
     for (const sec of tl.sections) for (let li = 0; li < (sec.lines || []).length; li++) {
       const ws = tl.words.filter(w => w.section === tl.sections.indexOf(sec) && w.line === tl.sections.indexOf(sec) * 10 + li);
@@ -554,6 +592,7 @@ function metadata(t) {
     console.log(`[series] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...seriesMetadata(ep, tl.sounds) });
     used['series:' + ep.id] = DATE;
+    try { await episodeShort(path.join(seriesDir, next), ep, 'series'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
   // compilation videos (16:9) made of already-published Shorts of one category
   const COMPS = Number(flag('--compilations', 1));
