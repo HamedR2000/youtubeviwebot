@@ -558,7 +558,17 @@ function metadata(t) {
   if (flag('--short-of', '')) shortQueue.push(flag('--short-of', ''));
   for (const id of shortQueue) {
     const file = fs.readdirSync(songDir).filter(f => f.endsWith('.json')).find(f => JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id === id);
-    if (!file) { console.log('[short] no song with id', id); continue; }
+    if (!file) {  // '--short-of' may also name a trip film or a Doodle Town episode
+      const hit = [['trip', tripDir], ['series', path.join(__dirname, 'series')]].flatMap(([kind, dir]) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).map(f => ({ kind, f: path.join(dir, f) })) : [])
+        .find(x => JSON.parse(fs.readFileSync(x.f, 'utf8')).id === id);
+      if (!hit) { console.log('[short] no song, trip or episode with id', id); continue; }
+      try {
+        await episodeShort(hit.f, JSON.parse(fs.readFileSync(hit.f, 'utf8')), hit.kind);
+        const e = batch[batch.length - 1];
+        if (flag('--full-url', '') && e.id === 'short-' + id) e.description = e.description.replace('{{FULL_URL}}', flag('--full-url', ''));
+      } catch (e) { console.log('[short] failed:', e.message); }
+      continue;
+    }
     const sg = JSON.parse(fs.readFileSync(path.join(songDir, file), 'utf8'));
     const mp4 = path.join(OUT, `short-${sg.id}.mp4`), t0 = Date.now();
     let tl; try { tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true }); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); continue; }
