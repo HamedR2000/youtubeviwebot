@@ -526,7 +526,7 @@ function metadata(t) {
     console.log(`[trip] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...tripMetadata(ep, tl.sounds) });
     used['trip:' + ep.id] = DATE;
-    await episodeShort(path.join(tripDir, next), ep, 'trip');
+    try { await episodeShort(path.join(tripDir, next), ep, 'trip'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
   // song (16:9): '--songs auto' makes one every 2 days, on the days without a trip film (the owner's choice)
   const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs'), shortQueue = [];
@@ -561,7 +561,7 @@ function metadata(t) {
     if (!file) { console.log('[short] no song with id', id); continue; }
     const sg = JSON.parse(fs.readFileSync(path.join(songDir, file), 'utf8'));
     const mp4 = path.join(OUT, `short-${sg.id}.mp4`), t0 = Date.now();
-    const tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true });
+    let tl; try { tl = await buildSong(path.join(songDir, file), mp4, { browser, short: true }); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); continue; }
     const lines = [];
     for (const sec of tl.sections) for (let li = 0; li < (sec.lines || []).length; li++) {
       const ws = tl.words.filter(w => w.section === tl.sections.indexOf(sec) && w.line === tl.sections.indexOf(sec) * 10 + li);
@@ -592,7 +592,7 @@ function metadata(t) {
     console.log(`[series] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...seriesMetadata(ep, tl.sounds) });
     used['series:' + ep.id] = DATE;
-    await episodeShort(path.join(seriesDir, next), ep, 'series');
+    try { await episodeShort(path.join(seriesDir, next), ep, 'series'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
   // compilation videos (16:9) made of already-published Shorts of one category
   const COMPS = Number(flag('--compilations', 1));

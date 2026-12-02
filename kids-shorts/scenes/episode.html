@@ -432,16 +432,19 @@ function charState(name, t) {
 }
 
 function vTarget(t) {
-  const forced = S.cams.find(c => t >= c.t && t < c.end);
-  if (forced && forced.kind === 'fixed') return forced.x * W;
-  const shot = last(S.shots, t) || { kind: 'wide' };
-  if (shot.kind === 'prop' && !(shot.prop.hideT && t >= shot.prop.hideT)) return shot.prop.x * W;
+  // the phone sees ~1/4 of the world: follow the newest thing on show (a count pans along its row), the talking pal,
+  // and the script's own framing; keep two of them in shot when they are close enough
+  const VIS = VW / 2.05;
   const line = S.lines.find(l => t >= l.start - 0.3 && t < l.start + l.dur + 0.3);
-  const st = line && CAST.includes(line.who) ? charState(line.who, t) : null;
-  if (shot.kind === 'pal' && st) return st.x * W;
+  const st = line && CAST.includes(line.who) ? charState(line.who, t) : null, sx = st ? st.x * W : null;
   const vis = S.props.filter(p => p.t <= t && !(p.hideT && p.hideT <= t));
+  const newest = vis.reduce((a, p) => (!a || p.t > a.t ? p : a), null);
+  const forced = S.cams.find(c => t >= c.t && t < c.end);
+  const pair = (f, other, preferF) => other == null ? f : Math.abs(f - other) < VIS * 0.75 ? (f + other) / 2 : (preferF ? f : other);
+  if (newest && t - newest.t < 8) return pair(newest.x * W, sx, true);
+  if (forced && forced.kind === 'fixed') return pair(forced.x * W, sx, false);
+  if (sx != null) return sx;
   if (vis.length) return vis.reduce((a, p) => a + p.x, 0) / vis.length * W;
-  if (st) return st.x * W;
   return W / 2;
 }
 // end card of a Short: k = 0..1 (set by the renderer for the last seconds)
