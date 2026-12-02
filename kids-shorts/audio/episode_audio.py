@@ -40,7 +40,7 @@ def say(who, text):
 SOUNDS_DIR = os.environ.get('SOUNDS_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sounds'))
 CREDITS = json.load(open(os.path.join(SOUNDS_DIR, 'credits.json'))) if os.path.exists(os.path.join(SOUNDS_DIR, 'credits.json')) else {}
 used_sounds = set()
-BLOCKED = {'footsteps', 'pop', 'whoosh'}  # editor review: scary scream / a song / a synth — never play these
+BLOCKED = {'whoosh', 'hammer'}  # editor review: a synth whoosh; 'hammer' came back as a spoken word ('Toe nail in Chak Language') — footsteps/pop were replaced by clean clips on 2026-12-01
 # what an animal line says -> which real recording plays instead of a voice imitating it
 ANIMAL_WORDS = [('cock-a-doodle', 'rooster'), ('roar', 'lion'), ('moo', 'cow'), ('oink', 'pig'), ('baa', 'sheep'), ('neigh', 'horse'),
                 ('cluck', 'chicken'), ('quack', 'duck'), ('woof', 'dog'), ('meow', 'cat'), ('ribbit', 'frog'), ('hoo', 'owl'),

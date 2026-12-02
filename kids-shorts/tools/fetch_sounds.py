@@ -23,7 +23,7 @@ OUT = sys.argv[1]
 os.makedirs(OUT, exist_ok=True)
 UA = {'User-Agent': 'DoodlePalsSoundFetcher/1.0 (educational kids videos)'}
 API = 'https://commons.wikimedia.org/w/api.php'
-REJECT = re.compile(r'\b(man|men|woman|human|person|imitat\w*|mimic\w*|impression|voice actor|toy|cartoon|synth\w*|music|song by|pronunciation|thunder|rain|storm|traffic|speech|creepy|scream\w*|horror|scary|weasel|rave|lead)\b|^file:[a-z]{2,3}(-[a-z]{2})?-', re.I)  # also dictionary pronunciations ('En-au-quack...') and mixed scenes
+REJECT = re.compile(r'\b(man|men|woman|human|person|imitat\w*|mimic\w*|impression|voice actor|toy|cartoon|synth\w*|music|song by|pronunciation|thunder|rain|storm|traffic|speech|creepy|scream\w*|horror|scary|weasel|rave|lead|language|word|says)\b|^file:[a-z]{2,3}(-[a-z]{2})?-', re.I)  # also dictionary pronunciations ('En-au-quack...') and mixed scenes
 FREE = re.compile(r'^(public domain|pd|cc0|cc[- ]by(-sa)?[- ]?[0-9.]*)', re.I)
 
 # key: (search query, words one of which must be in the file title)
