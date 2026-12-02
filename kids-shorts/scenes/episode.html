@@ -441,7 +441,8 @@ function vTarget(t) {
   const newest = vis.reduce((a, p) => (!a || p.t > a.t ? p : a), null);
   const forced = S.cams.find(c => t >= c.t && t < c.end);
   const pair = (f, other, preferF) => other == null ? f : Math.abs(f - other) < VIS * 0.75 ? (f + other) / 2 : (preferF ? f : other);
-  if (newest && t - newest.t < 8) return pair(newest.x * W, sx, true);
+  // a counted item: show it as it pops up; a single thing on show: the talking pal wins (the narrator looks at the thing)
+  if (newest && t - newest.t < 8) return pair(newest.x * W, sx, newest.idx !== undefined ? t - newest.t < 2.5 : false);
   if (forced && forced.kind === 'fixed') return pair(forced.x * W, sx, false);
   if (sx != null) return sx;
   if (vis.length) return vis.reduce((a, p) => a + p.x, 0) / vis.length * W;
