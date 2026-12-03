@@ -464,11 +464,17 @@ function vTarget(t) {
   const forced = S.cams.find(c => t >= c.t && t < c.end);
   const pair = (f, other, preferF) => other == null ? f : Math.abs(f - other) < VIS * 0.75 ? (f + other) / 2 : (preferF ? f : other);
   // a counted item: show it as it pops up; a single thing on show: the talking pal wins (the narrator looks at the thing)
-  if (newest && t - newest.t < 8) return pair(newest.x * W, sx, newest.idx !== undefined ? t - newest.t < 2.5 : false);
+  // a counted item: show it as it pops up; a single thing on show: it stays the star while the pals talk about it,
+  // except when a pal asks the child something (then the pal, or both when close)
+  const asks = line && st && /\?\s*$/.test(line.text || '');
+  if (newest && newest.idx !== undefined && t - newest.t < 8) return pair(newest.x * W, sx, t - newest.t < 2.5);
+  if (newest && newest.idx === undefined && t - newest.t < 14) return pair(newest.x * W, sx, !asks);
   if (forced && forced.kind === 'fixed') return pair(forced.x * W, sx, false);
   if (sx != null) return sx;
   if (vis.length) return vis.reduce((a, p) => a + p.x, 0) / vis.length * W;
-  return W / 2;
+  // nothing on show and the narrator talks: look at the pal nearest the middle, never at an empty wall
+  const pals = CAST.map(c => charState(c, t)).filter(c => c && c.x > -0.05 && c.x < 1.05).map(c => c.x * W);
+  return pals.length ? pals.reduce((a, x) => Math.abs(x - W / 2) < Math.abs(a - W / 2) ? x : a) : W / 2;
 }
 // end card of a Short: k = 0..1 (set by the renderer for the last seconds)
 window.endCard = k => { const g = $('endG'); g.style.display = k > 0 ? '' : 'none'; if (k > 0) g.setAttribute('transform', `translate(${V ? VW / 2 : 960} ${V ? 820 : 540}) scale(${easeBack(Math.min(1, k))})`); };
