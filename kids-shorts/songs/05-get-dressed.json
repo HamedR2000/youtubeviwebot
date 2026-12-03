@@ -1,0 +1,311 @@
+{
+ "id": "song-05-get-dressed",
+ "title": "Get Dressed Song",
+ "emoji": "👕",
+ "bpm": 104,
+ "key": -1,
+ "bg": "bedroom",
+ "hello": "Good morning! Let's get dressed! Sing with me!",
+ "bye": "All dressed! Well done! Bye bye!",
+ "banner": "Get dressed!",
+ "learn": [
+  "getting dressed",
+  "clothes words",
+  "morning routine",
+  "singing along"
+ ],
+ "hashtags": [
+  "getdressed",
+  "kidssongs"
+ ],
+ "chorus": [
+  [
+   [
+    "Time",
+    1
+   ],
+   [
+    "to",
+    1
+   ],
+   [
+    "get",
+    2
+   ],
+   [
+    "dressed,",
+    4
+   ]
+  ],
+  [
+   [
+    "one,",
+    2
+   ],
+   [
+    "two,",
+    2
+   ],
+   [
+    "three!",
+    4
+   ]
+  ],
+  [
+   [
+    "Time",
+    1
+   ],
+   [
+    "to",
+    1
+   ],
+   [
+    "get",
+    2
+   ],
+   [
+    "dressed,",
+    4
+   ]
+  ],
+  [
+   [
+    "dress",
+    1
+   ],
+   [
+    "up",
+    1
+   ],
+   [
+    "with",
+    2
+   ],
+   [
+    "me!",
+    4
+   ]
+  ]
+ ],
+ "verses": [
+  {
+   "action": "Shirt on!",
+   "lines": [
+    [
+     [
+      "Pull",
+      1
+     ],
+     [
+      "your",
+      1
+     ],
+     [
+      "shirt",
+      2
+     ],
+     [
+      "on,",
+      4
+     ]
+    ],
+    [
+     [
+      "head",
+      1
+     ],
+     [
+      "and",
+      1
+     ],
+     [
+      "arms",
+      1
+     ],
+     [
+      "go",
+      1
+     ],
+     [
+      "through!",
+      4
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Pants on!",
+   "lines": [
+    [
+     [
+      "One",
+      1
+     ],
+     [
+      "leg,",
+      1
+     ],
+     [
+      "two",
+      2
+     ],
+     [
+      "legs,",
+      4
+     ]
+    ],
+    [
+     [
+      "pull",
+      1
+     ],
+     [
+      "your",
+      1
+     ],
+     [
+      "pants",
+      1
+     ],
+     [
+      "up",
+      1
+     ],
+     [
+      "too!",
+      4
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Socks on!",
+   "lines": [
+    [
+     [
+      "Socks",
+      1
+     ],
+     [
+      "on",
+      1
+     ],
+     [
+      "little",
+      2
+     ],
+     [
+      "feet,",
+      4
+     ]
+    ],
+    [
+     [
+      "wiggle,",
+      2
+     ],
+     [
+      "wiggle,",
+      2
+     ],
+     [
+      "toes!",
+      4
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Shoes on!",
+   "lines": [
+    [
+     [
+      "Shoes",
+      1
+     ],
+     [
+      "on,",
+      1
+     ],
+     [
+      "tap,",
+      1
+     ],
+     [
+      "tap,",
+      1
+     ],
+     [
+      "tap!",
+      4
+     ]
+    ],
+    [
+     [
+      "ready,",
+      2
+     ],
+     [
+      "here",
+      1
+     ],
+     [
+      "we",
+      1
+     ],
+     [
+      "go!",
+      4
+     ]
+    ]
+   ]
+  }
+ ],
+ "melody": {
+  "chorus": [
+   [
+    67,
+    64,
+    67,
+    72
+   ],
+   [
+    69,
+    67,
+    65,
+    64
+   ],
+   [
+    67,
+    64,
+    67,
+    72
+   ],
+   [
+    71,
+    69,
+    71,
+    72
+   ]
+  ],
+  "verse": [
+   [
+    64,
+    64,
+    64,
+    65,
+    67
+   ],
+   [
+    65,
+    64,
+    62,
+    60,
+    60,
+    60
+   ]
+  ]
+ },
+ "prop": "clothes"
+}
