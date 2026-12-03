@@ -45,6 +45,7 @@
   <g id="bgTown"></g>
   <g id="bgPark"></g>
   <g id="bgBeach"></g>
+  <g id="bgFire"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -117,6 +118,17 @@ const EXTRA_ART = {
     front: [...[-120, -60, 0, 60, 120].map(x => ['path', { d: `M 0 140 L ${x} -160`, stroke: '#E98AA6', 'stroke-width': 12, 'stroke-linecap': 'round' }]), ['path', { d: 'M -60 140 H 60 L 30 180 H -30 Z', fill: '#FFB3C8', ...O }]], face: { y: -20, s: 0.5 } },
   sunhat: { back: [], fill: [['ellipse', { cx: 0, cy: 40, rx: 280, ry: 70, fill: '#FFD23F', ...O }]],
     front: [['path', { d: 'M -150 40 Q -150 -150 0 -150 Q 150 -150 150 40 Z', fill: '#FFD23F', ...O }], ['path', { d: 'M -148 -10 Q 0 20 148 -10 V 30 Q 0 60 -148 30 Z', fill: '#FF6B6B' }]], face: null },
+  // ---- fire station ----
+  firehelmet: { back: [['ellipse', { cx: 0, cy: 70, rx: 270, ry: 60, fill: '#E63946', ...O }]],
+    fill: [['path', { d: 'M -190 70 Q -200 -170 0 -180 Q 200 -170 190 70 Z', fill: '#E63946', ...O }]],
+    front: [['path', { d: 'M 0 -180 V 60', stroke: '#B5222D', 'stroke-width': 26, 'stroke-linecap': 'round' }], ['path', { d: 'M -70 -60 L 0 -110 L 70 -60 L 50 20 H -50 Z', fill: '#FFD23F', ...O }],
+      ['circle', { cx: 0, cy: -30, r: 22, fill: '#E63946' }]], face: null },
+  firehose: { back: [['path', { d: 'M -180 120 C -260 -40 -40 -120 60 -40 C 140 20 160 -100 230 -140', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 62, 'stroke-linecap': 'round' }],
+      ['path', { d: 'M -180 120 C -260 -40 -40 -120 60 -40 C 140 20 160 -100 230 -140', fill: 'none', stroke: '#F4E4C1', 'stroke-width': 44, 'stroke-linecap': 'round' }]],
+    fill: [['rect', { x: 200, y: -200, width: 70, height: 110, rx: 14, fill: '#C9CED6', ...O, transform: 'rotate(55 235 -145)' }]],
+    front: [...[[300, -190], [330, -150], [320, -220], [350, -185]].map(([cx, cy]) => ['circle', { cx, cy, r: 14, fill: '#7FD3FF' }])], face: null },
+  ladder: { back: [], fill: [['path', { d: 'M -110 230 L -70 -230 M 110 230 L 70 -230', stroke: '#3B2B4F', 'stroke-width': 46, 'stroke-linecap': 'round' }], ['path', { d: 'M -110 230 L -70 -230 M 110 230 L 70 -230', stroke: '#C9CED6', 'stroke-width': 28, 'stroke-linecap': 'round' }]],
+    front: [...[-170, -90, -10, 70, 150].map(y => ['path', { d: `M ${-96 + (y + 230) * 0.087 - 40} ${y} H ${96 - (y + 230) * 0.087 + 40}`, stroke: '#E63946', 'stroke-width': 22, 'stroke-linecap': 'round' }])], face: null },
   // ---- Doodle Town ----
   // toy blocks (the fill is tintable, so one shape can be any colour)
   'block-square': { back: [], fill: [['rect', { x: -110, y: -110, width: 220, height: 220, rx: 26, fill: '#FF6B6B', ...O }]],
@@ -327,6 +339,16 @@ function buildTown() {
       <path d="M -210 -230 Q -175 -205 -140 -230 Q -105 -205 -70 -230 Q -35 -205 0 -230 Q 35 -205 70 -230 Q 105 -205 140 -230 Q 175 -205 210 -230" fill="none" stroke="${I}" stroke-width="6"/></g>
     <rect x="1380" y="880" width="300" height="110" rx="14" fill="#4D96FF" ${ol}/>${[0, 1, 2].map(i => `<rect x="${1380 + 40 + i * 90}" y="880" width="40" height="110" fill="#FFFFFF" opacity="0.8"/>`).join('')}
     <g transform="translate(240 900)"><path d="M -60 0 L -46 -110 H 46 L 60 0 Z" fill="#FF9F1C" ${ol}/><path d="M -40 -110 Q 0 -190 40 -110" fill="none" stroke="${I}" stroke-width="8"/></g>`;
+  $('bgFire').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1760" cy="150" r="85" fill="#FFD23F"/>${cloud(200, 140, 1.1)}${cloud(1380, 120, 0.9)}
+    ${far}
+    <g transform="translate(330 0)"><rect x="1000" y="180" width="200" height="620" fill="#C8453C" ${ol}/><path d="M 980 190 L 1100 110 L 1220 190 Z" fill="#7A2A2A" ${ol}/>${win(1050, 260, 100, 110)}${win(1050, 430, 100, 110)}
+      <rect x="0" y="330" width="1020" height="470" fill="#E0584E" ${ol}/>${Array.from({ length: 7 }, (_, r) => Array.from({ length: 12 }, (_, c) => `<rect x="${c * 85 + (r % 2) * 42 + 6}" y="${560 + r * 34}" width="70" height="22" rx="4" fill="#C8453C" opacity="0.5"/>`).join('')).join('')}
+      <rect x="-30" y="300" width="1080" height="60" rx="10" fill="#7A2A2A" ${ol}/>
+      ${[60, 560].map(x => `<path d="M ${x} 800 V 560 Q ${x + 200} 470 ${x + 400} 560 V 800 Z" fill="#4A3F5C" ${ol}/><path d="M ${x + 20} 800 V 575 Q ${x + 200} 495 ${x + 380} 575 V 800" fill="none" stroke="#6B5E80" stroke-width="10"/>`).join('')}
+      <circle cx="510" cy="420" r="34" fill="#FFD23F" ${ol}/><path d="M 493 420 Q 510 386 527 420" stroke="${I}" stroke-width="6" fill="none"/></g>
+    ${tree(150, 790, 0.85)}
+    <rect x="0" y="795" width="${W}" height="285" fill="#9AA0AE"/><rect x="0" y="795" width="${W}" height="14" fill="#7C8293"/>
+    ${[390, 890].map(x => `<rect x="${x}" y="809" width="400" height="271" fill="#B3B8C4"/>`).join('')}${Array.from({ length: 8 }, (_, i) => `<rect x="${60 + i * 240}" y="1000" width="120" height="18" rx="9" fill="#FFD23F"/>`).join('')}`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -473,7 +495,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
