@@ -1,0 +1,1053 @@
+{
+ "id": "town-04-red-paint",
+ "title": "Where Is the Red Paint?",
+ "emoji": "🎨",
+ "episode": 4,
+ "series": "Doodle Town",
+ "skill": "Learn Colors & Color Mixing for Kids",
+ "blurb": "Pip's red paint is gone! The friends follow five red dots through Doodle Town — and find a surprise. Red and yellow make orange!",
+ "learn": [
+  "the color red",
+  "counting to 5",
+  "mixing colors",
+  "asking first",
+  "feelings"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "learncolors",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "enter": "pip",
+     "x": 0.42
+    },
+    {
+     "show": "paintpot",
+     "id": "hookpot",
+     "x": 0.6,
+     "y": 0.72,
+     "s": 0.45
+    },
+    {
+     "tint": {
+      "id": "hookpot",
+      "colors": [
+       "#FFFFFF"
+      ]
+     }
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Oh no! My red paint is gone!"
+    ],
+    [
+     "narrator",
+     "Where is Pip's red paint? Let's find out!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "pip"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.1
+    },
+    {
+     "enter": "ellie",
+     "x": 0.24
+    },
+    {
+     "enter": "tiny",
+     "x": 0.38
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.76
+    },
+    {
+     "enter": "smudge",
+     "x": 0.9
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Lots of friends in Doodle Town! Let's play in Doodle Town!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "exit": "tiny"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.16
+    },
+    {
+     "move": "rory",
+     "x": 0.74
+    },
+    {
+     "move": "gigi",
+     "x": 0.85
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "enter": "pip",
+     "x": 0.45
+    },
+    {
+     "mood": "pip",
+     "m": "sad"
+    },
+    {
+     "title": "Where is it?"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Has anybody seen my red paint?"
+    ],
+    [
+     "penny",
+     "No, Pip. Not me."
+    ],
+    [
+     "rory",
+     "Not me!"
+    ],
+    [
+     "gigi",
+     "Not me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "move": "smudge",
+     "x": 0.62
+    },
+    {
+     "title": "Smudge?"
+    },
+    {
+     "cam": {
+      "x": 0.55,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Hmm... Smudge, was it you?"
+    ],
+    [
+     "smudge",
+     "Not me! Not this time! Hee hee!"
+    ],
+    [
+     "narrator",
+     "Do you think it was Smudge?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "title": "Look! Red dots!"
+    },
+    {
+     "count": {
+      "id": "dot",
+      "art": "inkblot",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.87,
+      "s": 0.32,
+      "label": false
+     },
+     "tint": {
+      "id": "dot",
+      "colors": [
+       "#FF3B3B",
+       "#FF3B3B",
+       "#FF3B3B",
+       "#FF3B3B",
+       "#FF3B3B"
+      ]
+     },
+     "sfx": "pop"
+    },
+    {
+     "mood": "pip",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.7,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! Red dots on the ground! Let's count them!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five red dots!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Let's follow them!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Let's be detectives! Follow the red dots!"
+    ],
+    [
+     "narrator",
+     "Tiptoe, tiptoe... Can you tiptoe too?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "penny"
+    },
+    {
+     "exit": "ellie"
+    },
+    {
+     "exit": "rory"
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "exit": "smudge"
+    },
+    {
+     "exit": "pip"
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "enter": "tiny",
+     "x": 0.16
+    },
+    {
+     "show": "paintpot",
+     "id": "pot",
+     "x": 0.3,
+     "y": 0.8,
+     "s": 0.55
+    },
+    {
+     "tint": {
+      "id": "pot",
+      "colors": [
+       "#FF3B3B"
+      ]
+     }
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "title": "Who is that?"
+    },
+    {
+     "cam": {
+      "x": 0.24,
+      "y": 0.65,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is that in the park?"
+    ],
+    [
+     "tiny",
+     "La la la! Paint, paint, paint!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "pip",
+     "x": 0.66
+    },
+    {
+     "enter": "penny",
+     "x": 0.77
+    },
+    {
+     "enter": "rory",
+     "x": 0.87
+    },
+    {
+     "enter": "smudge",
+     "x": 0.96
+    },
+    {
+     "mood": "pip",
+     "m": "surprised"
+    },
+    {
+     "title": "Tiny!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Tiny! You have my red paint!"
+    ],
+    [
+     "tiny",
+     "Oh! Surprise! I painted red things for you, Pip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Red things!"
+    },
+    {
+     "count": {
+      "id": "red",
+      "art": [
+       "heart-strawberry",
+       "oval-ladybug",
+       "vehicle-firetruck"
+      ],
+      "n": 3,
+      "x0": 0.34,
+      "dx": 0.15,
+      "y": 0.47,
+      "s": 0.36,
+      "label": false
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": {
+      "x": 0.48,
+      "y": 0.5,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "A red strawberry!"
+    ],
+    [
+     "tiny",
+     "A red ladybug!"
+    ],
+    [
+     "tiny",
+     "And a big red fire truck!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "point": {
+      "id": "red",
+      "items": [
+       [
+        1,
+        0
+       ],
+       [
+        2,
+        3
+       ],
+       [
+        0,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "title": "Can you point?"
+    },
+    {
+     "cam": {
+      "x": 0.49,
+      "y": 0.45,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Where is the ladybug? Can you point?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! The red ladybug!"
+    ],
+    [
+     "narrator",
+     "Where is the fire truck?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Nee-naw! The red fire truck!"
+    ],
+    [
+     "narrator",
+     "And the strawberry?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yum! A red strawberry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "red"
+    },
+    {
+     "title": "Find something red!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Red is my favorite color now!"
+    ],
+    [
+     "narrator",
+     "Can you find something red at home? Go and look! Quick, quick!"
+    ],
+    [
+     "pause",
+     "3.5"
+    ],
+    [
+     "narrator",
+     "Wow! You found something red! Great job!"
+    ],
+    [
+     "smudge",
+     "I'm blue! Not red! Hee hee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How does Pip feel?"
+    },
+    {
+     "mood": "pip",
+     "m": "sad"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.6,
+      "z": 1.25
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Tiny, they are pretty. But you took my paint, and you did not ask."
+    ],
+    [
+     "narrator",
+     "How does Pip feel? Happy, or sad?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Pip feels a little sad."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "title": "Ask first"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Oh... I'm sorry, Pip. Next time I will ask first."
+    ],
+    [
+     "penny",
+     "When we want to use something, we ask: Can I use it, please?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Your turn!"
+    },
+    {
+     "cam": {
+      "x": 0.3,
+      "y": 0.62,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it with Tiny? Can I use it, please?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "tiny",
+     "Pip, can I use your paint, please?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "title": "Yes!"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Yes, Tiny! Thank you for asking! Let's paint together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "pot"
+    },
+    {
+     "title": "Mix the colors!"
+    },
+    {
+     "count": {
+      "id": "mix",
+      "art": "paintpot",
+      "n": 2,
+      "x0": 0.36,
+      "dx": 0.16,
+      "y": 0.62,
+      "s": 0.72,
+      "label": false
+     },
+     "tint": {
+      "id": "mix",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F"
+      ]
+     },
+     "sfx": "splash"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Red paint!"
+    ],
+    [
+     "pip",
+     "And yellow paint! Now let's mix them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "mix"
+    },
+    {
+     "show": "paintpot",
+     "id": "orange",
+     "x": 0.44,
+     "y": 0.62,
+     "s": 0.85
+    },
+    {
+     "tint": {
+      "id": "orange",
+      "colors": [
+       "#FF9F1C"
+      ]
+     }
+    },
+    {
+     "pulse": "orange"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "title": "Red + yellow = ?"
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Red and yellow make... What color?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "pip",
+     "Orange! Splish, splash! Orange!"
+    ],
+    [
+     "tiny",
+     "Wow! Orange, like a carrot!"
+    ],
+    [
+     "narrator",
+     "What else is orange? An orange! A pumpkin! Can you think of one?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "orange"
+    },
+    {
+     "title": "Paint party!"
+    },
+    {
+     "show": "paintpot",
+     "id": "p1",
+     "x": 0.32,
+     "y": 0.64,
+     "s": 0.58
+    },
+    {
+     "show": "paintpot",
+     "id": "p2",
+     "x": 0.44,
+     "y": 0.64,
+     "s": 0.58
+    },
+    {
+     "show": "paintpot",
+     "id": "p3",
+     "x": 0.56,
+     "y": 0.64,
+     "s": 0.58
+    },
+    {
+     "tint": {
+      "id": "p1",
+      "colors": [
+       "#FF3B3B"
+      ]
+     }
+    },
+    {
+     "tint": {
+      "id": "p2",
+      "colors": [
+       "#FF9F1C"
+      ]
+     }
+    },
+    {
+     "tint": {
+      "id": "p3",
+      "colors": [
+       "#FFD23F"
+      ]
+     }
+    },
+    {
+     "cam": {
+      "x": 0.46,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Red, orange, yellow! Can you say the colors?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Red! Orange! Yellow! Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Paint dance!"
+    },
+    {
+     "enter": "ellie",
+     "x": 0.18
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "gigi",
+     "x": 0.8
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "tiny",
+     "x": 0.3
+    },
+    {
+     "move": "pip",
+     "x": 0.56
+    },
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 8
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's do the paint dance!"
+    ],
+    [
+     "narrator",
+     "Paint up high! Swish, swish, swish!"
+    ],
+    [
+     "narrator",
+     "Paint down low! Swish, swish, swish!"
+    ],
+    [
+     "narrator",
+     "Paint a big circle! Round and round!"
+    ],
+    [
+     "narrator",
+     "Splash the paint! Jump! Splash!"
+    ],
+    [
+     "narrator",
+     "Wiggle like a paintbrush! Wiggle, wiggle!"
+    ],
+    [
+     "narrator",
+     "Clap, clap! Stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "One more time! Paint up high, and jump!"
+    ]
+   ],
+   "min": 24
+  },
+  {
+   "do": [
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we followed five red dots, and we found red things."
+    ],
+    [
+     "narrator",
+     "We mixed red and yellow to make orange. And we learned to ask first!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.3,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Drip, drop! Is it raining?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Bye bye, friends!"
+    ],
+    [
+     "tiny",
+     "Remember: ask first! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
