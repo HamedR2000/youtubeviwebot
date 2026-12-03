@@ -133,7 +133,34 @@ function buildSink() {
       <g id="foam">${Array.from({ length: 8 }, (_, i) => `<circle cx="${80 + i * 40}" cy="${-20 - (i % 3) * 12}" r="${26 + (i % 3) * 7}" fill="url(#bub)" stroke="#B9E4FF" stroke-width="4"/>`).join('')}</g>
       ${prop}</g>`;
 }
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink };
+// bedroom (Get Dressed): a bed and a wardrobe; a dresser takes the tub's place; 'foam' = folded clothes, 'duck' = a dancing sock
+function buildBedroom() {
+  const FY = V ? 1290 : 880;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#E8F1FF"/>
+    ${Array.from({ length: 20 }, (_, i) => `<rect x="${i * 110}" y="0" width="40" height="${FY}" fill="#D6E6FF" opacity="0.8"/>`).join('')}
+    <rect x="0" y="${FY}" width="${W}" height="${H - FY}" fill="#C68B59"/><rect x="0" y="${FY}" width="${W}" height="14" fill="#A9744F"/>
+    <ellipse cx="${V ? 540 : 1150}" cy="${FY + 105}" rx="520" ry="60" fill="#F7A8C4" opacity="0.6"/>
+    <g transform="${V ? 'translate(-740 300)' : ''}">
+      <g transform="translate(1290 330)"><rect x="-170" y="-130" width="340" height="260" rx="20" fill="#BDE8FF" stroke="#FFFFFF" stroke-width="20"/>
+        <path d="M 0 -130 V 130 M -170 0 H 170" stroke="#FFFFFF" stroke-width="14"/><circle cx="80" cy="-60" r="34" fill="#FFD23F"/>
+        <path d="M -200 -150 Q -150 0 -205 140 H -240 V -150 Z M 200 -150 Q 150 0 205 140 H 240 V -150 Z" fill="#F7A8C4" ${O}/></g>
+      <g transform="translate(1760 880)"><rect x="-150" y="-600" width="300" height="600" rx="20" fill="#9B5DE5" ${O}/><path d="M 0 -590 V -10" stroke="#3B2B4F" stroke-width="10"/>
+        <circle cx="-25" cy="-300" r="14" fill="#FFD23F" ${O}/><circle cx="25" cy="-300" r="14" fill="#FFD23F" ${O}/>
+        <rect x="-170" y="-640" width="340" height="50" rx="16" fill="#7B3FC4" ${O}/></g>
+    </g>`;
+  const shirt = (c) => `<path d="M -70 -60 L -30 -75 Q 0 -55 30 -75 L 70 -60 L 100 -20 L 70 0 L 60 -10 V 70 H -60 V -10 L -70 0 L -100 -20 Z" fill="${c}" ${O}/>`;
+  $('tub').innerHTML = `<g transform="translate(1280 760)">
+      <g id="foam"><g transform="translate(-290 -95) scale(1.45)">${shirt('#FF6B6B')}</g>
+        <g transform="translate(-80 -80) scale(1.45)"><path d="M -60 -50 H 60 L 70 60 H 15 L 0 0 L -15 60 H -70 Z" fill="#4D96FF" ${O}/></g>
+        <g transform="translate(120 -85) scale(1.45)"><path d="M -30 -50 H 10 V 20 Q 50 20 50 45 Q 50 65 20 65 H -30 Z" fill="#FFD23F" ${O}/></g>
+        <g transform="translate(300 -65) scale(1.4)"><path d="M -70 30 Q -70 -30 -20 -40 Q 10 -10 70 0 Q 85 30 70 45 H -70 Z" fill="#4CB944" ${O}/><rect x="-75" y="40" width="150" height="16" rx="8" fill="#FFFFFF" ${O}/></g></g>
+      <rect x="-420" y="-10" width="840" height="240" rx="26" fill="#FFB86B" ${O}/>
+      ${[30, 130].map(y => `<rect x="-380" y="${y}" width="760" height="80" rx="14" fill="#FFD9A8" ${O}/><circle cx="-120" cy="${y + 40}" r="12" fill="#3B2B4F"/><circle cx="120" cy="${y + 40}" r="12" fill="#3B2B4F"/>`).join('')}
+      <g id="duck" transform="translate(180 -90)"><g transform="translate(0 -150) scale(1.5)"><path d="M -30 -60 H 20 V 10 Q 70 10 70 40 Q 70 70 30 70 H -30 Z" fill="#F15BB5" ${O}/>
+        <rect x="-34" y="-70" width="58" height="26" rx="8" fill="#FFFFFF" ${O}/><circle cx="-8" cy="-10" r="8" fill="#3B2B4F"/><circle cx="12" cy="-10" r="8" fill="#3B2B4F"/>
+        <path d="M -10 14 Q 2 26 14 14" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
+}
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom };
 
 function setup(timeline) {
   TL = timeline;
@@ -186,7 +213,7 @@ function render(t) {
     $('duck').setAttribute('transform', `translate(0 ${-onBeat * 12})`);
     $('sparkle').setAttribute('opacity', 0.3 + 0.7 * onBeat);
   } else $('duck').setAttribute('transform', `translate(${180 + Math.sin(t * 0.8) * 160} ${-90 - onBeat * 18}) rotate(${Math.sin(t * 1.6) * 10})`);
-  $('bubbles').style.display = TL.bg === 'playroom' ? 'none' : '';
+  $('bubbles').style.display = ['playroom', 'bedroom'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
