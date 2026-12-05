@@ -489,7 +489,13 @@ function render(t) {
   const onRoad0 = (last(S.bgs, t) || {}).bg === 'road';
   if (!onRoad0 && shot.kind === 'pal') { const st = charState(shot.who, t); if (st) { px = st.x * W; py = 700; z = 1.75; } }
   else if (!onRoad0 && shot.kind === 'fixed') { px = shot.x * W; py = shot.y * H; z = shot.z; }
-  else if (!onRoad0 && shot.kind === 'prop' && !(shot.prop.hideT && t >= shot.prop.hideT)) { px = shot.prop.x * W; py = shot.prop.y * H + 40; z = 1.4; }
+  else if (!onRoad0 && shot.kind === 'prop' && !(shot.prop.hideT && t >= shot.prop.hideT)) {
+    // a stack (count with dy) is framed at its middle, and once it tumbled at the ground where its blocks lie
+    const sib = S.props.filter(p => p.id === shot.prop.id && p.t <= t && !(p.hideT && p.hideT <= t));
+    const fell = S.tumbles.some(u => u.id === shot.prop.id && t >= u.t && u.t >= shot.prop.t);
+    const yy = fell ? 0.8 : sib.length ? sib.reduce((a, p) => a + p.y, 0) / sib.length : shot.prop.y;
+    px = shot.prop.x * W; py = yy * H + 40; z = 1.4;
+  }
   z *= 1 + 0.03 * prog(t, shot.t, shot.t + 4) + 0.01 * Math.sin(t * 0.21);
   px = clamp(px + Math.sin(t * 0.13) * 12, 960 / z, W - 960 / z); py = clamp(py + Math.sin(t * 0.17) * 8, 540 / z, H - 540 / z);
   if (V) {

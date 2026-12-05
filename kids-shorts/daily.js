@@ -505,7 +505,9 @@ function metadata(t) {
     batch.push({ id: 'short-' + ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), long: false, fullOf: ep.id, ...episodeShortMetadata(ep, tl.sounds, kind) });
   }
   const lastOf = pre => Object.entries(used).filter(([k]) => k.startsWith(pre)).map(([, d]) => d).sort().pop() || '';
-  const unusedIn = (dir, pre) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && !used[pre + JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).id]).sort() : [];
+  // used on this same date counts as free, so a re-render of today (e.g. after a fix) makes the same video again
+  const usedBefore = k => used[k] && String(used[k]).slice(0, 10) !== DATE;
+  const unusedIn = (dir, pre) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && !usedBefore(pre + JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).id)).sort() : [];
   const kinds = [['song', 'song:', 'songs'], ['trip', 'trip:', 'trips'], ['series', 'series:', 'series']]
     .filter(([k]) => k !== 'series' || today >= SERIES_START)
     .map(([k, pre, dir]) => ({ k, last: lastOf(pre).slice(0, 10), left: unusedIn(path.join(__dirname, dir), pre).length }));
