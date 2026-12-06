@@ -1,0 +1,1206 @@
+{
+  "id": "trip-07-bakery",
+  "title": "Let's Go to the Bakery!",
+  "emoji": "🥐",
+  "series": "Doodle Pals Trips",
+  "learn": [
+    "bakery food",
+    "shapes",
+    "counting",
+    "kitchen safety",
+    "washing hands"
+  ],
+  "hashtags": [
+    "bakery",
+    "baking",
+    "fieldtrip"
+  ],
+  "beats": [
+    {
+      "do": [
+        {
+          "bg": "bakery"
+        },
+        {
+          "show": "croissant",
+          "id": "hook",
+          "x": 0.5,
+          "y": 0.66,
+          "s": 0.75
+        },
+        {
+          "title": "Mmm! What smells so good?"
+        },
+        {
+          "sfx": "bell"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Ding! Mmm, what smells so yummy?"
+        ],
+        [
+          "narrator",
+          "Let's go to the bakery and find out!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "bg": "sky"
+        },
+        {
+          "title": "Doodle Pals!"
+        },
+        {
+          "enter": "penny",
+          "x": 0.3
+        },
+        {
+          "enter": "ellie",
+          "x": 0.5
+        },
+        {
+          "enter": "coco",
+          "x": 0.7
+        },
+        {
+          "confetti": 3
+        }
+      ],
+      "say": [
+        [
+          "penny",
+          "Hi! We're the Doodle Pals!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "title": "A trip!"
+        }
+      ],
+      "say": [
+        [
+          "penny",
+          "Guess what? Today we are going to the bakery!"
+        ],
+        [
+          "coco",
+          "Bread and cookies! Yum, yum!"
+        ],
+        [
+          "narrator",
+          "Are you ready? Let's get on the bus!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "bg": "road"
+        },
+        {
+          "title": "Let's go to the bakery!"
+        },
+        {
+          "song": true
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "The wheels on the bus go round and round, round and round, round and round!"
+        ],
+        [
+          "narrator",
+          "The wheels on the bus go round and round, all the way to the bakery!"
+        ]
+      ],
+      "min": 9
+    },
+    {
+      "do": [
+        {
+          "title": "Beep beep!"
+        }
+      ],
+      "say": [
+        [
+          "ellie",
+          "I can smell bread! Sniff, sniff!"
+        ],
+        [
+          "penny",
+          "We are here!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "bg": "bakery"
+        },
+        {
+          "title": "The bakery!"
+        },
+        {
+          "enter": "penny",
+          "x": 0.3
+        },
+        {
+          "enter": "ellie",
+          "x": 0.5
+        },
+        {
+          "enter": "coco",
+          "x": 0.7
+        },
+        {
+          "confetti": 3
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "This is the bakery. The baker makes bread and cakes here!"
+        ],
+        [
+          "narrator",
+          "Look at the big oven. It is warm and cozy."
+        ],
+        [
+          "coco",
+          "First, we wash our hands! Scrub, scrub!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "What is soft inside?"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What do we eat in a sandwich?"
+        ],
+        [
+          "pause",
+          "2"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "show": "bread",
+          "id": "s0",
+          "x": 0.46,
+          "y": 0.64,
+          "s": 0.8
+        },
+        {
+          "title": "A loaf of bread!"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Bread!"
+        ],
+        [
+          "narrator",
+          "The baker mixes flour and water, and the oven makes it big and soft."
+        ],
+        [
+          "narrator",
+          "Crunchy outside, soft inside!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "pulse": "s0"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Can you knead the dough? Push, push, push!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "You are a great baker!"
+        ]
+      ]
+    },
+    {
+      "do": [],
+      "say": [
+        [
+          "narrator",
+          "Say it with me: bread!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "Where does bread get baked?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "In the oven!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "What is curly and flaky?"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is curly, like the moon?"
+        ],
+        [
+          "pause",
+          "2"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "show": "croissant",
+          "id": "s1",
+          "x": 0.46,
+          "y": 0.66,
+          "s": 0.75
+        },
+        {
+          "title": "A croissant!"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "A croissant!"
+        ],
+        [
+          "narrator",
+          "It is flaky and golden. Crunch, crunch!"
+        ],
+        [
+          "narrator",
+          "It looks like a moon, a crescent moon!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "pulse": "s1"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Can you make a moon shape with your arms? Curl, curl!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "What a beautiful moon!"
+        ]
+      ]
+    },
+    {
+      "do": [],
+      "say": [
+        [
+          "narrator",
+          "Say it with me: croissant!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "What shape is a croissant?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "A moon shape!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "What is round and sweet?"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is round, sweet and has chocolate chips?"
+        ],
+        [
+          "pause",
+          "2"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "show": "circle-cookie",
+          "id": "s2",
+          "x": 0.46,
+          "y": 0.56,
+          "s": 0.55
+        },
+        {
+          "title": "A cookie!"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "A cookie!"
+        ],
+        [
+          "narrator",
+          "A cookie is round, like a circle."
+        ],
+        [
+          "narrator",
+          "Some cookies have chocolate chips. Yum!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "pulse": "s2"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Can you take a pretend bite? Nom, nom, nom!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Delicious!"
+        ]
+      ]
+    },
+    {
+      "do": [],
+      "say": [
+        [
+          "narrator",
+          "Say it with me: cookie!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "What shape is a cookie?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "A circle!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "What is for a birthday?"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What do we eat on a birthday?"
+        ],
+        [
+          "pause",
+          "2"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "show": "cake",
+          "id": "s3",
+          "x": 0.46,
+          "y": 0.61,
+          "s": 0.8
+        },
+        {
+          "title": "A cake!"
+        },
+        {
+          "sfx": "bell"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "A birthday cake!"
+        ],
+        [
+          "narrator",
+          "It is pink with sprinkles on top."
+        ],
+        [
+          "narrator",
+          "The baker puts on the frosting. Swirl, swirl!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "pulse": "s3"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Let's clap for the birthday! Clap, clap, clap!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Happy birthday to you!"
+        ]
+      ]
+    },
+    {
+      "do": [],
+      "say": [
+        [
+          "narrator",
+          "Say it with me: cake!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "When do we eat cake?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "On a birthday!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Count the cookies!"
+        },
+        {
+          "move": "penny",
+          "x": 0.3
+        },
+        {
+          "move": "ellie",
+          "x": 0.5
+        },
+        {
+          "move": "coco",
+          "x": 0.7
+        }
+      ],
+      "say": [
+        [
+          "ellie",
+          "Look! A tray of cookies! Let's count them!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "count": {
+            "id": "ck",
+            "art": "circle-cookie",
+            "n": 5,
+            "x0": 0.24,
+            "dx": 0.13,
+            "y": 0.72,
+            "s": 0.3
+          }
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "One!"
+        ],
+        [
+          "narrator",
+          "Two!"
+        ],
+        [
+          "narrator",
+          "Three!"
+        ],
+        [
+          "narrator",
+          "Four!"
+        ],
+        [
+          "narrator",
+          "Five!"
+        ],
+        [
+          "narrator",
+          "Five cookies!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "title": "How many?"
+        },
+        {
+          "pulse": "ck"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "How many cookies?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Five! Super counting!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Hot oven!"
+        },
+        {
+          "move": "penny",
+          "x": 0.3
+        },
+        {
+          "move": "ellie",
+          "x": 0.5
+        },
+        {
+          "move": "coco",
+          "x": 0.7
+        }
+      ],
+      "say": [
+        [
+          "penny",
+          "Can we touch the oven?"
+        ],
+        [
+          "narrator",
+          "No! The oven is very hot."
+        ],
+        [
+          "narrator",
+          "Only grown-ups use the oven, with big oven mitts."
+        ],
+        [
+          "coco",
+          "Hot! Hot! I stay back!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "title": "Hot or cold?"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Is the oven hot or cold?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Hot! We stay back!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Memory game!"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Memory game time! Look carefully!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Look carefully!"
+        },
+        {
+          "show": "bread",
+          "id": "m0",
+          "x": 0.25,
+          "y": 0.68,
+          "s": 0.45
+        },
+        {
+          "show": "croissant",
+          "id": "m1",
+          "x": 0.46,
+          "y": 0.69,
+          "s": 0.45
+        },
+        {
+          "show": "circle-cookie",
+          "id": "m2",
+          "x": 0.67,
+          "y": 0.62,
+          "s": 0.36
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Look at the bread, the croissant and the cookie."
+        ],
+        [
+          "ellie",
+          "Close your eyes!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "erase": "m1"
+        },
+        {
+          "title": "What is missing?"
+        },
+        {
+          "move": "ellie",
+          "x": 0.6
+        }
+      ],
+      "say": [
+        [
+          "ellie",
+          "Erase, erase! Open your eyes!"
+        ],
+        [
+          "narrator",
+          "What is missing?"
+        ],
+        [
+          "pause",
+          "2.5"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "unerase": "m1"
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "pulse": "m1"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "The croissant! Did you remember?"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Baker moves!"
+        },
+        {
+          "move": "penny",
+          "x": 0.3
+        },
+        {
+          "move": "ellie",
+          "x": 0.5
+        },
+        {
+          "move": "coco",
+          "x": 0.7
+        },
+        {
+          "sfx": "bell"
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Everybody stand up! Let's be bakers!"
+        ],
+        [
+          "narrator",
+          "Put on your baker hat! Pat, pat!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Mix the flour! Stir, stir!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Knead the dough! Push, push!"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "narrator",
+          "Smell the bread! Mmm!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "Bakery song!"
+        },
+        {
+          "song": true
+        },
+        {
+          "confetti": 6
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "Let's sing the bakery song!"
+        ],
+        [
+          "narrator",
+          "Mix it, knead it, in it goes!"
+        ],
+        [
+          "narrator",
+          "The oven makes the bread grow and grow!"
+        ],
+        [
+          "narrator",
+          "Cookies, cakes and a croissant too!"
+        ],
+        [
+          "narrator",
+          "The baker bakes them all for you!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "title": "Sing again!"
+        },
+        {
+          "song": true
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "One more time! Sing with us!"
+        ],
+        [
+          "narrator",
+          "Mix it, knead it, in it goes!"
+        ],
+        [
+          "narrator",
+          "The oven makes the bread grow and grow!"
+        ],
+        [
+          "narrator",
+          "Cookies, cakes and a croissant too!"
+        ],
+        [
+          "narrator",
+          "The baker bakes them all for you!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "title": "What did we see?"
+        },
+        {
+          "move": "penny",
+          "x": 0.12
+        },
+        {
+          "move": "ellie",
+          "x": 0.8
+        },
+        {
+          "move": "coco",
+          "x": 0.92
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What did we see at the bakery today?"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "show": "bread",
+          "id": "r0",
+          "x": 0.46,
+          "y": 0.64,
+          "s": 0.72
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is this? Say its name!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "Bread! Great memory!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "show": "croissant",
+          "id": "r1",
+          "x": 0.46,
+          "y": 0.66,
+          "s": 0.675
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is this? Say its name!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "A croissant! Great memory!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "show": "circle-cookie",
+          "id": "r2",
+          "x": 0.46,
+          "y": 0.56,
+          "s": 0.495
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is this? Say its name!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "A cookie! Great memory!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "clear": true
+        },
+        {
+          "show": "cake",
+          "id": "r3",
+          "x": 0.46,
+          "y": 0.61,
+          "s": 0.72
+        }
+      ],
+      "say": [
+        [
+          "narrator",
+          "What is this? Say its name!"
+        ],
+        [
+          "pause",
+          "1.5"
+        ],
+        [
+          "narrator",
+          "A cake! Great memory!"
+        ]
+      ]
+    },
+    {
+      "do": [
+        {
+          "bg": "road"
+        },
+        {
+          "clear": true
+        },
+        {
+          "title": "Bye bye, bakery!"
+        }
+      ],
+      "say": [
+        [
+          "penny",
+          "What a yummy trip!"
+        ],
+        [
+          "narrator",
+          "What was your favorite thing at the bakery?"
+        ],
+        [
+          "pause",
+          "2"
+        ],
+        [
+          "coco",
+          "I loved the cookies! Nom, nom!"
+        ],
+        [
+          "penny",
+          "Thank you, baker! See you on our next trip! Bye bye, friends!"
+        ]
+      ]
+    }
+  ]
+}
