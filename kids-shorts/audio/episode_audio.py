@@ -15,8 +15,10 @@ from kokoro_onnx import Kokoro
 SR = 44100
 VOICES = {'narrator': 'af_heart', 'penny': 'af_sky', 'ellie': 'af_bella', 'coco': 'bf_lily', 'animal': 'am_fenrir',
           # Doodle Town friends: each voice clearly different (measured pitch: Tiny highest, Smudge lowest)
-          'rory': 'bm_george', 'gigi': 'bf_emma', 'pip': 'am_eric', 'tiny': 'bf_alice', 'smudge': 'am_puck'}
-SPEED = {'narrator': 1.02, 'penny': 1.05, 'ellie': 1.08, 'coco': 1.03, 'animal': 0.9, 'rory': 1.0, 'gigi': 1.0, 'pip': 1.1, 'tiny': 1.05, 'smudge': 1.05}  # lively pace: viewers left slow videos within 30 s
+          'rory': 'bm_george', 'gigi': 'bf_emma', 'pip': 'am_eric', 'tiny': 'bf_alice', 'smudge': 'am_puck',
+          # Mama & Milo: a warm mum and her little one
+          'mama': 'af_sarah', 'milo': 'af_nova'}
+SPEED = {'narrator': 1.02, 'penny': 1.05, 'ellie': 1.08, 'coco': 1.03, 'animal': 0.9, 'rory': 1.0, 'gigi': 1.0, 'pip': 1.1, 'tiny': 1.05, 'smudge': 1.05, 'mama': 0.98, 'milo': 1.1}  # lively pace: viewers left slow videos within 30 s
 
 ep = json.load(open(sys.argv[1]))
 out_dir = sys.argv[2]

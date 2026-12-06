@@ -17,7 +17,7 @@ async function renderThumbnail(ep, out, browser) {
   const { head, sub } = thumbText(ep);
   const hue = [...ep.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 360, 7);
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
-  await page.goto('file://' + path.join(__dirname, 'scenes', 'thumbnail.html') + `?title=${encodeURIComponent(head)}&sub=${encodeURIComponent(sub)}&hue=${hue}`);
+  await page.goto('file://' + path.join(__dirname, 'scenes', 'thumbnail.html') + `?title=${encodeURIComponent(head)}&sub=${encodeURIComponent(sub)}&hue=${hue}${ep.id.startsWith('home-') ? '&cast=mama' : ''}`);
   await page.evaluate(() => document.fonts.ready);
   await page.screenshot({ path: out, type: 'jpeg', quality: 90 });
   await page.close(); if (own) await browser.close();

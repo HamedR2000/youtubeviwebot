@@ -50,9 +50,10 @@ for (let i = 0; i < 26; i++) {
 }
 // the pals on the right
 s += `<g filter="url(#sh)">
-  <g transform="translate(1135 700) rotate(8) scale(1.05)">${C.coco({})}</g>
+  ${q.get('cast') === 'mama' ? `<g transform="translate(900 700) rotate(-4) scale(1.15)">${C.mama({ mood: 'joy' })}</g>
+  <g transform="translate(1110 705) rotate(6) scale(1.25)">${C.milo({ mood: 'joy', wave: 1 })}</g>` : `<g transform="translate(1135 700) rotate(8) scale(1.05)">${C.coco({})}</g>
   <g transform="translate(830 705) rotate(-6) scale(0.95)">${C.ellie({})}</g>
-  <g transform="translate(985 690) rotate(3) scale(1.15)">${C.penny({})}</g>
+  <g transform="translate(985 690) rotate(3) scale(1.15)">${C.penny({})}</g>`}
 </g>`;
 // brand badge
 s += `<g transform="translate(40 34)" filter="url(#sh)"><rect width="300" height="64" rx="32" fill="#fff"/>

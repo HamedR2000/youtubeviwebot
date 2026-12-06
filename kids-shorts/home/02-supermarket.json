@@ -1,0 +1,1778 @@
+{
+ "id": "home-02-supermarket",
+ "title": "At the Supermarket with Mama!",
+ "emoji": "🛒",
+ "episode": 2,
+ "series": "Mama & Milo",
+ "skill": "Food Words & Shopping for Kids",
+ "blurb": "The fridge is empty! Mama and Milo walk to the supermarket, hold hands at the road, and find apples, bananas, milk, eggs and cheese. Milo learns to stay close, to pay, and to say thank you!",
+ "learn": [
+  "food words",
+  "road safety",
+  "counting to 5",
+  "staying close in a shop",
+  "saying thank you"
+ ],
+ "hashtags": [
+  "supermarket",
+  "foodwords",
+  "toddlerlearning"
+ ],
+ "grownups": "next time you shop, let your little one find the apples and bananas, and practise stop, look and listen at the road!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "market"
+    },
+    {
+     "show": "cart",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.59,
+     "s": 0.75
+    },
+    {
+     "title": "Beep! What is this?"
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Beep, beep! Who has wheels and a big basket?"
+    ],
+    [
+     "narrator",
+     "Let's go shopping with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "title": "The fridge is empty!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama! The fridge is empty! No milk, no eggs!"
+    ],
+    [
+     "mama",
+     "Then we go to the supermarket! We buy food there."
+    ],
+    [
+     "milo",
+     "Yay! Can I push the cart?"
+    ],
+    [
+     "mama",
+     "Yes, you can. Let's go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Hold hands!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Out we go! Tip, tap, tip, tap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.55
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Outside, we hold hands, Milo. Always."
+    ],
+    [
+     "milo",
+     "I hold your hand, Mama!"
+    ],
+    [
+     "narrator",
+     "Can you hold a grown-up's hand? Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stop! Look! Listen!"
+    },
+    {
+     "sfx": "car_horn"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is the road. Cars go fast here. We stop!"
+    ],
+    [
+     "mama",
+     "Look left. Look right. Listen. Is a car coming?"
+    ],
+    [
+     "milo",
+     "No car! Now we cross, holding hands!"
+    ],
+    [
+     "narrator",
+     "Stop, look and listen! Can you say it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stop, look and listen! Super safe!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "market"
+    },
+    {
+     "title": "The supermarket!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Ding, dong! The doors open!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Wow! So much food, Mama!"
+    ],
+    [
+     "mama",
+     "This is the supermarket. In a shop, we walk, we don't run, and we stay close to Mama."
+    ],
+    [
+     "milo",
+     "I walk, and I stay close!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What has wheels?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cart",
+     "id": "s0",
+     "x": 0.47,
+     "y": 0.59,
+     "s": 0.7
+    },
+    {
+     "title": "A cart!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a shopping cart. We put our food in the cart."
+    ],
+    [
+     "mama",
+     "It has four wheels. Roll, roll, roll!"
+    ],
+    [
+     "milo",
+     "I push it slowly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you push the cart? Push, push, slowly!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great pushing, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cart!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we put in the cart?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Food!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is red and crunchy?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I see something red!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "apple",
+     "id": "s1",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.7
+    },
+    {
+     "title": "An apple!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's an apple! Apples are fruit."
+    ],
+    [
+     "mama",
+     "Apples are red and crunchy. Crunch, crunch!"
+    ],
+    [
+     "milo",
+     "Apples are yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you take a big pretend bite? Crunch!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Crunchy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: apple!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is this apple?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is long and yellow?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this one is long and yellow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "banana",
+     "id": "s2",
+     "x": 0.47,
+     "y": 0.63,
+     "s": 0.7
+    },
+    {
+     "title": "A banana!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a banana! Monkeys love bananas, and so do we."
+    ],
+    [
+     "mama",
+     "First we peel it. Peel, peel, peel!"
+    ],
+    [
+     "milo",
+     "Then we eat it! Mmm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you peel a banana? Peel, peel, peel!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Now, eat it up! Yum!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: banana!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is the banana?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Count the apples!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We need apples for everybody. Let's put five apples in the bag!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "ap",
+      "art": "apple",
+      "n": 5,
+      "x0": 0.24,
+      "dx": 0.13,
+      "y": 0.66,
+      "s": 0.3
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five apples!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many apples?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Super counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is white and cold?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, where is the milk?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "milk",
+     "id": "s3",
+     "x": 0.47,
+     "y": 0.565,
+     "s": 0.7
+    },
+    {
+     "title": "Milk!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here! Milk comes in a carton. Milk is white."
+    ],
+    [
+     "mama",
+     "Milk helps you grow big and strong!"
+    ],
+    [
+     "milo",
+     "Big and strong, like Mama!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you show me your strong arms? Grrr!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So strong!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: milk!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is milk?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "White!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we carry gently?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is in this box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "eggs",
+     "id": "s4",
+     "x": 0.47,
+     "y": 0.64,
+     "s": 0.75
+    },
+    {
+     "title": "Eggs!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Eggs! Eggs break easily, so we carry them gently."
+    ],
+    [
+     "milo",
+     "Gently, gently. Shh!"
+    ],
+    [
+     "mama",
+     "Good job, Milo. Gently is good."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you hold a pretend egg very gently? Shh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So careful!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: eggs!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How do we carry eggs? Fast, or gently?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Gently!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What has little holes?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this one has holes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cheese",
+     "id": "s5",
+     "x": 0.47,
+     "y": 0.64,
+     "s": 0.75
+    },
+    {
+     "title": "Cheese!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "That's cheese! Cheese is made from milk."
+    ],
+    [
+     "mama",
+     "This cheese is yellow, with little round holes."
+    ],
+    [
+     "milo",
+     "Say cheese! Hee hee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you give me a big cheesy smile? Say cheese!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a lovely smile!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cheese!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What is cheese made from?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Milk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where is Mama?"
+    },
+    {
+     "move": "mama",
+     "x": 1.2
+    },
+    {
+     "move": "milo",
+     "x": 0.5
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Ooh, toys! ... Mama? Where is Mama?"
+    ],
+    [
+     "narrator",
+     "Uh oh! Milo can't see Mama!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stay and call!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "If you can't see your grown-up, stop and stay where you are."
+    ],
+    [
+     "narrator",
+     "Then call loudly, or ask a shop helper for help."
+    ],
+    [
+     "milo",
+     "Mama! Mama!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "mama",
+     "x": 0.36
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "mood": "mama",
+     "m": "happy"
+    },
+    {
+     "title": "Found you!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "I'm here, Milo! You stayed and called. Well done!"
+    ],
+    [
+     "milo",
+     "I stay close to you, Mama!"
+    ],
+    [
+     "narrator",
+     "Big hug! Stay close in the shop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Time to pay!"
+    },
+    {
+     "move": "mama",
+     "x": 0.52
+    },
+    {
+     "move": "milo",
+     "x": 0.68
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now we go to the checkout. Here we pay for our food."
+    ],
+    [
+     "narrator",
+     "Beep! Beep! Beep!"
+    ],
+    [
+     "milo",
+     "Here is the money!"
+    ],
+    [
+     "mama",
+     "And what do we say to the shop helper?"
+    ],
+    [
+     "milo",
+     "Thank you! Bye bye!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Thank you!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We pay for our food, and we say thank you!"
+    ],
+    [
+     "narrator",
+     "Can you wave bye bye to the shop helper?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bye bye! Thank you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Is it a fruit?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Is it a fruit? Say yes or no!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "banana",
+     "id": "gbanana",
+     "x": 0.47,
+     "y": 0.63,
+     "s": 0.55
+    },
+    {
+     "title": "Is it a fruit?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Is it a fruit?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! A banana is a fruit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "milk",
+     "id": "gmilk",
+     "x": 0.47,
+     "y": 0.6,
+     "s": 0.55
+    },
+    {
+     "title": "Is it a fruit?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Is it a fruit?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "No! Milk is not a fruit."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "apple",
+     "id": "gapple",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.55
+    },
+    {
+     "title": "Is it a fruit?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Is it a fruit?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! An apple is a fruit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "cheese",
+     "id": "gcheese",
+     "x": 0.47,
+     "y": 0.64,
+     "s": 0.6
+    },
+    {
+     "title": "Is it a fruit?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Is it a fruit?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "No! Cheese is not a fruit."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "apple",
+     "id": "m0",
+     "x": 0.27,
+     "y": 0.66,
+     "s": 0.42
+    },
+    {
+     "show": "milk",
+     "id": "m1",
+     "x": 0.47,
+     "y": 0.63,
+     "s": 0.4
+    },
+    {
+     "show": "banana",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.67,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the apple, the milk and the banana."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m2"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m2"
+    },
+    {
+     "pulse": "m2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The banana! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Shopping moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's go shopping!"
+    ],
+    [
+     "narrator",
+     "Push the cart! Push, push!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Reach up high for the milk! Stretch!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Carry the eggs gently! Shh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wave to the shop helper! Bye bye!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Shopping song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the shopping song!"
+    ],
+    [
+     "narrator",
+     "Push the cart and hold my hand,"
+    ],
+    [
+     "narrator",
+     "Apples, bananas, oh so grand!"
+    ],
+    [
+     "narrator",
+     "Milk and eggs and cheese, hooray,"
+    ],
+    [
+     "narrator",
+     "We pay and say thank you, and go on our way!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Push the cart and hold my hand,"
+    ],
+    [
+     "narrator",
+     "Apples, bananas, oh so grand!"
+    ],
+    [
+     "narrator",
+     "Milk and eggs and cheese, hooray,"
+    ],
+    [
+     "narrator",
+     "We pay and say thank you, and go on our way!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we buy?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, we got everything!"
+    ],
+    [
+     "mama",
+     "Let's see! What did we buy?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "cart",
+     "id": "r0",
+     "x": 0.47,
+     "y": 0.59,
+     "s": 0.63
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cart! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "apple",
+     "id": "r1",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.63
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An apple! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "banana",
+     "id": "r2",
+     "x": 0.47,
+     "y": 0.63,
+     "s": 0.63
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A banana! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "milk",
+     "id": "r3",
+     "x": 0.47,
+     "y": 0.565,
+     "s": 0.63
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Milk! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "eggs",
+     "id": "r4",
+     "x": 0.47,
+     "y": 0.64,
+     "s": 0.675
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Eggs! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "cheese",
+     "id": "r5",
+     "x": 0.47,
+     "y": 0.64,
+     "s": 0.675
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Cheese! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, supermarket!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Shopping is fun, Mama!"
+    ],
+    [
+     "mama",
+     "You were a great helper, Milo!"
+    ],
+    [
+     "narrator",
+     "What did you like best at the supermarket?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, it's bath time! Splash! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
