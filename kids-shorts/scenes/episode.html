@@ -438,6 +438,7 @@ function buildTown() {
         ${Array.from({ length: 6 }, (_, c) => { const col = ['#FF6B6B', '#FFD23F', '#4CB944', '#4D96FF', '#FF9F1C', '#9B5DE5'][(c + r + sh) % 6]; const kind = (c + r * 2 + sh) % 3;
           return kind === 0 ? `<rect x="${30 + c * 74}" y="${y - 92}" width="54" height="92" rx="8" fill="${col}" ${ol}/><rect x="${38 + c * 74}" y="${y - 64}" width="38" height="26" rx="4" fill="#FFFFFF" opacity="0.8"/>`
             : kind === 1 ? `<circle cx="${57 + c * 74}" cy="${y - 30}" r="30" fill="${col}" ${ol}/>` : `<rect x="${28 + c * 74}" y="${y - 62}" width="60" height="62" rx="10" fill="${col}" ${ol}/><rect x="${28 + c * 74}" y="${y - 62}" width="60" height="16" rx="8" fill="#FFFFFF" opacity="0.6"/>`; }).join('')}`).join('')}</g>`).join('')}
+    <rect x="30" y="140" width="1530" height="660" fill="#FFFFFF" opacity="0.45"/>
     <g transform="translate(1620 0)"><rect x="0" y="560" width="300" height="240" rx="16" fill="#4D96FF" ${ol}/><rect x="0" y="540" width="300" height="34" rx="10" fill="#333B4F" ${ol}/>
       <rect x="40" y="420" width="150" height="110" rx="12" fill="#5B4A7A" ${ol}/><rect x="54" y="434" width="122" height="64" rx="8" fill="#7FD3FF"/><rect x="200" y="500" width="70" height="40" rx="8" fill="#FF6B6B" ${ol}/>
       <circle cx="150" cy="680" r="40" fill="#FFD23F" ${ol}/></g>
