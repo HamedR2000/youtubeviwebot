@@ -516,7 +516,7 @@ function metadata(t) {
   console.log('[daily] long-video rotation:', kinds.map(x => `${x.k} last=${x.last || 'never'} left=${x.left}`).join(', '), '->', autoKind || 'none');
   const tripDue = TRIPS === 'auto' ? (autoKind === 'trip' ? 1 : 0) : Number(TRIPS) || 0;
   for (let k = 0; k < tripDue; k++) {
-    const next = fs.existsSync(tripDir) && fs.readdirSync(tripDir).filter(f => f.endsWith('.json') && !used['trip:' + JSON.parse(fs.readFileSync(path.join(tripDir, f), 'utf8')).id]).sort()[0];
+    const next = fs.existsSync(tripDir) && fs.readdirSync(tripDir).filter(f => f.endsWith('.json') && !usedBefore('trip:' + JSON.parse(fs.readFileSync(path.join(tripDir, f), 'utf8')).id)).sort()[0];
     if (!next) { console.log('[trip] no unused trip script left — write a new one in trips/'); break; }
     const ep = JSON.parse(fs.readFileSync(path.join(tripDir, next), 'utf8'));
     const mp4 = path.join(OUT, `${ep.id}.mp4`), t0 = Date.now();
@@ -535,7 +535,7 @@ function metadata(t) {
   const SONGS = flag('--songs', '0'), songDir = path.join(__dirname, 'songs'), shortQueue = [];
   const songDue = SONGS === 'auto' ? (autoKind === 'song' ? 1 : 0) : Number(SONGS) || 0;
   for (let k = 0; k < songDue; k++) {
-    const next = fs.existsSync(songDir) && fs.readdirSync(songDir).filter(f => f.endsWith('.json') && !used['song:' + JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id]).sort()[0];
+    const next = fs.existsSync(songDir) && fs.readdirSync(songDir).filter(f => f.endsWith('.json') && !usedBefore('song:' + JSON.parse(fs.readFileSync(path.join(songDir, f), 'utf8')).id)).sort()[0];
     if (!next) { console.log('[song] no unused song left — write a new one in songs/'); break; }
     const sg = JSON.parse(fs.readFileSync(path.join(songDir, next), 'utf8'));
     const mp4 = path.join(OUT, `${sg.id}.mp4`), t0 = Date.now();
