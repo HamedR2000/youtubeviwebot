@@ -194,6 +194,49 @@
     </g>`;
   };
 
-  const C = { penny, ellie, coco, rory, gigi, pip, tiny, smudge };
+  // Mama Marker — a warm, patient mum (a big raspberry marker with a bow); she shows Milo the home and the world
+  const mama = (o = {}) => {
+    const c = o.color || '#E0457B', w = o.wave || 0;
+    return `
+    <g>
+      ${legs(-60, 40)}
+      ${arm(-62, -270, -1, w)}${arm(62, -270, 1, -w)}
+      <g transform="translate(0 -40)">
+        <rect x="-62" y="-400" width="124" height="400" rx="40" fill="#FFF8EE" ${OL}/>
+        <rect x="-58" y="-396" width="26" height="388" rx="13" fill="#F2E6D6" opacity="0.8"/>
+        <path d="M -70 -360 Q -78 -470 0 -476 Q 78 -470 70 -360 Q 0 -340 -70 -360 Z" fill="${c}" ${OL}/>
+        ${[-1, 1].map(sd => `<circle cx="${sd * 70}" cy="-372" r="26" fill="${c}" ${OL}/><circle cx="${sd * 64}" cy="-338" r="20" fill="${c}" ${OL}/>`).join('')}
+        <path d="M -20 -470 Q -70 -510 -64 -470 Q -66 -440 -20 -462 Z M 20 -470 Q 70 -510 64 -470 Q 66 -440 20 -462 Z" fill="#FFD23F" stroke="${INK}" stroke-width="6" stroke-linejoin="round"/>
+        <circle cx="0" cy="-466" r="12" fill="#FFD23F" stroke="${INK}" stroke-width="6"/>
+        <path d="M -40 -420 Q -30 -450 0 -454" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+        <rect x="-66" y="-150" width="132" height="70" rx="12" fill="${c}" ${OL}/>
+        <text x="0" y="-102" text-anchor="middle" font-size="32" font-weight="700" fill="#fff" font-family="Fredoka, sans-serif">MAMA</text>
+        <path d="M -40 -40 Q 0 -20 40 -40" fill="none" stroke="${c}" stroke-width="8" opacity="0.4"/>
+        ${face(-265, 1.0, o.blink ?? 1, o.mood)}
+        <path d="M -48 -300 Q -40 -316 -28 -306 M 28 -306 Q 40 -316 48 -300" fill="none" stroke="${INK}" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g>`;
+  };
+
+  // Milo — Mama's little marker (teal cap): curious, asks "What is this?", learns with the child watching
+  const milo = (o = {}) => {
+    const c = o.color || '#12A4B8', w = o.wave || 0;
+    return `
+    <g>
+      ${legs(-46, 26)}
+      ${arm(-48, -150, -1, w)}${arm(48, -150, 1, -w)}
+      <g transform="translate(0 -30)">
+        <rect x="-48" y="-200" width="96" height="200" rx="30" fill="#FFF8EE" ${OL}/>
+        <path d="M -54 -180 Q -60 -262 0 -266 Q 60 -262 54 -180 Q 0 -166 -54 -180 Z" fill="${c}" ${OL}/>
+        <circle cx="0" cy="-270" r="18" fill="#FFD23F" ${OL}/>
+        <path d="M -30 -236 Q -22 -256 0 -258" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+        <rect x="-52" y="-70" width="104" height="48" rx="10" fill="${c}" ${OL}/>
+        <text x="0" y="-36" text-anchor="middle" font-size="24" font-weight="700" fill="#fff" font-family="Fredoka, sans-serif">MILO</text>
+        ${face(-125, 0.9, o.blink ?? 1, o.mood)}
+      </g>
+    </g>`;
+  };
+
+  const C = { penny, ellie, coco, rory, gigi, pip, tiny, smudge, mama, milo };
   if (typeof module !== 'undefined') module.exports = C; else window.CHARACTERS = C;
 })();

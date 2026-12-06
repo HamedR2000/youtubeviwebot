@@ -115,7 +115,7 @@ function tripMetadata(ep, sounds) {
 // Doodle Town series: title says the episode number so viewers can follow the order
 // the vertical Short cut from a trip film or a Doodle Town episode ({{FULL_URL}} is filled in by upload.py)
 function episodeShortMetadata(ep, sounds, kind) {
-  const name = kind === 'series' ? `Doodle Town Ep ${ep.episode}` : 'Doodle Pals';
+  const name = kind === 'series' ? `Doodle Town Ep ${ep.episode}` : kind === 'home' ? `Mama & Milo Ep ${ep.episode}` : 'Doodle Pals';
   return {
     title: `${ep.title} ${ep.emoji} ${name} #shorts`.slice(0, 100),
     description: [
@@ -123,13 +123,35 @@ function episodeShortMetadata(ep, sounds, kind) {
       '',
       `🎯 What your child learns: ${ep.learn.join(', ')}.`,
       '',
-      `🎬 Watch the full ${kind === 'series' ? 'episode' : 'video'}: {{FULL_URL}}`,
+      `🎬 Watch the full ${kind === 'trip' ? 'video' : 'episode'}: {{FULL_URL}}`,
       '',
       ...soundCredits(sounds),
       '',
       tags('shorts', ...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
     ].join('\n'),
     tags: ['kids cartoon', 'cartoon for kids', 'learning for toddlers', ...ep.learn, 'Doodle Pals', 'shorts'],
+    categoryId: '27',
+    madeForKids: true,
+  };
+}
+
+// Mama & Milo (daily, ~7 min): Mama Marker shows her little one the home and the world outside
+function homeMetadata(ep, sounds) {
+  return {
+    title: `${ep.title} ${ep.emoji} ${ep.skill} | Mama & Milo Ep ${ep.episode}`.slice(0, 100),
+    description: [
+      `${ep.title} ${ep.emoji} Mama & Milo, episode ${ep.episode}! ${ep.blurb}`,
+      '',
+      `🎯 What your child learns: ${ep.learn.join(', ')}.`,
+      'Mama Marker and her little one Milo learn about everyday life together — at home and out in the world. Gentle, original 2D animation in simple English for kids aged 2–6.',
+      '',
+      `Grown-ups: ${ep.grownups || 'name the things around you together and practise the words every day!'} 💛`,
+      '',
+      ...soundCredits(sounds),
+      '',
+      tags(...(ep.hashtags || []).slice(0, 2), 'mamaandmilo', 'doodlepals'),
+    ].join('\n'),
+    tags: ['mama and milo', 'kids cartoon', 'cartoon for toddlers', 'learn english for kids', 'first words', 'preschool learning', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
     categoryId: '27',
     madeForKids: true,
   };
@@ -606,6 +628,25 @@ function metadata(t) {
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...seriesMetadata(ep, tl.sounds) });
     used['series:' + ep.id] = DATE;
     try { await episodeShort(path.join(seriesDir, next), ep, 'series'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
+  }
+  // Mama & Milo (every day, on top of the rotation): ~7-minute episodes about home and the world outside
+  const HOME = flag('--home', '0'), homeDir = path.join(__dirname, 'home');
+  const homeDue = HOME === 'auto' ? 1 : Number(HOME) || 0;
+  for (let k = 0; k < homeDue; k++) {
+    const next = unusedIn(homeDir, 'home:')[0];
+    if (!next) { console.log('[home] no unused Mama & Milo episode left — write a new one in home/'); break; }
+    const ep = JSON.parse(fs.readFileSync(path.join(homeDir, next), 'utf8'));
+    const mp4 = path.join(OUT, `${ep.id}.mp4`), t0 = Date.now();
+    const tl = await buildEpisode(path.join(homeDir, next), mp4, { browser });
+    const lines = tl.beats.flatMap(b => b.lines).filter(l => l.who !== 'pause' && l.text).map(l => ({ text: l.text, start: l.start, end: l.start + l.dur }));
+    writeSrt(mp4.replace(/\.mp4$/, '.srt'), withOutroSubs(lines, tl.duration));
+    fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
+    withOutro(mp4, 'landscape');
+    await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
+    console.log(`[home] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...homeMetadata(ep, tl.sounds) });
+    used['home:' + ep.id] = DATE;
+    try { await episodeShort(path.join(homeDir, next), ep, 'home'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
   // compilation videos (16:9) made of already-published Shorts of one category
   const COMPS = Number(flag('--compilations', 1));

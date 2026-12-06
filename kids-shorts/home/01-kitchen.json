@@ -1,0 +1,1809 @@
+{
+ "id": "home-01-kitchen",
+ "title": "In the Kitchen with Mama!",
+ "emoji": "🍳",
+ "episode": 1,
+ "series": "Mama & Milo",
+ "skill": "Kitchen Words for Kids",
+ "blurb": "Milo is hungry! Mama shows him the kitchen: the fridge, the stove, a pot, a plate, a spoon, a fork and a cup. They set the table, say please and thank you, and sing the kitchen song!",
+ "learn": [
+  "kitchen words",
+  "kitchen safety",
+  "counting to 4",
+  "please and thank you",
+  "helping at home"
+ ],
+ "hashtags": [
+  "kitchen",
+  "learnwords",
+  "toddlerlearning"
+ ],
+ "grownups": "name the things in your own kitchen together, and let your little one help set the table!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "show": "pot",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.8
+    },
+    {
+     "title": "Bubble, bubble! What is that?"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Bubble, bubble, bubble! What is cooking?"
+    ],
+    [
+     "narrator",
+     "Let's go to the kitchen with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "title": "Where are we going?"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm hungry! Where is the food?"
+    ],
+    [
+     "mama",
+     "The food is in the kitchen. Let's go and look!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Come with us!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "The kitchen!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Tip, tap, tip, tap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is our kitchen. We cook and eat here."
+    ],
+    [
+     "milo",
+     "Wow! So many things!"
+    ],
+    [
+     "mama",
+     "Let's learn their names together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is big and cold?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big white box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fridge",
+     "id": "s0",
+     "x": 0.47,
+     "y": 0.55,
+     "s": 0.7
+    },
+    {
+     "title": "A fridge!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is the fridge!"
+    ],
+    [
+     "mama",
+     "It keeps our food cold. Milk, cheese and apples go in the fridge."
+    ],
+    [
+     "milo",
+     "Brrr! It's cold inside!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you open the fridge? Pull, pull! Brrr!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Now close it, so the cold stays inside!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fridge!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is the fridge hot or cold?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Cold! Brrr!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where do we cook?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stove",
+     "id": "s1",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.6
+    },
+    {
+     "title": "A stove!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is the stove. We cook food on the stove."
+    ],
+    [
+     "mama",
+     "The stove gets very, very hot!"
+    ],
+    [
+     "milo",
+     "Hot! Can I touch it?"
+    ],
+    [
+     "mama",
+     "No, Milo. Only grown-ups use the stove. Little ones stay back."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you take a big step back? One step back!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Good job! We stay safe."
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: stove!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we touch the stove?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No! It's hot!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we cook soup in?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this red thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pot",
+     "id": "s2",
+     "x": 0.47,
+     "y": 0.42,
+     "s": 0.75
+    },
+    {
+     "title": "A pot!"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a pot. We cook soup in the pot."
+    ],
+    [
+     "mama",
+     "Bubble, bubble! The soup is getting warm."
+    ],
+    [
+     "milo",
+     "Mmm, it smells yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stir the soup? Stir, stir, stir!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a great cook you are!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pot!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we cook in a pot?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Soup!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where do we put food?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this round thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "plate",
+     "id": "s3",
+     "x": 0.47,
+     "y": 0.47,
+     "s": 0.65
+    },
+    {
+     "title": "A plate!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a plate. We put our food on a plate."
+    ],
+    [
+     "mama",
+     "It is round, like a circle!"
+    ],
+    [
+     "milo",
+     "I can see a circle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you draw a circle in the air? Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "A perfect circle!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: plate!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is a plate?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A circle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Wash our hands!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Before we eat, we wash our hands."
+    ],
+    [
+     "milo",
+     "Scrub, scrub, scrub! Rinse, rinse! All clean!"
+    ],
+    [
+     "narrator",
+     "Can you wash your hands with Milo? Scrub, scrub!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Squeaky clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we eat soup with?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this shiny thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "spoon",
+     "id": "s4",
+     "x": 0.47,
+     "y": 0.36,
+     "s": 0.55
+    },
+    {
+     "title": "A spoon!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a spoon. We eat soup and yogurt with a spoon."
+    ],
+    [
+     "mama",
+     "Scoop it up, and into your mouth!"
+    ],
+    [
+     "milo",
+     "Scoop, scoop! Yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you scoop with your spoon? Scoop and eat! Mmm!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: spoon!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we eat soup with?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A spoon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What has pointy parts?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this one has spikes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fork",
+     "id": "s5",
+     "x": 0.47,
+     "y": 0.36,
+     "s": 0.55
+    },
+    {
+     "title": "A fork!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a fork. It has four little points."
+    ],
+    [
+     "mama",
+     "We poke our food with a fork. Poke, poke!"
+    ],
+    [
+     "milo",
+     "Poke a carrot! Poke a noodle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you poke with your fork? Poke, poke, poke!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great poking!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fork!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How many points does the fork have? Let's count! One, two, three, four!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four points!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we drink from?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm thirsty!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cup",
+     "id": "s6",
+     "x": 0.47,
+     "y": 0.41,
+     "s": 0.6
+    },
+    {
+     "title": "A cup!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is a cup. We drink water and milk from a cup."
+    ],
+    [
+     "mama",
+     "Hold it with two hands, and sip slowly."
+    ],
+    [
+     "milo",
+     "Sip, sip! Ahh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s6"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you hold your cup with two hands? Sip, sip!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "No spills! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cup!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we drink from?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A cup!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Let's set the table!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, can you help me set the table?"
+    ],
+    [
+     "milo",
+     "Yes! I am a big helper!"
+    ],
+    [
+     "mama",
+     "We need cups for everybody. Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cups",
+      "art": "cup",
+      "n": 4,
+      "x0": 0.28,
+      "dx": 0.14,
+      "y": 0.455,
+      "s": 0.38
+     },
+     "tint": {
+      "id": "cups",
+      "colors": [
+       "#FF6B6B",
+       "#FFD23F",
+       "#4CB944",
+       "#9B5DE5"
+      ]
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One, a red cup!"
+    ],
+    [
+     "narrator",
+     "Two, a yellow cup!"
+    ],
+    [
+     "narrator",
+     "Three, a green cup!"
+    ],
+    [
+     "narrator",
+     "Four, a purple cup!"
+    ],
+    [
+     "narrator",
+     "Four cups!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cups"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many cups?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Super counting!"
+    ],
+    [
+     "mama",
+     "Thank you, Milo. You are a great helper!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Please and thank you!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I want milk!"
+    ],
+    [
+     "mama",
+     "How do we ask, Milo? We say please."
+    ],
+    [
+     "milo",
+     "Mama, can I have milk, please?"
+    ],
+    [
+     "mama",
+     "Yes, you can! Here you are."
+    ],
+    [
+     "milo",
+     "Thank you, Mama!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Magic words!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Please and thank you are magic words!"
+    ],
+    [
+     "narrator",
+     "Can you say please?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Can you say thank you?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Lovely manners!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! I ask, and you show me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "cup",
+     "id": "q0",
+     "x": 0.27,
+     "y": 0.44,
+     "s": 0.5
+    },
+    {
+     "show": "spoon",
+     "id": "q1",
+     "x": 0.47,
+     "y": 0.38,
+     "s": 0.45
+    },
+    {
+     "show": "fork",
+     "id": "q2",
+     "x": 0.67,
+     "y": 0.38,
+     "s": 0.45
+    },
+    {
+     "title": "What do we drink from?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we drink from?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The cup! Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What do we eat soup with?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we eat soup with?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The spoon! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What do we poke with?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And what do we poke our food with?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The fork! You know them all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "plate",
+     "id": "m0",
+     "x": 0.27,
+     "y": 0.47,
+     "s": 0.55
+    },
+    {
+     "show": "pot",
+     "id": "m1",
+     "x": 0.47,
+     "y": 0.42,
+     "s": 0.5
+    },
+    {
+     "show": "cup",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.44,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the plate, the pot and the cup."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The pot! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Tidy up time!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We finished eating. Now it's tidy up time!"
+    ],
+    [
+     "milo",
+     "I put my plate in the sink!"
+    ],
+    [
+     "mama",
+     "Thank you, Milo! Helping is caring."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Helper moves!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's help Mama!"
+    ],
+    [
+     "narrator",
+     "Stir the soup! Stir, stir!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Carry the plates! Slowly, slowly!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wipe the table! Wipe, wipe!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Give Mama a big hug! Squeeze!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Kitchen song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the kitchen song!"
+    ],
+    [
+     "narrator",
+     "The fridge is cold, the stove is hot,"
+    ],
+    [
+     "narrator",
+     "We cook our soup inside a pot!"
+    ],
+    [
+     "narrator",
+     "A plate, a spoon, a fork, a cup,"
+    ],
+    [
+     "narrator",
+     "We wash our hands and eat it up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "The fridge is cold, the stove is hot,"
+    ],
+    [
+     "narrator",
+     "We cook our soup inside a pot!"
+    ],
+    [
+     "narrator",
+     "A plate, a spoon, a fork, a cup,"
+    ],
+    [
+     "narrator",
+     "We wash our hands and eat it up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we learn?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I know so many words now!"
+    ],
+    [
+     "mama",
+     "Let's see! What is this?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "fridge",
+     "id": "r0",
+     "x": 0.47,
+     "y": 0.55,
+     "s": 0.63
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A fridge! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "stove",
+     "id": "r1",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A stove! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "pot",
+     "id": "r2",
+     "x": 0.47,
+     "y": 0.42,
+     "s": 0.675
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A pot! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "plate",
+     "id": "r3",
+     "x": 0.47,
+     "y": 0.47,
+     "s": 0.585
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A plate! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "spoon",
+     "id": "r4",
+     "x": 0.47,
+     "y": 0.36,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A spoon! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "fork",
+     "id": "r5",
+     "x": 0.47,
+     "y": 0.36,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A fork! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "cup",
+     "id": "r6",
+     "x": 0.47,
+     "y": 0.41,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cup! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, kitchen!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I love the kitchen, Mama!"
+    ],
+    [
+     "mama",
+     "And I love you, Milo!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing in the kitchen?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the supermarket! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
