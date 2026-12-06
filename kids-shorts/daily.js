@@ -100,7 +100,7 @@ function tripMetadata(ep, sounds) {
       `🎯 What your child learns: ${ep.learn.join(', ')}.`,
       'Gentle, original 2D animation and songs in simple English for kids aged 2–6. Answer the questions and move along — the friends wait for you!',
       '',
-      'Grown-ups: move along together — roar, waddle and count with your little one! 💛',
+      `Grown-ups: ${ep.grownups || 'move, sing and count along together with your little one!'} 💛`,
       '',
       ...soundCredits(sounds),
       '',
