@@ -1,0 +1,1742 @@
+{
+ "id": "home-03-bath-time",
+ "title": "Bath Time with Mama!",
+ "emoji": "🛁",
+ "episode": 3,
+ "series": "Mama & Milo",
+ "skill": "Bath Words & Body Care for Kids",
+ "blurb": "Milo is all muddy! Mama shows him the bathtub, the rubber duck, soap, shampoo, a sponge and a towel. They count ducks, wash from top to toes, play float or sink, and get ready for bed!",
+ "learn": [
+  "bathroom words",
+  "washing from top to toes",
+  "bath safety",
+  "counting to 5",
+  "float or sink"
+ ],
+ "hashtags": [
+  "bathtime",
+  "bodycare",
+  "toddlerlearning"
+ ],
+ "grownups": "at bath time tonight, name each body part as you wash it, and try float or sink with safe bath toys. Always stay with your little one in the bath!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "bath"
+    },
+    {
+     "show": "rubberduck",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.75
+    },
+    {
+     "title": "Quack! Who is this?"
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Quack, quack! Who is yellow and loves the water?"
+    ],
+    [
+     "narrator",
+     "It's bath time with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "title": "Milo is muddy!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! I played in the garden. I'm all muddy!"
+    ],
+    [
+     "mama",
+     "Oh my! Muddy hands, muddy knees, muddy toes!"
+    ],
+    [
+     "mama",
+     "I know what we need. Bath time!"
+    ],
+    [
+     "milo",
+     "Yay! Bath time! Splash, splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "The bathroom!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    },
+    {
+     "sfx": "footsteps"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Tip, tap, tip, tap, to the bathroom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "This is the bathroom! Here we wash and get clean."
+    ],
+    [
+     "mama",
+     "The floor can be wet and slippery. So we walk slowly."
+    ],
+    [
+     "narrator",
+     "Can you walk slowly, like Milo? Slow, slow, slow."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is big and full of water?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bathtub",
+     "id": "s0",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    },
+    {
+     "title": "A bathtub!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is the bathtub. We fill it with warm water."
+    ],
+    [
+     "mama",
+     "First, Mama feels the water with her hand. Not too hot, not too cold."
+    ],
+    [
+     "milo",
+     "Just right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you feel pretend water with your hand? Is it just right?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Just right! Good job!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bathtub!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Who checks the water? Milo, or Mama?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Mama! A grown-up always checks."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who says quack?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, who is this little yellow friend?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rubberduck",
+     "id": "s1",
+     "x": 0.47,
+     "y": 0.678,
+     "s": 0.6
+    },
+    {
+     "title": "A rubber duck!"
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a rubber duck! It floats on the water."
+    ],
+    [
+     "milo",
+     "Quack, quack! Swim, little duck!"
+    ],
+    [
+     "mama",
+     "Remember, in the bath we always sit down, and a grown-up stays with us."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you quack like a duck? Quack, quack!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a happy duck!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: duck!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is the duck?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Count the ducks!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, more ducks want to swim!"
+    ],
+    [
+     "mama",
+     "Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "dk",
+      "art": "rubberduck",
+      "n": 5,
+      "x0": 0.24,
+      "dx": 0.13,
+      "y": 0.73,
+      "s": 0.3
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five ducks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "dk"
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many ducks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Quack, quack, hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What makes bubbles?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this is pink and slippery!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "soap",
+     "id": "s2",
+     "x": 0.47,
+     "y": 0.717,
+     "s": 0.6
+    },
+    {
+     "title": "Soap!"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "That's soap! Soap makes bubbles and washes the dirt away."
+    ],
+    [
+     "mama",
+     "Rub, rub, rub. Look at all the bubbles!"
+    ],
+    [
+     "milo",
+     "Bubbles! Pop, pop, pop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you rub your hands with pretend soap? Rub, rub, rub!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So many bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: soap!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does soap make?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Wash, wash, wash!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now let's wash, from top to toes! Do it with us!"
+    ],
+    [
+     "narrator",
+     "Wash your hands, rub, rub!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Wash your arms, rub, rub!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Wash your tummy, rub, rub!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Wash your knees, and wash your toes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "No more mud! I'm clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What washes our hair?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is in this bottle?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shampoo",
+     "id": "s3",
+     "x": 0.47,
+     "y": 0.645,
+     "s": 0.55
+    },
+    {
+     "title": "Shampoo!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Shampoo! Shampoo washes our hair."
+    ],
+    [
+     "mama",
+     "We close our eyes tight, so the bubbles stay out."
+    ],
+    [
+     "milo",
+     "Eyes closed! Squeeze, squeeze!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you close your eyes tight? Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Now open! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: shampoo!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we wash with shampoo? Our hair, or our feet?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Our hair!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is soft and squishy?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this is soft and squishy!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sponge",
+     "id": "s4",
+     "x": 0.47,
+     "y": 0.705,
+     "s": 0.6
+    },
+    {
+     "title": "A sponge!"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a sponge! It drinks up water, and then, squeeze!"
+    ],
+    [
+     "mama",
+     "We scrub our arms, our tummy and our knees."
+    ],
+    [
+     "milo",
+     "Scrub a dub dub!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you scrub your tummy? Scrub a dub dub!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Squeaky clean!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sponge!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is a sponge hard, or soft?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Soft!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What dries us off?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm all wet now!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "towel",
+     "id": "s5",
+     "x": 0.47,
+     "y": 0.7,
+     "s": 0.65
+    },
+    {
+     "title": "A towel!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is a soft towel. A towel makes us dry."
+    ],
+    [
+     "mama",
+     "Pat, pat, pat. Dry your face, dry your arms, dry your toes."
+    ],
+    [
+     "milo",
+     "All dry! Warm and cosy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pat yourself dry? Pat, pat, pat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and dry!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: towel!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is a towel for washing, or for drying?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "For drying!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Float or sink?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    },
+    {
+     "show": "bathtub",
+     "id": "ft",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a water game! Does it float on top, or sink to the bottom?"
+    ],
+    [
+     "milo",
+     "Float, or sink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bathtub",
+     "id": "ftrubberduck",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    },
+    {
+     "show": "rubberduck",
+     "id": "grubberduck",
+     "x": 0.47,
+     "y": 0.452,
+     "s": 0.4
+    },
+    {
+     "title": "Float or sink?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Float, or sink?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "grubberduck"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "title": "It floats!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splash! It floats! The duck floats on top."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bathtub",
+     "id": "ftspoon",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    },
+    {
+     "show": "spoon",
+     "id": "gspoon",
+     "x": 0.47,
+     "y": 0.43,
+     "s": 0.3
+    },
+    {
+     "title": "Float or sink?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Float, or sink?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "gspoon"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "title": "It sinks!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splash! It sinks! The spoon goes down to the bottom."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bathtub",
+     "id": "ftsponge",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    },
+    {
+     "show": "sponge",
+     "id": "gsponge",
+     "x": 0.47,
+     "y": 0.47,
+     "s": 0.4
+    },
+    {
+     "title": "Float or sink?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Float, or sink?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "gsponge"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "title": "It floats!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splash! It floats! The sponge floats."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bathtub",
+     "id": "ftapple",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.8
+    },
+    {
+     "show": "apple",
+     "id": "gapple",
+     "x": 0.47,
+     "y": 0.45,
+     "s": 0.35
+    },
+    {
+     "title": "Float or sink?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Float, or sink?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "gapple"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "title": "It floats!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Splash! It floats! Wow, apples float!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "rubberduck",
+     "id": "m0",
+     "x": 0.27,
+     "y": 0.695,
+     "s": 0.55
+    },
+    {
+     "show": "soap",
+     "id": "m1",
+     "x": 0.47,
+     "y": 0.73,
+     "s": 0.55
+    },
+    {
+     "show": "sponge",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.72,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the duck, the soap and the sponge."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The soap! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "pajamas",
+     "id": "pj",
+     "x": 0.47,
+     "y": 0.65,
+     "s": 0.6
+    },
+    {
+     "title": "Pajamas on!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now we put on our pajamas. Arms in, legs in!"
+    ],
+    [
+     "milo",
+     "My pajamas have stars on them!"
+    ],
+    [
+     "narrator",
+     "Can you put on pretend pajamas? Arms in! Legs in!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "toothbrush",
+     "id": "tb",
+     "x": 0.38,
+     "y": 0.72,
+     "s": 0.5
+    },
+    {
+     "title": "Brush your teeth!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And last, we brush our teeth. Up and down, round and round."
+    ],
+    [
+     "milo",
+     "Brush, brush, brush! Sparkly teeth!"
+    ],
+    [
+     "narrator",
+     "Can you brush your teeth with Milo? Brush, brush, brush!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Big smile! Sparkly teeth!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bath time song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the bath time song!"
+    ],
+    [
+     "narrator",
+     "Splash, splash, in the tub,"
+    ],
+    [
+     "narrator",
+     "Soap and bubbles, rub a dub!"
+    ],
+    [
+     "narrator",
+     "Shampoo, close your eyes up tight,"
+    ],
+    [
+     "narrator",
+     "Towel, pajamas, now I'm clean and bright!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Splash, splash, in the tub,"
+    ],
+    [
+     "narrator",
+     "Soap and bubbles, rub a dub!"
+    ],
+    [
+     "narrator",
+     "Shampoo, close your eyes up tight,"
+    ],
+    [
+     "narrator",
+     "Towel, pajamas, now I'm clean and bright!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm all clean!"
+    ],
+    [
+     "mama",
+     "Yes! Let's see. What did we use in the bath?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bathtub",
+     "id": "r0",
+     "x": 0.47,
+     "y": 0.603,
+     "s": 0.72
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bathtub! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "rubberduck",
+     "id": "r1",
+     "x": 0.47,
+     "y": 0.678,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A rubber duck! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "soap",
+     "id": "r2",
+     "x": 0.47,
+     "y": 0.717,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Soap! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "shampoo",
+     "id": "r3",
+     "x": 0.47,
+     "y": 0.645,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Shampoo! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "sponge",
+     "id": "r4",
+     "x": 0.47,
+     "y": 0.705,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A sponge! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "towel",
+     "id": "r5",
+     "x": 0.47,
+     "y": 0.7,
+     "s": 0.585
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A towel! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, bath time!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Bath time is fun, Mama!"
+    ],
+    [
+     "mama",
+     "You were so good in the bath, Milo!"
+    ],
+    [
+     "narrator",
+     "What do you like best at bath time?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the park! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
