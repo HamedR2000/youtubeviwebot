@@ -40,9 +40,9 @@ on:
         type: string
         default: "auto"
       outro:
-        description: "generate: add the like & subscribe end card (yes/no). no = test week 2026-11-30 to 2026-12-06"
+        description: "generate: add the like & subscribe end card (yes/no). Back on from 2026-12-08 after the no-card test week"
         type: string
-        default: "no"
+        default: "yes"
       bedtime:
         description: "generate: how many ~14 min bedtime lullaby videos to render (published with the morning batch)"
         type: string
