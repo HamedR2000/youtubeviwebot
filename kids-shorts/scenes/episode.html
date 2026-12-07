@@ -49,6 +49,7 @@
   <g id="bgBakery"></g>
   <g id="bgKitchen"></g>
   <g id="bgMarket"></g>
+  <g id="bgBath"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -159,6 +160,32 @@ const EXTRA_ART = {
       ['path', { d: 'M -300 20 H 300', stroke: '#3B2B4F', 'stroke-width': 10 }]], face: { y: 80, s: 0.55 } },
   cheese: { back: [], fill: [['path', { d: 'M -260 140 L -260 -40 L 240 -170 L 260 140 Z', fill: '#FFC93C', ...O }]],
     front: [...[[-160, 60, 34], [-40, -10, 26], [90, 80, 40], [170, -60, 22], [-190, -10, 18]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#F2A81D' }]), ['path', { d: 'M -260 -40 L 240 -170', stroke: '#FFE38A', 'stroke-width': 12 }]], face: { y: 40, x: -20, s: 0.6 } },
+  // ---- bathroom ----
+  bathtub: { back: [...[[-220, -150, 60], [-130, -185, 72], [-20, -165, 64], [90, -190, 70], [200, -155, 58], [-60, -230, 40], [150, -240, 34]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#FFFFFF', stroke: '#9FD8F0', 'stroke-width': 10 }]),
+      ['path', { d: 'M 300 -120 V -250 Q 300 -300 250 -300 H 210', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 40, 'stroke-linecap': 'round' }], ['path', { d: 'M 300 -120 V -250 Q 300 -300 250 -300 H 210', fill: 'none', stroke: '#C9CED6', 'stroke-width': 22, 'stroke-linecap': 'round' }]],
+    fill: [['path', { d: 'M -340 -120 H 340 V 20 Q 340 160 200 160 H -200 Q -340 160 -340 20 Z', fill: '#FFFFFF', ...O }]],
+    front: [['rect', { x: -360, y: -140, width: 720, height: 44, rx: 22, fill: '#FFFFFF', ...O }], ['path', { d: 'M -300 -40 Q -150 -10 0 -40 Q 150 -70 300 -40', fill: 'none', stroke: '#7FD3FF', 'stroke-width': 14, 'stroke-linecap': 'round' }],
+      ...[-230, 230].map(x => ['path', { d: `M ${x - 30} 150 L ${x - 20} 205 H ${x + 20} L ${x + 30} 150 Z`, fill: '#FFC93C', ...O }]), ['rect', { x: -290, y: -80, width: 26, height: 190, rx: 13, fill: '#E8F4FF' }]], face: { y: 50, s: 0.7 } },
+  rubberduck: { back: [], fill: [['path', { d: 'M -170 20 Q -200 160 0 175 Q 200 180 250 40 Q 280 -40 200 -60 Q 120 0 40 -10 Q -60 -20 -170 20 Z', fill: '#FFD23F', ...O }], ['circle', { cx: -90, cy: -110, r: 120, fill: '#FFD23F', ...O }]],
+    front: [['path', { d: 'M -200 -110 Q -290 -120 -310 -80 Q -270 -50 -200 -70 Z', fill: '#FF9F1C', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linejoin': 'round' }], ['path', { d: 'M 10 60 Q 90 100 160 40', fill: 'none', stroke: '#E0B000', 'stroke-width': 16, 'stroke-linecap': 'round' }],
+      ['ellipse', { cx: -40, cy: -170, rx: 26, ry: 40, fill: '#FFFFFF', opacity: 0.5, transform: 'rotate(30 -40 -170)' }]], face: { y: -120, x: -90, s: 0.42, mouth: false } },
+  soap: { back: [...[[-120, -150, 34], [-40, -175, 24], [60, -160, 40], [140, -190, 22]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#FFFFFF', stroke: '#9FD8F0', 'stroke-width': 9 }])],
+    fill: [['rect', { x: -230, y: -110, width: 460, height: 220, rx: 90, fill: '#FF9EC4', ...O }]],
+    front: [['rect', { x: -170, y: -80, width: 180, height: 30, rx: 15, fill: '#FFFFFF', opacity: 0.55 }]], face: { y: 20, s: 0.55 } },
+  shampoo: { back: [['rect', { x: -40, y: -330, width: 80, height: 80, rx: 10, fill: '#FFFFFF', ...O }], ['path', { d: 'M -10 -320 H -120 V -290', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 30, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }], ['path', { d: 'M -10 -320 H -120 V -290', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }]],
+    fill: [['path', { d: 'M -90 -250 H 90 Q 160 -200 160 -100 V 220 Q 160 260 120 260 H -120 Q -160 260 -160 220 V -100 Q -160 -200 -90 -250 Z', fill: '#9B5DE5', ...O }]],
+    front: [['rect', { x: -110, y: -60, width: 220, height: 170, rx: 24, fill: '#FFFFFF', ...O }], ['path', { d: 'M -60 30 Q -30 -20 0 30 Q 30 -20 60 30', fill: 'none', stroke: '#4D96FF', 'stroke-width': 14, 'stroke-linecap': 'round' }],
+      ['rect', { x: -130, y: -180, width: 28, height: 360, rx: 14, fill: '#FFFFFF', opacity: 0.35 }]], face: { y: 160, s: 0.5 } },
+  sponge: { back: [], fill: [['path', { d: 'M -230 -100 Q -240 -130 -200 -130 H 200 Q 240 -130 230 -100 L 220 100 Q 220 130 190 130 H -190 Q -220 130 -220 100 Z', fill: '#FFD23F', ...O }]],
+    front: [['rect', { x: -224, y: -134, width: 456, height: 70, rx: 20, fill: '#4CB944', ...O }], ...[[-150, 20, 18], [-60, 70, 12], [30, 0, 22], [130, 60, 15], [170, -10, 10], [-120, 90, 9]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#E0B000' }])], face: { y: 40, s: 0.5 } },
+  towel: { back: [], fill: [['rect', { x: -260, y: -60, width: 520, height: 140, rx: 30, fill: '#4D96FF', ...O }], ['rect', { x: -240, y: -180, width: 480, height: 140, rx: 30, fill: '#FF8FB1', ...O }]],
+    front: [['path', { d: 'M -200 -110 H 200 M -220 10 H 220', stroke: '#FFFFFF', 'stroke-width': 14, opacity: 0.8 }], ['rect', { x: -260, y: 60, width: 520, height: 70, rx: 26, fill: '#FFD23F', ...O }]], face: { y: -110, s: 0.45 } },
+  toothbrush: { back: [], fill: [['rect', { x: -320, y: -30, width: 520, height: 70, rx: 35, fill: '#4CB944', ...O }], ['rect', { x: 150, y: -45, width: 170, height: 90, rx: 20, fill: '#FFFFFF', ...O }]],
+    front: [...[175, 205, 235, 265, 295].map(x => ['rect', { x, y: -140, width: 22, height: 100, rx: 8, fill: x % 60 === 55 ? '#7FD3FF' : '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 7 }]),
+      ['path', { d: 'M 170 -150 Q 240 -200 310 -150 Q 240 -120 170 -150 Z', fill: '#7FD3FF', ...O }], ['rect', { x: -280, y: -16, width: 200, height: 18, rx: 9, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 4, x: -120, s: 0.32, mouth: false } },
+  pajamas: { back: [], fill: [['path', { d: 'M -120 -230 L -260 -150 L -210 -40 L -150 -70 V 230 H 150 V -70 L 210 -40 L 260 -150 L 120 -230 Q 0 -170 -120 -230 Z', fill: '#7FD3FF', ...O }]],
+    front: [...[[-80, -90], [60, -10], [-40, 110], [90, 160], [-100, 190]].map(([x, y]) => ['path', { d: `M ${x} ${y - 24} L ${x + 7} ${y - 7} L ${x + 25} ${y - 7} L ${x + 11} ${y + 4} L ${x + 16} ${y + 22} L ${x} ${y + 12} L ${x - 16} ${y + 22} L ${x - 11} ${y + 4} L ${x - 25} ${y - 7} L ${x - 7} ${y - 7} Z`, fill: '#FFD23F' }]),
+      ...[-130, -50, 30].map(y => ['circle', { cx: 0, cy: y, r: 12, fill: '#FFFFFF', ...O, 'stroke-width': 6 }])], face: null },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -444,6 +471,25 @@ function buildTown() {
       <circle cx="150" cy="680" r="40" fill="#FFD23F" ${ol}/></g>
     <rect x="0" y="795" width="${W}" height="285" fill="#DDE6F2"/><rect x="0" y="795" width="${W}" height="14" fill="#B9C6D9"/>
     ${Array.from({ length: 12 }, (_, c) => Array.from({ length: 3 }, (_, r) => `<rect x="${c * 165 + 4}" y="${815 + r * 90}" width="155" height="82" fill="${(c + r) % 2 ? '#E8EEF7' : '#D2DCEA'}"/>`).join('')).join('')}`;
+  $('bgBath').innerHTML = `<rect width="${W}" height="${H}" fill="#E4F6F8"/>
+    ${Array.from({ length: 24 }, (_, c) => Array.from({ length: 6 }, (_, r) => `<rect x="${c * 82 + 3}" y="${312 + r * 82}" width="76" height="76" rx="6" fill="${(c + r) % 2 ? '#F7FDFE' : '#DDF3F6'}"/>`).join('')).join('')}
+    <rect x="0" y="298" width="${W}" height="18" fill="#7FC8D6"/>
+    <g transform="translate(820 50)"><rect x="0" y="0" width="300" height="220" rx="110" fill="#BDE8FF" ${ol}/><path d="M 150 6 V 214 M 6 110 H 294" stroke="#FFFFFF" stroke-width="12"/>
+      ${[[60, 60, 18], [230, 150, 14], [210, 50, 10]].map(([x, y, r]) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#FFFFFF" opacity="0.8"/>`).join('')}</g>
+    <g transform="translate(150 0)"><rect x="20" y="170" width="260" height="300" rx="120" fill="#BDE8FF" ${ol}/><path d="M 80 230 L 130 200 M 70 290 L 170 220" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 150 560 V 510 Q 150 490 175 490 H 195" fill="none" stroke="${I}" stroke-width="22" stroke-linecap="round"/><path d="M 150 560 V 510 Q 150 490 175 490 H 195" fill="none" stroke="#C9CED6" stroke-width="10" stroke-linecap="round"/>
+      <path d="M -20 545 H 320 Q 310 610 250 615 H 50 Q -10 610 -20 545 Z" fill="#FFFFFF" ${ol}/>
+      <rect x="20" y="615" width="260" height="185" rx="12" fill="#7FC8D6" ${ol}/><rect x="40" y="635" width="105" height="145" rx="8" fill="#9EDAE5"/><rect x="155" y="635" width="105" height="145" rx="8" fill="#9EDAE5"/>
+      <circle cx="128" cy="708" r="10" fill="#FFD23F" ${ol}/><circle cx="172" cy="708" r="10" fill="#FFD23F" ${ol}/>
+      <g transform="translate(250 545)"><rect x="-14" y="-70" width="28" height="70" rx="6" fill="#FF9EC4" ${ol}/><rect x="-26" y="-110" width="20" height="56" rx="6" fill="#4CB944" ${ol} transform="rotate(-14 -16 -82)"/></g></g>
+    <g transform="translate(1480 0)"><rect x="0" y="330" width="340" height="22" rx="11" fill="#C9CED6" ${ol}/>
+      <path d="M 30 340 H 150 V 560 Q 150 580 130 580 H 50 Q 30 580 30 560 Z" fill="#FF8FB1" ${ol}/><path d="M 30 520 H 150" stroke="#FFFFFF" stroke-width="12"/>
+      <path d="M 180 340 H 310 V 520 Q 310 540 290 540 H 200 Q 180 540 180 520 Z" fill="#FFD23F" ${ol}/><path d="M 180 480 H 310" stroke="#FFFFFF" stroke-width="12"/></g>
+    <g transform="translate(1460 640)"><rect x="0" y="0" width="380" height="18" rx="8" fill="#C9A27A" ${ol}/>
+      ${[[50, '#4D96FF', 90], [130, '#9B5DE5', 110], [210, '#4CB944', 80], [300, '#FFFFFF', 70]].map(([x, c, h]) => `<rect x="${x - 26}" y="${-h}" width="52" height="${h}" rx="12" fill="${c}" ${ol}/>`).join('')}</g>
+    <rect x="0" y="795" width="${W}" height="285" fill="#F4FBFC"/><rect x="0" y="795" width="${W}" height="14" fill="#9EDAE5"/>
+    ${Array.from({ length: 12 }, (_, c) => Array.from({ length: 3 }, (_, r) => `<rect x="${c * 165 + 4}" y="${815 + r * 90}" width="155" height="82" fill="${(c + r) % 2 ? '#E4F6F8' : '#CDEDF2'}"/>`).join('')).join('')}
+    `;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -602,7 +648,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
