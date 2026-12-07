@@ -1,0 +1,1555 @@
+{
+ "id": "home-04-park",
+ "title": "At the Park with Mama!",
+ "emoji": "🛝",
+ "episode": 4,
+ "series": "Mama & Milo",
+ "skill": "Taking Turns & Park Safety for Kids",
+ "blurb": "It's a sunny day! Mama and Milo go to the park: the slide, the swing, the sandbox, a ball, a bench and the trash bin. Milo learns to wait his turn, hold on with two hands, share, and keep the park clean!",
+ "learn": [
+  "park words",
+  "taking turns",
+  "playground safety",
+  "counting to 4",
+  "keeping the park clean"
+ ],
+ "hashtags": [
+  "park",
+  "takingturns",
+  "toddlerlearning"
+ ],
+ "grownups": "at the playground, practise waiting for a turn and saying \"after you\", and let your little one put the rubbish in the bin!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "animal-bird",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.6
+    },
+    {
+     "title": "Tweet! Who is singing?"
+    },
+    {
+     "sfx": "bird"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Tweet, tweet! Who is singing in the park?"
+    ],
+    [
+     "narrator",
+     "Let's go to the park with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "title": "A sunny day!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the sun is out! Can we go to the park?"
+    ],
+    [
+     "mama",
+     "Yes! But first, a sun hat, and a bottle of water."
+    ],
+    [
+     "milo",
+     "Hat on! Let's go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sunhat",
+     "id": "hat",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.5
+    },
+    {
+     "title": "Hat on!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A hat keeps the sun off your face."
+    ],
+    [
+     "narrator",
+     "Can you put on a pretend hat? Pop it on your head!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "The park!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Skip, skip, skip, to the park!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Wow! Trees, and grass, and a pond!"
+    ],
+    [
+     "mama",
+     "At the park, we play where Mama can see you. Okay?"
+    ],
+    [
+     "milo",
+     "Okay! I stay where you can see me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What goes whoosh?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "slide",
+     "id": "s0",
+     "x": 0.47,
+     "y": 0.593,
+     "s": 0.72
+    },
+    {
+     "title": "A slide!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a slide! We climb up the ladder, and whoosh, down we go!"
+    ],
+    [
+     "mama",
+     "If a friend is on the ladder, we wait for our turn."
+    ],
+    [
+     "milo",
+     "After you! Now it's my turn. Whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you go whoosh, down the slide? Whee!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a fast slide!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: slide!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we push, or do we wait for our turn?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We wait for our turn!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What goes up and down?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I go on this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "swing",
+     "id": "s1",
+     "x": 0.47,
+     "y": 0.579,
+     "s": 0.72
+    },
+    {
+     "title": "A swing!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a swing! We sit down and hold on with two hands."
+    ],
+    [
+     "mama",
+     "Back and forth, up and down. And we never walk in front of a swing."
+    ],
+    [
+     "milo",
+     "Push me, Mama! Higher!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you swing your arms, back and forth?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Up and down! Great swinging!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: swing!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How do we hold on? With one hand, or two hands?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Two hands!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we fill with sand?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, there is sand here!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sandbucket",
+     "id": "s2",
+     "x": 0.47,
+     "y": 0.687,
+     "s": 0.6
+    },
+    {
+     "title": "A bucket and spade!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is the sandbox. We dig with a spade, and fill the bucket."
+    ],
+    [
+     "mama",
+     "Sand stays down low. We don't throw sand."
+    ],
+    [
+     "milo",
+     "I can share my bucket with my friend!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you dig with a pretend spade? Dig, dig, dig!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Kind sharing, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bucket!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we throw sand?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No! Sand stays down low."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Ducks on the pond!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! Ducks on the pond!"
+    ],
+    [
+     "mama",
+     "Let's count the ducks. We look, but we don't go in the water."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "dk",
+      "art": "animal-duck",
+      "n": 4,
+      "x0": 0.28,
+      "dx": 0.065,
+      "y": 0.72,
+      "s": 0.2
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four ducks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "dk"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many ducks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Quack, quack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we throw and catch?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, let's play ball!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "circle-ball",
+     "id": "s3",
+     "x": 0.47,
+     "y": 0.69,
+     "s": 0.45
+    },
+    {
+     "title": "A ball!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Okay! Watch the ball. I throw it, you catch it."
+    ],
+    [
+     "milo",
+     "I caught it! Now I throw it to you!"
+    ],
+    [
+     "mama",
+     "Great catch! Throw and catch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you catch a pretend ball? Ready? Catch!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great catch!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: ball!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is a ball?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A circle! It's round!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where do we rest?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm tired and thirsty."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bench",
+     "id": "s4",
+     "x": 0.47,
+     "y": 0.696,
+     "s": 0.62
+    },
+    {
+     "title": "A bench!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's sit on the bench and rest."
+    ],
+    [
+     "mama",
+     "Here is your water. Playing makes us thirsty."
+    ],
+    [
+     "milo",
+     "Glug, glug! Ahh, much better!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you take a big pretend drink? Glug, glug!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Ahh, much better!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bench!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we drink when we are thirsty?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where does rubbish go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my snack wrapper is empty."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "trashbin",
+     "id": "s5",
+     "x": 0.47,
+     "y": 0.66,
+     "s": 0.6
+    },
+    {
+     "title": "A trash bin!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Rubbish goes in the trash bin, not on the grass."
+    ],
+    [
+     "mama",
+     "Then the park stays clean for the birds, the ducks and our friends."
+    ],
+    [
+     "milo",
+     "In the bin it goes! Bye bye, rubbish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you throw pretend rubbish in the bin? In it goes!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Thank you for keeping the park clean!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bin!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does rubbish go? On the grass, or in the bin?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the bin!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Is it safe?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Is it safe? Say yes or no!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "swing",
+     "id": "g34",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.55
+    },
+    {
+     "title": "Is it safe?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Holding on with two hands on the swing. Is it safe?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! Two hands is safe!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "swing",
+     "id": "g35",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.55
+    },
+    {
+     "title": "Is it safe?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Standing up on the swing. Is it safe?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "No! We sit down on the swing."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "slide",
+     "id": "g36",
+     "x": 0.47,
+     "y": 0.63,
+     "s": 0.55
+    },
+    {
+     "title": "Is it safe?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Waiting for your turn at the slide. Is it safe?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Yes! Waiting is safe, and kind!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "sandbucket",
+     "id": "g37",
+     "x": 0.47,
+     "y": 0.71,
+     "s": 0.5
+    },
+    {
+     "title": "Is it safe?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Throwing sand at a friend. Is it safe?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "No! Sand stays down low."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "circle-ball",
+     "id": "m0",
+     "x": 0.27,
+     "y": 0.7,
+     "s": 0.36
+    },
+    {
+     "show": "diamond-kite",
+     "id": "m1",
+     "x": 0.47,
+     "y": 0.62,
+     "s": 0.45
+    },
+    {
+     "show": "sandbucket",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.7,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the ball, the kite and the bucket."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m0"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m0"
+    },
+    {
+     "pulse": "m0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The ball! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Park moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's play in the park!"
+    ],
+    [
+     "narrator",
+     "Climb the ladder! Up, up, up!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Whoosh down the slide! Whee!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swing back and forth! Back and forth!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Dig in the sand! Dig, dig, dig!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Park song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the park song!"
+    ],
+    [
+     "narrator",
+     "Up the ladder, down the slide,"
+    ],
+    [
+     "narrator",
+     "Wait your turn and swing up high!"
+    ],
+    [
+     "narrator",
+     "Dig the sand and catch the ball,"
+    ],
+    [
+     "narrator",
+     "Rubbish in the bin, a park for all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Up the ladder, down the slide,"
+    ],
+    [
+     "narrator",
+     "Wait your turn and swing up high!"
+    ],
+    [
+     "narrator",
+     "Dig the sand and catch the ball,"
+    ],
+    [
+     "narrator",
+     "Rubbish in the bin, a park for all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.84
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I love the park!"
+    ],
+    [
+     "mama",
+     "Me too! What did we see at the park?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "slide",
+     "id": "r0",
+     "x": 0.47,
+     "y": 0.593,
+     "s": 0.648
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A slide! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "swing",
+     "id": "r1",
+     "x": 0.47,
+     "y": 0.579,
+     "s": 0.648
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A swing! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "sandbucket",
+     "id": "r2",
+     "x": 0.47,
+     "y": 0.687,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bucket and spade! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "circle-ball",
+     "id": "r3",
+     "x": 0.47,
+     "y": 0.69,
+     "s": 0.405
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A ball! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bench",
+     "id": "r4",
+     "x": 0.47,
+     "y": 0.696,
+     "s": 0.558
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bench! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "trashbin",
+     "id": "r5",
+     "x": 0.47,
+     "y": 0.66,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A trash bin! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, park!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "The park is so much fun, Mama!"
+    ],
+    [
+     "mama",
+     "You took turns and shared. I'm proud of you, Milo!"
+    ],
+    [
+     "narrator",
+     "What do you like best at the park?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we visit the doctor! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
