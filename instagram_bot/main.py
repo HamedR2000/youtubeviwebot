@@ -30,6 +30,7 @@ import datetime
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 
@@ -114,6 +115,31 @@ def _host(today: str, path: str) -> str:
     )
 
 
+def _strip_timecode_track(raw_path: str, clean_path: str) -> None:
+    """Some Pexels clips carry a source camera's SMPTE timecode on the video
+    stream. When moviepy's bundled ffmpeg (newer than the system one) writes
+    its `ffmpeg -i` info probe, a stream carrying timecode metadata gets
+    wrapped in a "Stream group ... Track Reference" block instead of a plain
+    "Stream #0:0 ... Video:" line, and moviepy's regex-based parser can't
+    read that shape -- it raises "At least one output file must be
+    specified" (confirmed 2026-12-08: reproducible with any clip that has
+    stream-level timecode metadata, not just specific "bad" Pexels ids).
+    Re-muxing to drop the timecode (video-only, metadata stripped) avoids
+    the muxer re-creating that track-group on write, at zero re-encode cost
+    since compose_video() calls .without_audio() on this clip anyway.
+    """
+    subprocess.run(
+        [
+            "ffmpeg", "-y", "-v", "error", "-i", raw_path,
+            "-map", "0:v:0", "-c", "copy",
+            "-map_metadata", "-1", "-map_chapters", "-1",
+            "-metadata:s:v:0", "timecode=",
+            clean_path,
+        ],
+        check=True,
+    )
+
+
 def build_reel_item(today: str, st: dict, lang: str) -> dict:
     print(f"[{today}] Reel: finding an unused stock clip...")
     # Some Pexels clips (odd multi-track/timecode MP4 muxing, seen
@@ -130,11 +156,17 @@ def build_reel_item(today: str, st: dict, lang: str) -> dict:
         )
         raw_path = os.path.join(WORKDIR, f"raw_{video_info['id']}.mp4")
         download_video(video_info["download_url"], raw_path)
+        clean_path = raw_path.replace(".mp4", "_clean.mp4")
         try:
-            VideoFileClip(raw_path).close()
+            _strip_timecode_track(raw_path, clean_path)
+            VideoFileClip(clean_path).close()
+            os.remove(raw_path)
+            raw_path = clean_path
             break
         except Exception as exc:
             os.remove(raw_path)
+            if os.path.exists(clean_path):
+                os.remove(clean_path)
             skip_ids.add(video_info["id"])
             print(f"[{today}] Pexels clip {video_info['id']} unusable ({exc}), trying another "
                   f"(attempt {attempt}/{max_attempts})")
