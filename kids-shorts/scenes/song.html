@@ -160,7 +160,33 @@ function buildBedroom() {
         <rect x="-34" y="-70" width="58" height="26" rx="8" fill="#FFFFFF" ${O}/><circle cx="-8" cy="-10" r="8" fill="#3B2B4F"/><circle cx="12" cy="-10" r="8" fill="#3B2B4F"/>
         <path d="M -10 14 Q 2 26 14 14" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
 }
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom };
+// breakfast (Breakfast Time): a kitchen; a table takes the tub's place; 'foam' = the breakfast (each verse lifts its food), 'duck' = a dancing spoon
+function buildBreakfast() {
+  const FY = V ? 1290 : 880;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#FFF4E0"/>
+    ${Array.from({ length: 24 }, (_, c) => Array.from({ length: 4 }, (_, r) => `<rect x="${c * 82 + 3}" y="${330 + r * 82}" width="76" height="76" rx="6" fill="${(c + r) % 2 ? '#FFFFFF' : '#FFE9C7'}"/>`).join('')).join('')}
+    <rect x="0" y="${FY}" width="${W}" height="${H - FY}" fill="#C68B59"/><rect x="0" y="${FY}" width="${W}" height="14" fill="#A9744F"/>
+    <g transform="${V ? 'translate(-740 300)' : ''}">
+      <g transform="translate(1290 210)"><rect x="-170" y="-130" width="340" height="230" rx="20" fill="#BDE8FF" stroke="#FFFFFF" stroke-width="20"/>
+        <path d="M 0 -130 V 100 M -170 -15 H 170" stroke="#FFFFFF" stroke-width="14"/><circle cx="-80" cy="-70" r="34" fill="#FFD23F"/>
+        <path d="M -200 -150 H 200 V -100 Q 0 -60 -200 -100 Z" fill="#FF6B6B" ${O}/></g>
+      <g transform="translate(1760 880)"><rect x="-150" y="-640" width="300" height="640" rx="24" fill="#E8F1FF" ${O}/><path d="M -150 -420 H 150" stroke="#3B2B4F" stroke-width="10"/>
+        <rect x="-120" y="-560" width="20" height="90" rx="10" fill="#3B2B4F"/><rect x="-120" y="-380" width="20" height="130" rx="10" fill="#3B2B4F"/>
+        <circle cx="40" cy="-520" r="26" fill="#FF6B6B" ${O}/><rect x="10" y="-300" width="70" height="70" rx="12" fill="#FFD23F" ${O}/></g>
+    </g>`;
+  const food = [
+    `<ellipse cx="0" cy="0" rx="120" ry="34" fill="#FFF8E7" ${O}/>${[[-60, -8], [-20, -14], [25, -6], [60, -12], [0, 4], [-40, 6], [40, 6]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="13" fill="#F2B45E" stroke="#3B2B4F" stroke-width="5"/>`).join('')}<path d="M -130 0 Q -120 110 0 115 Q 120 110 130 0 Z" fill="#4D96FF" ${O}/>`,
+    `<path d="M -90 60 V -40 Q -110 -110 -40 -110 Q 0 -140 40 -110 Q 110 -110 90 -40 V 60 Z" fill="#E8A55C" ${O}/><path d="M -65 45 V -35 Q -80 -85 -30 -85 Q 0 -110 30 -85 Q 80 -85 65 -35 V 45 Z" fill="#FFE3A8"/><rect x="-35" y="-40" width="70" height="40" rx="10" fill="#FFD23F" opacity="0.8"/>`,
+    `<path transform="scale(0.85)" d="M -120 -40 Q -60 70 70 40 Q 130 20 140 -40 Q 110 0 60 10 Q -40 20 -100 -60 Z" fill="#FFD23F" ${O}/><path transform="scale(0.85)" d="M -100 -60 L -125 -80" stroke="#7A5230" stroke-width="16" stroke-linecap="round"/>`,
+    `<path d="M -60 -110 H 60 L 50 70 Q 48 90 28 90 H -28 Q -48 90 -50 70 Z" fill="#FFFFFF" ${O}/><path d="M -55 -40 H 55 L 50 70 Q 48 90 28 90 H -28 Q -48 90 -50 70 Z" fill="#E8F4FF"/><path d="M -60 -110 H 60 L 50 70 Q 48 90 28 90 H -28 Q -48 90 -50 70 Z" fill="none" ${O}/>`];
+  $('tub').innerHTML = `<g transform="translate(1210 760)">
+      <rect x="-400" y="-30" width="800" height="50" rx="20" fill="#FF9F1C" ${O}/>
+      <rect x="-350" y="20" width="40" height="${FY - 760 - 20}" fill="#E07B00" ${O}/><rect x="310" y="20" width="40" height="${FY - 760 - 20}" fill="#E07B00" ${O}/>
+      <g id="foam">${food.map((f, i) => `<g id="food${i}" transform="translate(${[-275, -85, 115, 300][i]} ${[-62, -95, -58, -118][i]})">${f}</g>`).join('')}</g>
+      <g id="duck" transform="translate(180 -90)"><g transform="translate(0 -230) scale(1.3)"><ellipse cx="0" cy="-60" rx="45" ry="60" fill="#C9CED6" ${O}/><rect x="-14" y="-10" width="28" height="170" rx="14" fill="#C9CED6" ${O}/>
+        <circle cx="-15" cy="-65" r="8" fill="#3B2B4F"/><circle cx="15" cy="-65" r="8" fill="#3B2B4F"/><path d="M -14 -40 Q 0 -26 14 -40" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
+}
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast };
 
 function setup(timeline) {
   TL = timeline;
@@ -213,7 +239,13 @@ function render(t) {
     $('duck').setAttribute('transform', `translate(0 ${-onBeat * 12})`);
     $('sparkle').setAttribute('opacity', 0.3 + 0.7 * onBeat);
   } else $('duck').setAttribute('transform', `translate(${180 + Math.sin(t * 0.8) * 160} ${-90 - onBeat * 18}) rotate(${Math.sin(t * 1.6) * 10})`);
-  $('bubbles').style.display = ['playroom', 'bedroom'].includes(TL.bg) ? 'none' : '';
+  if (TL.bg === 'breakfast') {
+    // each verse lifts its own food (cereal, toast, banana, milk) and makes it bounce on the beat
+    const vi = TL.sections.filter(s => s.kind === 'verse').indexOf(sec);
+    for (let i = 0; i < 4; i++) { const f = $('food' + i), on = i === vi, base = f.getAttribute('data-t') || f.getAttribute('transform');
+      f.setAttribute('data-t', base); f.setAttribute('transform', on ? `${base} translate(0 ${-40 - onBeat * 30}) scale(${1.25 + onBeat * 0.08})` : base); }
+  }
+  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
