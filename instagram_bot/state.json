@@ -77,7 +77,8 @@
     7578620,
     7691584,
     15439741,
-    6282165
+    6282165,
+    35771140
   ],
   "used_pexels_photo_ids": [
     6770770,
@@ -641,18 +642,18 @@
     "18001262372804417",
     "17871254493660692"
   ],
-  "carousel_bg_cursor": 5,
+  "carousel_bg_cursor": 8,
   "story_line_fa_cursor": 20,
   "carousel_theme_cursor": 1,
-  "story_theme_cursor": 0,
+  "story_theme_cursor": 1,
   "feed_theme_cursor": 1,
-  "hook_fa_cursor": 4,
-  "tip_fa_cursor": 12,
-  "cta_fa_cursor": 8,
+  "hook_fa_cursor": 5,
+  "tip_fa_cursor": 13,
+  "cta_fa_cursor": 9,
   "carousel_topic_fa_cursor": 8,
   "story_set_cursor": 19,
-  "story_set_fa_cursor": 61,
+  "story_set_fa_cursor": 62,
   "post_type_cursor": 1,
-  "music_track_cursor": 17,
-  "hashtag_fa_cursor": 10
+  "music_track_cursor": 0,
+  "hashtag_fa_cursor": 25
 }
