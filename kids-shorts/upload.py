@@ -22,6 +22,7 @@ p.add_argument('--publish-at', default='', help='HH:MM Europe/Berlin: schedule p
 p.add_argument('--dry-run', action='store_true')
 p.add_argument('--only-playlists', action='store_true', help='just file already-uploaded videos into playlists')
 p.add_argument('--only-thumbnails', action='store_true', help='just set custom thumbnails on already-uploaded videos')
+p.add_argument('--only-sub-links', action='store_true', help='just add the one-click subscribe link to already-uploaded videos')
 p.add_argument('--thumb-dir', default='', help='extra folder with <batch id>.jpg thumbnails (backfill)')
 args = p.parse_args()
 
@@ -38,7 +39,7 @@ ov_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta_overrid
 overrides = json.load(open(ov_file)) if os.path.exists(ov_file) else {}
 for v in videos:
     v.update(overrides.get(f"{batch['date']}/{v['id']}", {}))
-if args.only_playlists or args.only_thumbnails:
+if args.only_playlists or args.only_thumbnails or args.only_sub_links:
     videos = []
 # scheduled release: upload as private with publishAt (YouTube flips it to public at that time)
 def berlin_today(hhmm):
@@ -75,6 +76,40 @@ creds = Credentials(
     token_uri='https://oauth2.googleapis.com/token',
 )
 yt = build('youtube', 'v3', credentials=creds, cache_discovery=False)
+
+# one-click subscribe link (opens the "Subscribe to Doodle Pals?" confirm box) at the top of every description
+SUB_TAG = 'sub_confirmation=1'
+try:
+    _ch = yt.channels().list(part='id', mine=True).execute()['items'][0]['id']
+    SUB_LINE = f'🔔 Grown-ups: subscribe for a new Doodle Pals video every day 👉 https://www.youtube.com/channel/{_ch}?{SUB_TAG}'
+except Exception as e:  # never block an upload over the link
+    print(f'  (subscribe link skipped: {e})')
+    SUB_LINE = ''
+
+
+def with_sub_link(desc):
+    if not SUB_LINE or SUB_TAG in desc:
+        return desc
+    return f'{SUB_LINE}\n\n{desc}'[:5000]
+
+
+def add_sub_link(entry):
+    """Put the subscribe link on a video that was uploaded before the link existed."""
+    try:
+        items = yt.videos().list(part='snippet', id=entry['youtube_id']).execute().get('items', [])
+        if not items:
+            return
+        sn = items[0]['snippet']
+        new = with_sub_link(sn.get('description', ''))
+        if new == sn.get('description', ''):
+            return
+        body = {'id': entry['youtube_id'], 'snippet': {k: sn[k] for k in
+                ('title', 'description', 'tags', 'categoryId', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}}
+        body['snippet']['description'] = new
+        yt.videos().update(part='snippet', body=body).execute()
+        print(f"  subscribe link added: {entry['id']}")
+    except HttpError as e:
+        print(f"  (subscribe link error for {entry['id']}: {e})")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from playlists import Playlists  # noqa: E402
@@ -154,7 +189,7 @@ for n, v in enumerate(videos):
         print(f"  {v['id']}: goes public at {v['schedule']} Berlin ({pub})")
     # a Short cut from a long video links to it (the long one is uploaded first, see the sort above)
     full = next((r['url'] for r in results if r['id'] == v.get('fullOf')), None)
-    desc = v['description'].replace('{{FULL_URL}}', full or 'on the Doodle Pals channel')
+    desc = with_sub_link(v['description'].replace('{{FULL_URL}}', full or 'on the Doodle Pals channel'))
     body = {
         'snippet': {
             'title': v['title'][:100],
@@ -193,6 +228,9 @@ for n, v in enumerate(videos):
 if args.only_thumbnails:
     for d in results:
         set_thumbnail(d)
+elif args.only_sub_links:
+    for d in done:
+        add_sub_link(d)
 elif args.only_playlists:
     for d in done:
         file_in_playlists(d['id'], d['youtube_id'])
