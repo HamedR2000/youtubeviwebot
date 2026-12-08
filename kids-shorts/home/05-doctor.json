@@ -1,0 +1,1683 @@
+{
+ "id": "home-05-doctor",
+ "title": "At the Doctor with Mama!",
+ "emoji": "🩺",
+ "episode": 5,
+ "series": "Mama & Milo",
+ "skill": "Doctor Words & Being Brave for Kids",
+ "blurb": "It's check-up day! Milo feels a little scared, so Mama shows him how to take a big breath. Doctor Gigi shows the scale, the stethoscope, the thermometer, a little light and a bandage, and Milo gets a brave sticker!",
+ "learn": [
+  "doctor words",
+  "being brave",
+  "calm breathing",
+  "counting to 5",
+  "staying healthy"
+ ],
+ "hashtags": [
+  "doctor",
+  "beingbrave",
+  "toddlerlearning"
+ ],
+ "grownups": "before a check-up, play doctor at home with a toy kit, and practise \"smell the flower, blow the candle\" breathing together!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "clinic"
+    },
+    {
+     "show": "stethoscope",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.65
+    },
+    {
+     "title": "Knock, knock!"
+    },
+    {
+     "sfx": "knock"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Knock, knock! Who is at the door?"
+    ],
+    [
+     "narrator",
+     "It's the doctor's office! Come in with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Check-up day!"
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, today we visit the doctor. It's check-up day!"
+    ],
+    [
+     "milo",
+     "The doctor? Mama, I feel a little scared."
+    ],
+    [
+     "mama",
+     "That's okay. The doctor helps us stay healthy and strong. And I will hold your hand."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big breath!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When we feel scared, we take a big breath. Smell the flower. Blow the candle."
+    ],
+    [
+     "narrator",
+     "Can you do it too? Smell the flower... blow the candle!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "milo",
+     "Ahh. I feel better!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "The doctor's office!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Here we are, at the doctor's office!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.13
+    },
+    {
+     "enter": "milo",
+     "x": 0.86
+    },
+    {
+     "enter": "gigi",
+     "x": 0.27
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Hello, Milo! I'm Doctor Gigi. Welcome!"
+    ],
+    [
+     "milo",
+     "Hello, Doctor Gigi!"
+    ],
+    [
+     "gigi",
+     "Let's do your check-up. I will show you everything first."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Where do we stand?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "scale",
+     "id": "s0",
+     "x": 0.47,
+     "y": 0.676,
+     "s": 0.6
+    },
+    {
+     "title": "A scale!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a scale! Stand on it, and it shows how much you grow."
+    ],
+    [
+     "milo",
+     "I stand very still. Look, I'm getting bigger!"
+    ],
+    [
+     "mama",
+     "You are growing big and strong!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you stand up tall, like Milo? Tall, tall, tall!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "So tall!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: scale!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we jump on the scale, or stand still?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We stand still!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What listens to your heart?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stethoscope",
+     "id": "s1",
+     "x": 0.51,
+     "y": 0.315,
+     "s": 0.5
+    },
+    {
+     "title": "A stethoscope!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a stethoscope! I listen to your heart. Boom-boom, boom-boom!"
+    ],
+    [
+     "gigi",
+     "It feels a little cold, but it doesn't hurt."
+    ],
+    [
+     "milo",
+     "Boom-boom! My heart is dancing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you put your hand on your heart? Boom-boom, boom-boom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "A happy heart!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: stethoscope!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does your heart say?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Boom-boom, boom-boom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Count with me!"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Let's count your heartbeats together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "ht",
+      "art": "heart-strawberry",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.42,
+      "s": 0.22
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five heartbeats! Boom-boom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ht"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many heartbeats?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Are you too hot?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this one?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "thermometer",
+     "id": "s2",
+     "x": 0.51,
+     "y": 0.301,
+     "s": 0.42
+    },
+    {
+     "title": "A thermometer!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a thermometer. It checks if you are too hot."
+    ],
+    [
+     "gigi",
+     "Beep! You are not too hot. You are just right!"
+    ],
+    [
+     "milo",
+     "Just right! Like my porridge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you fan your face, like you are hot? Phew!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Phew! Just right!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: thermometer!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What goes beep, and checks if you are too hot?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The thermometer!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What has a little light?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, it has a light!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "earlight",
+     "id": "s3",
+     "x": 0.51,
+     "y": 0.333,
+     "s": 0.38
+    },
+    {
+     "title": "A little light!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Yes! My little light helps me look in your ears and your mouth."
+    ],
+    [
+     "gigi",
+     "Open wide and say: ahh!"
+    ],
+    [
+     "milo",
+     "Ahhhh!"
+    ],
+    [
+     "gigi",
+     "Lovely! Clean ears, and a pink tongue!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Now it's your turn. Open wide and say: ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Great big ahh!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: light!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we say when we open wide?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Ahh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What covers a scratch?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, I have a scratch on my knee."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bandage",
+     "id": "s4",
+     "x": 0.51,
+     "y": 0.366,
+     "s": 0.5
+    },
+    {
+     "title": "A bandage!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Oh, from the park? Let's clean it, and put on a bandage."
+    ],
+    [
+     "gigi",
+     "A bandage keeps the scratch clean, so it can get better."
+    ],
+    [
+     "milo",
+     "Thank you! It feels better already!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pat your knee, very gently? Pat, pat, pat."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So gentle!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bandage!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we say to the doctor?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Thank you, doctor!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do brave kids get?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "All done? I was brave!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sticker",
+     "id": "s5",
+     "x": 0.51,
+     "y": 0.298,
+     "s": 0.45
+    },
+    {
+     "title": "A brave sticker!"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "You were so brave, Milo! Here is a brave sticker for you."
+    ],
+    [
+     "milo",
+     "A shiny star! Thank you, Doctor Gigi!"
+    ],
+    [
+     "mama",
+     "I'm so proud of you, Milo."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you give yourself a big hug? You are brave too!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Big brave hug!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sticker!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is the sticker?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A star!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Healthy and strong!"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Milo, do you know how to stay healthy and strong?"
+    ],
+    [
+     "gigi",
+     "Wash your hands, eat fruit and vegetables, play outside, and sleep well!"
+    ],
+    [
+     "milo",
+     "I can do all of that!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "exit": "gigi"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What does the doctor use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "To listen to your heart?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What does the doctor use to listen to your heart?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stethoscope",
+     "id": "g36",
+     "x": 0.51,
+     "y": 0.36,
+     "s": 0.45
+    },
+    {
+     "pulse": "g36"
+    },
+    {
+     "title": "The stethoscope!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The stethoscope! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "To check if you are too hot?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What does the doctor use to check if you are too hot?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "thermometer",
+     "id": "g38",
+     "x": 0.51,
+     "y": 0.34,
+     "s": 0.38
+    },
+    {
+     "pulse": "g38"
+    },
+    {
+     "title": "The thermometer!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The thermometer! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "To cover a scratch?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What does the doctor use to cover a scratch?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bandage",
+     "id": "g40",
+     "x": 0.51,
+     "y": 0.4,
+     "s": 0.45
+    },
+    {
+     "pulse": "g40"
+    },
+    {
+     "title": "A bandage!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bandage! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "To look in your ears?"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What does the doctor use to look in your ears?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "earlight",
+     "id": "g42",
+     "x": 0.51,
+     "y": 0.37,
+     "s": 0.34
+    },
+    {
+     "pulse": "g42"
+    },
+    {
+     "title": "The little light!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The little light! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "stethoscope",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.62,
+     "s": 0.42
+    },
+    {
+     "show": "thermometer",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.38
+    },
+    {
+     "show": "bandage",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.64,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the stethoscope, the thermometer and the bandage."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The thermometer! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Doctor moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's play doctor!"
+    ],
+    [
+     "narrator",
+     "Hand on your heart! Boom-boom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Open wide! Ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stand up tall on the scale! Tall, tall!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Big brave hug! Squeeze!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Doctor song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the doctor song!"
+    ],
+    [
+     "narrator",
+     "Boom, boom, listen to my heart,"
+    ],
+    [
+     "narrator",
+     "Say ahh, open wide, a brave start!"
+    ],
+    [
+     "narrator",
+     "Stand up tall and big and strong,"
+    ],
+    [
+     "narrator",
+     "Healthy and happy all day long!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Boom, boom, listen to my heart,"
+    ],
+    [
+     "narrator",
+     "Say ahh, open wide, a brave start!"
+    ],
+    [
+     "narrator",
+     "Stand up tall and big and strong,"
+    ],
+    [
+     "narrator",
+     "Healthy and happy all day long!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the doctor was fun!"
+    ],
+    [
+     "mama",
+     "Yes! What did we see at the doctor's office?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "scale",
+     "id": "r0",
+     "x": 0.47,
+     "y": 0.676,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A scale! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "stethoscope",
+     "id": "r1",
+     "x": 0.51,
+     "y": 0.315,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A stethoscope! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "thermometer",
+     "id": "r2",
+     "x": 0.51,
+     "y": 0.301,
+     "s": 0.378
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A thermometer! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "earlight",
+     "id": "r3",
+     "x": 0.51,
+     "y": 0.333,
+     "s": 0.342
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A little light! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "bandage",
+     "id": "r4",
+     "x": 0.51,
+     "y": 0.366,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bandage! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "sticker",
+     "id": "r5",
+     "x": 0.51,
+     "y": 0.298,
+     "s": 0.405
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A brave sticker! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, doctor!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I was scared, but I was brave!"
+    ],
+    [
+     "mama",
+     "You were so brave, Milo. I'm proud of you!"
+    ],
+    [
+     "narrator",
+     "Have you been to the doctor? Were you brave too?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, it's bedtime! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
