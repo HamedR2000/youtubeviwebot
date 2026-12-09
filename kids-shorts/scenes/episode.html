@@ -51,6 +51,7 @@
   <g id="bgMarket"></g>
   <g id="bgBath"></g>
   <g id="bgClinic"></g>
+  <g id="bgBedroom"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -230,6 +231,21 @@ const EXTRA_ART = {
   sticker: { back: [['path', { d: 'M -90 60 L -150 300 L -60 250 L -20 330 L 20 120 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M 90 60 L 150 300 L 60 250 L 20 330 L -20 120 Z', fill: '#FF6B6B', ...O }]],
     fill: [['path', { d: 'M 0 -250 L 62 -95 L 230 -85 L 100 25 L 145 190 L 0 98 L -145 190 L -100 25 L -230 -85 L -62 -95 Z', fill: '#FFD23F', ...O }]],
     front: [['path', { d: 'M -60 -150 L -20 -100', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.8 }]], face: { y: -10, s: 0.42 } },
+  // ---- bedroom (Mama & Milo ep 6) ----
+  pillow: { back: [], fill: [['path', { d: 'M -270 -90 Q -280 -130 -230 -125 Q 0 -100 230 -125 Q 280 -130 270 -90 Q 290 0 270 90 Q 280 130 230 125 Q 0 100 -230 125 Q -280 130 -270 90 Q -290 0 -270 -90 Z', fill: '#FFFFFF', ...O }]],
+    front: [...[-150, 0, 150].map(x => ['path', { d: `M ${x} -105 V 105`, stroke: '#BFD8FF', 'stroke-width': 26, 'stroke-linecap': 'round' }]), ['ellipse', { cx: -170, cy: -60, rx: 60, ry: 22, fill: '#FFFFFF', opacity: 0.9 }]], face: { y: 0, s: 0.4 } },
+  nightlamp: { back: [...[-150, -90, -30, 30, 90, 150].map(a => ['path', { d: `M ${Math.sin(a * Math.PI / 180) * 230} ${-150 - Math.cos(a * Math.PI / 180) * 230} L ${Math.sin(a * Math.PI / 180) * 320} ${-150 - Math.cos(a * Math.PI / 180) * 320}`, stroke: '#FFE066', 'stroke-width': 22, 'stroke-linecap': 'round' }])],
+    fill: [['rect', { x: -26, y: -40, width: 52, height: 250, fill: '#C9A27A', ...O }], ['ellipse', { cx: 0, cy: 230, rx: 150, ry: 50, fill: '#FF8FB1', ...O }], ['path', { d: 'M -100 -260 H 100 L 180 -40 H -180 Z', fill: '#FFD23F', ...O }]],
+    front: [['path', { d: 'M -60 -230 L -100 -80', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: -140, s: 0.36 } },
+  twinkle: { back: [], fill: [['path', { d: 'M 0 -250 L 62 -95 L 230 -85 L 100 25 L 145 190 L 0 98 L -145 190 L -100 25 L -230 -85 L -62 -95 Z', fill: '#FFD23F', ...O, 'stroke-linejoin': 'round' }]],
+    front: [['path', { d: 'M -60 -150 L -20 -100', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.8 }]], face: { y: -10, s: 0.42 } },
+  storybook: { back: [], fill: [['path', { d: 'M 0 -170 Q -150 -230 -300 -170 V 170 Q -150 110 0 170 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M 0 -170 Q 150 -230 300 -170 V 170 Q 150 110 0 170 Z', fill: '#FF6B6B', ...O }]],
+    front: [['path', { d: 'M -250 -130 Q -150 -170 -40 -130 V 120 Q -150 80 -250 120 Z', fill: '#FFFFFF' }], ['path', { d: 'M 250 -130 Q 150 -170 40 -130 V 120 Q 150 80 250 120 Z', fill: '#FFFFFF' }],
+      ['circle', { cx: -150, cy: -40, r: 40, fill: '#FFD23F' }], ['path', { d: 'M 90 30 L 150 -60 L 210 30 Z', fill: '#4CB944' }], ['path', { d: 'M 0 -170 V 170', stroke: '#3B2B4F', 'stroke-width': 12 }]], face: null },
+  teddy: { back: [...[-130, 130].map(x => ['circle', { cx: x, cy: -200, r: 70, fill: '#B07A4F', ...O }])],
+    fill: [['ellipse', { cx: 0, cy: 120, rx: 190, ry: 170, fill: '#B07A4F', ...O }], ['circle', { cx: 0, cy: -120, r: 165, fill: '#B07A4F', ...O }]],
+    front: [...[-130, 130].map(x => ['circle', { cx: x, cy: -200, r: 34, fill: '#E8B98F' }]), ['ellipse', { cx: 0, cy: -60, rx: 70, ry: 50, fill: '#E8B98F' }], ['ellipse', { cx: 0, cy: -80, rx: 22, ry: 15, fill: '#3B2B4F' }],
+      ['ellipse', { cx: 0, cy: 140, rx: 100, ry: 90, fill: '#E8B98F' }], ...[-150, 150].map(x => ['ellipse', { cx: x, cy: 260, rx: 60, ry: 40, fill: '#E8B98F', ...O }])], face: { y: -140, s: 0.32, mouth: false } },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -548,6 +564,25 @@ function buildTown() {
     <g transform="translate(1330 150)"><path d="M 60 0 H 140 V 60 H 200 V 140 H 140 V 200 H 60 V 140 H 0 V 60 H 60 Z" fill="#FF6B6B" ${ol} transform="scale(0.8)"/></g>
     <rect x="0" y="795" width="${W}" height="285" fill="#F2F5FA"/><rect x="0" y="795" width="${W}" height="14" fill="#C9D3E3"/>
     ${Array.from({ length: 12 }, (_, c) => Array.from({ length: 3 }, (_, r) => `<rect x="${c * 165 + 4}" y="${815 + r * 90}" width="155" height="82" fill="${(c + r) % 2 ? '#E9EEF6' : '#DCE4F0'}"/>`).join('')).join('')}`;
+  $('bgBedroom').innerHTML = `<rect width="${W}" height="${H}" fill="#8C95DE"/>
+    <rect x="0" y="560" width="${W}" height="235" fill="#7681CF"/><rect x="0" y="550" width="${W}" height="16" fill="#5E68B8"/>
+    ${[[480, 160], [1240, 110], [1480, 260], [720, 300], [1840, 140]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="7" fill="#FFF3A0" opacity="0.7"/>`).join('')}
+    <g transform="translate(110 90)"><rect x="0" y="0" width="300" height="250" rx="24" fill="#22306B" ${ol}/>
+      <path d="M 210 40 A 52 52 0 1 0 250 125 A 42 42 0 1 1 210 40 Z" fill="#FFF3A0"/>
+      ${[[50, 60], [110, 180], [60, 200], [180, 70], [250, 200]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="6" fill="#FFFFFF"/>`).join('')}
+      <path d="M 150 6 V 244 M 6 125 H 294" stroke="#FFFFFF" stroke-width="12"/></g>
+    <path d="M 80 70 Q 140 230 100 380 H 40 V 70 Z" fill="#FF8FB1" ${ol}/><path d="M 440 70 Q 380 230 420 380 H 480 V 70 Z" fill="#FF8FB1" ${ol}/><rect x="30" y="58" width="460" height="22" rx="11" fill="#C9A27A" ${ol}/>
+    <g transform="translate(1530 260)"><rect x="0" y="0" width="300" height="20" rx="8" fill="#C9A27A" ${ol}/>
+      ${[[30, '#FF6B6B', 110], [80, '#4CB944', 90], [125, '#FFD23F', 120], [175, '#4D96FF', 100]].map(([x, c, h]) => `<rect x="${x}" y="${-h}" width="40" height="${h}" rx="6" fill="${c}" ${ol}/>`).join('')}
+      <circle cx="255" cy="-45" r="42" fill="#B07A4F" ${ol}/><circle cx="225" cy="-82" r="16" fill="#B07A4F" ${ol}/><circle cx="285" cy="-82" r="16" fill="#B07A4F" ${ol}/></g>
+    <g transform="translate(700 560)"><ellipse cx="320" cy="238" rx="360" ry="22" fill="#000000" opacity="0.12"/>
+      <rect x="0" y="-230" width="80" height="465" rx="30" fill="#C9A27A" ${ol}/><rect x="590" y="-70" width="60" height="305" rx="24" fill="#C9A27A" ${ol}/>
+      <rect x="40" y="0" width="570" height="90" rx="20" fill="#FFFFFF" ${ol}/>
+      <path d="M 230 -14 H 580 Q 600 -14 600 6 V 150 Q 600 170 580 170 H 230 Q 210 170 210 150 V 6 Q 210 -14 230 -14 Z" fill="#FF8FB1" ${ol}/>
+      ${[[280, 40], [380, 100], [470, 40], [540, 120], [300, 130]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="14" fill="#FFFFFF" opacity="0.8"/>`).join('')}</g>
+    <rect x="0" y="795" width="${W}" height="285" fill="#C98F5A"/><rect x="0" y="795" width="${W}" height="14" fill="#A8723F"/>
+    ${Array.from({ length: 4 }, (_, r) => `<path d="M 0 ${880 + r * 70} H ${W}" stroke="#B57D48" stroke-width="6"/>`).join('')}
+    <ellipse cx="1000" cy="900" rx="330" ry="60" fill="#FFD23F" opacity="0.85" ${ol}/>`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -706,7 +741,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
