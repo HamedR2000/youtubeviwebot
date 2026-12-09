@@ -1,0 +1,1679 @@
+{
+ "id": "home-06-bedtime",
+ "title": "Bedtime with Mama!",
+ "emoji": "🌙",
+ "episode": 6,
+ "series": "Mama & Milo",
+ "skill": "Bedtime Routine Words for Kids",
+ "blurb": "The moon is up, but Milo is not sleepy! Mama shows him a cozy bedtime routine: pajamas, brushing teeth, one storybook, a teddy bear, a soft pillow and a night light. They count the stars and say goodnight!",
+ "learn": [
+  "bedtime words",
+  "bedtime routine",
+  "what comes next",
+  "counting to 5",
+  "feeling safe in the dark"
+ ],
+ "hashtags": [
+  "bedtime",
+  "bedtimeroutine",
+  "toddlerlearning"
+ ],
+ "grownups": "keep the same bedtime steps every night and name each one together: pajamas, teeth, one story, teddy, goodnight!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "animal-owl",
+     "id": "hook",
+     "x": 0.385,
+     "y": 0.228,
+     "s": 0.3
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Hoo, hoo!"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Hoo, hoo!"
+    ],
+    [
+     "narrator",
+     "Who is that? It's the owl! The stars are out. It's night time!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "It's bedtime!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, look at the window. The moon is up. It's bedtime!"
+    ],
+    [
+     "milo",
+     "But Mama, I'm not sleepy! I want to play!"
+    ],
+    [
+     "mama",
+     "Sleep helps you grow big and strong. And we have a cozy bedtime routine!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yawn!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Yaaawn! Oh. Maybe I am a little sleepy."
+    ],
+    [
+     "narrator",
+     "Can you do a big yawn too? Yaaawn!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What do we wear to bed?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pajamas",
+     "id": "s0",
+     "x": 0.573,
+     "y": 0.399,
+     "s": 0.5
+    },
+    {
+     "title": "Pajamas!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "These are your pajamas! Soft and cozy clothes for sleeping."
+    ],
+    [
+     "milo",
+     "Arms in, head through. I'm wearing my pajamas!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pretend to put on pajamas? Arms in, head through!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Cozy pajamas!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pajamas!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we wear pajamas to the park, or to bed?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "To bed!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "What cleans our teeth?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why do I brush my teeth at night?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "toothbrush",
+     "id": "s1",
+     "x": 0.38,
+     "y": 0.72,
+     "s": 0.5
+    },
+    {
+     "title": "A toothbrush!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We brush away the food from today, so your teeth stay clean and strong."
+    ],
+    [
+     "milo",
+     "Brush, brush, up and down. Spit! All clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you brush your teeth with Milo? Brush, brush, brush!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Sparkly teeth!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: toothbrush!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "When do we brush our teeth?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the morning and at night!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What do we read?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can we read a story?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "storybook",
+     "id": "s2",
+     "x": 0.573,
+     "y": 0.433,
+     "s": 0.45
+    },
+    {
+     "title": "A storybook!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes! A storybook! Let's sit together and read one story."
+    ],
+    [
+     "mama",
+     "Once upon a time, a little moon said goodnight to the sun."
+    ],
+    [
+     "milo",
+     "I love stories! One more?"
+    ],
+    [
+     "mama",
+     "One story tonight. More tomorrow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you open your hands like a book? Open, and close!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Lovely reading!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: storybook!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How many stories at bedtime?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "One story!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Count the stars!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! Stars in the sky!"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "twinkle",
+      "n": 5,
+      "x0": 0.33,
+      "dx": 0.1,
+      "y": 0.2,
+      "s": 0.17
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five twinkly stars!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many stars?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Who is soft and cuddly?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, where is my teddy?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "teddy",
+     "id": "s3",
+     "x": 0.573,
+     "y": 0.389,
+     "s": 0.42
+    },
+    {
+     "title": "A teddy bear!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is your teddy bear! Soft and cuddly."
+    ],
+    [
+     "milo",
+     "Teddy, it's bedtime for you too! Big hug!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you give a big, soft hug? Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So cuddly!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: teddy bear!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does Milo give his teddy?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A big hug!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Where do we put our head?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this soft thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pillow",
+     "id": "s4",
+     "x": 0.573,
+     "y": 0.445,
+     "s": 0.5
+    },
+    {
+     "title": "A pillow!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's your pillow! You put your head on the pillow."
+    ],
+    [
+     "mama",
+     "Lie down, and pull up your blanket. Snuggle in!"
+    ],
+    [
+     "milo",
+     "So soft! Like a cloud!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you put your head on your hands, like a pillow? Shh, shh."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Snuggly!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pillow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is a pillow hard, or soft?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Soft!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What glows at night?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, it's dark. I don't like the dark."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "nightlamp",
+     "id": "s5",
+     "x": 0.3,
+     "y": 0.656,
+     "s": 0.45
+    },
+    {
+     "title": "A night light!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "That's okay, Milo. Here is your night light. It glows softly all night."
+    ],
+    [
+     "mama",
+     "And I am right next door. You are safe."
+    ],
+    [
+     "milo",
+     "A little light. Now I feel cozy."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you make your fingers twinkle, like a little light? Twinkle, twinkle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Twinkle, twinkle!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: night light!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What helps Milo feel cozy in the dark?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The night light!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Bedtime is calm time"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "At bedtime, we use a quiet voice, and slow, sleepy moves."
+    ],
+    [
+     "mama",
+     "No jumping on the bed! We lie down and rest."
+    ],
+    [
+     "milo",
+     "Quiet voice. Slow moves. Shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What comes next at bedtime?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "First, we put on our..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "pajamas",
+     "id": "g34",
+     "x": 0.573,
+     "y": 0.399,
+     "s": 0.5
+    },
+    {
+     "pulse": "g34"
+    },
+    {
+     "title": "Pajamas!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Pajamas! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Then, we brush our..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "bath"
+    },
+    {
+     "show": "toothbrush",
+     "id": "g36",
+     "x": 0.38,
+     "y": 0.72,
+     "s": 0.5
+    },
+    {
+     "pulse": "g36"
+    },
+    {
+     "title": "Teeth!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Teeth! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Then, we read a..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "storybook",
+     "id": "g38",
+     "x": 0.573,
+     "y": 0.433,
+     "s": 0.45
+    },
+    {
+     "pulse": "g38"
+    },
+    {
+     "title": "Story!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Story! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Then, we put our head on the..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "pillow",
+     "id": "g40",
+     "x": 0.573,
+     "y": 0.445,
+     "s": 0.5
+    },
+    {
+     "pulse": "g40"
+    },
+    {
+     "title": "Pillow!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Pillow! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "teddy",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.698,
+     "s": 0.32
+    },
+    {
+     "show": "storybook",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.729,
+     "s": 0.36
+    },
+    {
+     "show": "nightlamp",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.699,
+     "s": 0.34
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the teddy bear, the storybook and the night light."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The storybook! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Sleepy moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do sleepy moves!"
+    ],
+    [
+     "narrator",
+     "Stretch up high, to the moon!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Big yawn! Yaaawn!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Rock the teddy, slowly, slowly."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Now lie down... and shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Bedtime song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the bedtime song!"
+    ],
+    [
+     "narrator",
+     "Pajamas on and brush, brush, brush,"
+    ],
+    [
+     "narrator",
+     "One more story, now hush, hush, hush."
+    ],
+    [
+     "narrator",
+     "Teddy and pillow, the night light glows,"
+    ],
+    [
+     "narrator",
+     "Goodnight, sleepy head, from your head to your toes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing softly with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Pajamas on and brush, brush, brush,"
+    ],
+    [
+     "narrator",
+     "One more story, now hush, hush, hush."
+    ],
+    [
+     "narrator",
+     "Teddy and pillow, the night light glows,"
+    ],
+    [
+     "narrator",
+     "Goodnight, sleepy head, from your head to your toes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we use at bedtime tonight?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "pajamas",
+     "id": "r0",
+     "x": 0.573,
+     "y": 0.399,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Pajamas! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "show": "toothbrush",
+     "id": "r1",
+     "x": 0.38,
+     "y": 0.72,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A toothbrush! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "storybook",
+     "id": "r2",
+     "x": 0.573,
+     "y": 0.433,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A storybook! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "teddy",
+     "id": "r3",
+     "x": 0.573,
+     "y": 0.389,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A teddy bear! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "pillow",
+     "id": "r4",
+     "x": 0.573,
+     "y": 0.445,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A pillow! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "show": "nightlamp",
+     "id": "r5",
+     "x": 0.3,
+     "y": 0.656,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A night light! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroom"
+    },
+    {
+     "title": "Goodnight!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Goodnight, Mama. I love you."
+    ],
+    [
+     "mama",
+     "Goodnight, Milo. I love you too. Sweet dreams!"
+    ],
+    [
+     "narrator",
+     "What do you do at bedtime? Do you have a teddy too?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we get dressed! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! Sleep tight!"
+    ]
+   ]
+  }
+ ]
+}
