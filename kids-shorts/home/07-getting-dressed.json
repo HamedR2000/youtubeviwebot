@@ -1,0 +1,1708 @@
+{
+ "id": "home-07-getting-dressed",
+ "title": "Getting Dressed with Mama!",
+ "emoji": "👕",
+ "episode": 7,
+ "series": "Mama & Milo",
+ "skill": "Clothes Words for Kids",
+ "blurb": "Good morning! Milo wants to play outside, but first he gets dressed. Mama shows him a T-shirt, pants, socks, shoes, a warm jacket and a hat. They count T-shirts, learn socks before shoes, and Milo says: I can do it myself!",
+ "learn": [
+  "clothes words",
+  "getting dressed",
+  "socks before shoes",
+  "counting to 5",
+  "trying again and asking for help"
+ ],
+ "hashtags": [
+  "gettingdressed",
+  "clothesforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "let your child try each step alone and name the clothes together: T-shirt, pants, socks, shoes, jacket, hat. Praise trying, not just finishing!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "animal-rooster",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.55
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Cock-a-doodle-doo!"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Cock-a-doodle-doo!"
+    ],
+    [
+     "narrator",
+     "Who is that? It's the rooster! The sun is up. Good morning!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Good morning!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Good morning, Milo! Did you sleep well?"
+    ],
+    [
+     "milo",
+     "Yes! Can I go outside and play?"
+    ],
+    [
+     "mama",
+     "First, we take off our pajamas and get dressed!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stretch!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Stretch up high! Good morning, arms! Good morning, toes!"
+    ],
+    [
+     "narrator",
+     "Can you stretch up high too? Big stretch!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on top?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "tshirt",
+     "id": "s0",
+     "x": 0.573,
+     "y": 0.413,
+     "s": 0.5
+    },
+    {
+     "title": "A T-shirt!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a T-shirt! A red T-shirt with a yellow star."
+    ],
+    [
+     "mama",
+     "Head through the big hole, and arms through the little holes."
+    ],
+    [
+     "milo",
+     "Head in! Arm, arm! I did it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pretend to put on a T-shirt? Head in, arm, arm!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Super star!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: T-shirt!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is Milo's T-shirt?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on our legs?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, where do my legs go?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pants",
+     "id": "s1",
+     "x": 0.573,
+     "y": 0.408,
+     "s": 0.48
+    },
+    {
+     "title": "Pants!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "These are your pants! One leg in this hole, and one leg in that hole."
+    ],
+    [
+     "milo",
+     "One leg, two legs! Pull them up! Zip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you lift one leg, and then the other leg? Up, up!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great balancing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pants!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How many legs go in the pants?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Two legs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What keeps our feet warm?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I have two socks!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "socks",
+     "id": "s2",
+     "x": 0.573,
+     "y": 0.431,
+     "s": 0.5
+    },
+    {
+     "title": "Socks!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes! Two socks, one for each foot. They match! Yellow and red."
+    ],
+    [
+     "milo",
+     "Pull, pull, pull! My toes are cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you wiggle your toes? Wiggle, wiggle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Wiggly toes!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: socks!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How many socks for two feet?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Two socks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Count the T-shirts!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! So many T-shirts on the rug!"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "ct",
+      "art": "tshirt",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.778,
+      "s": 0.2
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five T-shirts!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ct"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many T-shirts?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What do we wear outside?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I put on my shoes now?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shoes",
+     "id": "s3",
+     "x": 0.33,
+     "y": 0.719,
+     "s": 0.45
+    },
+    {
+     "title": "Shoes!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes! Socks first, then shoes! This shoe for this foot, that shoe for that foot."
+    ],
+    [
+     "milo",
+     "Push, push! Stamp, stamp! My shoes are on!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stamp your feet? Stamp, stamp, stamp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Big stamps!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: shoes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What comes first, socks or shoes?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Socks first!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What keeps us warm outside?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look out the window. Is it cold?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "jacket",
+     "id": "s4",
+     "x": 0.573,
+     "y": 0.41,
+     "s": 0.45
+    },
+    {
+     "title": "A jacket!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes, it's a cold, windy day. So we wear a warm jacket!"
+    ],
+    [
+     "mama",
+     "Arm in, arm in, and zip it up! Zzzip!"
+    ],
+    [
+     "milo",
+     "Now I'm warm like a bear!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you zip up your jacket? Zzzip, up, up, up!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and warm!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: jacket!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we wear a jacket on a cold day, or a hot day?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A cold day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on our head?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my ears are cold!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "beanie",
+     "id": "s5",
+     "x": 0.573,
+     "y": 0.441,
+     "s": 0.5
+    },
+    {
+     "title": "A warm hat!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is your warm hat. It covers your head and your ears."
+    ],
+    [
+     "milo",
+     "Pull it down! Ears are cozy! Ready to go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pull down a hat on your head? Pull, pull!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: hat!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we wear a hat?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On our head!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "I can do it!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, this is hard. My arm is stuck!"
+    ],
+    [
+     "mama",
+     "That's okay, Milo. Take a big breath. Try again, slowly."
+    ],
+    [
+     "milo",
+     "I can try again! Arm in... I did it! I can do it myself!"
+    ],
+    [
+     "mama",
+     "And if you need help, you can say: Mama, can you help me, please?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it too? I can do it!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hooray! You can do it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Where does it go?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we wear on our head?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "beanie",
+     "id": "g35",
+     "x": 0.573,
+     "y": 0.441,
+     "s": 0.5
+    },
+    {
+     "pulse": "g35"
+    },
+    {
+     "title": "A hat!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A hat! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we wear on our feet first?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "socks",
+     "id": "g37",
+     "x": 0.573,
+     "y": 0.431,
+     "s": 0.5
+    },
+    {
+     "pulse": "g37"
+    },
+    {
+     "title": "Socks!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Socks! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we wear on our legs?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pants",
+     "id": "g39",
+     "x": 0.573,
+     "y": 0.408,
+     "s": 0.48
+    },
+    {
+     "pulse": "g39"
+    },
+    {
+     "title": "Pants!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Pants! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And what goes over our socks?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shoes",
+     "id": "g41",
+     "x": 0.33,
+     "y": 0.719,
+     "s": 0.45
+    },
+    {
+     "pulse": "g41"
+    },
+    {
+     "title": "Shoes!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shoes! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "shoes",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.751,
+     "s": 0.3
+    },
+    {
+     "show": "beanie",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.748,
+     "s": 0.3
+    },
+    {
+     "show": "socks",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.743,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the shoes, the hat and the socks."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The hat! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Dress-up moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do dress-up moves!"
+    ],
+    [
+     "narrator",
+     "Head in your T-shirt! Pop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hop into your pants! Hop, hop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stamp in your shoes! Stamp, stamp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Zip up your jacket! Zzzip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Getting dressed song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the getting dressed song!"
+    ],
+    [
+     "narrator",
+     "T-shirt on, and pants go too,"
+    ],
+    [
+     "narrator",
+     "Socks on feet, and then a shoe!"
+    ],
+    [
+     "narrator",
+     "Jacket zipped and hat on tight,"
+    ],
+    [
+     "narrator",
+     "Now I'm dressed, I did it right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "T-shirt on, and pants go too,"
+    ],
+    [
+     "narrator",
+     "Socks on feet, and then a shoe!"
+    ],
+    [
+     "narrator",
+     "Jacket zipped and hat on tight,"
+    ],
+    [
+     "narrator",
+     "Now I'm dressed, I did it right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What did we wear?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we put on today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "tshirt",
+     "id": "r0",
+     "x": 0.573,
+     "y": 0.413,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A T-shirt! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "pants",
+     "id": "r1",
+     "x": 0.573,
+     "y": 0.408,
+     "s": 0.48
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Pants! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "socks",
+     "id": "r2",
+     "x": 0.573,
+     "y": 0.431,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Socks! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "shoes",
+     "id": "r3",
+     "x": 0.33,
+     "y": 0.719,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Shoes! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "jacket",
+     "id": "r4",
+     "x": 0.573,
+     "y": 0.41,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A jacket! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "beanie",
+     "id": "r5",
+     "x": 0.573,
+     "y": 0.441,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A warm hat! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Let's go out!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I'm all dressed! Let's go outside!"
+    ],
+    [
+     "mama",
+     "Well done, Milo! You did it yourself!"
+    ],
+    [
+     "narrator",
+     "What do you wear today? Can you show your shoes?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we cross the street and ride the bus! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}

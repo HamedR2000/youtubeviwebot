@@ -52,6 +52,7 @@
   <g id="bgBath"></g>
   <g id="bgClinic"></g>
   <g id="bgBedroom"></g>
+  <g id="bgBedroomDay"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -246,6 +247,24 @@ const EXTRA_ART = {
     fill: [['ellipse', { cx: 0, cy: 120, rx: 190, ry: 170, fill: '#B07A4F', ...O }], ['circle', { cx: 0, cy: -120, r: 165, fill: '#B07A4F', ...O }]],
     front: [...[-130, 130].map(x => ['circle', { cx: x, cy: -200, r: 34, fill: '#E8B98F' }]), ['ellipse', { cx: 0, cy: -60, rx: 70, ry: 50, fill: '#E8B98F' }], ['ellipse', { cx: 0, cy: -80, rx: 22, ry: 15, fill: '#3B2B4F' }],
       ['ellipse', { cx: 0, cy: 140, rx: 100, ry: 90, fill: '#E8B98F' }], ...[-150, 150].map(x => ['ellipse', { cx: x, cy: 260, rx: 60, ry: 40, fill: '#E8B98F', ...O }])], face: { y: -140, s: 0.32, mouth: false } },
+  // ---- getting dressed (Mama & Milo ep 7) ----
+  tshirt: { back: [], fill: [['path', { d: 'M -120 -200 L -280 -120 L -220 0 L -150 -30 V 200 H 150 V -30 L 220 0 L 280 -120 L 120 -200 Q 0 -140 -120 -200 Z', fill: '#FF6B6B', ...O }]],
+    front: [['path', { d: 'M 0 -60 L 24 -10 L 78 -6 L 36 28 L 50 80 L 0 52 L -50 80 L -36 28 L -78 -6 L -24 -10 Z', fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linejoin': 'round' }],
+      ['path', { d: 'M -120 -200 Q 0 -110 120 -200', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10 }], ['path', { d: 'M -110 -150 L -100 150', stroke: '#FFFFFF', 'stroke-width': 16, 'stroke-linecap': 'round', opacity: 0.45 }]], face: null },
+  pants: { back: [], fill: [['path', { d: 'M -170 -210 H 170 L 200 220 H 40 L 0 -30 L -40 220 H -200 Z', fill: '#4D96FF', ...O }]],
+    front: [['rect', { x: -170, y: -210, width: 340, height: 50, fill: '#2F6FD0', stroke: '#3B2B4F', 'stroke-width': 10 }], ['circle', { cx: 0, cy: -185, r: 13, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 6 }],
+      ['path', { d: 'M -150 -150 Q -100 -100 -60 -150 M 150 -150 Q 100 -100 60 -150', fill: 'none', stroke: '#2F6FD0', 'stroke-width': 10 }], ['path', { d: 'M -150 -110 L -170 180', stroke: '#FFFFFF', 'stroke-width': 16, 'stroke-linecap': 'round', opacity: 0.4 }]], face: null },
+  socks: { back: [], fill: [-1, 1].map(k => ['path', { d: 'M -60 -200 H 60 V 70 Q 60 150 -20 150 H -170 Q -220 150 -220 100 Q -220 40 -160 40 H -60 Z', fill: '#FFD23F', ...O, transform: `translate(${k * 150 + 60} 0)` }]),
+    front: [-1, 1].flatMap(k => [['rect', { x: -60, y: -200, width: 120, height: 45, fill: '#FF6B6B', stroke: '#3B2B4F', 'stroke-width': 8, transform: `translate(${k * 150 + 60} 0)` }],
+      ['rect', { x: -60, y: -110, width: 120, height: 34, fill: '#FF6B6B', transform: `translate(${k * 150 + 60} 0)` }], ['path', { d: 'M -220 100 Q -200 40 -150 40', fill: 'none', stroke: '#FF6B6B', 'stroke-width': 22, transform: `translate(${k * 150 + 60} 0)` }]]), face: null },
+  shoes: { back: [], fill: [-1, 1].map(k => ['path', { d: 'M -150 -110 Q -70 -125 -40 -40 Q 60 -10 130 15 Q 165 40 160 90 H -150 Z', fill: '#4CB944', ...O, transform: `translate(${k * 175} 0)` }]),
+    front: [-1, 1].flatMap(k => [['rect', { x: -160, y: 80, width: 330, height: 46, rx: 20, fill: '#FFFFFF', ...O, transform: `translate(${k * 175} 0)` }],
+      ['path', { d: 'M -60 -50 L -10 -60 M -40 -20 L 10 -30 M -20 10 L 30 0', stroke: '#FFFFFF', 'stroke-width': 12, 'stroke-linecap': 'round', transform: `translate(${k * 175} 0)` }]]), face: null },
+  jacket: { back: [], fill: [['path', { d: 'M -130 -220 L -260 -160 L -300 190 H -200 L -170 -20 V 230 H 170 V -20 L 200 190 H 300 L 260 -160 L 130 -220 Q 0 -150 -130 -220 Z', fill: '#FF9F1C', ...O }]],
+    front: [['path', { d: 'M 0 -160 V 230', stroke: '#3B2B4F', 'stroke-width': 10 }], ...[-90, 90].map(x => ['rect', { x: x - 50, y: 90, width: 100, height: 70, rx: 14, fill: '#FFB84D', stroke: '#3B2B4F', 'stroke-width': 8 }]),
+      ['path', { d: 'M -130 -220 Q -70 -150 0 -160 Q 70 -150 130 -220', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10 }], ['rect', { x: -300, y: 160, width: 100, height: 34, rx: 10, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }], ['rect', { x: 200, y: 160, width: 100, height: 34, rx: 10, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }]], face: null },
+  beanie: { back: [['circle', { cx: 0, cy: -230, r: 70, fill: '#FFFFFF', ...O }]], fill: [['path', { d: 'M -220 80 Q -230 -200 0 -205 Q 230 -200 220 80 Z', fill: '#9B5DE5', ...O }]],
+    front: [['rect', { x: -245, y: 30, width: 490, height: 110, rx: 40, fill: '#C9A0FF', ...O }], ...[-160, -80, 0, 80, 160].map(x => ['path', { d: `M ${x} 50 V 120`, stroke: '#9B5DE5', 'stroke-width': 12, 'stroke-linecap': 'round' }])], face: { y: -80, s: 0.4 } },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -583,6 +602,10 @@ function buildTown() {
     <rect x="0" y="795" width="${W}" height="285" fill="#C98F5A"/><rect x="0" y="795" width="${W}" height="14" fill="#A8723F"/>
     ${Array.from({ length: 4 }, (_, r) => `<path d="M 0 ${880 + r * 70} H ${W}" stroke="#B57D48" stroke-width="6"/>`).join('')}
     <ellipse cx="1000" cy="900" rx="330" ry="60" fill="#FFD23F" opacity="0.85" ${ol}/>`;
+  // the same bedroom in the morning: light wall, sunny window, no moon or stars (Mama & Milo ep 7)
+  $('bgBedroomDay').innerHTML = $('bgBedroom').innerHTML.replace('fill="#8C95DE"', 'fill="#BFC8F7"').replace('fill="#7681CF"', 'fill="#A9B3EE"').replace('fill="#22306B"', 'fill="#9FE0FF"')
+    .replace(/<path d="M 210 40 A[^>]*>/, '<circle cx="215" cy="70" r="40" fill="#FFD23F"/><ellipse cx="85" cy="190" rx="50" ry="24" fill="#FFFFFF"/><ellipse cx="235" cy="200" rx="40" ry="20" fill="#FFFFFF"/>')
+    .replace(/<circle cx="\d+" cy="\d+" r="(6|7)" fill="#(FFFFFF|FFF3A0)"( opacity="0.7")?\/>/g, '');
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -741,7 +764,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
