@@ -1,0 +1,1760 @@
+{
+ "id": "home-08-street-and-bus",
+ "title": "Crossing the Street & the Bus with Mama!",
+ "emoji": "🚌",
+ "episode": 8,
+ "series": "Mama & Milo",
+ "skill": "Road Safety for Kids",
+ "blurb": "Milo and Mama take the bus to Grandma's house! Milo learns to hold hands, stop, look and listen, cross at the crosswalk, wait for the green light, wait at the bus stop, show his ticket and press the stop button. Ding!",
+ "learn": [
+  "road safety words",
+  "stop, look and listen",
+  "red means stop, green means go",
+  "counting to 4",
+  "good manners on the bus"
+ ],
+ "hashtags": [
+  "roadsafety",
+  "busride",
+  "toddlerlearning"
+ ],
+ "grownups": "practice stop, look and listen every time you cross a street, and let your child tell you what the light says!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "show": "vehicle-bus",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.738,
+     "s": 0.75
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "sfx": "car_horn"
+    },
+    {
+     "title": "Beep, beep!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Beep, beep! What is big and yellow and goes on the road?"
+    ],
+    [
+     "narrator",
+     "It's the bus! Let's go on a bus ride with Mama and Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Let's go to town!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, today we take the bus to Grandma's house!"
+    ],
+    [
+     "milo",
+     "The bus! Hooray! Can I run to the bus?"
+    ],
+    [
+     "mama",
+     "No running on the street. First, hold my hand. Let's learn to be safe!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hold hands!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I hold your hand, Mama!"
+    ],
+    [
+     "narrator",
+     "On the street, we always hold a grown-up's hand. Can you hold out your hand?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "What are these stripes?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what are these white stripes?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "crosswalk",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6
+    },
+    {
+     "title": "A crosswalk!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a crosswalk! We cross the street here, on the white stripes."
+    ],
+    [
+     "milo",
+     "Like a zebra! Stripes, stripes, stripes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you walk on the stripes, step by step? Step, step, step!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Careful steps!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: crosswalk!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we cross the street?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the crosswalk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "title": "What tells us when to walk?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why is the light red?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "trafficlight",
+     "id": "s1",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "A traffic light!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's the traffic light for people. Red means stop. We wait."
+    ],
+    [
+     "mama",
+     "Green means go. We can walk, but we still look first."
+    ],
+    [
+     "milo",
+     "Red, stop! Green, go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When I say red, freeze! Red! ... Green, march, march!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great listening!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: traffic light!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does red mean?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "title": "Stop, look, listen!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Before we cross, we do three things. Stop, look, and listen!"
+    ],
+    [
+     "mama",
+     "Stop at the edge of the road."
+    ],
+    [
+     "mama",
+     "Look this way, that way, and this way again."
+    ],
+    [
+     "mama",
+     "Listen for cars. Vroom? No cars! Now we walk across, holding hands."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Your turn!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you do it too? Stop!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Look this way, look that way!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Listen! Put your hand by your ear."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great job! You are safe on the street!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Where do we wait for the bus?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why do we stop here?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "busstop",
+     "id": "s2",
+     "x": 0.33,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "A bus stop!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is the bus stop. We wait here for the bus. We stand back from the road."
+    ],
+    [
+     "milo",
+     "I wait, wait, wait. Patiently!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stand very still and wait? Still, still, still!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Super waiting!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bus stop!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we wait for the bus?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "At the bus stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Count the cars!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! Cars on the road!"
+    ],
+    [
+     "mama",
+     "Let's count them, from the bus stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cc",
+      "art": "vehicle-car",
+      "n": 4,
+      "x0": 0.24,
+      "dx": 0.17,
+      "y": 0.859,
+      "s": 0.3
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four cars! Vroom, vroom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cc"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many cars?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Here it comes!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! The bus is here!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "vehicle-bus",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.7
+    },
+    {
+     "title": "The bus!"
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes! The big yellow bus. The door opens. Swish!"
+    ],
+    [
+     "mama",
+     "We wait for the bus to stop. Then we climb on. Step, step!"
+    ],
+    [
+     "milo",
+     "Hello, bus driver!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you turn a big steering wheel, like the bus driver? Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great driving!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bus!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is the bus?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "title": "What do we show the driver?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this paper?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "busticket",
+     "id": "s4",
+     "x": 0.354,
+     "y": 0.618,
+     "s": 0.35
+    },
+    {
+     "title": "A ticket!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's our bus ticket. We show it to the driver and say thank you."
+    ],
+    [
+     "milo",
+     "Here is my ticket. Thank you, driver!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you say thank you to the driver? Thank you!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So polite!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: ticket!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we say to the driver?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Thank you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "title": "How does the bus know to stop?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, Grandma's house is next! How do we stop?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stopbutton",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.55
+    },
+    {
+     "title": "The stop button!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We press the stop button. Ding! Now the driver knows."
+    ],
+    [
+     "mama",
+     "We stay in our seat until the bus stops. Then we get off, slowly."
+    ],
+    [
+     "milo",
+     "Ding! Next stop, Grandma!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you press a big button? Press! Ding!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Ding, ding!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: stop button!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we stand up before the bus stops?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No! We wait in our seat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "title": "On the bus"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "On the bus, we sit in our seat and hold on."
+    ],
+    [
+     "mama",
+     "We use a quiet voice, and we look out the window."
+    ],
+    [
+     "milo",
+     "I see houses! I see trees! Quiet voice. Shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "title": "Stop or go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Stop, or go?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "show": "trafficlight",
+     "id": "g35",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "Stop or go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The light is red. Stop, or go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g35"
+    },
+    {
+     "title": "Stop!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Stop! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "show": "trafficlight",
+     "id": "g37",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "Stop or go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The light is green, and no cars. Stop, or go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g37"
+    },
+    {
+     "title": "Go!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Go! Walk slowly. Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "show": "trafficlight",
+     "id": "g39",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "Stop or go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A car is coming! Stop, or go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g39"
+    },
+    {
+     "title": "Stop!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Stop! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "show": "trafficlight",
+     "id": "g41",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    },
+    {
+     "title": "Stop or go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The bus is stopped, and the door is open. Stop, or go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g41"
+    },
+    {
+     "title": "Go!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Go! Step on carefully. Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "busticket",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.841,
+     "s": 0.28
+    },
+    {
+     "show": "vehicle-car",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.836,
+     "s": 0.3
+    },
+    {
+     "show": "busstop",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.788,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the ticket, the car and the bus stop."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The car! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Bus moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do bus moves!"
+    ],
+    [
+     "narrator",
+     "Turn the wheel, round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Beep the horn! Beep, beep!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bounce in your seat! Bump, bump!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Press the button! Ding!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "title": "Bus song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the bus song!"
+    ],
+    [
+     "narrator",
+     "Stop and look and listen too,"
+    ],
+    [
+     "narrator",
+     "Hold a hand, the light turns green for you!"
+    ],
+    [
+     "narrator",
+     "Wait at the stop, then step inside,"
+    ],
+    [
+     "narrator",
+     "Sit in your seat, and enjoy the ride!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Stop and look and listen too,"
+    ],
+    [
+     "narrator",
+     "Hold a hand, the light turns green for you!"
+    ],
+    [
+     "narrator",
+     "Wait at the stop, then step inside,"
+    ],
+    [
+     "narrator",
+     "Sit in your seat, and enjoy the ride!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see on our trip today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "crosswalk",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.9,
+     "s": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A crosswalk! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "street"
+    },
+    {
+     "show": "trafficlight",
+     "id": "r1",
+     "x": 0.3,
+     "y": 0.681,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A traffic light! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "busstop",
+     "id": "r2",
+     "x": 0.33,
+     "y": 0.681,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bus stop! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "vehicle-bus",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.7
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The bus! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "show": "busticket",
+     "id": "r4",
+     "x": 0.354,
+     "y": 0.618,
+     "s": 0.35
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A ticket! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "busin"
+    },
+    {
+     "show": "stopbutton",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The stop button! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Hello, Grandma!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "We are here! We crossed the street safely and rode the bus!"
+    ],
+    [
+     "mama",
+     "Well done, Milo! You were so careful!"
+    ],
+    [
+     "narrator",
+     "Do you ride the bus? What do you see out the window?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we clean up the living room! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
