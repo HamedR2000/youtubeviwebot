@@ -1,0 +1,1005 @@
+{
+ "id": "town-05-rainy-day",
+ "title": "A Rainy Day in Doodle Town",
+ "emoji": "☔",
+ "episode": 5,
+ "series": "Doodle Town",
+ "skill": "Weather Words & Sharing for Kids",
+ "blurb": "Drip, drop! It's raining in Doodle Town and the picnic must wait. The friends count raindrops, learn rain words, Rory shares his umbrella with Tiny, Smudge says sorry for a big splash, and the sun brings a rainbow!",
+ "learn": [
+  "rain words",
+  "counting to 5",
+  "sharing",
+  "saying sorry",
+  "rainbow colors"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "rainyday",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "rain"
+    },
+    {
+     "enter": "tiny",
+     "x": 0.42
+    },
+    {
+     "show": "raincloud",
+     "id": "cl",
+     "x": 0.67,
+     "y": 0.3,
+     "s": 0.4
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "title": "Drip, drop!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "cam": {
+      "x": 0.48,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Drip, drop! Drip, drop! What is that?"
+    ],
+    [
+     "tiny",
+     "Water is falling from the sky! Is it raining?"
+    ],
+    [
+     "narrator",
+     "Yes, Tiny! It's raining in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "tiny"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.1
+    },
+    {
+     "enter": "ellie",
+     "x": 0.24
+    },
+    {
+     "enter": "tiny",
+     "x": 0.38
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.76
+    },
+    {
+     "enter": "smudge",
+     "x": 0.9
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Lots of friends in Doodle Town! Let's play in Doodle Town!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "bg": "rain"
+    },
+    {
+     "show": "raincloud",
+     "id": "cl2",
+     "x": 0.5,
+     "y": 0.18,
+     "s": 0.5
+    },
+    {
+     "mood": "ellie",
+     "m": "sad"
+    },
+    {
+     "title": "Oh no, rain!"
+    },
+    {
+     "cam": {
+      "x": 0.3,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Oh no! It's raining! We wanted a picnic in the park today."
+    ],
+    [
+     "narrator",
+     "How does Ellie feel? Happy, or sad?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Ellie feels sad. That's okay. Sometimes plans change."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "title": "Rain is good!"
+    },
+    {
+     "cam": {
+      "x": 0.15,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Don't be sad, Ellie! Rain is good, too."
+    ],
+    [
+     "penny",
+     "Rain gives the flowers a drink, and makes puddles for the ducks!"
+    ],
+    [
+     "ellie",
+     "Really? Then let's play in the rain!"
+    ],
+    [
+     "narrator",
+     "Can you make rain with your fingers? Drip, drop, drip, drop!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "cl2"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "title": "Count the raindrops!"
+    },
+    {
+     "count": {
+      "id": "drop",
+      "art": "raindrop",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.42,
+      "s": 0.25
+     },
+     "sfx": "splash"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five raindrops! Drip, drop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "drop"
+    },
+    {
+     "title": "What do we wear?"
+    },
+    {
+     "cam": {
+      "x": 0.76,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Wait, friends! In the rain, we wear rain things! Let me show you."
+    ],
+    [
+     "narrator",
+     "What do we wear in the rain? Let's see!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "abc-u",
+     "id": "u1",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 0.5
+    },
+    {
+     "pulse": "u1"
+    },
+    {
+     "title": "An umbrella!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.55,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "An umbrella! Open it up, and the rain bounces off. Pop!"
+    ],
+    [
+     "narrator",
+     "Say it with me: umbrella!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you open a big umbrella? Pop!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "u1"
+    },
+    {
+     "show": "rainboots",
+     "id": "bt",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.45
+    },
+    {
+     "pulse": "bt"
+    },
+    {
+     "title": "Rain boots!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.62,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Rain boots! Big yellow boots, for big wet puddles."
+    ],
+    [
+     "narrator",
+     "Say it with me: rain boots!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you stomp in your boots? Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "bt"
+    },
+    {
+     "show": "jacket",
+     "id": "rc",
+     "x": 0.5,
+     "y": 0.764,
+     "s": 0.45
+    },
+    {
+     "tint": {
+      "id": "rc",
+      "colors": [
+       "#FFD23F"
+      ]
+     }
+    },
+    {
+     "pulse": "rc"
+    },
+    {
+     "title": "A raincoat!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "And a raincoat! It keeps you dry, like a duck."
+    ],
+    [
+     "narrator",
+     "Say it with me: raincoat!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Quack, quack! Nice and dry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "rc"
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "show": "abc-u",
+     "id": "ru",
+     "x": 0.64,
+     "y": 0.711,
+     "s": 0.62
+    },
+    {
+     "move": "rory",
+     "x": 0.66
+    },
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "title": "Brrr!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I have my big umbrella! I'm nice and dry."
+    ],
+    [
+     "tiny",
+     "Brrr! I don't have an umbrella. I'm all wet!"
+    ],
+    [
+     "narrator",
+     "Oh no! Tiny is wet and cold. What can Rory do?"
+    ],
+    [
+     "pause",
+     "3"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "tiny",
+     "x": 0.6
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "mood": "rory",
+     "m": "happy"
+    },
+    {
+     "title": "Let's share!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": {
+      "x": 0.63,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Tiny! Come under my umbrella. Let's share!"
+    ],
+    [
+     "tiny",
+     "Thank you, Rory! Now we are both dry!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Let's share!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sharing is kind!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "puddle",
+     "id": "pd",
+     "x": 0.42,
+     "y": 0.88,
+     "s": 0.5
+    },
+    {
+     "move": "smudge",
+     "x": 0.42
+    },
+    {
+     "enter": "pip",
+     "x": 0.3
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "A puddle!"
+    },
+    {
+     "cam": {
+      "x": 0.38,
+      "y": 0.62,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "A puddle! Watch this! One, two, three... JUMP!"
+    ],
+    [
+     "narrator",
+     "Splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "sfx": "splash"
+    },
+    {
+     "pulse": "pd"
+    },
+    {
+     "mood": "pip",
+     "m": "sad"
+    },
+    {
+     "title": "Splash!"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Smudge! You splashed me! Now I'm all wet!"
+    ],
+    [
+     "narrator",
+     "How does Pip feel?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pip feels a little sad."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "title": "Sorry, Pip!"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Oh! I'm sorry, Pip. I didn't look. Next time I will jump far from my friends."
+    ],
+    [
+     "pip",
+     "That's okay, Smudge. Thank you for saying sorry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "title": "Puddle jumping!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it with Smudge? I'm sorry!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Now, let's all jump in the puddle, far from our friends! Ready?"
+    ],
+    [
+     "narrator",
+     "One, two, three, jump! Splash!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Again! Jump! Splash!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "pd"
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Rain song!"
+    },
+    {
+     "enter": "ellie",
+     "x": 0.18
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "gigi",
+     "x": 0.8
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "tiny",
+     "x": 0.3
+    },
+    {
+     "move": "pip",
+     "x": 0.56
+    },
+    {
+     "move": "rory",
+     "x": 0.68
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the rain song!"
+    ],
+    [
+     "narrator",
+     "Drip, drop, the rain is here!"
+    ],
+    [
+     "narrator",
+     "Umbrellas up, we have no fear!"
+    ],
+    [
+     "narrator",
+     "Boots on feet, we stomp, stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "In the puddles, jump, jump, jump!"
+    ],
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Drip, drop, the rain is here!"
+    ],
+    [
+     "narrator",
+     "Umbrellas up, we have no fear!"
+    ],
+    [
+     "narrator",
+     "Boots on feet, we stomp, stomp, stomp!"
+    ],
+    [
+     "narrator",
+     "In the puddles, jump, jump, jump!"
+    ]
+   ],
+   "min": 24
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "rainbow",
+     "id": "rb",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.6
+    },
+    {
+     "pulse": "rb"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "title": "The sun is back!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! The rain stopped! The sun is back!"
+    ],
+    [
+     "ellie",
+     "And look up! A rainbow!"
+    ],
+    [
+     "narrator",
+     "Wow! After the rain, we can see a rainbow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Rainbow colors!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.35,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's say the colors! Red!"
+    ],
+    [
+     "narrator",
+     "Orange!"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ],
+    [
+     "narrator",
+     "Green!"
+    ],
+    [
+     "narrator",
+     "Blue!"
+    ],
+    [
+     "narrator",
+     "Purple!"
+    ],
+    [
+     "pause",
+     "1"
+    ],
+    [
+     "narrator",
+     "Can you draw a rainbow in the air with your finger? Swoosh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Picnic time!"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "confetti": 5
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Now we can have our picnic! The rain was fun, too!"
+    ],
+    [
+     "penny",
+     "Rain, puddles, and a rainbow! What a great day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we counted five raindrops."
+    ],
+    [
+     "narrator",
+     "We learned rain words: umbrella, rain boots and raincoat."
+    ],
+    [
+     "narrator",
+     "Rory shared his umbrella, and Smudge said sorry."
+    ],
+    [
+     "narrator",
+     "And we saw a rainbow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "rb"
+    },
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "gigi",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.8,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Oh no! The bridge is broken! Can we fix it with shapes?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Bye bye, friends!"
+    ],
+    [
+     "rory",
+     "Remember: share with your friends! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
