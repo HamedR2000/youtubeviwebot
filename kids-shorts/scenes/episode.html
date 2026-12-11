@@ -55,6 +55,7 @@
   <g id="bgBedroomDay"></g>
   <g id="bgStreet"></g>
   <g id="bgBusIn"></g>
+  <g id="bgRain"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -288,6 +289,18 @@ const EXTRA_ART = {
     fill: [['rect', { x: -110, y: -170, width: 220, height: 220, rx: 40, fill: '#FFFFFF', ...O }]],
     front: [['circle', { cx: 0, cy: -80, r: 66, fill: '#FF4D4D', stroke: '#3B2B4F', 'stroke-width': 10 }], ['ellipse', { cx: -20, cy: -105, rx: 22, ry: 12, fill: '#FFFFFF', opacity: 0.7 }],
       ['text', { x: 0, y: 30, 'text-anchor': 'middle', 'font-size': 44, 'font-family': 'Fredoka, sans-serif', 'font-weight': 700, fill: '#E63946' }, 'STOP']], face: null },
+  // ---- rainy day (Doodle Town ep 5) ----
+  raincloud: { back: [], fill: [['path', { d: 'M -280 100 Q -360 100 -350 20 Q -340 -60 -250 -50 Q -240 -170 -110 -160 Q -40 -250 70 -190 Q 190 -230 230 -110 Q 350 -110 340 0 Q 340 100 260 100 Z', fill: '#C9D3E0', ...O }]],
+    front: [...[-180, -40, 100, 230].map((x, i) => ['path', { d: `M ${x} ${150 + (i % 2) * 40} q 14 30 0 46 q -14 -16 0 -46 Z`, fill: '#4D96FF', stroke: '#3B2B4F', 'stroke-width': 6 }])], face: { y: -20, s: 0.5 } },
+  raindrop: { back: [], fill: [['path', { d: 'M 0 -230 Q 150 -20 150 60 Q 150 170 0 170 Q -150 170 -150 60 Q -150 -20 0 -230 Z', fill: '#4D96FF', ...O }]],
+    front: [['ellipse', { cx: -60, cy: 20, rx: 26, ry: 50, fill: '#FFFFFF', opacity: 0.6 }]], face: { y: 70, s: 0.42 } },
+  puddle: { back: [], fill: [['ellipse', { cx: 0, cy: 0, rx: 320, ry: 80, fill: '#7FC8F8', ...O }]],
+    front: [['ellipse', { cx: -120, cy: -20, rx: 80, ry: 16, fill: '#FFFFFF', opacity: 0.7 }], ['ellipse', { cx: 140, cy: 20, rx: 50, ry: 10, fill: '#FFFFFF', opacity: 0.5 }]], face: null },
+  rainboots: { back: [], fill: [-1, 1].map(k => ['path', { d: 'M -70 -230 H 70 V 60 L 150 80 Q 190 95 190 140 V 160 H -90 V -230 Z', fill: '#FFD23F', ...O, transform: `translate(${k * 190 - 40} 0)` }]),
+    front: [-1, 1].flatMap(k => [['rect', { x: -100, y: 130, width: 300, height: 40, rx: 14, fill: '#E63946', stroke: '#3B2B4F', 'stroke-width': 10, transform: `translate(${k * 190 - 40} 0)` }],
+      ['rect', { x: -78, y: -240, width: 156, height: 40, rx: 14, fill: '#E63946', stroke: '#3B2B4F', 'stroke-width': 10, transform: `translate(${k * 190 - 40} 0)` }], ['path', { d: 'M -40 -180 V 40', stroke: '#FFFFFF', 'stroke-width': 16, 'stroke-linecap': 'round', opacity: 0.5, transform: `translate(${k * 190 - 40} 0)` }]]), face: null },
+  rainbow: { back: [], fill: [['#FF4D4D', 330], ['#FF9F1C', 296], ['#FFD23F', 262], ['#4CB944', 228], ['#4D96FF', 194], ['#9B5DE5', 160]].map(([c, r]) => ['path', { d: `M ${-r} 120 A ${r} ${r} 0 0 1 ${r} 120`, fill: 'none', stroke: c, 'stroke-width': 36 }]),
+    front: [[-245, 130], [245, 130]].flatMap(([x, y]) => [[-60, 0, 60], [0, -30, 70], [60, 0, 60]].map(([dx, dy, r]) => ['circle', { cx: x + dx, cy: y + dy, r, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 10 }])), face: null },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -628,7 +641,7 @@ function buildTown() {
   // the same bedroom in the morning: light wall, sunny window, no moon or stars (Mama & Milo ep 7)
   $('bgBedroomDay').innerHTML = $('bgBedroom').innerHTML.replace('fill="#8C95DE"', 'fill="#BFC8F7"').replace('fill="#7681CF"', 'fill="#A9B3EE"').replace('fill="#22306B"', 'fill="#9FE0FF"')
     .replace(/<path d="M 210 40 A[^>]*>/, '<circle cx="215" cy="70" r="40" fill="#FFD23F"/><ellipse cx="85" cy="190" rx="50" ry="24" fill="#FFFFFF"/><ellipse cx="235" cy="200" rx="40" ry="20" fill="#FFFFFF"/>')
-    .replace(/<circle cx="\d+" cy="\d+" r="(6|7)" fill="#(FFFFFF|FFF3A0)"( opacity="0.7")?\/>/g, '');
+    .replace(/<circle cx="\d+" cy="\d+" r="(6|7)" fill="#(FFFFFF|FFF3A0)"( opacity="0.7")?(\/>|><\/circle>)/g, '');
   // the town street with a zebra crossing and a bus stop (Mama & Milo ep 8)
   $('bgStreet').innerHTML = $('bgTown').innerHTML
     + Array.from({ length: 6 }, (_, i) => `<rect x="${700 + i * 90}" y="900" width="50" height="170" rx="6" fill="#FFFFFF" opacity="0.95"/>`).join('');
@@ -644,6 +657,10 @@ function buildTown() {
     ${[460, 940, 1420].map(x => `<rect x="${x - 14}" y="70" width="28" height="900" rx="14" fill="#FFD23F" ${ol}/>`).join('')}
     <rect x="0" y="800" width="${W}" height="280" fill="#7C8AA5"/><rect x="0" y="800" width="${W}" height="14" fill="#5E6B85"/>
     ${Array.from({ length: 12 }, (_, i) => `<circle cx="${80 + i * 160}" cy="950" r="10" fill="#6A7894"/>`).join('')}`;
+  // Doodle Town on a rainy day: grey sky, no sun, puddles and falling drops (Doodle Town ep 5)
+  $('bgRain').innerHTML = $('bgTown').innerHTML.replace('fill="url(#sky)"', 'fill="#A9B8CC"').replace(/<circle cx="1760" cy="140" r="80" fill="#FFD23F"(\/>|><\/circle>)/, '')
+    + [[300, 990, 150], [1000, 1010, 190], [1650, 985, 140]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.2}" fill="#8FCBF2" opacity="0.85"/>`).join('')
+    + `<g id="rainDrops">${Array.from({ length: 70 }, (_, i) => { const x = (i * 137) % W, y = ((i * 251) % 1620) - 540; return `<path d="M ${x} ${y} l -8 34" stroke="#E8F4FF" stroke-width="6" stroke-linecap="round" opacity="0.8"/>`; }).join('')}</g>`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -802,7 +819,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
@@ -816,6 +833,7 @@ function render(t) {
   $('bus').style.display = onRoad ? '' : 'none';
   $('chars').style.display = onRoad ? 'none' : '';
   if (cur === 'beach') $('beachWaves').setAttribute('transform', `translate(${-((t * 40) % 160)} ${Math.sin(t * 1.4) * 8})`);
+  if (cur === 'rain') $('rainDrops').setAttribute('transform', `translate(${-(t * 60) % 137} ${(t * 900) % 540})`);
   if (cur === 'sea') [...$('seaBubbles').children].forEach((c, i) => c.setAttribute('cy', H - ((t * (60 + i * 7) + i * 97) % (H + 60))));
   const sc = document.getElementById('skyClouds'); if (sc) sc.setAttribute('transform', `translate(${Math.sin(t * 0.2) * 40} 0)`);
 
