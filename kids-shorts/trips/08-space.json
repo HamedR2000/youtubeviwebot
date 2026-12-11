@@ -1,0 +1,1208 @@
+{
+ "id": "trip-08-space",
+ "title": "Let's Go to Space!",
+ "emoji": "🚀",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "space words",
+  "the moon and the Earth",
+  "planets",
+  "counting to 5",
+  "staying with your team"
+ ],
+ "hashtags": [
+  "space",
+  "spaceforkids",
+  "fieldtrip"
+ ],
+ "grownups": "look at the moon together tonight and count the stars you can see! Do a big countdown and blast off together.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "moon"
+    },
+    {
+     "show": "rocket",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.656,
+     "s": 0.85
+    },
+    {
+     "title": "5, 4, 3, 2, 1..."
+    },
+    {
+     "sfx": "drum"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Five! Four! Three! Two! One!"
+    ],
+    [
+     "narrator",
+     "Blast off! Whoosh! Let's go to the moon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to space!"
+    ],
+    [
+     "coco",
+     "To the moon? Wow!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus to the space center!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To the space center!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to the rocket!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "I can see a big rocket!"
+    ],
+    [
+     "penny",
+     "Helmets on! Let's fly to the moon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "moon"
+    },
+    {
+     "title": "The moon!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are on the moon! The moon is grey, and it has big holes called craters."
+    ],
+    [
+     "narrator",
+     "Look up! The sky is dark, with lots of stars."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What flies to space?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is big and tall, and flies up to space?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rocket",
+     "id": "s0",
+     "x": 0.46,
+     "y": 0.668,
+     "s": 0.8
+    },
+    {
+     "title": "A rocket!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A rocket!"
+    ],
+    [
+     "narrator",
+     "A rocket flies up, up, up, very fast, all the way to space."
+    ],
+    [
+     "narrator",
+     "Fire comes out the bottom. Whoosh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you be a rocket? Hands together, crouch down, and blast off!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great blast off!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: rocket!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does a rocket go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "To space!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What do astronauts wear?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What do space explorers wear on their heads?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "spacehelmet",
+     "id": "s1",
+     "x": 0.46,
+     "y": 0.728,
+     "s": 0.55
+    },
+    {
+     "title": "A space helmet!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A space helmet!"
+    ],
+    [
+     "narrator",
+     "Space explorers are called astronauts."
+    ],
+    [
+     "narrator",
+     "There is no air in space, so astronauts wear a helmet and a space suit."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you put on a big helmet? Click! Now you are an astronaut!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hello, astronaut!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: astronaut!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we call space explorers?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Astronauts!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What is that blue ball?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is big, blue and green, far away in the sky?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "earth",
+     "id": "s2",
+     "x": 0.46,
+     "y": 0.4,
+     "s": 0.6
+    },
+    {
+     "title": "The Earth!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The Earth!"
+    ],
+    [
+     "narrator",
+     "The Earth is our home! The blue is water, and the green is land."
+    ],
+    [
+     "narrator",
+     "We live on the Earth. Hello, home!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you wave to the Earth? Hello, Earth! Wave, wave!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hello, home!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: Earth!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we live?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the Earth!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What has a ring?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which planet has a big ring around it?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "saturn",
+     "id": "s3",
+     "x": 0.46,
+     "y": 0.4,
+     "s": 0.6
+    },
+    {
+     "title": "Saturn!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Saturn!"
+    ],
+    [
+     "narrator",
+     "Saturn is a planet. It has a big ring around it, made of ice and rocks."
+    ],
+    [
+     "narrator",
+     "Saturn is very, very far away."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you spin around, like a ring? Spin, spin!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Super spinning!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: Saturn!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does Saturn have around it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A ring!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Count the stars!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! Big shiny stars! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "twinkle",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.3,
+      "s": 0.22
+     }
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five twinkly stars!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many stars?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Super counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Moon jumps!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "On the moon, we are very light. We can jump so high!"
+    ],
+    [
+     "narrator",
+     "Let's do slow, floaty moon jumps! Jump... and float down, slowly."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Again! Jump... and float..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stay with your team!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Astronauts always stay with their team, and listen to the captain."
+    ],
+    [
+     "narrator",
+     "When we go out, we stay with our grown-up. Can you give a thumbs up?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great team!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "rocket",
+     "id": "m0",
+     "x": 0.25,
+     "y": 0.764,
+     "s": 0.4
+    },
+    {
+     "show": "spacehelmet",
+     "id": "m1",
+     "x": 0.46,
+     "y": 0.769,
+     "s": 0.38
+    },
+    {
+     "show": "saturn",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.45,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the rocket, the space helmet and Saturn."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The space helmet! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Astronaut moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's be astronauts!"
+    ],
+    [
+     "narrator",
+     "Put on your helmet! Click!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Count down! Five, four, three, two, one!"
+    ],
+    [
+     "pause",
+     "1"
+    ],
+    [
+     "narrator",
+     "Blast off! Jump up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Float in space! Wiggle, wiggle, slowly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Space song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the space song!"
+    ],
+    [
+     "narrator",
+     "Zoom, zoom, zoom, we're going to the moon!"
+    ],
+    [
+     "narrator",
+     "Count to five and blast off soon!"
+    ],
+    [
+     "narrator",
+     "Stars so bright and planets too,"
+    ],
+    [
+     "narrator",
+     "The Earth is home for me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Zoom, zoom, zoom, we're going to the moon!"
+    ],
+    [
+     "narrator",
+     "Count to five and blast off soon!"
+    ],
+    [
+     "narrator",
+     "Stars so bright and planets too,"
+    ],
+    [
+     "narrator",
+     "The Earth is home for me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see in space today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "rocket",
+     "id": "r0",
+     "x": 0.46,
+     "y": 0.668,
+     "s": 0.72
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A rocket! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "spacehelmet",
+     "id": "r1",
+     "x": 0.46,
+     "y": 0.728,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A space helmet! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "earth",
+     "id": "r2",
+     "x": 0.46,
+     "y": 0.4,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The Earth! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "saturn",
+     "id": "r3",
+     "x": 0.46,
+     "y": 0.4,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Saturn! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, moon!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What an amazing trip!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing in space?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the moon jumps! Boing, boing!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}

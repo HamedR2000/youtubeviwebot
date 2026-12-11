@@ -56,6 +56,7 @@
   <g id="bgStreet"></g>
   <g id="bgBusIn"></g>
   <g id="bgRain"></g>
+  <g id="bgMoon"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -301,6 +302,21 @@ const EXTRA_ART = {
       ['rect', { x: -78, y: -240, width: 156, height: 40, rx: 14, fill: '#E63946', stroke: '#3B2B4F', 'stroke-width': 10, transform: `translate(${k * 190 - 40} 0)` }], ['path', { d: 'M -40 -180 V 40', stroke: '#FFFFFF', 'stroke-width': 16, 'stroke-linecap': 'round', opacity: 0.5, transform: `translate(${k * 190 - 40} 0)` }]]), face: null },
   rainbow: { back: [], fill: [['#FF4D4D', 330], ['#FF9F1C', 296], ['#FFD23F', 262], ['#4CB944', 228], ['#4D96FF', 194], ['#9B5DE5', 160]].map(([c, r]) => ['path', { d: `M ${-r} 120 A ${r} ${r} 0 0 1 ${r} 120`, fill: 'none', stroke: c, 'stroke-width': 36 }]),
     front: [[-245, 130], [245, 130]].flatMap(([x, y]) => [[-60, 0, 60], [0, -30, 70], [60, 0, 60]].map(([dx, dy, r]) => ['circle', { cx: x + dx, cy: y + dy, r, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 10 }])), face: null },
+  // ---- space trip (trip 08) ----
+  rocket: { back: [-1, 1].map(k => ['path', { d: `M ${k * 115} 60 L ${k * 230} 250 L ${k * 115} 230 Z`, fill: '#FF6B6B', ...O }]),
+    fill: [['path', { d: 'M 0 -330 Q 140 -200 120 100 L 115 240 H -115 L -120 100 Q -140 -200 0 -330 Z', fill: '#FFFFFF', ...O }]],
+    front: [['path', { d: 'M 0 -330 Q 70 -268 98 -190 H -98 Q -70 -268 0 -330 Z', fill: '#FF6B6B', ...O }], ['circle', { cy: -60, r: 66, fill: '#7FD3FF', ...O }],
+      ['rect', { x: -80, y: 150, width: 160, height: 40, rx: 12, fill: '#4D96FF', stroke: '#3B2B4F', 'stroke-width': 8 }], ['path', { d: 'M -60 -120 Q -90 0 -70 120', fill: 'none', stroke: '#E3E8F2', 'stroke-width': 16, 'stroke-linecap': 'round' }]], face: { y: -60, s: 0.3 } },
+  spacehelmet: { back: [], fill: [['rect', { x: -170, y: 170, width: 340, height: 90, rx: 30, fill: '#C9CED6', ...O }], ['circle', { cx: 0, cy: -20, r: 230, fill: '#FFFFFF', ...O }]],
+    front: [['ellipse', { cx: 0, cy: -10, rx: 165, ry: 140, fill: '#2B3A8C', ...O }], ['path', { d: 'M -110 -70 Q -80 -120 -20 -125', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.7 }],
+      ['rect', { x: 150, y: -60, width: 70, height: 90, rx: 16, fill: '#FF6B6B', stroke: '#3B2B4F', 'stroke-width': 8 }]], face: { y: 10, s: 0.42 } },
+  earth: { back: [['circle', { r: 280, fill: '#4D96FF', opacity: 0.18 }]], fill: [['circle', { r: 230, fill: '#4D96FF', ...O }]],
+    front: [['path', { d: 'M -170 -110 Q -110 -190 -30 -150 Q 20 -110 -40 -60 Q -100 -20 -150 -50 Z', fill: '#4CB944' }], ['path', { d: 'M 60 20 Q 150 -20 190 60 Q 170 150 90 160 Q 40 110 60 20 Z', fill: '#4CB944' }],
+      ['path', { d: 'M -140 90 Q -90 70 -60 110 Q -90 150 -140 130 Z', fill: '#4CB944' }], ['ellipse', { cx: 0, cy: -200, rx: 70, ry: 18, fill: '#FFFFFF', opacity: 0.85 }]], face: { y: 10, s: 0.48 } },
+  saturn: { back: [['ellipse', { cx: 0, cy: 0, rx: 340, ry: 85, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 46, transform: 'rotate(-12)' }], ['ellipse', { cx: 0, cy: 0, rx: 340, ry: 85, fill: 'none', stroke: '#E8A55C', 'stroke-width': 28, transform: 'rotate(-12)' }]],
+    fill: [['circle', { r: 175, fill: '#FFC93C', ...O }]],
+    front: [['path', { d: 'M -165 -50 Q 0 -20 165 -50 M -172 40 Q 0 70 172 40', fill: 'none', stroke: '#F2A93B', 'stroke-width': 22 }],
+      ['path', { d: 'M -340 0 A 340 85 0 0 0 340 0', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 46, transform: 'rotate(-12)' }], ['path', { d: 'M -340 0 A 340 85 0 0 0 340 0', fill: 'none', stroke: '#E8A55C', 'stroke-width': 28, transform: 'rotate(-12)' }]], face: { y: -10, s: 0.45 } },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -661,6 +677,11 @@ function buildTown() {
   $('bgRain').innerHTML = $('bgTown').innerHTML.replace('fill="url(#sky)"', 'fill="#A9B8CC"').replace(/<circle cx="1760" cy="140" r="80" fill="#FFD23F"(\/>|><\/circle>)/, '')
     + [[300, 990, 150], [1000, 1010, 190], [1650, 985, 140]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.2}" fill="#8FCBF2" opacity="0.85"/>`).join('')
     + `<g id="rainDrops">${Array.from({ length: 70 }, (_, i) => { const x = (i * 137) % W, y = ((i * 251) % 1620) - 540; return `<path d="M ${x} ${y} l -8 34" stroke="#E8F4FF" stroke-width="6" stroke-linecap="round" opacity="0.8"/>`; }).join('')}</g>`;
+  // on the moon: starry sky and grey ground with craters (trip 08 space; the Earth is shown as a prop)
+  $('bgMoon').innerHTML = `<rect width="${W}" height="${H}" fill="#1B1F4A"/><rect width="${W}" height="420" fill="#141738"/>
+    ${Array.from({ length: 60 }, (_, i) => `<circle cx="${(i * 197) % W}" cy="${(i * 89) % 700}" r="${2 + (i % 3) * 2}" fill="#FFFFFF" opacity="${0.5 + (i % 4) * 0.12}"/>`).join('')}
+    <path d="M 0 780 C 400 740 900 800 1300 760 C 1600 735 1800 770 1920 750 L 1920 1080 L 0 1080 Z" fill="#C9CED6" ${ol}/>
+    ${[[240, 860, 110], [880, 1000, 150], [1500, 880, 120], [1200, 820, 60], [520, 990, 70]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.28}" fill="#A9B0BC"/><ellipse cx="${x}" cy="${y - r * 0.06}" rx="${r * 0.8}" ry="${r * 0.2}" fill="#9097A5"/>`).join('')}`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -819,7 +840,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
