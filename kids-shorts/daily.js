@@ -22,6 +22,7 @@ const { buildSong } = require('./song');
 const { renderThumbnail } = require('./thumbnail');
 const { pickCompilation, pickFreshCompilation, buildCompilation } = require('./compile');
 const { buildBedtime } = require('./bedtime');
+const { buildMarble, buildMarbleMix, marbleLearn, SHAPE_WORD, listOf, MODELS: MARBLE_MODELS } = require('./marble');
 
 const a = process.argv.slice(2);
 const flag = (n, d) => (a.includes(n) ? a[a.indexOf(n) + 1] : d);
@@ -72,6 +73,7 @@ const HASH = {
   home: ['mamaandmilo', 'everydaylife', 'firstwords'],
   series: ['doodletown', 'cartoonseries'],
   song: ['kidssongs', 'songsforkids', 'singalong', 'toddlersongs'],
+  marble: ['marblerace', 'marblerun', 'whowins', 'satisfying', 'learncolors', 'colorsforkids', 'shapesforkids'],
 };
 
 function episodeMetadata(ep) {
@@ -191,6 +193,54 @@ function seriesMetadata(ep, sounds) {
 
 // songs (every 2 days, on the days without a trip): routines, home, drawing, places
 // the vertical Short cut from a song: points to the full song ({{FULL_URL}} is filled in by upload.py)
+// marble race Short ("Who wins?"): one model a day from marble/models.js
+function marbleMetadata(model, tl, sounds) {
+  const shapes = model.shapes.map(x => SHAPE_WORD[x] || x);
+  return {
+    title: `Who Wins? 🏁 ${model.title} Marble Race | Doodle Pals #shorts`.slice(0, 100),
+    description: [
+      `Who wins the ${model.title} marble race? 🏁 Pick a color: ${listOf(model.marbles.map(c => c.toLowerCase()))}!`,
+      `Watch the track being built with ${listOf(shapes)}, then count down 3-2-1 and cheer for your marble!`,
+      '',
+      `🎯 What your child learns: ${marbleLearn(model).join(', ')}.`,
+      'Every bounce plays a note of a children\'s tune. Gentle, satisfying races for kids aged 2–6 — a new race every day!',
+      '',
+      'Grown-ups: ask your little one to pick a color before the race, and name the shapes together. 💛',
+      ...soundCredits(sounds),
+      '',
+      tags('shorts', 'marblerace', 'whowins', 'doodlepals', model.shapes.map(x => SHAPE_WORD[x] || x), HASH.marble, HASH.story),
+    ].join('\n'),
+    tags: ['marble race', 'marble run', 'who wins', 'satisfying video for kids', 'learn colors', 'shapes for kids', ...shapes, 'kids cartoon', 'Doodle Pals', 'shorts'],
+    categoryId: '27',
+    madeForKids: true,
+  };
+}
+
+function marbleMixMetadata(mix, sounds) {
+  const fmt = x => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, '0')}`;
+  const n = mix.races.length;
+  return {
+    title: `Who Wins? 🏁 ${n} Marble Races for Kids | Satisfying Color Race | Doodle Pals`.slice(0, 100),
+    description: [
+      `${n} marble races in a row! 🏁 Pick a color before each race and see who wins. Every track is built from a different family of shapes.`,
+      '',
+      `🎯 What your child learns: colors, shapes, counting and guessing — while every bounce plays a children's tune.`,
+      'Gentle, satisfying races for kids aged 2–6.',
+      '',
+      '⏱️ Races:',
+      ...mix.chapters.map(c => `${fmt(c.t)} ${c.title}`),
+      '',
+      'Grown-ups: pause before each race and let your child pick a marble. 💛',
+      ...soundCredits(sounds),
+      '',
+      tags('marblerace', 'whowins', 'doodlepals', 'marblerun', 'satisfying', 'learncolors', 'shapesforkids', 'colorsforkids', HASH.story),
+    ].join('\n'),
+    tags: ['marble race', 'marble run', 'who wins', 'marble race compilation', 'satisfying video for kids', 'learn colors', 'shapes for kids', 'kids cartoon', 'Doodle Pals'],
+    categoryId: '27',
+    madeForKids: true,
+  };
+}
+
 function songShortMetadata(sg, sounds) {
   // chorus lines are [[word, beats], ...]: the first line, as text, is the hook ('Brush, brush, brush your teeth')
   const line = Array.isArray(sg.chorus) && Array.isArray(sg.chorus[0]) ? sg.chorus[0].map(w => (Array.isArray(w) ? w[0] : w)).join(' ') : sg.title;
@@ -659,6 +709,43 @@ function metadata(t) {
     used['home:' + ep.id] = DATE;
     try { await episodeShort(path.join(homeDir, next), ep, 'home'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
+  // marble race Short (every day, the owner's choice 2026-12-12): the next model never used before
+  const MARB = flag('--marbles', '0');
+  const marbleDue = MARB === 'auto' ? 1 : Number(MARB) || 0;
+  const marbleFree = () => MARBLE_MODELS.filter(m => !usedBefore('marble:' + m.id));
+  for (let k = 0; k < marbleDue; k++) {
+    let done = false;
+    for (const model of marbleFree().filter(m => !batch.some(v => v.id === m.id))) {
+      const mp4 = path.join(OUT, `${model.id}.mp4`), t0 = Date.now();
+      try {
+        const r = await buildMarble(model.id, mp4, { browser });
+        writeSrt(mp4.replace(/\.mp4$/, '.srt'), r.subs);
+        console.log(`[marble] ${model.id} ${r.tl.duration.toFixed(0)}s, ${r.tl.winner} wins (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+        batch.push({ id: model.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), long: false, ...marbleMetadata(model, r.tl, r.sounds) });
+        used['marble:' + model.id] = DATE;
+        done = true; break;
+      } catch (e) { console.log('[marble] failed, trying the next model:', model.id, e.message); }
+    }
+    if (!done) { console.log('[marble] no unused marble model left — add new ones to marble/models.js'); break; }
+  }
+  // marble race compilation (16:9, ~5 min): once 10 published races are not in a compilation yet
+  const MIX_N = 10, MARBLE_MIX = flag('--marble-mix', '0');
+  const notMixed = MARBLE_MODELS.filter(m => usedBefore('marble:' + m.id) && !used['marblemix:' + m.id]).map(m => m.id);
+  if ((MARBLE_MIX === 'auto' && notMixed.length >= MIX_N) || Number(MARBLE_MIX) > 0) {
+    const ids = notMixed.slice(0, MIX_N), t0 = Date.now();
+    if (ids.length >= 3) {
+      try {
+        const mix = await buildMarbleMix({ ids, DATE, OUT, browser, outroMp4: a.includes('--no-outro') ? null : outro.landscape, outroSubs: OUTRO_SUBS });
+        writeSrt(path.join(OUT, mix.id + '.srt'), mix.subs);
+        await renderThumbnail({ id: mix.id, title: 'Who Wins? Marble Race!', learn: ['colors', 'shapes'] }, path.join(OUT, mix.id + '.jpg'), browser);
+        const sounds = [...new Map(mix.races.flatMap(r => r.sounds).map(x => [x.name, x])).values()];
+        batch.push({ id: mix.id, file: mix.id + '.mp4', captions: mix.id + '.srt', thumbnail: mix.id + '.jpg', long: true, ...marbleMixMetadata(mix, sounds) });
+        for (const id of ids) used['marblemix:' + id] = DATE;
+        console.log(`[marblemix] ${mix.id}: ${ids.length} races, ${mix.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+      } catch (e) { console.log('[marblemix] failed, the rest of the batch is kept:', e.message); }
+    }
+  }
+  left.marble = marbleFree().filter(m => !batch.some(v => v.id === m.id)).length;
   // compilation videos (16:9) made of already-published Shorts of one category
   const COMPS = Number(flag('--compilations', 1));
   for (let c = 0; c < COMPS; c++) {
@@ -686,7 +773,7 @@ function metadata(t) {
   const episodesLeft = fs.readdirSync(epDir).filter(f => f.endsWith('.json') && !used['episode:' + f.replace(/\.json$/, '')]).length;
   await browser.close();
   for (const f of Object.values(outro)) fs.rmSync(f, { force: true });
-  for (const k of Object.keys(left)) left[k] = TOPICS.filter(t => (t.template || 'draw-shape') === k && !used[t.id]).length;
+  for (const k of Object.keys(left)) if (k !== 'marble') left[k] = TOPICS.filter(t => (t.template || 'draw-shape') === k && !used[t.id]).length;
   fs.writeFileSync(path.join(OUT, 'batch.json'), JSON.stringify({ date: DATE, videos: batch, topicsLeft: left, episodesLeft }, null, 2));
   fs.mkdirSync(path.dirname(STATE), { recursive: true });
   fs.writeFileSync(STATE, JSON.stringify(used, null, 2) + '\n');

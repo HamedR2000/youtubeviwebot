@@ -149,5 +149,7 @@ with wave.open(out, 'w') as w:
     w.setsampwidth(2)
     w.setframerate(SR)
     w.writeframes((mix * 32767).astype(np.int16).tobytes())
-json.dump({'sounds': sorted(set(used))}, open(out.replace('.wav', '.json'), 'w'))
+cf = os.path.join(SOUNDS_DIR, 'credits.json')
+CREDITS = json.load(open(cf)) if os.path.exists(cf) else {}
+json.dump({'sounds': [dict(CREDITS[n], name=n) for n in sorted(set(used)) if n in CREDITS]}, open(out.replace('.wav', '.json'), 'w'))  # for the credits in the description
 print(f'{out}: {DUR:.1f}s, tune notes {k}, sounds {sorted(set(used))}')

@@ -68,6 +68,14 @@ on:
         description: "generate: YouTube link of the full song for the short_of Short's description"
         type: string
         default: ""
+      marbles:
+        description: "generate: marble race Short (Who wins?) — auto = one new model every day, or a number"
+        type: string
+        default: "auto"
+      marble_mix:
+        description: "generate: ~5 min marble race compilation — auto = when 10 published races are not in one yet, or a number to force"
+        type: string
+        default: "auto"
       publish_at:
         description: "publish: HH:MM Berlin time when public videos go live today (empty = immediately, the owner's choice)"
         type: string
@@ -125,7 +133,7 @@ jobs:
         run: |
           DATE="${{ inputs.date }}"; DATE="${DATE:-$(date -u +%F)}"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
-          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" --home "${{ inputs.home }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --short-of "${{ inputs.short_of }}" --full-url "${{ inputs.full_url }}" --date "$DATE" --out out
+          KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" --home "${{ inputs.home }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --short-of "${{ inputs.short_of }}" --full-url "${{ inputs.full_url }}" --marbles "${{ inputs.marbles }}" --marble-mix "${{ inputs.marble_mix }}" --date "$DATE" --out out
       - name: Publish Release for review
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
