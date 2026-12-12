@@ -1,0 +1,404 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- "Who wins?" marble race Short: the board is built shape by shape, then five marbles race to the cup.
+     The whole race is simulated once at load (matter-js, fixed steps), so render(t) is deterministic. -->
+<style>
+  @font-face { font-family: Fredoka; font-weight: 700; src: url(../node_modules/@fontsource/fredoka/files/fredoka-latin-700-normal.woff2); }
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #1D2150; }
+  canvas { display: block; }
+</style>
+<script src="../node_modules/matter-js/build/matter.min.js"></script>
+<script src="../marble/models.js"></script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const { Engine, Bodies, Body, Composite, Events } = Matter;
+const W = 1080, H = 1920, R = 33, FPS = 60;
+const MARBLES = [
+  { name: 'Red', c: '#FF4D4D', d: '#B81D2B' }, { name: 'Yellow', c: '#FFD21F', d: '#C08A00' },
+  { name: 'Green', c: '#2ECC71', d: '#14824A' }, { name: 'Blue', c: '#3D8BFF', d: '#1D4FB8' },
+  { name: 'Purple', c: '#A55EEA', d: '#6A2CB0' },
+];
+const SHAPE = {
+  triangle: { name: 'Triangles', c: '#FF9F43' }, circle: { name: 'Circles', c: '#4FC3F7' },
+  square: { name: 'Squares', c: '#7BE07B' }, star: { name: 'Stars', c: '#FFE066' },
+  hexagon: { name: 'Hexagons', c: '#B388FF' }, heart: { name: 'Hearts', c: '#FF7AB6' },
+  diamond: { name: 'Diamonds', c: '#5EEAD4' }, ramp: { name: 'Slides', c: '#E8EEF9' },
+};
+const INK = '#1B1E3D';
+const TOP = 400, FINISH_Y = 1585, CUP = { x0: 330, x1: 750, top: 1640, floor: 1870 };
+
+function rng(seed) { let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+// ---------- board ----------
+function piece(kind, x, y, r, opts = {}) {
+  const st = { isStatic: true, restitution: 0.55, friction: 0.02 };
+  let body;
+  if (kind === 'triangle') body = Bodies.polygon(x, y, 3, r * 1.15, { ...st, angle: Math.PI / 2 + (opts.flip ? Math.PI : 0) });
+  else if (kind === 'square') body = Bodies.rectangle(x, y, r * 1.5, r * 1.5, { ...st, angle: opts.angle || 0 });
+  else if (kind === 'diamond') body = Bodies.rectangle(x, y, r * 1.45, r * 1.45, { ...st, angle: Math.PI / 4 });
+  else if (kind === 'hexagon') body = Bodies.polygon(x, y, 6, r * 1.05, st);
+  else if (kind === 'ramp') body = Bodies.rectangle(x, y, opts.len, 22, { ...st, angle: opts.angle, chamfer: { radius: 10 } });
+  else body = Bodies.circle(x, y, kind === 'circle' ? r * 0.85 : r * 0.9, st); // circle; star & heart collide as a circle
+  return { kind, x, y, r, body, spin: opts.spin || 0, len: opts.len, angle0: body.angle };
+}
+
+function buildBoard(model) {
+  const pieces = [], walls = [];
+  const sections = model.layout, n = sections.length;
+  const y0 = 470, y1 = 1360, wt = sections.map(x => x === 'zigzag' ? 1.5 : 1), tot = wt.reduce((a, b) => a + b, 0);
+  let row = 0, acc = y0;
+  sections.forEach((sec, si) => {
+    const span = (y1 - y0) * wt[si] / tot, a = acc, b = acc + span; acc = b;
+    if (sec === 'plinko') {
+      const rows = Math.max(3, Math.round(span / 135));
+      for (let i = 0; i < rows; i++) {
+        const y = a + 40 + i * (span - 60) / Math.max(1, rows - 1) * 0.92;
+        const kind = model.shapes[row % model.shapes.length]; row++;
+        const off = i % 2 ? 86 : 0;
+        for (let x = 60 + off; x <= 1010; x += 172) pieces.push(piece(kind, x, y, 36, { flip: false }));
+      }
+    } else if (sec === 'zigzag') {
+      const k = Math.max(1, Math.floor((span - 20) / 280));
+      for (let i = 0; i < k; i++) {
+        const y = a + 20 + i * 280;
+        const left = i % 2 === 0;
+        const len = 800, ang = (left ? 1 : -1) * 0.2;
+        const cx = left ? 40 + len / 2 * Math.cos(ang) : 1040 - len / 2 * Math.cos(ang);
+        pieces.push(piece('ramp', cx, y + 40, 0, { len, angle: ang }));
+        // little bumps on the slide, of the model's shape
+        const kind = model.shapes[row % model.shapes.length]; row++;
+        for (let j = 1; j <= 2; j++) {
+          const bx = left ? 40 + j * 260 : 1040 - j * 260;
+          const by = y + 40 + (bx - cx) * Math.tan(ang) - 14;
+          pieces.push(piece(kind, bx, by, 20));
+        }
+      }
+    } else if (sec === 'spinners') {
+      const rows = Math.max(2, Math.round(span / 230));
+      for (let i = 0; i < rows; i++) {
+        const y = a + 90 + i * (span - 150) / Math.max(1, rows - 1);
+        const kind = model.shapes[row % model.shapes.length]; row++;
+        const xs = i % 2 ? [320, 760] : [200, 540, 880];
+        xs.forEach((x, j) => pieces.push(piece('spinner', x, y, 0, { spin: ((i + j) % 2 ? 1 : -1) * 1.4, len: 200 })));
+        (i % 2 ? [100, 540, 980] : [360, 720]).forEach(x => pieces.push(piece(kind, x, y + 50, 30)));
+      }
+    }
+  });
+  // funnel into the finish gate, then the cup
+  const fl = Math.hypot(480 - 30, 125);
+  pieces.push(piece('ramp', 255, 1445, 0, { len: fl + 10, angle: Math.atan2(125, 450) }));
+  pieces.push(piece('ramp', 825, 1445, 0, { len: fl + 10, angle: -Math.atan2(125, 450) }));
+  const st = { isStatic: true, restitution: 0.3, friction: 0.05 };
+  walls.push(Bodies.rectangle(15, 1000, 30, 1400, st), Bodies.rectangle(1065, 1000, 30, 1400, st));
+  walls.push(Bodies.rectangle(CUP.x0 - 12, (CUP.top + CUP.floor) / 2, 24, CUP.floor - CUP.top, st));
+  walls.push(Bodies.rectangle(CUP.x1 + 12, (CUP.top + CUP.floor) / 2, 24, CUP.floor - CUP.top, st));
+  walls.push(Bodies.rectangle(540, CUP.floor + 12, CUP.x1 - CUP.x0 + 48, 24, st));
+  return { pieces, walls };
+}
+
+function spinnerBody(p) {
+  const a = Bodies.rectangle(p.x, p.y, p.len, 20, { chamfer: { radius: 9 } });
+  const b = Bodies.rectangle(p.x, p.y, 20, p.len, { chamfer: { radius: 9 } });
+  const body = Body.create({ parts: [a, b], isStatic: true, restitution: 0.5, friction: 0.02 });
+  return body;
+}
+
+// ---------- simulation ----------
+function simulate(model, seed) {
+  const engine = Engine.create({ gravity: { x: 0, y: 0.55 } });
+  engine.positionIterations = 12; engine.velocityIterations = 10;
+  const board = buildBoard(model);
+  board.pieces.forEach(p => { if (p.kind === 'spinner') p.body = spinnerBody(p); p.body.plugin.piece = p; });
+  Composite.add(engine.world, [...board.pieces.map(p => p.body), ...board.walls]);
+  const rand = rng(seed);
+  const order = [0, 1, 2, 3, 4].sort(() => rand() - 0.5);
+  const marbles = MARBLES.map((m, i) => {
+    const slot = order.indexOf(i);
+    const b = Bodies.circle(220 + slot * 160 + (rand() - 0.5) * 40, TOP - 10, R, { restitution: 0.45, friction: 0.01, frictionAir: 0.003, density: 0.002 });
+    b.plugin.marble = i;
+    return b;
+  });
+  Composite.add(engine.world, marbles);
+  const pidx = new Map(board.pieces.map((p, i) => [p.body, i]));
+  const hits = [], finished = [], frames = [], still = [0, 0, 0, 0, 0], best = [0, 0, 0, 0, 0].map(() => ({ y: 0, f: 0 }));
+  let f = 0;
+  Events.on(engine, 'collisionStart', e => {
+    for (const pr of e.pairs) {
+      const A = pr.bodyA.parent, B = pr.bodyB.parent;
+      const mA = A.plugin.marble, mB = B.plugin.marble;
+      if (mA === undefined && mB === undefined) continue;
+      const mb = mA !== undefined ? A : B, other = mA !== undefined ? B : A;
+      const sp = Math.hypot(mb.velocity.x - other.velocity.x, mb.velocity.y - other.velocity.y);
+      if (sp < 1.2) continue;
+      hits.push({ f, m: mb.plugin.marble, p: pidx.has(other) ? pidx.get(other) : (other.plugin.marble !== undefined ? -2 : -1), s: +sp.toFixed(2) });
+    }
+  });
+  const MAXF = 45 * FPS;
+  let doneAt = -1;
+  for (f = 0; f < MAXF; f++) {
+    for (const p of board.pieces) if (p.spin) { Body.setAngle(p.body, p.angle0 + p.spin * f / FPS); Body.setAngularVelocity(p.body, p.spin / FPS); }
+    Engine.update(engine, 1000 / 120); Engine.update(engine, 1000 / 120);
+    const fr = new Float32Array(15);
+    marbles.forEach((b, i) => {
+      fr[i * 3] = b.position.x; fr[i * 3 + 1] = b.position.y; fr[i * 3 + 2] = b.angle;
+      if (!finished.some(x => x.m === i)) {
+        if (b.position.y > FINISH_Y) finished.push({ m: i, f });
+        const sp = Math.hypot(b.velocity.x, b.velocity.y);
+        still[i] = sp < 0.25 ? still[i] + 1 : 0;
+        if (b.position.y > best[i].y + 5) best[i] = { y: b.position.y, f };
+        if (still[i] > 75 || f - best[i].f > 150) { Body.setVelocity(b, { x: (b.position.x < 540 ? 4 : -4), y: -6 }); still[i] = 0; best[i].f = f; }
+      }
+    });
+    frames.push(fr);
+    if (finished.length === 5 && doneAt < 0) doneAt = f;
+    if (doneAt >= 0 && f - doneAt > 50) break;
+    if (marbles.some(b => b.position.y > H + 100 || b.position.x < -50 || b.position.x > W + 50)) return null;
+  }
+  return { board, frames, hits, finished, seed };
+}
+
+function pickRace(model) {
+  let best = null, bestScore = 1e9;
+  const base = [...model.id].reduce((a, c) => a * 31 + c.charCodeAt(0) >>> 0, 7);
+  for (let k = 0; k < 14; k++) {
+    const r = simulate(model, base + k * 977);
+    if (!r || r.finished.length < 5) continue;
+    const first = r.finished[0].f / FPS, last = r.finished[4].f / FPS, gap = (r.finished[1].f - r.finished[0].f) / FPS;
+    const score = Math.abs(first - 15) + Math.max(0, r.finished[2].f / FPS - first - 4) * 2 + (gap > 1 ? gap * 3 : 0) + (gap < 0.15 ? 2 : 0);
+    if (score < bestScore) { bestScore = score; best = r; }
+    if (score < 2) break;
+  }
+  return best;
+}
+
+// ---------- timeline ----------
+const params = new URLSearchParams(location.search);
+const MODEL = window.MARBLE_MODELS.find(m => m.id === params.get('topic')) || window.MARBLE_MODELS[0];
+const RACE = pickRace(MODEL);
+const P = RACE.board.pieces;
+const HOOK = 3.2;
+const buildOrder = P.map((p, i) => i).sort((a, b) => P[a].y - P[b].y || P[a].x - P[b].x);
+const BUILD_STEP = Math.min(0.16, 6.5 / P.length);
+P.forEach(p => { p.at = 0; });
+buildOrder.forEach((i, k) => { P[i].at = HOOK + 0.9 + k * BUILD_STEP; });
+const BUILD_END = HOOK + 0.9 + P.length * BUILD_STEP + 0.5;
+const GO = BUILD_END + 2.6;           // race starts
+const RACE_LEN = RACE.frames.length / FPS;
+const WIN_T = GO + RACE.finished[0].f / FPS;
+const END = GO + RACE_LEN + 0.3;
+const DURATION = Math.min(END, WIN_T + 5.5) + 0.3;
+const winner = MARBLES[RACE.finished[0].m];
+// first time each shape family appears in the build: say its name
+const labels = [];
+for (const i of buildOrder) {
+  const k = P[i].kind === 'spinner' ? 'spinner' : P[i].kind;
+  if (k === 'spinner' || k === 'ramp' || labels.some(l => l.kind === k)) continue;
+  labels.push({ kind: k, at: P[i].at, text: (SHAPE[k] || {}).name || k });
+}
+const says = [
+  { at: 0.25, text: 'Which color will win?' },
+  { at: 1.75, text: 'Pick one!' },
+  { at: HOOK + 0.1, text: "Let's build it!" },
+  ...labels.map(l => ({ at: l.at + 0.05, text: l.text + '!' })),
+  { at: BUILD_END + 0.1, text: 'Three, two, one, go!', count: true },
+  { at: WIN_T + 0.5, text: `${winner.name} wins!` },
+  { at: WIN_T + 2.6, text: `Did you pick ${winner.name.toLowerCase()}?` },
+];
+window.DURATION = +DURATION.toFixed(2);
+window.TIMELINE = {
+  id: MODEL.id, title: MODEL.title, duration: window.DURATION, seed: RACE.seed,
+  winner: winner.name, order: RACE.finished.map(x => MARBLES[x.m].name),
+  build: buildOrder.map(i => +P[i].at.toFixed(3)),
+  hits: RACE.hits.map(h => ({ at: +(GO + h.f / FPS).toFixed(3), s: h.s, p: h.p })),
+  finishes: RACE.finished.map(x => +(GO + x.f / FPS).toFixed(3)),
+  says, go: +GO.toFixed(3), count: [BUILD_END + 0.1, BUILD_END + 0.9, BUILD_END + 1.7, GO].map(x => +x.toFixed(3)),
+  shapes: labels.map(l => l.kind),
+};
+
+// ---------- drawing ----------
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
+const pop = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 + 0.25 * Math.sin(x * Math.PI) * (1 - x) * 2 + (ease(x) - 1);
+const hitTimes = P.map(() => []);
+RACE.hits.forEach(h => { if (h.p >= 0) hitTimes[h.p].push(GO + h.f / FPS); });
+
+function starPath(r) { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, rr = i % 2 ? r * 0.48 : r; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.closePath(); }
+function heartPath(r) { g.beginPath(); g.moveTo(0, r * 0.85); g.bezierCurveTo(-r * 1.25, 0, -r * 0.9, -r * 1.05, 0, -r * 0.45); g.bezierCurveTo(r * 0.9, -r * 1.05, r * 1.25, 0, 0, r * 0.85); g.closePath(); }
+function verts(body, cx, cy) { g.beginPath(); body.vertices.forEach((v, i) => (i ? g.lineTo : g.moveTo).call(g, v.x - cx, v.y - cy)); g.closePath(); }
+function face(r, look) {
+  g.fillStyle = '#fff'; g.strokeStyle = INK; g.lineWidth = 2.5;
+  for (const s of [-1, 1]) { g.beginPath(); g.ellipse(s * r * 0.32, -r * 0.12, r * 0.24, r * 0.3, 0, 0, 7); g.fill(); g.stroke(); }
+  g.fillStyle = INK;
+  for (const s of [-1, 1]) { g.beginPath(); g.arc(s * r * 0.32 + look.x * r * 0.1, -r * 0.1 + look.y * r * 0.12, r * 0.12, 0, 7); g.fill(); }
+  g.strokeStyle = INK; g.lineWidth = 3; g.beginPath(); g.arc(0, r * 0.2, r * 0.22, 0.2, Math.PI - 0.2); g.stroke();
+}
+
+function drawPiece(p, t) {
+  const s = pop((t - p.at) / 0.3);
+  if (s <= 0) return;
+  const hs = hitTimes[P.indexOf(p)];
+  let flash = 0;
+  for (const h of hs) if (t >= h && t - h < 0.25) flash = Math.max(flash, 1 - (t - h) / 0.25);
+  const k = p.kind;
+  const col = k === 'spinner' ? '#FFFFFF' : SHAPE[k].c;
+  const body = p.body;
+  const ang = p.spin ? p.angle0 + p.spin * Math.max(0, t - GO) : body.angle;
+  g.save(); g.translate(p.x, p.y); g.scale(s * (1 + flash * 0.15), s * (1 + flash * 0.15));
+  g.lineJoin = 'round'; g.lineWidth = 6; g.strokeStyle = INK;
+  g.shadowColor = col; g.shadowBlur = 10 + flash * 40;
+  g.fillStyle = flash > 0 ? mix(col, '#FFFFFF', flash * 0.6) : col;
+  if (k === 'star') { g.rotate(ang); starPath(p.r * 1.25); }
+  else if (k === 'heart') heartPath(p.r * 1.15);
+  else if (k === 'circle') { g.beginPath(); g.arc(0, 0, p.r * 0.85, 0, 7); }
+  else if (k === 'spinner') { g.rotate(ang); g.beginPath(); for (const [w, h] of [[p.len, 20], [20, p.len]]) g.roundRect(-w / 2, -h / 2, w, h, 9); }
+  else { g.rotate(ang - body.angle); verts(body, p.x, p.y); }
+  g.fill(); g.shadowBlur = 0; g.stroke();
+  if (k === 'spinner') { g.fillStyle = '#FF7AB6'; g.beginPath(); g.arc(0, 0, 16, 0, 7); g.fill(); g.stroke(); }
+  if (k !== 'ramp' && k !== 'spinner') { // a little shine
+    g.globalAlpha = 0.45; g.fillStyle = '#fff'; g.beginPath(); g.ellipse(-p.r * 0.3, -p.r * 0.35, p.r * 0.22, p.r * 0.12, -0.6, 0, 7); g.fill(); g.globalAlpha = 1;
+  }
+  g.restore();
+}
+function mix(a, b, k) {
+  const pa = [1, 3, 5].map(i => parseInt(a.slice(i, i + 2), 16)), pb = [1, 3, 5].map(i => parseInt(b.slice(i, i + 2), 16));
+  return '#' + pa.map((v, i) => Math.round(v + (pb[i] - v) * k).toString(16).padStart(2, '0')).join('');
+}
+
+function marblePos(i, t) {
+  const fi = Math.max(0, Math.min(RACE.frames.length - 1, Math.round((t - GO) * FPS)));
+  const fr = RACE.frames[fi], fp = RACE.frames[Math.max(0, fi - 3)];
+  return { x: fr[i * 3], y: fr[i * 3 + 1], vx: fr[i * 3] - fp[i * 3], vy: fr[i * 3 + 1] - fp[i * 3 + 1], fi };
+}
+function drawMarble(i, t, rank) {
+  const m = MARBLES[i], q = marblePos(i, t);
+  // trail
+  if (t > GO) for (let k = 6; k >= 1; k--) {
+    const fq = RACE.frames[Math.max(0, q.fi - k * 2)];
+    g.globalAlpha = 0.12 * (7 - k) / 6; g.fillStyle = m.c;
+    g.beginPath(); g.arc(fq[i * 3], fq[i * 3 + 1], R * (1 - k * 0.08), 0, 7); g.fill();
+  }
+  g.globalAlpha = 1;
+  let bob = 0;
+  if (t < GO) bob = Math.sin(t * 5 + i) * 4 * Math.min(1, t / 0.5);
+  const intro = t < 2.4 ? pop((t - 0.15 - i * 0.22) / 0.35) : 1;
+  if (intro <= 0) return;
+  g.save(); g.translate(q.x, q.y + bob); g.scale(intro, intro);
+  const gr = g.createRadialGradient(-R * 0.35, -R * 0.4, R * 0.1, 0, 0, R);
+  gr.addColorStop(0, mix(m.c, '#FFFFFF', 0.55)); gr.addColorStop(0.55, m.c); gr.addColorStop(1, m.d);
+  g.fillStyle = gr; g.strokeStyle = INK; g.lineWidth = 4;
+  g.beginPath(); g.arc(0, 0, R, 0, 7); g.fill(); g.stroke();
+  const sp = Math.hypot(q.vx, q.vy) || 1;
+  face(R, t > GO ? { x: q.vx / sp, y: q.vy / sp } : { x: 0, y: 0.3 });
+  if (rank === 0 && t > WIN_T) { // crown
+    g.fillStyle = '#FFD21F'; g.strokeStyle = INK; g.lineWidth = 3;
+    g.beginPath(); g.moveTo(-18, -R - 2); g.lineTo(-20, -R - 26); g.lineTo(-8, -R - 14); g.lineTo(0, -R - 30); g.lineTo(8, -R - 14); g.lineTo(20, -R - 26); g.lineTo(18, -R - 2); g.closePath(); g.fill(); g.stroke();
+  }
+  g.restore();
+  if (rank >= 0) {
+    const ft = RACE.finished[rank].f / FPS + GO;
+    const a = ease((t - ft) / 0.3);
+    if (a > 0) {
+      g.save(); g.globalAlpha = a; g.translate(q.x + 22, q.y - 22);
+      g.fillStyle = rank === 0 ? '#FFD21F' : '#FFFFFF'; g.strokeStyle = INK; g.lineWidth = 3;
+      g.beginPath(); g.arc(0, 0, 17, 0, 7); g.fill(); g.stroke();
+      g.fillStyle = INK; g.font = '700 22px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(rank + 1, 0, 1);
+      g.restore();
+    }
+  }
+}
+
+function text(s, x, y, size, fill, stroke = INK, sw = 12, alpha = 1) {
+  g.save(); g.globalAlpha = alpha; g.font = `700 ${size}px Fredoka`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineJoin = 'round'; g.strokeStyle = stroke; g.lineWidth = sw; g.strokeText(s, x, y); g.fillStyle = fill; g.fillText(s, x, y); g.restore();
+}
+
+const STARS = Array.from({ length: 70 }, (_, i) => { const r = rng(i * 13 + 5); return { x: r() * W, y: r() * H, r: 1 + r() * 2.5, p: r() * 6 }; });
+const CONF = Array.from({ length: 90 }, (_, i) => { const r = rng(i * 7 + 3); return { x: r() * W, vy: 300 + r() * 500, vx: (r() - 0.5) * 200, c: ['#FF4D4D', '#FFD21F', '#2ECC71', '#3D8BFF', '#A55EEA', '#FF7AB6'][i % 6], s: 10 + r() * 12, rot: r() * 6, d: r() * 0.5 }; });
+
+function render(t) {
+  // background
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#232A6B'); bg.addColorStop(0.6, '#3A2E7E'); bg.addColorStop(1, '#5B3A8E');
+  g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  for (const s of STARS) { g.globalAlpha = 0.35 + 0.35 * Math.sin(t * 2 + s.p); g.fillStyle = '#fff'; g.beginPath(); g.arc(s.x, s.y, s.r, 0, 7); g.fill(); }
+  g.globalAlpha = 1;
+  // board frame
+  g.fillStyle = 'rgba(255,255,255,0.06)'; g.beginPath(); g.roundRect(30, 330, W - 60, 1300, 40); g.fill();
+  // cup
+  g.save(); g.lineWidth = 8; g.strokeStyle = INK; g.fillStyle = 'rgba(255,255,255,0.18)';
+  g.beginPath(); g.moveTo(CUP.x0 - 24, CUP.top); g.lineTo(CUP.x0 - 24, CUP.floor + 24); g.lineTo(CUP.x1 + 24, CUP.floor + 24); g.lineTo(CUP.x1 + 24, CUP.top);
+  g.lineTo(CUP.x1, CUP.top); g.lineTo(CUP.x1, CUP.floor); g.lineTo(CUP.x0, CUP.floor); g.lineTo(CUP.x0, CUP.top); g.closePath(); g.fillStyle = '#FFD21F'; g.fill(); g.stroke();
+  g.restore();
+  // finish line
+  g.save(); for (let x = 470, k = 0; x < 610; x += 20, k++) { g.fillStyle = k % 2 ? '#fff' : INK; g.fillRect(x, FINISH_Y - 8, 20, 10); g.fillStyle = k % 2 ? INK : '#fff'; g.fillRect(x, FINISH_Y + 2, 20, 10); } g.restore();
+  // pieces
+  for (const p of P) drawPiece(p, t);
+  // start gate (until GO)
+  if (t < GO + 0.2) {
+    const a = t < GO ? 1 : 1 - (t - GO) / 0.2;
+    g.save(); g.globalAlpha = a; g.fillStyle = '#E8EEF9'; g.strokeStyle = INK; g.lineWidth = 6;
+    g.beginPath(); g.roundRect(120, TOP + R + 2, 840, 18, 9); g.fill(); g.stroke(); g.restore();
+  }
+  // marbles
+  const rankOf = i => RACE.finished.findIndex(x => x.m === i && GO + x.f / FPS <= t);
+  for (let i = 0; i < 5; i++) drawMarble(i, t, rankOf(i));
+
+  // header
+  if (t < GO) {
+    const a = ease(t / 0.4);
+    text('WHO WINS?', W / 2, 150, 120 * (0.6 + 0.4 * a), '#FFD21F', INK, 18, a);
+    text(MODEL.title, W / 2, 262, 64, '#FFFFFF', INK, 12, ease((t - 0.5) / 0.4));
+  } else {
+    // live ranking pills
+    const live = [0, 1, 2, 3, 4].map(i => ({ i, r: rankOf(i), y: marblePos(i, t).y })).sort((a, b) =>
+      (a.r >= 0 ? a.r : 99) - (b.r >= 0 ? b.r : 99) || b.y - a.y);
+    g.save(); g.fillStyle = 'rgba(0,0,0,0.25)'; g.beginPath(); g.roundRect(170, 85, 740, 130, 65); g.fill(); g.restore();
+    live.forEach((o, k) => {
+      const x = 250 + k * 145, m = MARBLES[o.i];
+      g.save(); g.translate(x, 150); const sc = k === 0 ? 1.25 : 1; g.scale(sc, sc);
+      g.fillStyle = m.c; g.strokeStyle = INK; g.lineWidth = 4; g.beginPath(); g.arc(0, 0, 34, 0, 7); g.fill(); g.stroke();
+      g.fillStyle = INK; g.font = '700 34px Fredoka'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(k + 1, 0, 2);
+      g.restore();
+    });
+    if (t < WIN_T) text(MODEL.title, W / 2, 275, 54, '#FFFFFF', INK, 10, 1 - ease((t - GO - 1.5) / 0.5) * 0.0);
+  }
+  // shape labels during build
+  for (const l of labels) {
+    const dt = t - l.at;
+    const nx = labels[labels.indexOf(l) + 1], life = Math.min(1.3, nx ? nx.at - l.at : 1.3);
+    if (dt > -0.05 && dt < life) {
+      const a = Math.min(ease(dt / 0.2), 1 - ease((dt - life + 0.25) / 0.2));
+      text(l.text + '!', W / 2, 1250, 130 * (0.8 + 0.2 * ease(dt / 0.25)), SHAPE[l.kind].c, INK, 16, a);
+    }
+  }
+  if (t > HOOK - 0.1 && t < HOOK + 1.0) text("Let's build it!", W / 2, 1250, 110, '#FFFFFF', INK, 16, Math.min(ease((t - HOOK + 0.1) / 0.25), 1 - ease((t - HOOK - 0.75) / 0.25)));
+  if (t < HOOK - 0.3 && t > 1.6) text('Pick a color!', W / 2, 1250, 110, '#FFFFFF', INK, 16, Math.min(ease((t - 1.6) / 0.25), 1 - ease((t - HOOK + 0.55) / 0.25)));
+  // countdown
+  const C = window.TIMELINE.count;
+  ['3', '2', '1', 'GO!'].forEach((s, k) => {
+    const dt = t - C[k];
+    if (dt >= 0 && dt < 0.8) text(s, W / 2, 1000, (k === 3 ? 260 : 300) * (1.3 - 0.3 * ease(dt / 0.2)), k === 3 ? '#2ECC71' : '#FFFFFF', INK, 22, 1 - ease((dt - 0.55) / 0.25));
+  });
+  // winner
+  if (t > WIN_T) {
+    const dt = t - WIN_T;
+    for (const c of CONF) {
+      const tt = dt - c.d; if (tt < 0) continue;
+      const y = -40 + c.vy * tt, x = c.x + c.vx * tt + Math.sin(tt * 4 + c.rot) * 30;
+      if (y > H + 40) continue;
+      g.save(); g.translate(x, y); g.rotate(c.rot + tt * 5); g.fillStyle = c.c; g.fillRect(-c.s / 2, -c.s / 4, c.s, c.s / 2); g.restore();
+    }
+    const a = ease(dt / 0.3);
+    g.save(); g.globalAlpha = a * 0.92; g.fillStyle = '#FFFFFF'; g.beginPath(); g.roundRect(90, 40, 900, 270, 60); g.fill(); g.lineWidth = 10; g.strokeStyle = INK; g.stroke(); g.restore();
+    text(`${winner.name.toUpperCase()} WINS!`, W / 2, 140, 130 * (0.7 + 0.3 * pop(dt / 0.35)), winner.c, INK, 18, a);
+    if (dt > 2.0) text(`Did you pick ${winner.name.toLowerCase()}?`, W / 2, 250, 62, INK, '#FFFFFF', 0, ease((dt - 2.0) / 0.3));
+  }
+}
+window.render = render;
+render(0);
+</script>
+</body>
+</html>
