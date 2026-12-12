@@ -61,7 +61,18 @@ function pickTopics() {
 }
 
 const tag = w => '#' + String(w).toLowerCase().replace(/[^a-z0-9]/g, '');
-const tags = (...ws) => [...new Set(ws.map(tag))].join(' ');
+// YouTube ignores every hashtag on a video that has more than 60, and treats a long list as over-tagging;
+// 15 relevant ones is the safe maximum. The first 3 are shown above the title, so the most specific come first.
+const MAX_HASHTAGS = 15;
+const tags = (...ws) => [...new Set(ws.flat(2).filter(Boolean).map(tag).filter(t => t.length > 2))].slice(0, MAX_HASHTAGS).join(' ');
+const learnTags = ep => (ep.learn || []).filter(l => l.trim().split(/\s+/).length <= 2); // "bakery food" → #bakeryfood
+const HASH = {
+  story: ['kidscartoon', 'cartoonforkids', 'toddlerlearning', 'preschoollearning', 'learnenglish', 'kidslearning', 'educationalvideos', 'kidsvideos'],
+  trip: ['fieldtrip', 'virtualfieldtrip'],
+  home: ['mamaandmilo', 'everydaylife', 'firstwords'],
+  series: ['doodletown', 'cartoonseries'],
+  song: ['kidssongs', 'songsforkids', 'singalong', 'toddlersongs'],
+};
 
 function episodeMetadata(ep) {
   return {
@@ -75,7 +86,7 @@ function episodeMetadata(ep) {
       '',
       'Grown-ups: watch together and pause to answer the questions out loud. 💛',
       '',
-      tags(...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags(ep.hashtags, 'doodlepals', learnTags(ep), HASH.story),
     ].join('\n'),
     tags: ['kids cartoon', 'cartoon for toddlers', 'learn english for kids', 'preschool learning', 'educational cartoon', ...ep.learn, 'Doodle Pals', 'Penny the Pencil', 'Ellie the Eraser', 'Coco the Crayon'],
     categoryId: '27',
@@ -104,7 +115,7 @@ function tripMetadata(ep, sounds) {
       '',
       ...soundCredits(sounds),
       '',
-      tags(...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags(ep.hashtags, 'doodlepals', HASH.trip, learnTags(ep), HASH.story),
     ].join('\n'),
     tags: ['field trip for kids', 'virtual field trip', 'kids cartoon', 'learn english for kids', 'preschool learning', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
     categoryId: '27',
@@ -127,7 +138,7 @@ function episodeShortMetadata(ep, sounds, kind) {
       '',
       ...soundCredits(sounds),
       '',
-      tags('shorts', ...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags('shorts', ep.hashtags, 'doodlepals', HASH[kind] || [], learnTags(ep), HASH.story),
     ].join('\n'),
     tags: ['kids cartoon', 'cartoon for kids', 'learning for toddlers', ...ep.learn, 'Doodle Pals', 'shorts'],
     categoryId: '27',
@@ -149,7 +160,7 @@ function homeMetadata(ep, sounds) {
       '',
       ...soundCredits(sounds),
       '',
-      tags(...(ep.hashtags || []).slice(0, 2), 'mamaandmilo', 'doodlepals'),
+      tags(ep.hashtags, 'mamaandmilo', 'doodlepals', learnTags(ep), HASH.home, HASH.story),
     ].join('\n'),
     tags: ['mama and milo', 'kids cartoon', 'cartoon for toddlers', 'learn english for kids', 'first words', 'preschool learning', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
     categoryId: '27',
@@ -170,7 +181,7 @@ function seriesMetadata(ep, sounds) {
       'Grown-ups: answer the questions together and talk about the small lesson of the day. 💛',
       ...soundCredits(sounds),
       '',
-      tags(...(ep.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags(ep.hashtags, 'doodletown', 'doodlepals', learnTags(ep), HASH.series, HASH.story),
     ].join('\n'),
     tags: ['doodle town', 'kids cartoon', 'cartoon for toddlers', 'preschool cartoon', 'learn english for kids', 'educational cartoon', ...ep.learn, 'Doodle Pals'],
     categoryId: '27',
@@ -195,7 +206,7 @@ function songShortMetadata(sg, sounds) {
       '',
       ...soundCredits(sounds),
       '',
-      tags('shorts', ...(sg.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags('shorts', sg.hashtags, 'doodlepals', HASH.song, learnTags(sg), HASH.story),
     ].join('\n'),
     tags: ['kids songs', `${sg.title.toLowerCase()}`, 'songs for toddlers', 'sing along', ...sg.learn, 'Doodle Pals', 'shorts'],
     categoryId: '10',
@@ -216,7 +227,7 @@ function songMetadata(sg, sounds) {
       '',
       ...soundCredits(sounds),
       '',
-      tags(...(sg.hashtags || []).slice(0, 2), 'doodlepals'),
+      tags(sg.hashtags, 'doodlepals', HASH.song, learnTags(sg), HASH.story),
     ].join('\n'),
     tags: ['kids songs', 'songs for toddlers', 'nursery rhymes', 'sing along', 'routine songs for kids', ...sg.learn, 'Doodle Pals'],
     categoryId: '10',
