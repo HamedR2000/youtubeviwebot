@@ -1,0 +1,1727 @@
+{
+ "id": "home-09-clean-up",
+ "title": "Clean Up with Mama!",
+ "emoji": "🧸",
+ "episode": 9,
+ "series": "Mama & Milo",
+ "skill": "Tidy Up Words & Teamwork for Kids",
+ "blurb": "Grandma is coming, but the living room is a mess! Mama and Milo clean up together: blocks in the toy box, crayons in the crayon box, books on the shelf, the cushion on the sofa, and teddy found under the sofa. Every toy has a home!",
+ "learn": [
+  "tidy up words",
+  "every toy has a home",
+  "counting to 5",
+  "teamwork",
+  "being gentle with books"
+ ],
+ "hashtags": [
+  "cleanup",
+  "tidyup",
+  "toddlerlearning"
+ ],
+ "grownups": "make clean-up a game: give each toy a home and race to put them away together. Praise helping, not perfect!",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "show": "animal-dog",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.5
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Woof, woof!"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Woof, woof!"
+    ],
+    [
+     "narrator",
+     "Who is that? It's the puppy! Grandma and the puppy are coming to visit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What a mess!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    },
+    {
+     "count": {
+      "id": "mess",
+      "art": [
+       "blocks",
+       "storybook",
+       "crayonbox",
+       "teddy"
+      ],
+      "n": 4,
+      "x0": 0.3,
+      "dx": 0.13,
+      "y": 0.819,
+      "s": 0.2,
+      "label": false
+     }
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, Grandma is coming soon! But look at the living room. Toys everywhere!"
+    ],
+    [
+     "milo",
+     "Oh no! What a mess!"
+    ],
+    [
+     "mama",
+     "Let's clean up together. Every toy has a home!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Clean-up time!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "hide": "mess"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Clean-up time! Let's go!"
+    ],
+    [
+     "narrator",
+     "Can you roll up your sleeves? Ready to help!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where do toys go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "toybox",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.5
+    },
+    {
+     "title": "The toy box!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's the toy box! When we finish playing, the toys go home, in the toy box."
+    ],
+    [
+     "milo",
+     "Open the lid. In they go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you lift a big lid? Up, up, and open!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Strong helper!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: toy box!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the toys go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the toy box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What can we build with?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my blocks are all over the floor!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "blocks",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    },
+    {
+     "title": "Blocks!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Blocks! A, B, C! We pick them up, one by one, and put them in the toy box."
+    ],
+    [
+     "milo",
+     "Pick up, drop in! Pick up, drop in!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pick up pretend blocks? Pick up, drop in!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great picking up!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: blocks!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the blocks go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the toy box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the blocks!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, how many blocks are on the rug?"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "blocks",
+      "n": 5,
+      "x0": 0.28,
+      "dx": 0.11,
+      "y": 0.824,
+      "s": 0.17
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five block towers!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where do crayons live?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the crayons rolled away!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "crayonbox",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    },
+    {
+     "title": "The crayon box!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The crayons go back in the crayon box. Red, yellow, green, blue and purple!"
+    ],
+    [
+     "milo",
+     "All the colors are home! Close the lid. Click!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you roll like a crayon? Roll, roll, roll!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Rolling crayons!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: crayons!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the crayons go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the crayon box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where do books go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my book is on the floor!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "storybook",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.42
+    },
+    {
+     "title": "A book!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Books go on the bookshelf, standing up nice and tall."
+    ],
+    [
+     "mama",
+     "We are gentle with books, so the pages don't tear."
+    ],
+    [
+     "milo",
+     "Up on the shelf. Gently!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stand up tall, like a book on the shelf? Tall, tall!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So tall!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: book!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the books go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the bookshelf!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does the cushion go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the cushion fell off the sofa!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pillow",
+     "id": "s4",
+     "x": 0.3,
+     "y": 0.551,
+     "s": 0.42
+    },
+    {
+     "title": "A cushion!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The cushion goes back on the sofa. Fluff it up! Pat, pat!"
+    ],
+    [
+     "milo",
+     "Now the sofa looks cozy for Grandma!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you fluff a cushion? Pat, pat, pat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So fluffy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cushion!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does the cushion go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the sofa!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Who is hiding?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! Teddy was under the sofa!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "teddy",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.4
+    },
+    {
+     "title": "Teddy!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "There's teddy! Teddy goes home, too. In the toy box, or on your bed."
+    ],
+    [
+     "milo",
+     "Bye, teddy! Have a rest!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you give teddy a gentle hug? Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So gentle!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: teddy bear!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where was teddy hiding?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Under the sofa!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Clean up as a team!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, there are so many toys. It's too much for me!"
+    ],
+    [
+     "mama",
+     "We are a team! I help you, and you help me. Together it's fast!"
+    ],
+    [
+     "mama",
+     "And let's be careful: we walk, and we don't throw the toys."
+    ],
+    [
+     "milo",
+     "Teamwork! Let's do it together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it too? Teamwork!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hooray! Great teamwork!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Where does it go?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where do the blocks go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "blocks",
+     "id": "g35",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    },
+    {
+     "pulse": "g35"
+    },
+    {
+     "title": "In the toy box!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "In the toy box! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where does the book go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "storybook",
+     "id": "g37",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.42
+    },
+    {
+     "pulse": "g37"
+    },
+    {
+     "title": "On the bookshelf!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "On the bookshelf! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where do the crayons go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "crayonbox",
+     "id": "g39",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    },
+    {
+     "pulse": "g39"
+    },
+    {
+     "title": "In the crayon box!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "In the crayon box! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where does it go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where does the cushion go?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pillow",
+     "id": "g41",
+     "x": 0.3,
+     "y": 0.551,
+     "s": 0.42
+    },
+    {
+     "pulse": "g41"
+    },
+    {
+     "title": "On the sofa!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "On the sofa! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "blocks",
+     "id": "m0",
+     "x": 0.32,
+     "y": 0.799,
+     "s": 0.28
+    },
+    {
+     "show": "teddy",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.28
+    },
+    {
+     "show": "crayonbox",
+     "id": "m2",
+     "x": 0.68,
+     "y": 0.799,
+     "s": 0.28
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the blocks, the teddy bear and the crayon box."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The teddy bear! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Clean-up moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do clean-up moves!"
+    ],
+    [
+     "narrator",
+     "Bend down low, and pick up a toy!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stretch up high, and put a book on the shelf!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pat, pat, fluff the cushion!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Clap, clap! All clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Clean-up song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the clean-up song!"
+    ],
+    [
+     "narrator",
+     "Pick it up and put it away,"
+    ],
+    [
+     "narrator",
+     "Every toy has a home to stay!"
+    ],
+    [
+     "narrator",
+     "Blocks in the box and books on the shelf,"
+    ],
+    [
+     "narrator",
+     "We clean up together, and I help myself!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Pick it up and put it away,"
+    ],
+    [
+     "narrator",
+     "Every toy has a home to stay!"
+    ],
+    [
+     "narrator",
+     "Blocks in the box and books on the shelf,"
+    ],
+    [
+     "narrator",
+     "We clean up together, and I help myself!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we tidy?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we put away today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toybox",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The toy box! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "blocks",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Blocks! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "crayonbox",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The crayon box! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "storybook",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A book! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "pillow",
+     "id": "r4",
+     "x": 0.3,
+     "y": 0.551,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cushion! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "teddy",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Teddy! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Ding dong!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Ding dong! Grandma is here! The living room is all clean!"
+    ],
+    [
+     "mama",
+     "Thank you for helping, Milo! Great teamwork!"
+    ],
+    [
+     "narrator",
+     "Do you help clean up at home? What do you put away?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the library! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}

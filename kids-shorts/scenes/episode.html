@@ -57,6 +57,7 @@
   <g id="bgBusIn"></g>
   <g id="bgRain"></g>
   <g id="bgMoon"></g>
+  <g id="bgLiving"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -317,6 +318,16 @@ const EXTRA_ART = {
     fill: [['circle', { r: 175, fill: '#FFC93C', ...O }]],
     front: [['path', { d: 'M -165 -50 Q 0 -20 165 -50 M -172 40 Q 0 70 172 40', fill: 'none', stroke: '#F2A93B', 'stroke-width': 22 }],
       ['path', { d: 'M -340 0 A 340 85 0 0 0 340 0', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 46, transform: 'rotate(-12)' }], ['path', { d: 'M -340 0 A 340 85 0 0 0 340 0', fill: 'none', stroke: '#E8A55C', 'stroke-width': 28, transform: 'rotate(-12)' }]], face: { y: -10, s: 0.45 } },
+  // ---- living room clean-up (Mama & Milo ep 9) ----
+  toybox: { back: [['path', { d: 'M -280 -150 L -300 -330 H 300 L 280 -150 Z', fill: '#FF9F1C', ...O }]], fill: [['rect', { x: -290, y: -160, width: 580, height: 320, rx: 30, fill: '#FF6B6B', ...O }]],
+    front: [['text', { x: 0, y: 40, 'text-anchor': 'middle', 'font-size': 110, 'font-family': 'Fredoka, sans-serif', 'font-weight': 700, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8, 'paint-order': 'stroke' }, 'TOYS'],
+      ['rect', { x: -290, y: -160, width: 580, height: 50, rx: 20, fill: '#E04F4F', stroke: '#3B2B4F', 'stroke-width': 8 }], ['circle', { cx: -200, cy: 110, r: 18, fill: '#FFD23F' }], ['circle', { cx: 200, cy: 110, r: 18, fill: '#FFD23F' }]], face: null },
+  blocks: { back: [], fill: [['rect', { x: -260, y: 0, width: 240, height: 230, rx: 22, fill: '#4D96FF', ...O }], ['rect', { x: 20, y: 0, width: 240, height: 230, rx: 22, fill: '#4CB944', ...O }], ['rect', { x: -120, y: -235, width: 240, height: 230, rx: 22, fill: '#FFD23F', ...O }]],
+    front: [['text', { x: -140, y: 160, 'text-anchor': 'middle', 'font-size': 150, 'font-family': 'Fredoka, sans-serif', 'font-weight': 700, fill: '#FFFFFF' }, 'A'], ['text', { x: 140, y: 160, 'text-anchor': 'middle', 'font-size': 150, 'font-family': 'Fredoka, sans-serif', 'font-weight': 700, fill: '#FFFFFF' }, 'B'],
+      ['text', { x: 0, y: -70, 'text-anchor': 'middle', 'font-size': 150, 'font-family': 'Fredoka, sans-serif', 'font-weight': 700, fill: '#FF6B6B' }, 'C']], face: null },
+  crayonbox: { back: [['#FF6B6B', -150], ['#FFD23F', -75], ['#4CB944', 0], ['#4D96FF', 75], ['#9B5DE5', 150]].flatMap(([c, x]) => [['rect', { x: x - 30, y: -260, width: 60, height: 200, fill: c, ...O }], ['path', { d: `M ${x - 30} -260 L ${x} -330 L ${x + 30} -260 Z`, fill: c, ...O }]]),
+    fill: [['path', { d: 'M -230 -130 H 230 L 210 230 H -210 Z', fill: '#FFD23F', ...O }]],
+    front: [['path', { d: 'M -220 -40 Q 0 30 220 -40 V 60 Q 0 130 -220 60 Z', fill: '#4CB944', stroke: '#3B2B4F', 'stroke-width': 8 }]], face: { y: 140, s: 0.36 } },
   // ---- bakery ----
   bread: { back: [], fill: [['path', { d: 'M -270 90 Q -300 -130 0 -140 Q 300 -130 270 90 Q 260 130 220 130 H -220 Q -260 130 -270 90 Z', fill: '#E8A55C', ...O }]],
     front: [...[-130, -20, 90].map(x => ['path', { d: `M ${x - 30} -90 Q ${x + 10} -60 ${x + 40} -20`, fill: 'none', stroke: '#B9762F', 'stroke-width': 18, 'stroke-linecap': 'round' }]),
@@ -682,6 +693,21 @@ function buildTown() {
     ${Array.from({ length: 60 }, (_, i) => `<circle cx="${(i * 197) % W}" cy="${(i * 89) % 700}" r="${2 + (i % 3) * 2}" fill="#FFFFFF" opacity="${0.5 + (i % 4) * 0.12}"/>`).join('')}
     <path d="M 0 780 C 400 740 900 800 1300 760 C 1600 735 1800 770 1920 750 L 1920 1080 L 0 1080 Z" fill="#C9CED6" ${ol}/>
     ${[[240, 860, 110], [880, 1000, 150], [1500, 880, 120], [1200, 820, 60], [520, 990, 70]].map(([x, y, r]) => `<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.28}" fill="#A9B0BC"/><ellipse cx="${x}" cy="${y - r * 0.06}" rx="${r * 0.8}" ry="${r * 0.2}" fill="#9097A5"/>`).join('')}`;
+  // the living room: sofa, bookshelf, window and a rug (Mama & Milo ep 9)
+  $('bgLiving').innerHTML = `<rect width="${W}" height="${H}" fill="#FFE3C7"/><rect x="0" y="560" width="${W}" height="240" fill="#FFD3AE"/><rect x="0" y="552" width="${W}" height="14" fill="#F2B98A"/>
+    <g transform="translate(860 110)"><rect width="320" height="260" rx="24" fill="#9FE0FF" ${ol}/><circle cx="240" cy="70" r="36" fill="#FFD23F"/><path d="M 10 210 C 90 170 200 180 310 200 V 250 H 10 Z" fill="#A8E6A1"/>
+      <path d="M 160 6 V 254 M 6 130 H 314" stroke="#FFFFFF" stroke-width="12"/></g>
+    <path d="M 820 90 Q 870 250 840 400 H 790 V 90 Z" fill="#4CB944" ${ol}/><path d="M 1220 90 Q 1170 250 1200 400 H 1250 V 90 Z" fill="#4CB944" ${ol}/><rect x="770" y="78" width="500" height="22" rx="11" fill="#C9A27A" ${ol}/>
+    <g transform="translate(160 0)"><rect x="0" y="470" width="560" height="200" rx="50" fill="#4D96FF" ${ol}/><rect x="-30" y="560" width="90" height="230" rx="36" fill="#3B7FE0" ${ol}/><rect x="500" y="560" width="90" height="230" rx="36" fill="#3B7FE0" ${ol}/>
+      <rect x="40" y="640" width="480" height="120" rx="30" fill="#5FA4FF" ${ol}/><rect x="20" y="770" width="24" height="40" fill="#7A5230"/><rect x="516" y="770" width="24" height="40" fill="#7A5230"/></g>
+    <g transform="translate(1420 230)"><rect width="340" height="570" rx="16" fill="#C9A27A" ${ol}/>${[0, 1, 2].map(r => `<rect x="20" y="${30 + r * 180}" width="300" height="150" fill="#A8794D"/>`).join('')}
+      ${[[40, '#FF6B6B', 110], [90, '#FFD23F', 130], [140, '#4CB944', 100], [190, '#9B5DE5', 125]].map(([x, c, h]) => `<rect x="${x}" y="${180 - h}" width="42" height="${h}" rx="6" fill="${c}" ${ol}/>`).join('')}
+      <circle cx="90" cy="320" r="50" fill="#FF8FB1" ${ol}/><rect x="190" y="260" width="100" height="100" rx="14" fill="#7FD3FF" ${ol}/>
+      ${[[40, '#4D96FF', 120], [92, '#FF9F1C', 100], [144, '#FF6B6B', 130]].map(([x, c, h]) => `<rect x="${x}" y="${540 - h}" width="44" height="${h}" rx="6" fill="${c}" ${ol}/>`).join('')}</g>
+    <g transform="translate(1300 720)"><rect x="-30" y="-10" width="60" height="90" rx="12" fill="#E07A5F" ${ol}/><path d="M 0 -10 Q -60 -90 -40 -150 M 0 -10 Q 10 -110 30 -160 M 0 -10 Q 60 -80 70 -130" fill="none" stroke="#3FA83A" stroke-width="18" stroke-linecap="round"/></g>
+    <rect x="0" y="795" width="${W}" height="285" fill="#C98F5A"/><rect x="0" y="795" width="${W}" height="14" fill="#A8723F"/>
+    ${Array.from({ length: 4 }, (_, r) => `<path d="M 0 ${880 + r * 70} H ${W}" stroke="#B57D48" stroke-width="6"/>`).join('')}
+    <ellipse cx="960" cy="930" rx="520" ry="90" fill="#9B5DE5" opacity="0.85" ${ol}/><ellipse cx="960" cy="930" rx="420" ry="66" fill="none" stroke="#C9A0FF" stroke-width="12"/>`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -840,7 +866,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
