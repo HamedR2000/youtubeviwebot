@@ -9,7 +9,7 @@ on:
       mode:
         description: "generate (render into a Release), publish (upload an approved date), playlists, thumbnails, sublinks (add the one-click subscribe link to every published video), or mega (daily ~14 min learning video, a new mix of sections each day, from published Shorts, added to that date's Release)"
         type: choice
-        options: [generate, publish, playlists, thumbnails, mega, sublinks]
+        options: [generate, publish, playlists, thumbnails, mega, sublinks, hashtags]
         default: generate
       date:
         description: "YYYY-MM-DD. generate: defaults to today (UTC). publish: required."
@@ -246,6 +246,36 @@ jobs:
             python3 upload.py "$d" --only-sub-links
           done
           for d in state/backfill/*/; do python3 upload.py "$d" --only-sub-links; done
+
+  hashtags:
+    if: inputs.mode == 'hashtags'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: kids-shorts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth
+      - name: Raise every published video to 15 hashtags (newest first; stops cleanly at the daily quota)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          set +e
+          for tag in $(gh release list --limit 200 --json tagName -q '.[].tagName' | grep '^shorts-'); do
+            d="ht/$tag"; mkdir -p "$d"
+            gh release download "$tag" --dir "$d" -p batch.json -p uploaded.json 2>/dev/null || continue
+            [ -f "$d/uploaded.json" ] || continue
+            python3 upload.py "$d" --only-hashtags; [ $? -eq 3 ] && exit 0
+          done
+          for d in state/backfill/*/; do python3 upload.py "$d" --only-hashtags; [ $? -eq 3 ] && exit 0; done
+          exit 0
 
   thumbnails:
     if: inputs.mode == 'thumbnails'

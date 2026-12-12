@@ -23,6 +23,7 @@ p.add_argument('--dry-run', action='store_true')
 p.add_argument('--only-playlists', action='store_true', help='just file already-uploaded videos into playlists')
 p.add_argument('--only-thumbnails', action='store_true', help='just set custom thumbnails on already-uploaded videos')
 p.add_argument('--only-sub-links', action='store_true', help='just add the one-click subscribe link to already-uploaded videos')
+p.add_argument('--only-hashtags', action='store_true', help='just raise the hashtags of already-uploaded videos to 15')
 p.add_argument('--thumb-dir', default='', help='extra folder with <batch id>.jpg thumbnails (backfill)')
 args = p.parse_args()
 
@@ -39,7 +40,7 @@ ov_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'meta_overrid
 overrides = json.load(open(ov_file)) if os.path.exists(ov_file) else {}
 for v in videos:
     v.update(overrides.get(f"{batch['date']}/{v['id']}", {}))
-if args.only_playlists or args.only_thumbnails or args.only_sub_links:
+if args.only_playlists or args.only_thumbnails or args.only_sub_links or args.only_hashtags:
     videos = []
 # scheduled release: upload as private with publishAt (YouTube flips it to public at that time)
 def berlin_today(hhmm):
@@ -110,6 +111,30 @@ def add_sub_link(entry):
         print(f"  subscribe link added: {entry['id']}")
     except HttpError as e:
         print(f"  (subscribe link error for {entry['id']}: {e})")
+
+
+
+def raise_hashtags(entry):
+    """Bring an already-published video's hashtag line up to 15 (hashtags.py). Exits 3 when the quota is used up."""
+    from hashtags import new_description
+    try:
+        items = yt.videos().list(part='snippet', id=entry['youtube_id']).execute().get('items', [])
+        if not items:
+            return
+        sn = items[0]['snippet']
+        new = new_description(entry['id'], sn.get('description', ''))
+        if new == sn.get('description', ''):
+            return
+        body = {'id': entry['youtube_id'], 'snippet': {k: sn[k] for k in
+                ('title', 'description', 'tags', 'categoryId', 'defaultLanguage', 'defaultAudioLanguage') if k in sn}}
+        body['snippet']['description'] = new
+        yt.videos().update(part='snippet', body=body).execute()
+        print(f"  hashtags: {entry['id']} -> {new.splitlines()[-1]}")
+    except HttpError as e:
+        if 'quota' in str(e).lower():
+            print('  YouTube quota used up for today: run mode=hashtags again tomorrow (done videos are skipped).')
+            sys.exit(3)
+        print(f"  (hashtag error for {entry['id']}: {e})")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from playlists import Playlists  # noqa: E402
@@ -231,6 +256,9 @@ if args.only_thumbnails:
 elif args.only_sub_links:
     for d in done:
         add_sub_link(d)
+elif args.only_hashtags:
+    for d in done:
+        raise_hashtags(d)
 elif args.only_playlists:
     for d in done:
         file_in_playlists(d['id'], d['youtube_id'])
