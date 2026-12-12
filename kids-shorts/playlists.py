@@ -30,6 +30,7 @@ CATEGORY = {
     'mega': ('Learning Videos for Toddlers 📚', 'Longer Doodle Pals learning videos for the big screen: ABC, numbers, colors, shapes, animals and more, with chapters.'),
     'mix': ('Doodle Pals Compilations 📺', 'Longer Doodle Pals videos for the big screen: ABC, numbers, animal sounds, colors, drawing and guessing games, many in a row.'),
     'home': ('Mama & Milo 🏠 Everyday Life for Kids', 'Every Mama & Milo episode in order: Mama Marker and little Milo learn about everyday life together — getting dressed, the doctor, bedtime, the bus and more.'),
+    'marble': ('Marble Races 🏁 Who Wins?', 'Who wins? A new Doodle Pals marble race every day: pick a color, watch the track being built from shapes, and cheer for your marble!'),
     'episode': ('Doodle Pals Stories 🎬', 'Longer Doodle Pals cartoons with Penny, Ellie and Coco: stories, songs and learning for kids aged 2–6.'),
 }
 # compilation ids use the template name (mix-bodyparts-..., mix-feelings-...)
@@ -59,6 +60,10 @@ def playlists_for(video_id):
         return [CATEGORY['town'], CATEGORY['episode']]
     if prefix == 'home':  # Mama & Milo series: its own playlist + all stories
         return [CATEGORY['home'], CATEGORY['episode']]
+    if prefix == 'marble':  # marble race Shorts
+        return [CATEGORY['marble']]
+    if prefix == 'marblemix':  # marble race compilations: the races playlist + all compilations
+        return [CATEGORY['marble'], CATEGORY['mix']]
     if prefix == 'song':
         return [CATEGORY['song']]
     return [CATEGORY.get(prefix, CATEGORY['shape'])]

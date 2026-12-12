@@ -32,6 +32,8 @@ POOL = {
     'mega': ['learningvideos', 'toddlerlearning', 'doodlepals', 'compilation', 'learnabc', 'learncolors',
              'learnnumbers', 'learnshapes'],
 }
+POOL['marble'] = ['marblerace', 'whowins', 'doodlepals', 'marblerun', 'satisfying', 'learncolors', 'colorsforkids', 'shapesforkids']
+POOL['marblemix'] = POOL['marble']
 POOL['mix'] = POOL['mega']
 POOL['feelings'] = POOL['feel']
 POOL['bodyparts'] = POOL['body']

@@ -20,6 +20,15 @@ python3 upload.py out/<date> --dry-run                     # show what would be 
 ```
 Output: 1080×1920, 30 fps, H.264 + AAC, 20 s.
 
+## Marble races ("Who wins?")
+
+Every day (`--marbles auto`) one new vertical marble race Short: the board is built shape by shape (the narrator names
+each shape), a 3-2-1 countdown, then the marbles race to the cup; every bounce plays the next note of a public-domain
+tune. Models live in `marble/models.js` (layout, shapes, theme, marble colours) and are never repeated (`marble:<id>`
+in `state/used.json`); `topicsLeft.marble` in batch.json says how many are left. Once 10 published races are not in a
+compilation yet (`--marble-mix auto`), a ~5 min 16:9 compilation of them is made too (`marblemix-<date>`).
+Files: `scenes/marble.html` (matter-js physics, simulated once at load), `audio/marble_audio.py`, `marble.js`.
+
 ## Adding topics
 Add an entry to `topics.js`: the shape outline(s) Penny draws (`strokes`), the colour `fill`, `face` position,
 and `back`/`front` decoration elements. Preview it with `render.js --preview`.
