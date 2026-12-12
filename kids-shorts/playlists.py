@@ -29,6 +29,7 @@ CATEGORY = {
     'body': ('My Body! Body Parts for Kids 👃', 'This is my nose! These are my eyes! Learn body parts in simple English with the Doodle Pals — touch, point and move along.'),
     'mega': ('Learning Videos for Toddlers 📚', 'Longer Doodle Pals learning videos for the big screen: ABC, numbers, colors, shapes, animals and more, with chapters.'),
     'mix': ('Doodle Pals Compilations 📺', 'Longer Doodle Pals videos for the big screen: ABC, numbers, animal sounds, colors, drawing and guessing games, many in a row.'),
+    'home': ('Mama & Milo 🏠 Everyday Life for Kids', 'Every Mama & Milo episode in order: Mama Marker and little Milo learn about everyday life together — getting dressed, the doctor, bedtime, the bus and more.'),
     'episode': ('Doodle Pals Stories 🎬', 'Longer Doodle Pals cartoons with Penny, Ellie and Coco: stories, songs and learning for kids aged 2–6.'),
 }
 # compilation ids use the template name (mix-bodyparts-..., mix-feelings-...)
@@ -37,6 +38,8 @@ CATEGORY.update(bodyparts=CATEGORY['body'], feelings=CATEGORY['feel'])
 
 def playlists_for(video_id):
     """Playlist (title, description) list for one batch video id, e.g. 'abc-a' or 'episode-12-fruit-shop'."""
+    if video_id.startswith('short-'):  # a Short cut from a long video goes where its full video goes
+        video_id = video_id[len('short-'):]
     if video_id.startswith('mega-'):  # long learning video: compilations + stories playlists
         return [CATEGORY['mega'], CATEGORY['mix']]
     if video_id.startswith('mix-'):  # compilation: its category playlist + all compilations
@@ -54,6 +57,8 @@ def playlists_for(video_id):
         return [CATEGORY['trip'], CATEGORY['episode']]
     if prefix == 'town':  # Doodle Town series: its own playlist + all stories
         return [CATEGORY['town'], CATEGORY['episode']]
+    if prefix == 'home':  # Mama & Milo series: its own playlist + all stories
+        return [CATEGORY['home'], CATEGORY['episode']]
     if prefix == 'song':
         return [CATEGORY['song']]
     return [CATEGORY.get(prefix, CATEGORY['shape'])]
@@ -102,9 +107,26 @@ class Playlists:
                     raise
                 time.sleep(3 * (attempt + 1))
 
+    def remove(self, title, video_id):
+        """Take a video out of one of our playlists (if it is there). Returns True if removed."""
+        if self.cache is None:
+            self._load()
+        pid = self.cache.get(title)
+        if not pid:
+            return False
+        have = self.yt.playlistItems().list(part='id', playlistId=pid, videoId=video_id).execute()
+        for it in have.get('items', []):
+            self.yt.playlistItems().delete(id=it['id']).execute()
+        return bool(have.get('items'))
+
     def file(self, batch_id, youtube_id):
         added = []
-        for title, desc in playlists_for(batch_id):
+        want = playlists_for(batch_id)
+        for title, desc in want:
             if self.add(self.ensure(title, desc), youtube_id):
                 added.append(title)
+        # older code filed Shorts and Mama & Milo videos under the Shapes fallback: take them out again
+        shapes = CATEGORY['shape']
+        if shapes not in want and self.remove(shapes[0], youtube_id):
+            added.append(f'removed from {shapes[0]}')
         return added
