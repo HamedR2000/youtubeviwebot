@@ -186,7 +186,32 @@ function buildBreakfast() {
       <g id="duck" transform="translate(180 -90)"><g transform="translate(0 -230) scale(1.3)"><ellipse cx="0" cy="-60" rx="45" ry="60" fill="#C9CED6" ${O}/><rect x="-14" y="-10" width="28" height="170" rx="14" fill="#C9CED6" ${O}/>
         <circle cx="-15" cy="-65" r="8" fill="#3B2B4F"/><circle cx="15" cy="-65" r="8" fill="#3B2B4F"/><path d="M -14 -40 Q 0 -26 14 -40" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
 }
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast };
+// artroom (My Crayons): an easel with a big paper; each verse draws its picture on it with a giant crayon ('duck'), the pictures stay
+const DRAW_COL = ['#FF4D4D', '#FFC400', '#3DB843', '#3D86F0'];
+function buildArtroom() {
+  const FY = V ? 1290 : 880;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#E9F7EF"/>${Array.from({ length: 14 }, (_, i) => `<rect x="${i * 150}" y="0" width="70" height="${FY}" fill="#DDF2E6"/>`).join('')}
+    <rect x="0" y="${FY}" width="${W}" height="${H - FY}" fill="#C68B59"/><rect x="0" y="${FY}" width="${W}" height="14" fill="#A9744F"/>
+    <g transform="${V ? 'translate(-740 300)' : ''}">
+      <g transform="translate(1690 ${FY - 130 - (V ? 300 : 0)})">${['#FF6B6B', '#FFD23F', '#4CB944', '#4D96FF', '#9B5DE5'].map((c, i) => `<g transform="translate(${(i - 2) * 46} 0) rotate(${(i - 2) * 6})"><rect x="-16" y="-110" width="32" height="150" rx="6" fill="${c}" ${O}/><path d="M -16 -110 L 0 -150 L 16 -110 Z" fill="${c}" ${O}/></g>`).join('')}
+        <rect x="-130" y="10" width="260" height="120" rx="20" fill="#FF9F1C" ${O}/></g>
+      <g transform="translate(330 150)"><rect x="-140" y="-80" width="280" height="200" rx="16" fill="#FFFFFF" ${O}/><circle cx="-50" cy="0" r="36" fill="#FFD23F"/><path d="M -120 100 L -40 30 L 20 80 L 70 40 L 120 100 Z" fill="#4CB944"/></g>
+    </g>`;
+  const d = [ // each picture: stroke paths drawn with pathLength=1 so they can grow
+    ['M -170 -215 C -250 -215 -250 -85 -170 -85 C -90 -85 -90 -215 -170 -215 Z', 'M -170 -215 Q -165 -245 -150 -255'],
+    ['M 170 -205 m -50 0 a 50 50 0 1 0 100 0 a 50 50 0 1 0 -100 0', ...[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const a = i * Math.PI / 4; return `M ${170 + Math.cos(a) * 70} ${-205 + Math.sin(a) * 70} L ${170 + Math.cos(a) * 100} ${-205 + Math.sin(a) * 100}`; })],
+    ['M 30 120 L 60 40 L 90 120 L 120 40 L 150 120 L 180 40 L 210 120 L 240 40 L 270 120'],
+    ['M -290 60 q 30 -30 60 0 t 60 0 t 60 0 t 60 0', 'M -290 110 q 30 -30 60 0 t 60 0 t 60 0 t 60 0']];
+  $('tub').innerHTML = `<g transform="translate(1210 650)">
+      <path d="M -300 160 L -380 ${FY - 650} M 300 160 L 380 ${FY - 650} M 0 160 L 0 ${FY - 650}" stroke="#A0673A" stroke-width="34" stroke-linecap="round"/>
+      <rect x="-340" y="-290" width="680" height="460" rx="18" fill="#FFFFFF" ${O}/><rect x="-360" y="150" width="720" height="34" rx="12" fill="#C9A27A" ${O}/>
+      <g id="foam">${d.map((ps, i) => `<g id="pic${i}">${ps.map(p => `<path d="${p}" pathLength="1" fill="none" stroke="${DRAW_COL[i]}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"/>`).join('')}</g>`).join('')}</g>
+      <g id="duck"><g transform="rotate(35)"><rect id="crayB" x="-34" y="-300" width="68" height="250" rx="10" fill="#FF4D4D" ${O}/><path id="crayT" d="M -34 -50 L 0 0 L 34 -50 Z" fill="#FF4D4D" ${O}/>
+        <rect x="-34" y="-250" width="68" height="40" fill="#FFFFFF" opacity="0.5"/><circle cx="-12" cy="-170" r="8" fill="#3B2B4F"/><circle cx="12" cy="-170" r="8" fill="#3B2B4F"/>
+        <path d="M -12 -145 Q 0 -133 12 -145" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
+}
+const PIC_AT = [[-170, -150], [170, -205], [150, 80], [-170, 85]];
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom };
 
 function setup(timeline) {
   TL = timeline;
@@ -245,7 +270,19 @@ function render(t) {
     for (let i = 0; i < 4; i++) { const f = $('food' + i), on = i === vi, base = f.getAttribute('data-t') || f.getAttribute('transform');
       f.setAttribute('data-t', base); f.setAttribute('transform', on ? `${base} translate(0 ${-40 - onBeat * 30}) scale(${1.25 + onBeat * 0.08})` : base); }
   }
-  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast'].includes(TL.bg) ? 'none' : '';
+  if (TL.bg === 'artroom') {
+    // verse i draws picture i: its lines grow over the verse, the giant crayon (in that color) scribbles where it draws
+    const verses = TL.sections.filter(s => s.kind === 'verse'), vi = verses.indexOf(sec);
+    for (let i = 0; i < 4; i++) {
+      const v = verses[i], p = !v ? 0 : t >= v.end ? 1 : t < v.start ? 0 : prog(t, v.start, v.start + (v.end - v.start) * 0.85);
+      for (const path of $('pic' + i).children) path.setAttribute('stroke-dashoffset', 1 - p);
+    }
+    const ci = vi >= 0 ? vi : -1, col = ci >= 0 ? DRAW_COL[ci] : '#9B5DE5';
+    $('crayB').setAttribute('fill', col); $('crayT').setAttribute('fill', col);
+    const [px, py] = ci >= 0 ? PIC_AT[ci] : [420, 40];
+    $('duck').setAttribute('transform', ci >= 0 ? `translate(${px + Math.sin(t * 9) * 40} ${py + Math.cos(t * 7) * 30})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`);
+  }
+  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
