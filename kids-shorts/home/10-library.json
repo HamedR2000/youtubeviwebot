@@ -1,0 +1,1684 @@
+{
+ "id": "home-10-library",
+ "title": "At the Library!",
+ "emoji": "📚",
+ "episode": 10,
+ "series": "Mama & Milo",
+ "skill": "Library Words & Quiet Voice for Kids",
+ "blurb": "Mama and Milo visit the library! They use a quiet voice, show the library card, pick a picture book, read on a squishy beanbag, count books, take turns, carry the book bag and bring books back to the book return.",
+ "learn": [
+  "library words",
+  "quiet voice",
+  "counting to 4",
+  "taking turns",
+  "being gentle with books"
+ ],
+ "hashtags": [
+  "library",
+  "readingforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "visit your local library together: practice whisper voices, let your child choose a book, and make returning it a little celebration of sharing.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "sky"
+    },
+    {
+     "show": "storybook",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.55
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "So many books!"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Wow! Look at all the books!"
+    ],
+    [
+     "narrator",
+     "Where are Mama and Milo today? At the library!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "library"
+    },
+    {
+     "title": "The library!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is the library. It is a house full of books!"
+    ],
+    [
+     "milo",
+     "Wow! Can I take a book home?"
+    ],
+    [
+     "mama",
+     "Yes! We borrow a book, we read it at home, and then we bring it back."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Inside voice!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "In the library, we use a quiet voice. Like this: whisper, whisper."
+    ],
+    [
+     "milo",
+     "Whisper, whisper!"
+    ],
+    [
+     "narrator",
+     "Can you whisper too? Shh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "What does the sign say?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what does that yellow sign say?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "quietsign",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.42
+    },
+    {
+     "title": "Shh!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It says, Shh! That means quiet, please. People are reading."
+    ],
+    [
+     "milo",
+     "Shh! I can be quiet like a mouse."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you put your finger on your lips? Shh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So quiet!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: quiet!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we say in the library?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "What is this card?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this blue card?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "librarycard",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    },
+    {
+     "title": "A library card!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's my library card! We show it at the desk, and then we can borrow books."
+    ],
+    [
+     "milo",
+     "A card for books! I want one too!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you hold up a pretend card? Show it, beep!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Beep! Great!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: library card!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we show to borrow books?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A library card!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Which book will we pick?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I found a picture book with animals!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "storybook",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.42
+    },
+    {
+     "title": "A picture book!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A picture book! We hold it gently and turn the pages slowly."
+    ],
+    [
+     "mama",
+     "No tearing, no scribbling. Books are for everyone."
+    ],
+    [
+     "milo",
+     "Gentle hands. Turn, turn!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you open your hands like a book? Open and close!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Gentle hands!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: book!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How do we hold a book?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Gently!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Count the books!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I take some books home?"
+    ],
+    [
+     "mama",
+     "Yes! Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "bookstack",
+      "n": 4,
+      "x0": 0.29,
+      "dx": 0.14,
+      "y": 0.751,
+      "s": 0.27
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four piles of books!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Where do we read?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look at this big squishy chair!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "beanbag",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.45
+    },
+    {
+     "title": "A beanbag!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a beanbag, in the reading corner. We sit down and read together."
+    ],
+    [
+     "milo",
+     "Squish! So soft and cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you sit down like on a beanbag? Squish!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: beanbag!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we sit and read?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the beanbag!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "How do we carry books?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, how do we carry the books home?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bookbag",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    },
+    {
+     "title": "A book bag!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "In our book bag! The books go in, and we carry it home."
+    ],
+    [
+     "milo",
+     "Zip! My books are safe in the bag."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you carry a heavy bag? Heave ho!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So strong!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bag!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we carry the books in?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A book bag!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "What is this green box?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this green box with a slot?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bookdrop",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.42
+    },
+    {
+     "title": "The book return!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's the book return. When we finish a book, we bring it back and drop it in."
+    ],
+    [
+     "mama",
+     "Then another child can read it too. That's sharing!"
+    ],
+    [
+     "milo",
+     "In it goes! Thump!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drop a pretend book in the slot? Thump!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great sharing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: return!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we do when we finish a book?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We bring it back!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Take turns!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, a girl has the dinosaur book. I want it now!"
+    ],
+    [
+     "mama",
+     "She is reading it now. We wait, and we take turns."
+    ],
+    [
+     "mama",
+     "When she is finished, you can have it. Let's pick another book while we wait."
+    ],
+    [
+     "milo",
+     "Okay. I can wait. Taking turns!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it too? Take turns!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hooray! Great waiting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! In the library, loud or quiet?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Shouting? Loud or quiet?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Loud!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Loud! Not in the library."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Whispering? Loud or quiet?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Quiet!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Quiet! Yes, in the library."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Reading a book? Loud or quiet?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Quiet!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Quiet! Shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Running and jumping? Loud or quiet?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Loud!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Loud! Walking feet, please."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "librarycard",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.818,
+     "s": 0.26
+    },
+    {
+     "show": "storybook",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.816,
+     "s": 0.28
+    },
+    {
+     "show": "bookbag",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.818,
+     "s": 0.26
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the library card, the book and the book bag."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m2"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m2"
+    },
+    {
+     "pulse": "m2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The book bag! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Library moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do quiet library moves!"
+    ],
+    [
+     "narrator",
+     "Tiptoe, tiptoe, walking feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stretch up high, and pick a book from the shelf!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Open the book, and turn the page!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Finger on your lips. Shh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Library song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the library song!"
+    ],
+    [
+     "narrator",
+     "Quiet feet and quiet voice,"
+    ],
+    [
+     "narrator",
+     "Pick a book, it's your choice!"
+    ],
+    [
+     "narrator",
+     "Turn the pages, nice and slow,"
+    ],
+    [
+     "narrator",
+     "Bring it back, and off we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Quiet feet and quiet voice,"
+    ],
+    [
+     "narrator",
+     "Pick a book, it's your choice!"
+    ],
+    [
+     "narrator",
+     "Turn the pages, nice and slow,"
+    ],
+    [
+     "narrator",
+     "Bring it back, and off we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see at the library today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "quietsign",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Shh! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "librarycard",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A library card! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "storybook",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A picture book! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "beanbag",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.78,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A beanbag! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "bookbag",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A book bag! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "show": "bookdrop",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The book return! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "library"
+    },
+    {
+     "title": "Story time!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I got the dinosaur book! Thank you for waiting with me, Mama."
+    ],
+    [
+     "mama",
+     "You were so quiet and gentle, Milo! Great job!"
+    ],
+    [
+     "narrator",
+     "Do you like going to the library? What is your favorite book?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we eat at a restaurant! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
