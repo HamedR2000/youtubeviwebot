@@ -1,0 +1,1087 @@
+{
+ "id": "town-06-broken-bridge",
+ "title": "The Broken Bridge in Doodle Town",
+ "emoji": "🌉",
+ "episode": 6,
+ "series": "Doodle Town",
+ "skill": "Shapes & Teamwork for Kids",
+ "blurb": "Crack! The bridge over the river is broken and Tiny can't get to the park. Gigi the Glue and friends fix it with shapes: strong squares, steady triangles and a long rectangle. Smudge learns that circles roll, Rory measures long and short, and everyone carries the plank together!",
+ "learn": [
+  "shapes",
+  "counting to 4",
+  "long and short",
+  "teamwork",
+  "problem solving"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "learnshapes",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "river"
+    },
+    {
+     "enter": "gigi",
+     "x": 0.36
+    },
+    {
+     "mood": "gigi",
+     "m": "surprised"
+    },
+    {
+     "title": "Crack!"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "cam": {
+      "x": 0.45,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Crack!"
+    ],
+    [
+     "gigi",
+     "Oh no! Look at the bridge! There is a big hole in the middle!"
+    ],
+    [
+     "narrator",
+     "The bridge is broken! How can the friends get to the park?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.1
+    },
+    {
+     "enter": "ellie",
+     "x": 0.24
+    },
+    {
+     "enter": "tiny",
+     "x": 0.38
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.76
+    },
+    {
+     "enter": "smudge",
+     "x": 0.9
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: The Broken Bridge!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "river"
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.16
+    },
+    {
+     "move": "tiny",
+     "x": 0.27
+    },
+    {
+     "move": "gigi",
+     "x": 0.84
+    },
+    {
+     "move": "rory",
+     "x": 0.74
+    },
+    {
+     "move": "smudge",
+     "x": 0.94
+    },
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "I want to go to the park! But I can't cross the river."
+    ],
+    [
+     "narrator",
+     "How does Tiny feel? Happy, or sad?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Tiny feels sad. The bridge has a hole."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "title": "Let's fix it!"
+    },
+    {
+     "cam": {
+      "x": 0.78,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Don't worry, Tiny! We can fix the bridge, with shapes and my glue!"
+    ],
+    [
+     "narrator",
+     "How can we fix a bridge? Let's go to town and find the right shapes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "shpsquare",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.6
+    },
+    {
+     "title": "A square!"
+    },
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A square!"
+    ],
+    [
+     "gigi",
+     "A square has four sides, all the same. One, two, three, four!"
+    ],
+    [
+     "gigi",
+     "Squares are strong. They can stand in the water and hold the bridge up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you draw a square in the air? Side, side, side, side!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Say it with me: square!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "shptriangle",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.6
+    },
+    {
+     "title": "A triangle!"
+    },
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A triangle!"
+    ],
+    [
+     "gigi",
+     "A triangle has three sides. One, two, three!"
+    ],
+    [
+     "gigi",
+     "Triangles are strong, too. They help the bridge stand steady."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a triangle with your arms over your head? Point!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Say it with me: triangle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "shprect",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.826,
+     "s": 0.62
+    },
+    {
+     "title": "A rectangle!"
+    },
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A rectangle!"
+    ],
+    [
+     "gigi",
+     "A rectangle has four sides. Two long sides, and two short sides."
+    ],
+    [
+     "gigi",
+     "A long rectangle can go across the hole, like a new piece of bridge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you stretch out your arms, long like a rectangle?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Say it with me: rectangle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "river"
+    },
+    {
+     "show": "shpcircle",
+     "id": "ci",
+     "x": 0.6,
+     "y": 0.792,
+     "s": 0.46
+    },
+    {
+     "move": "smudge",
+     "x": 0.75
+    },
+    {
+     "move": "rory",
+     "x": 0.85
+    },
+    {
+     "move": "gigi",
+     "x": 0.94
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "A circle?"
+    },
+    {
+     "cam": {
+      "x": 0.62,
+      "y": 0.62,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I found a shape! A big red circle! Let's use the circle!"
+    ],
+    [
+     "narrator",
+     "Hmm. Will a circle work for the bridge?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Roll, roll!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "erase": "ci"
+    },
+    {
+     "mood": "smudge",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Oh! The circle rolls, and rolls, and... splash! Into the river!"
+    ],
+    [
+     "gigi",
+     "Circles roll, Smudge. They are great for wheels, but not for bridges."
+    ],
+    [
+     "smudge",
+     "Oops! Silly circle! Okay, let's use squares and triangles."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Count the squares!"
+    },
+    {
+     "move": "penny",
+     "x": 0.04
+    },
+    {
+     "move": "ellie",
+     "x": 0.12
+    },
+    {
+     "move": "tiny",
+     "x": 0.2
+    },
+    {
+     "move": "smudge",
+     "x": 0.8
+    },
+    {
+     "move": "rory",
+     "x": 0.88
+    },
+    {
+     "move": "gigi",
+     "x": 0.96
+    },
+    {
+     "count": {
+      "id": "sq",
+      "art": "shpsquare",
+      "n": 4,
+      "x0": 0.3,
+      "dx": 0.135,
+      "y": 0.756,
+      "s": 0.42
+     },
+     "sfx": "pop"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four orange squares!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "sq"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many squares?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Great counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "river"
+    },
+    {
+     "show": "shpsquare",
+     "id": "p1",
+     "x": 0.5,
+     "y": 0.84,
+     "s": 0.3
+    },
+    {
+     "show": "shptriangle",
+     "id": "t1",
+     "x": 0.44,
+     "y": 0.85,
+     "s": 0.24
+    },
+    {
+     "show": "shptriangle",
+     "id": "t2",
+     "x": 0.56,
+     "y": 0.85,
+     "s": 0.24
+    },
+    {
+     "title": "Build it up!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.7,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "First, a strong square in the water. Then two triangles, one on each side!"
+    ],
+    [
+     "narrator",
+     "Square in the middle, triangles beside it. Strong and steady!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "rory",
+     "x": 0.72
+    },
+    {
+     "title": "Long or short?"
+    },
+    {
+     "cam": {
+      "x": 0.6,
+      "y": 0.65,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I'm Rory the Ruler! Let me measure the hole. Hmm, it is long!"
+    ],
+    [
+     "rory",
+     "A short rectangle will not reach. We need a long rectangle!"
+    ],
+    [
+     "narrator",
+     "Long or short? Which one do we need?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A long one!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shprectshort",
+     "id": "rs",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 0.36
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.7,
+      "z": 1.5
+     }
+    },
+    {
+     "title": "Too short!"
+    },
+    {
+     "mood": "tiny",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's try the short rectangle. Oh no, it is too short! It doesn't reach."
+    ],
+    [
+     "tiny",
+     "Too short!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "rs"
+    },
+    {
+     "title": "Teamwork!"
+    },
+    {
+     "move": "penny",
+     "x": 0.22
+    },
+    {
+     "move": "ellie",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.7
+    },
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "The long rectangle is heavy. Let's carry it together!"
+    ],
+    [
+     "narrator",
+     "Teamwork! Everybody lift! One, two, three, lift!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shprect",
+     "id": "pl",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 0.36
+    },
+    {
+     "pulse": "pl"
+    },
+    {
+     "move": "gigi",
+     "x": 0.66
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "title": "Squeeze, stick!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.68,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Now my glue! Squeeze, squeeze... stick!"
+    ],
+    [
+     "narrator",
+     "Can you squeeze the glue? Squeeze, squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The long rectangle fits! The bridge is fixed!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.16
+    },
+    {
+     "move": "tiny",
+     "x": 0.5
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "title": "Tiny crosses!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Can I try? Step, step, step..."
+    ],
+    [
+     "narrator",
+     "Tiny walks across the bridge. Step, step, step!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "tiny",
+     "x": 0.76
+    },
+    {
+     "confetti": 5
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "title": "Hooray!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "I made it! Thank you, friends!"
+    ],
+    [
+     "smudge",
+     "We did it together! Teamwork!"
+    ],
+    [
+     "narrator",
+     "Can you clap for the team? Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Shape song!"
+    },
+    {
+     "move": "penny",
+     "x": 0.08
+    },
+    {
+     "move": "ellie",
+     "x": 0.22
+    },
+    {
+     "move": "tiny",
+     "x": 0.36
+    },
+    {
+     "move": "rory",
+     "x": 0.64
+    },
+    {
+     "move": "gigi",
+     "x": 0.78
+    },
+    {
+     "move": "smudge",
+     "x": 0.92
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the shape song!"
+    ],
+    [
+     "narrator",
+     "Square and triangle, strong and tall,"
+    ],
+    [
+     "narrator",
+     "A long rectangle, across it all!"
+    ],
+    [
+     "narrator",
+     "Circles roll, so let them be,"
+    ],
+    [
+     "narrator",
+     "We fixed the bridge, my friends and me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Square and triangle, strong and tall,"
+    ],
+    [
+     "narrator",
+     "A long rectangle, across it all!"
+    ],
+    [
+     "narrator",
+     "Circles roll, so let them be,"
+    ],
+    [
+     "narrator",
+     "We fixed the bridge, my friends and me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we learned shapes: square, triangle, rectangle and circle."
+    ],
+    [
+     "narrator",
+     "We counted four squares."
+    ],
+    [
+     "narrator",
+     "Rory found out: long or short."
+    ],
+    [
+     "narrator",
+     "And the friends worked together as a team!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "ellie",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.2,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Oh no! Where is the birthday cake? Help us find it, and count the candles!"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Bye bye, friends!"
+    ],
+    [
+     "gigi",
+     "Remember: we are stronger together! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
