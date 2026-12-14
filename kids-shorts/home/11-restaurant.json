@@ -1,0 +1,1683 @@
+{
+ "id": "home-11-restaurant",
+ "title": "At the Restaurant!",
+ "emoji": "🍕",
+ "episode": 11,
+ "series": "Mama & Milo",
+ "skill": "Restaurant Words & Table Manners for Kids",
+ "blurb": "Mama and Milo eat lunch at a restaurant! They read the menu, put a napkin on the lap, ask for water with please, share a round pizza, blow on hot soup and twirl noodles with a fork. Sit nicely, say please and thank you!",
+ "learn": [
+  "restaurant words",
+  "table manners",
+  "please and thank you",
+  "counting to 4",
+  "being careful with hot food"
+ ],
+ "hashtags": [
+  "restaurant",
+  "tablemanners",
+  "toddlerlearning"
+ ],
+ "grownups": "play restaurant at home: take turns being the waiter, use a pretend menu and practice please and thank you. Then try it for real on your next meal out.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "show": "pizza",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.45
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Yum, pizza!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mmm! I smell pizza!"
+    ],
+    [
+     "narrator",
+     "Where are Mama and Milo going today? To a restaurant!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "The restaurant!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is a restaurant. People come here to eat yummy food."
+    ],
+    [
+     "milo",
+     "Wow! Who cooks the food?"
+    ],
+    [
+     "mama",
+     "The cook makes it in the kitchen, and the waiter brings it to our table."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sit and wait!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "First, we sit down at our table. We sit nicely and we wait."
+    ],
+    [
+     "milo",
+     "I can sit nicely!"
+    ],
+    [
+     "narrator",
+     "Can you sit nicely too? Sit down!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big red book?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "menu",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.48
+    },
+    {
+     "title": "A menu!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's the menu! It shows all the food we can choose."
+    ],
+    [
+     "milo",
+     "I see pizza! And soup! I choose pizza, please!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you point to a picture? Point!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great choosing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: menu!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shows the food we can choose?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The menu!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "What is this for?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this soft white cloth?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "napkin",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.795,
+     "s": 0.42
+    },
+    {
+     "title": "A napkin!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a napkin! We put it on our lap, and we wipe our mouth with it."
+    ],
+    [
+     "milo",
+     "Wipe, wipe! All clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you wipe your mouth? Wipe, wipe!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "All clean!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: napkin!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we wipe our mouth with?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A napkin!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "What do we drink?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I'm thirsty!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cup",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.42
+    },
+    {
+     "title": "Water!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's ask the waiter. Water, please!"
+    ],
+    [
+     "milo",
+     "Thank you! Glug, glug, glug!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drink pretend water? Glug, glug!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Yummy water!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: water!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we say when we ask?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Please!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "What's for lunch?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! Here comes our pizza!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pizza",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.757,
+     "s": 0.4
+    },
+    {
+     "title": "Pizza!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Pizza! It's round, with red tomatoes and yellow cheese."
+    ],
+    [
+     "mama",
+     "We share the pizza. A slice for you, and a slice for me!"
+    ],
+    [
+     "milo",
+     "Thank you for the pizza!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you make a big round circle with your arms? Round like a pizza!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So round!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pizza!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is the pizza?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A circle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Count the slices!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, how many slices of pizza are there?"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "pizzaslice",
+      "n": 4,
+      "x0": 0.29,
+      "dx": 0.14,
+      "y": 0.734,
+      "s": 0.32
+     }
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four slices of pizza!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Is it hot?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the soup has steam!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "soupbowl",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    },
+    {
+     "title": "Soup!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Careful! The soup is hot. We blow on it first. Whoo, whoo!"
+    ],
+    [
+     "milo",
+     "Whoo, whoo! Now it's just right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you blow on hot soup? Whoo, whoo!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great blowing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: soup!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we do when food is hot?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blow on it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "How do we eat?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I eat with my hands?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fork",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.46
+    },
+    {
+     "title": "A fork!"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Pizza we can hold in our hands. But for noodles, we use a fork!"
+    ],
+    [
+     "milo",
+     "Twirl, twirl, twirl the noodles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you twirl a pretend fork? Twirl, twirl!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great twirling!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fork!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we twirl noodles with?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A fork!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please and thank you!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I want to run around the tables!"
+    ],
+    [
+     "mama",
+     "No running in the restaurant. The waiter carries hot food. We stay at our table."
+    ],
+    [
+     "mama",
+     "And we use kind words: please, and thank you."
+    ],
+    [
+     "milo",
+     "Okay! I sit nicely, and I say please and thank you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you say it too? Please! Thank you!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hooray! Such kind words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please or thank you?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Please, or thank you?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please or thank you?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "You want some water. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Water, please!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Water, please! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please or thank you?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The waiter brings your pizza. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Thank you!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Thank you! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please or thank you?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "You want more bread. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "More bread, please!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "More bread, please! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Please or thank you?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Mama gives you a napkin. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Thank you, Mama!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Thank you, Mama! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "menu",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.794,
+     "s": 0.24
+    },
+    {
+     "show": "pizza",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.794,
+     "s": 0.26
+    },
+    {
+     "show": "cup",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.812,
+     "s": 0.28
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the menu, the pizza and the water."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The pizza! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Restaurant moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do restaurant moves!"
+    ],
+    [
+     "narrator",
+     "Stir the soup, round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blow on it, whoo, whoo!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Twirl the noodles, twirl, twirl!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Rub your tummy. Yum, yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "Restaurant song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the restaurant song!"
+    ],
+    [
+     "narrator",
+     "Sit at the table, wait your turn,"
+    ],
+    [
+     "narrator",
+     "Blow on the soup so you don't burn!"
+    ],
+    [
+     "narrator",
+     "Please for the pizza, thank you too,"
+    ],
+    [
+     "narrator",
+     "Yummy lunch for me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Sit at the table, wait your turn,"
+    ],
+    [
+     "narrator",
+     "Blow on the soup so you don't burn!"
+    ],
+    [
+     "narrator",
+     "Please for the pizza, thank you too,"
+    ],
+    [
+     "narrator",
+     "Yummy lunch for me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see at the restaurant today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "menu",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.48
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A menu! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "napkin",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.795,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A napkin! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "cup",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Water! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "pizza",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.757,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Pizza! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "soupbowl",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Soup! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "show": "fork",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.46
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A fork! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "restaurant"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Thank you, waiter! The pizza was yummy!"
+    ],
+    [
+     "mama",
+     "You sat so nicely and used kind words, Milo! Great job!"
+    ],
+    [
+     "narrator",
+     "Do you like going to a restaurant? What is your favorite food?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, it's a rainy day! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
