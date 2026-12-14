@@ -1,0 +1,1018 @@
+{
+ "id": "town-07-birthday-cake",
+ "title": "The Lost Birthday Cake in Doodle Town",
+ "emoji": "🎂",
+ "episode": 7,
+ "series": "Doodle Town",
+ "skill": "Counting & Position Words for Kids",
+ "blurb": "It's Coco's 5th birthday, but the cake is gone! The friends look on the slide, under the bench, in the bin and in the bakery, until they find it behind the town sign. Smudge learns to ask first and says sorry, everyone counts five candles, Coco makes a wish and shares her cake!",
+ "learn": [
+  "counting to 5",
+  "on, under, in, behind",
+  "asking first",
+  "saying sorry",
+  "sharing"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "birthday",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "party"
+    },
+    {
+     "enter": "coco",
+     "x": 0.5
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "title": "Happy birthday, Coco!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Today is my birthday! I am five years old!"
+    ],
+    [
+     "narrator",
+     "Happy birthday, Coco! But wait... where is the birthday cake?"
+    ],
+    [
+     "coco",
+     "Oh no! The cake is gone!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "coco"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: The Lost Birthday Cake!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "party"
+    },
+    {
+     "mood": "coco",
+     "m": "sad"
+    },
+    {
+     "title": "Where is the cake?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "The cake was right here, on the table. Now it is gone!"
+    ],
+    [
+     "narrator",
+     "How does Coco feel? Happy, or sad?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Coco feels sad. Her birthday cake is lost."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "title": "Let's look!"
+    },
+    {
+     "cam": {
+      "x": 0.15,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Don't worry, Coco! We will help you find it. Let's look everywhere!"
+    ],
+    [
+     "narrator",
+     "Will you help us look? Put your hands over your eyes, like this. Look, look!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "slide",
+     "id": "sl",
+     "x": 0.5,
+     "y": 0.699,
+     "s": 0.6
+    },
+    {
+     "title": "On the slide?"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Is the cake on the slide?"
+    ],
+    [
+     "narrator",
+     "Look! Is the cake on the slide?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No! The slide is empty. No cake on the slide."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "sl"
+    },
+    {
+     "show": "bench",
+     "id": "be",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.6
+    },
+    {
+     "title": "Under the bench?"
+    },
+    {
+     "pulse": "be"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Is the cake under the bench?"
+    ],
+    [
+     "narrator",
+     "Let's look under the bench. Bend down low!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "No cake under the bench!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "be"
+    },
+    {
+     "show": "trashbin",
+     "id": "tb",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.55
+    },
+    {
+     "title": "In the bin?"
+    },
+    {
+     "mood": "ellie",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Is the cake in the bin? Oh, I hope not!"
+    ],
+    [
+     "narrator",
+     "Peek inside. Is it in the bin?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Phew! No cake in the bin."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "tb"
+    },
+    {
+     "title": "On, under, in!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We looked on the slide, under the bench, and in the bin."
+    ],
+    [
+     "narrator",
+     "Say it with me: on! Under! In!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bakery"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "bread",
+     "id": "br",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.5
+    },
+    {
+     "title": "In the bakery?"
+    },
+    {
+     "mood": "gigi",
+     "m": "surprised"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Maybe the cake is in the bakery!"
+    ],
+    [
+     "narrator",
+     "Sniff, sniff! It smells yummy. Is it a cake?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "No, it's bread! Not a cake."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "br"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "townsign",
+     "id": "ts",
+     "x": 0.45,
+     "y": 0.692,
+     "s": 0.55
+    },
+    {
+     "move": "smudge",
+     "x": 0.55
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Behind the sign?"
+    },
+    {
+     "cam": {
+      "x": 0.55,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Look! Smudge is behind the town sign. What does he have?"
+    ],
+    [
+     "narrator",
+     "What is behind the sign?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "smudge",
+     "x": 0.63
+    },
+    {
+     "show": "cake",
+     "id": "ck",
+     "x": 0.5,
+     "y": 0.781,
+     "s": 0.5
+    },
+    {
+     "pulse": "ck"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "title": "The cake!"
+    },
+    {
+     "mood": "smudge",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The cake! It was behind the sign!"
+    ],
+    [
+     "smudge",
+     "I wanted to add sprinkles, as a surprise. But I didn't tell anyone."
+    ],
+    [
+     "coco",
+     "I was so worried, Smudge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "move": "coco",
+     "x": 0.4
+    },
+    {
+     "title": "Sorry, Coco!"
+    },
+    {
+     "cam": {
+      "x": 0.52,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I'm sorry, Coco. Next time, I will ask first."
+    ],
+    [
+     "coco",
+     "That's okay, Smudge. Thank you for the sprinkles!"
+    ],
+    [
+     "narrator",
+     "When we take something, we ask first. Can you say: may I?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "party"
+    },
+    {
+     "move": "penny",
+     "x": 0.06
+    },
+    {
+     "move": "ellie",
+     "x": 0.15
+    },
+    {
+     "move": "tiny",
+     "x": 0.24
+    },
+    {
+     "move": "rory",
+     "x": 0.76
+    },
+    {
+     "move": "gigi",
+     "x": 0.85
+    },
+    {
+     "move": "smudge",
+     "x": 0.94
+    },
+    {
+     "move": "coco",
+     "x": 0.33
+    },
+    {
+     "move": "pip",
+     "x": 0.67
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "show": "cake",
+     "id": "ck2",
+     "x": 0.5,
+     "y": 0.734,
+     "s": 0.8
+    },
+    {
+     "title": "Count the candles!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The cake is back at the party! Coco is five. Let's count five candles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "count": {
+      "id": "cn",
+      "art": "candle",
+      "n": 5,
+      "x0": 0.42,
+      "dx": 0.04,
+      "y": 0.613,
+      "s": 0.25
+     },
+     "sfx": "pop"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five candles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cn"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many candles? Hold up your fingers!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Great counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Make a wish!"
+    },
+    {
+     "mood": "coco",
+     "m": "happy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Coco, make a wish! Close your eyes."
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Now take a big breath, and blow! Can you blow with Coco? Whoooo!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "cn"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "confetti": 5
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "title": "Hooray!"
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "All the candles are out! Hooray!"
+    ],
+    [
+     "coco",
+     "Thank you, friends, for finding my cake!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Birthday song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing a birthday song for Coco!"
+    ],
+    [
+     "narrator",
+     "Clap for Coco, she is five,"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five!"
+    ],
+    [
+     "narrator",
+     "Cake and candles, friends and fun,"
+    ],
+    [
+     "narrator",
+     "A happy birthday, everyone!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Clap along!"
+    ],
+    [
+     "narrator",
+     "Clap for Coco, she is five,"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five!"
+    ],
+    [
+     "narrator",
+     "Cake and candles, friends and fun,"
+    ],
+    [
+     "narrator",
+     "A happy birthday, everyone!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Share the cake!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Let's share the cake! A piece for you, and a piece for you!"
+    ],
+    [
+     "narrator",
+     "Sharing makes everyone happy. Yum, yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we looked on, under, in, and behind."
+    ],
+    [
+     "narrator",
+     "We counted five candles."
+    ],
+    [
+     "narrator",
+     "Smudge learned to ask first, and say sorry."
+    ],
+    [
+     "narrator",
+     "And Coco shared her birthday cake!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.76,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "It's Sports Day! Can you run, jump and hop with us?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Bye bye, friends!"
+    ],
+    [
+     "smudge",
+     "Remember to ask first! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
