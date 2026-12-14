@@ -1,0 +1,1387 @@
+{
+ "id": "trip-09-france",
+ "title": "Let's Go to Paris, France!",
+ "emoji": "🗼",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "France and Paris",
+  "the Eiffel Tower",
+  "French words bonjour and merci",
+  "counting to 5",
+  "staying with your grown-up"
+ ],
+ "hashtags": [
+  "france",
+  "paris",
+  "fieldtrip"
+ ],
+ "grownups": "say bonjour and merci together all day today! Find France on a map or globe, and share a croissant for breakfast.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "parisplain"
+    },
+    {
+     "show": "eiffel",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.582,
+     "s": 0.75
+    },
+    {
+     "title": "Bonjour!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Ding, dong! What is this very tall tower?"
+    ],
+    [
+     "narrator",
+     "Bonjour! That means hello! Let's go to France!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to France, to the city of Paris!"
+    ],
+    [
+     "coco",
+     "Paris? Wow!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To Paris!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to Paris!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "I can see a very tall tower!"
+    ],
+    [
+     "penny",
+     "We are here! Let's say hello the French way. Bonjour!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "Paris!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are in Paris, in France! Look at the pretty buildings with blue roofs."
+    ],
+    [
+     "narrator",
+     "In France, people say bonjour for hello. Can you say it? Bonjour!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "parisplain"
+    },
+    {
+     "title": "What is so tall?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is very, very tall, and made of metal?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "eiffel",
+     "id": "s0",
+     "x": 0.46,
+     "y": 0.631,
+     "s": 0.62
+    },
+    {
+     "title": "The Eiffel Tower!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The Eiffel Tower!"
+    ],
+    [
+     "narrator",
+     "It is a very tall tower in Paris, made of metal, with lots of criss-cross lines."
+    ],
+    [
+     "narrator",
+     "You can go up, up, up, and see the whole city!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you be a tall tower? Stand up and stretch your arms way up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "So tall!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: tower!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What is the tall tower in Paris?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The Eiffel Tower!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "What smells so good?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is soft and flaky, and shaped like a moon?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "croissant",
+     "id": "s1",
+     "x": 0.46,
+     "y": 0.804,
+     "s": 0.55
+    },
+    {
+     "title": "A croissant!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A croissant!"
+    ],
+    [
+     "narrator",
+     "In France, many children eat a croissant for breakfast."
+    ],
+    [
+     "narrator",
+     "It is soft, and flaky, and buttery. Yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a moon shape with your arms? Curve, curve!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great moon shape!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: croissant!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is a croissant?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Like a moon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "What is so long?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What bread is very, very long?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "baguette",
+     "id": "s2",
+     "x": 0.46,
+     "y": 0.781,
+     "s": 0.5
+    },
+    {
+     "title": "A baguette!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A baguette!"
+    ],
+    [
+     "narrator",
+     "A baguette is a long, long bread. Crunchy outside, and soft inside."
+    ],
+    [
+     "narrator",
+     "People carry it home from the bakery under their arm."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you carry a long baguette under your arm? Walk, walk!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great carrying!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: baguette!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is a baguette long or short?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Long!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "What hat is this?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What soft, round, flat hat has a little stick on top?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "beret",
+     "id": "s3",
+     "x": 0.46,
+     "y": 0.821,
+     "s": 0.6
+    },
+    {
+     "title": "A beret!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A beret!"
+    ],
+    [
+     "narrator",
+     "A beret is a soft, round, flat hat."
+    ],
+    [
+     "narrator",
+     "This beret is red. It has a little stick on top!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you put on a pretend beret? Tap, tap, on your head!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Very stylish!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: beret!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is this beret?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "Who paints here?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Painters in Paris paint pictures outside. What holds their picture?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "easel",
+     "id": "s4",
+     "x": 0.46,
+     "y": 0.687,
+     "s": 0.55
+    },
+    {
+     "title": "An easel!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An easel!"
+    ],
+    [
+     "narrator",
+     "An easel holds the painting up, so the painter can paint."
+    ],
+    [
+     "narrator",
+     "This painting has a mountain, a sun and a bird!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you paint in the air? Swish, swish, with your paintbrush!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Beautiful painting!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: easel!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the painter paint on?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "An easel!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "title": "Count the macarons!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! Little pink cookies called macarons! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "macaron",
+      "n": 5,
+      "x0": 0.24,
+      "dx": 0.13,
+      "y": 0.776,
+      "s": 0.28
+     }
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five pink macarons!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many macarons?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Super counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Bonjour! Merci!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's learn French words! Bonjour means hello."
+    ],
+    [
+     "narrator",
+     "Wave and say bonjour!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "And merci means thank you!"
+    ],
+    [
+     "narrator",
+     "Say merci!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bonjour! Merci! Super French!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stay with your grown-up!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Paris is very busy, with lots and lots of people."
+    ],
+    [
+     "narrator",
+     "In a busy place, we hold hands and stay with our grown-up. Can you hold a hand?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great, safe team!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "croissant",
+     "id": "m0",
+     "x": 0.25,
+     "y": 0.824,
+     "s": 0.36
+    },
+    {
+     "show": "beret",
+     "id": "m1",
+     "x": 0.46,
+     "y": 0.834,
+     "s": 0.4
+    },
+    {
+     "show": "easel",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.747,
+     "s": 0.36
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the croissant, the beret and the easel."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The beret! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Paris moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do Paris moves!"
+    ],
+    [
+     "narrator",
+     "Stretch up tall like the Eiffel Tower!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Paint a picture in the air! Swish, swish!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Carry a long baguette! March, march!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wave and say bonjour!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Paris song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the Paris song!"
+    ],
+    [
+     "narrator",
+     "Bonjour, Paris, the tower is tall!"
+    ],
+    [
+     "narrator",
+     "Croissants and baguettes, we love them all!"
+    ],
+    [
+     "narrator",
+     "Paint a picture, wave hello,"
+    ],
+    [
+     "narrator",
+     "Merci, Paris! Off we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Bonjour, Paris, the tower is tall!"
+    ],
+    [
+     "narrator",
+     "Croissants and baguettes, we love them all!"
+    ],
+    [
+     "narrator",
+     "Paint a picture, wave hello,"
+    ],
+    [
+     "narrator",
+     "Merci, Paris! Off we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see in Paris today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "parisplain"
+    },
+    {
+     "show": "eiffel",
+     "id": "r0",
+     "x": 0.46,
+     "y": 0.631,
+     "s": 0.558
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The Eiffel Tower! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "show": "croissant",
+     "id": "r1",
+     "x": 0.46,
+     "y": 0.804,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A croissant! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "show": "baguette",
+     "id": "r2",
+     "x": 0.46,
+     "y": 0.781,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A baguette! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "show": "beret",
+     "id": "r3",
+     "x": 0.46,
+     "y": 0.821,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A beret! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "paris"
+    },
+    {
+     "show": "easel",
+     "id": "r4",
+     "x": 0.46,
+     "y": 0.687,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An easel! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Au revoir, Paris!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What an amazing trip! In France, bye bye is au revoir!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing in Paris?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the croissant! Yum, yum!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Au revoir, friends!"
+    ]
+   ]
+  }
+ ]
+}
