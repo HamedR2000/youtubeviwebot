@@ -62,6 +62,7 @@
   <g id="bgRestaurant"></g>
   <g id="bgParis"></g>
   <g id="bgParisPlain"></g>
+  <g id="bgRiver"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -104,6 +105,12 @@ const FACE = (mouth = true) => {
 };
 const O = { stroke: '#3B2B4F', 'stroke-width': 16, 'stroke-linejoin': 'round' };
 const EXTRA_ART = {
+  // ---- shape blocks (Doodle Town ep 6: fixing the bridge) ----
+  shpsquare: { back: [], fill: [['rect', { x: -150, y: -150, width: 300, height: 300, rx: 22, fill: '#FF9F1C', ...O }]], front: [['rect', { x: -110, y: -120, width: 70, height: 26, rx: 13, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 10, s: 0.55 } },
+  shptriangle: { back: [], fill: [['path', { d: 'M 0 -170 L 190 150 H -190 Z', fill: '#4CB944', ...O }]], front: [['path', { d: 'M -20 -110 L -70 -20', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.5 }]], face: { y: 50, s: 0.5 } },
+  shprect: { back: [], fill: [['rect', { x: -330, y: -60, width: 660, height: 120, rx: 18, fill: '#4D96FF', ...O }]], front: [['rect', { x: -290, y: -40, width: 120, height: 20, rx: 10, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 0, s: 0.42 } },
+  shprectshort: { back: [], fill: [['rect', { x: -150, y: -60, width: 300, height: 120, rx: 18, fill: '#4D96FF', ...O }]], front: [['rect', { x: -120, y: -40, width: 80, height: 20, rx: 10, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 0, s: 0.42 } },
+  shpcircle: { back: [], fill: [['circle', { cx: 0, cy: 0, r: 160, fill: '#FF6B6B', ...O }]], front: [['ellipse', { cx: -70, cy: -80, rx: 40, ry: 22, fill: '#FFFFFF', opacity: 0.5, transform: 'rotate(-35 -70 -80)' }]], face: { y: 10, s: 0.55 } },
   // ---- France (trip 09) ----
   eiffel: { back: [], fill: [['path', { d: 'M -240 400 Q -100 140 -50 -200 L -24 -420 H 24 L 50 -200 Q 100 140 240 400 H 140 Q 70 250 0 250 Q -70 250 -140 400 Z', fill: '#B98A5E', ...O }]],
     front: [['rect', { x: -150, y: 120, width: 300, height: 36, rx: 8, fill: '#A0734A', ...O }], ['rect', { x: -82, y: -120, width: 164, height: 30, rx: 8, fill: '#A0734A', ...O }],
@@ -803,6 +810,17 @@ function buildTown() {
     ${Array.from({ length: 4 }, (_, r) => Array.from({ length: 16 }, (_, c) => `<rect x="${c * 124 + (r % 2) * 62 - 40}" y="${830 + r * 62}" width="110" height="48" rx="16" fill="#CBB792"/>`).join('')).join('')}`;
   // Paris without the far-away tower, for scenes that show the Eiffel Tower prop up close
   $('bgParisPlain').innerHTML = $('bgParis').innerHTML.replace(/<g id="parisTower"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // river with a wooden bridge that has a gap in the middle (Doodle Town ep 6); the shape props fix it
+  $('bgRiver').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1760" cy="140" r="80" fill="#FFD23F"/>${cloud(240, 150, 1.1)}${cloud(1200, 120, 0.9)}
+    <path d="M 0 560 Q 300 470 640 540 T 1300 520 T 1920 540 V 820 H 0 Z" fill="#A8E6A1" ${ol}/>
+    <path d="M 0 800 H 1920 V 1080 H 0 Z" fill="#7BC96F"/><rect x="0" y="790" width="${W}" height="16" fill="#5DAE52"/>
+    <path d="M 800 790 Q 760 940 700 1080 H 1220 Q 1160 940 1120 790 Z" fill="#4DA8F0" ${ol}/>
+    ${[[860, 860], [1010, 930], [900, 1010], [1060, 1040]].map(([x, y2]) => `<path d="M ${x - 40} ${y2} q 20 -16 40 0 t 40 0" fill="none" stroke="#BFE6FF" stroke-width="8" stroke-linecap="round"/>`).join('')}
+    <g><rect x="560" y="752" width="300" height="44" rx="8" fill="#B5835A" ${ol}/><rect x="1060" y="752" width="300" height="44" rx="8" fill="#B5835A" ${ol}/>
+      ${[600, 680, 760, 840, 1080, 1160, 1240, 1320].map(x => `<rect x="${x - 8}" y="690" width="16" height="64" fill="#8F6440" stroke="#3B2B4F" stroke-width="5"/>`).join('')}
+      <rect x="580" y="684" width="270" height="14" rx="7" fill="#8F6440" stroke="#3B2B4F" stroke-width="5"/><rect x="1070" y="684" width="270" height="14" rx="7" fill="#8F6440" stroke="#3B2B4F" stroke-width="5"/>
+      <path d="M 860 752 l 14 20 l -10 10 l 12 14 M 1060 752 l -14 18 l 10 12 l -10 14" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linejoin="round"/></g>
+    ${[[160, 900], [420, 960], [1500, 920], [1760, 980]].map(([x, y2], i) => `<g transform="translate(${x} ${y2})"><circle r="14" fill="${['#FF8FB1', '#FFD23F', '#FFFFFF', '#9B5DE5'][i]}" stroke="#3B2B4F" stroke-width="5"/><circle r="5" fill="#FF9F1C"/></g>`).join('')}`;
   $('bgPark').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/>${cloud(240, 150, 1.2)}${cloud(1000, 110, 0.9)}${cloud(1450, 220, 0.8)}
     ${far}
     ${tree(150, 820, 1.2)}${tree(1780, 810, 1.1)}${tree(420, 760, 0.7)}${tree(1540, 750, 0.65)}
@@ -961,7 +979,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', paris: 'bgParis', parisplain: 'bgParisPlain' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', paris: 'bgParis', parisplain: 'bgParisPlain', river: 'bgRiver' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
