@@ -1,0 +1,1760 @@
+{
+ "id": "home-12-rainy-day",
+ "title": "A Rainy Day!",
+ "emoji": "☔",
+ "episode": 12,
+ "series": "Mama & Milo",
+ "skill": "Rain Words & Weather for Kids",
+ "blurb": "Drip, drop! It's raining, and Milo feels sad. But Mama shows him how to play in the rain! They put on a raincoat and rain boots, open an umbrella, count raindrops, jump in puddles, meet a slow snail and find a rainbow. Safe and happy in the rain!",
+ "learn": [
+  "rain words",
+  "weather clothes",
+  "counting to 6",
+  "road safety",
+  "feelings"
+ ],
+ "hashtags": [
+  "rainyday",
+  "weather",
+  "toddlerlearning"
+ ],
+ "grownups": "next time it rains, put on boots together, count drops on the window and look for puddles and snails. Talk about what we wear for rain and for sun.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "rain"
+    },
+    {
+     "show": "raincloud",
+     "id": "hook",
+     "x": 0.3,
+     "y": 0.24,
+     "s": 0.5
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Drip, drop!"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Drip, drop! Drip, drop! What is that sound?"
+    ],
+    [
+     "narrator",
+     "It's raining! What will Mama and Milo do on a rainy day?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A rainy day!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "sad"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, it's raining. Now I can't play outside!"
+    ],
+    [
+     "mama",
+     "Oh, Milo. You feel sad. But guess what? We can play in the rain!"
+    ],
+    [
+     "milo",
+     "Really? How?"
+    ],
+    [
+     "mama",
+     "We put on our rain clothes! Let's get ready."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Rain is good!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Rain gives water to the flowers and the trees. Rain is good!"
+    ],
+    [
+     "narrator",
+     "Can you make rain with your fingers? Drip, drop, drip, drop!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we wear?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big coat?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "jacket",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.765,
+     "s": 0.45
+    },
+    {
+     "title": "A raincoat!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a raincoat! The rain slides off, and we stay dry."
+    ],
+    [
+     "milo",
+     "Arm in, arm in, zip it up! Zip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you zip up your coat? Zip!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "All zipped!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: raincoat!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What keeps us dry in the rain?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A raincoat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What goes on our feet?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, these shoes are so tall and yellow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rainboots",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.45
+    },
+    {
+     "title": "Rain boots!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "They are rain boots! Our feet stay dry, even in the water."
+    ],
+    [
+     "milo",
+     "Left foot, right foot. Stomp, stomp!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stomp in your boots? Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great stomping!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: rain boots!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we wear on our feet in the rain?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Rain boots!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this long stick?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "abc-u",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.719,
+     "s": 0.5
+    },
+    {
+     "title": "An umbrella!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's an umbrella! Push the button, and... pop! It opens up!"
+    ],
+    [
+     "milo",
+     "The rain goes pitter patter on top!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you open a big umbrella? Pop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a big umbrella!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: umbrella!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we hold over our head in the rain?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "An umbrella!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Let's go outside!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Raincoat on, rain boots on, umbrella up. Now we are ready!"
+    ],
+    [
+     "milo",
+     "Let's go outside! Pitter patter!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Count the raindrops!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the raindrops are falling on my umbrella!"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "count": {
+      "id": "cd",
+      "art": "raindrop",
+      "n": 6,
+      "x0": 0.25,
+      "dx": 0.1,
+      "y": 0.4,
+      "s": 0.32
+     },
+     "sfx": "splash"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Six!"
+    ],
+    [
+     "narrator",
+     "Six raindrops!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cd"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Six!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "What is that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! A big pool of water on the ground!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "puddle",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.838,
+     "s": 0.6
+    },
+    {
+     "title": "A puddle!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a puddle! Rain makes puddles. In our boots, we can jump!"
+    ],
+    [
+     "milo",
+     "One, two, three... jump! Splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you jump in a puddle? Jump! Splash!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Big splash!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: puddle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the rain make on the ground?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A puddle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Who is that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, who is this little friend on the path?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "snail",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.781,
+     "s": 0.5
+    },
+    {
+     "title": "A snail!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a snail! Snails love the rain. It carries its house on its back."
+    ],
+    [
+     "milo",
+     "It's so slow! Hello, snail!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you walk slow like a snail? Slow, slow, slow."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So slow!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: snail!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Who carries a house on its back?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A snail!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Hold hands!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, there is a big puddle in the road! Can I jump in it?"
+    ],
+    [
+     "mama",
+     "No, Milo. We never play in the road."
+    ],
+    [
+     "mama",
+     "Cars drive there. They can't stop fast in the rain."
+    ],
+    [
+     "mama",
+     "We jump in puddles on the path, and we hold hands."
+    ],
+    [
+     "milo",
+     "Okay! I hold your hand, Mama."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you hold a grown-up's hand? Hold hands!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Good job! Safe and happy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is in the sky?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the rain stopped! And look up in the sky!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rainbow",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.8
+    },
+    {
+     "title": "A rainbow!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a rainbow! When the sun comes after the rain, we can see a rainbow."
+    ],
+    [
+     "mama",
+     "Red, orange, yellow, green, blue!"
+    ],
+    [
+     "milo",
+     "So many colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you draw a rainbow in the air with your finger? Swoosh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Beautiful!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: rainbow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What comes after the rain, with many colors?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A rainbow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Rain or sun?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Rain, or sun? What do we need?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Rain or sun?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's raining. Rain boots, or sandals?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Rain boots!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Rain boots! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Rain or sun?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's sunny and hot. A sun hat, or a raincoat?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A sun hat!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sun hat! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Rain or sun?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Drip, drop, rain! Umbrella, or sunglasses?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "An umbrella!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An umbrella! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Rain or sun?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The sun is shining. Can we go to the beach?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yes! Hooray!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Yes! Hooray! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "abc-u",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.776,
+     "s": 0.3
+    },
+    {
+     "show": "rainboots",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.814,
+     "s": 0.3
+    },
+    {
+     "show": "snail",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.817,
+     "s": 0.28
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the umbrella, the rain boots and the snail."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m2"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m2"
+    },
+    {
+     "pulse": "m2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The snail! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Rainy day moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do rainy day moves!"
+    ],
+    [
+     "narrator",
+     "Wiggle your fingers like rain. Drip, drop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Open your umbrella. Pop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Jump in the puddle. Splash!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Walk slow like a snail. Slow, slow."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "title": "Rainy day song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the rainy day song!"
+    ],
+    [
+     "narrator",
+     "Pitter patter, rain comes down,"
+    ],
+    [
+     "narrator",
+     "Boots and coat, we walk through town!"
+    ],
+    [
+     "narrator",
+     "Splash in puddles, one, two, three,"
+    ],
+    [
+     "narrator",
+     "A rainbow smiles at you and me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Pitter patter, rain comes down,"
+    ],
+    [
+     "narrator",
+     "Boots and coat, we walk through town!"
+    ],
+    [
+     "narrator",
+     "Splash in puddles, one, two, three,"
+    ],
+    [
+     "narrator",
+     "A rainbow smiles at you and me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see on our rainy day?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "jacket",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.765,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A raincoat! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "rainboots",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.79,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Rain boots! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "abc-u",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.719,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An umbrella! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "show": "puddle",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.838,
+     "s": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A puddle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "show": "snail",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.781,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A snail! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "rainbow",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.8
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A rainbow! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "rainbow",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.4,
+     "s": 0.55
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I love rainy days now, Mama! Splash, splash!"
+    ],
+    [
+     "mama",
+     "You stayed dry and safe, Milo! Great job!"
+    ],
+    [
+     "narrator",
+     "Do you like rainy days? What do you wear in the rain?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the post office! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
