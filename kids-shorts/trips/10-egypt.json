@@ -1,0 +1,1410 @@
+{
+ "id": "trip-10-egypt",
+ "title": "Let's Go to Egypt!",
+ "emoji": "🐪",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "Egypt and the pyramids",
+  "desert animals",
+  "words salam and shukran",
+  "counting to 4",
+  "staying cool in the sun"
+ ],
+ "hashtags": [
+  "egypt",
+  "pyramids",
+  "fieldtrip"
+ ],
+ "grownups": "build a pyramid together with blocks or cups, find Egypt and the river Nile on a map, and try saying salam and shukran today.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "show": "pyramid",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.652,
+     "s": 0.75
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "sfx": "drum"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Boom, boom! What is this giant triangle made of stones?"
+    ],
+    [
+     "narrator",
+     "It's a pyramid! Let's go to Egypt!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to Egypt, to see the pyramids!"
+    ],
+    [
+     "coco",
+     "Egypt? Wow!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To Egypt!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to Egypt!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "It's so hot and sunny! I can see sand everywhere!"
+    ],
+    [
+     "penny",
+     "We are here! In Egypt, people say hello like this. Salam!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "egypt"
+    },
+    {
+     "title": "Egypt!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are in Egypt! Look at the yellow sand, and the big pyramids far away."
+    ],
+    [
+     "narrator",
+     "The desert is hot and dry. Can you wipe your forehead? Phew, it's hot!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "title": "What is so big?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is very big, with four sides that meet at the top?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "pyramid",
+     "id": "s0",
+     "x": 0.46,
+     "y": 0.688,
+     "s": 0.62
+    },
+    {
+     "title": "A pyramid!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A pyramid!"
+    ],
+    [
+     "narrator",
+     "The pyramids are very, very old. People built them a long, long time ago."
+    ],
+    [
+     "narrator",
+     "They are made of big, heavy stones, stacked up high, like blocks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a pyramid with your hands? Touch your fingers at the top!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great pyramid!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pyramid!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What shape is a pyramid from the side?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A triangle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egypt"
+    },
+    {
+     "title": "Who is that?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has a big hump on its back, and walks in the desert?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "camel",
+     "id": "s1",
+     "x": 0.46,
+     "y": 0.721,
+     "s": 0.5
+    },
+    {
+     "title": "A camel!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A camel!"
+    ],
+    [
+     "narrator",
+     "Camels live in the desert. They can walk a long way without drinking water."
+    ],
+    [
+     "narrator",
+     "Their big feet don't sink in the soft sand."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you walk like a camel? Slow and bumpy, bump, bump!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great camel walk!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: camel!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a camel have on its back?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A hump!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egypt"
+    },
+    {
+     "title": "What tree is this?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What tall tree has big leaves at the top, and sweet brown fruit?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "palmtree",
+     "id": "s2",
+     "x": 0.46,
+     "y": 0.692,
+     "s": 0.55
+    },
+    {
+     "title": "A palm tree!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A palm tree!"
+    ],
+    [
+     "narrator",
+     "Palm trees grow where it is hot. They give us shade from the sun."
+    ],
+    [
+     "narrator",
+     "The little brown fruits are dates. They are sweet and sticky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you be a palm tree? Stand tall and wave your leaves in the wind!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swish, swish! Lovely!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: palm tree!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What sweet fruit grows on this palm tree?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Dates!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "title": "What floats?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Egypt has a very long river, called the Nile. What floats on the river?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "felucca",
+     "id": "s3",
+     "x": 0.46,
+     "y": 0.774,
+     "s": 0.55
+    },
+    {
+     "title": "A sailboat!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sailboat!"
+    ],
+    [
+     "narrator",
+     "In Egypt, this sailboat is called a felucca."
+    ],
+    [
+     "narrator",
+     "The wind blows into the big white sail, and the boat moves on the river Nile."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you blow like the wind and push the boat? Whoosh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great wind!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sailboat!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What makes the sailboat move?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The wind!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "title": "What are these pictures?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Long ago in Egypt, people wrote with little pictures. Can you see a bird and an eye?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "hieroglyph",
+     "id": "s4",
+     "x": 0.46,
+     "y": 0.694,
+     "s": 0.6
+    },
+    {
+     "title": "Picture writing!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Picture writing!"
+    ],
+    [
+     "narrator",
+     "They are called hieroglyphs. Each picture was like a word."
+    ],
+    [
+     "narrator",
+     "Look! A bird, an eye, a sun and water waves!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you draw a sun in the air? Round, round, and the sun rays!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Super drawing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: hieroglyphs!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How did people write in Egypt long ago?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "With pictures!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "title": "Count the camels!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! A camel family is walking by! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "camel",
+      "n": 4,
+      "x0": 0.22,
+      "dx": 0.15,
+      "y": 0.75,
+      "s": 0.3
+     }
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four camels!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many camels?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Super counting!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Salam! Shukran!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's learn words from Egypt! Salam means hello."
+    ],
+    [
+     "narrator",
+     "Wave and say salam!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "And shukran means thank you!"
+    ],
+    [
+     "narrator",
+     "Say shukran!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Salam! Shukran! Wonderful!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Drink water!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "It is very hot in the desert. We wear a hat, and we drink lots of water."
+    ],
+    [
+     "narrator",
+     "Can you drink pretend water? Glug, glug, glug!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great! Stay cool in the sun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "pyramid",
+     "id": "m0",
+     "x": 0.24,
+     "y": 0.771,
+     "s": 0.32
+    },
+    {
+     "show": "camel",
+     "id": "m1",
+     "x": 0.45,
+     "y": 0.766,
+     "s": 0.34
+    },
+    {
+     "show": "felucca",
+     "id": "m2",
+     "x": 0.64,
+     "y": 0.813,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the pyramid, the camel and the sailboat."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.45
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The camel! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egypt"
+    },
+    {
+     "title": "Egypt moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do Egypt moves!"
+    ],
+    [
+     "narrator",
+     "Make a pyramid with your arms over your head!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Walk like a camel! Bump, bump!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sway like a palm tree! Swish, swish!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Row the boat on the river! Row, row!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Egypt song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the Egypt song!"
+    ],
+    [
+     "narrator",
+     "Salam, Egypt, the sun is hot!"
+    ],
+    [
+     "narrator",
+     "Pyramids are tall, and camels trot!"
+    ],
+    [
+     "narrator",
+     "Sail the river, draw a sun,"
+    ],
+    [
+     "narrator",
+     "Shukran, Egypt, we had fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Salam, Egypt, the sun is hot!"
+    ],
+    [
+     "narrator",
+     "Pyramids are tall, and camels trot!"
+    ],
+    [
+     "narrator",
+     "Sail the river, draw a sun,"
+    ],
+    [
+     "narrator",
+     "Shukran, Egypt, we had fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see in Egypt today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "show": "pyramid",
+     "id": "r0",
+     "x": 0.46,
+     "y": 0.688,
+     "s": 0.558
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A pyramid! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egypt"
+    },
+    {
+     "show": "camel",
+     "id": "r1",
+     "x": 0.46,
+     "y": 0.721,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A camel! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egypt"
+    },
+    {
+     "show": "palmtree",
+     "id": "r2",
+     "x": 0.46,
+     "y": 0.692,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A palm tree! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "show": "felucca",
+     "id": "r3",
+     "x": 0.46,
+     "y": 0.774,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A sailboat! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "egyptplain"
+    },
+    {
+     "show": "hieroglyph",
+     "id": "r4",
+     "x": 0.46,
+     "y": 0.694,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Picture writing! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, Egypt!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What an amazing trip! In Egypt, bye bye is ma'a salama!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing in Egypt?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the camels! Bump, bump!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}
