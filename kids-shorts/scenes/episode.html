@@ -60,6 +60,7 @@
   <g id="bgLiving"></g>
   <g id="bgLibrary"></g>
   <g id="bgRestaurant"></g>
+  <g id="bgPost"></g>
   <g id="bgParis"></g>
   <g id="bgParisPlain"></g>
   <g id="bgEgypt"></g>
@@ -153,6 +154,26 @@ const EXTRA_ART = {
       ['circle', { cx: -90, cy: 30, r: 55, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }],
       ['path', { d: 'M 30 10 l 30 -20 l 30 20 l 30 -20 l 30 20 M 30 60 l 30 -20 l 30 20 l 30 -20 l 30 20', fill: 'none', stroke: '#4D96FF', 'stroke-width': 12, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }],
       ['path', { d: 'M -150 200 q 0 -90 60 -90 q 60 0 60 90 Z', fill: '#4CB944', stroke: '#3B2B4F', 'stroke-width': 8 }], ['path', { d: 'M 50 120 v 100 M 20 150 h 60 M 50 120 q -30 -30 0 -50 q 30 20 0 50', fill: 'none', stroke: '#E63946', 'stroke-width': 12, 'stroke-linecap': 'round' }]], face: null },
+  // ---- post office (Mama & Milo ep 13) ----
+  envelope: { back: [], fill: [['rect', { x: -280, y: -170, width: 560, height: 340, rx: 22, fill: '#FFFFFF', ...O }]],
+    front: [['path', { d: 'M -280 -150 L 0 40 L 280 -150', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linejoin': 'round' }],
+      ['rect', { x: 150, y: -140, width: 90, height: 100, rx: 8, fill: '#E63946', stroke: '#3B2B4F', 'stroke-width': 8 }], ['circle', { cx: 195, cy: -90, r: 24, fill: '#FFD23F' }],
+      ...[75, 115].map(yy => ['path', { d: `M -40 ${yy} H 140`, stroke: '#9AA5B8', 'stroke-width': 12, 'stroke-linecap': 'round' }])], face: null },
+  stamp: { back: [...Array.from({ length: 24 }, (_, i) => { const t = i / 24 * 4, side = Math.floor(t), f = t - side; const pts = [[-200 + 400 * f, -200], [200, -200 + 400 * f], [200 - 400 * f, 200], [-200, 200 - 400 * f]][side]; return ['circle', { cx: pts[0], cy: pts[1], r: 26, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8 }]; })],
+    fill: [['rect', { x: -200, y: -200, width: 400, height: 400, fill: '#FFFFFF' }], ['rect', { x: -160, y: -160, width: 320, height: 320, rx: 10, fill: '#7FD3FF', stroke: '#3B2B4F', 'stroke-width': 8 }]],
+    front: [['circle', { cx: 0, cy: -20, r: 80, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }], ['path', { d: 'M -160 160 Q -60 60 40 120 Q 110 70 160 110 V 160 Z', fill: '#4CB944', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linejoin': 'round' }]], face: { y: -20, s: 0.32 } },
+  parcel: { back: [], fill: [['rect', { x: -250, y: -200, width: 500, height: 400, rx: 18, fill: '#D9A066', ...O }]],
+    front: [['rect', { x: -40, y: -200, width: 80, height: 400, fill: '#F2D48A' }], ['rect', { x: -250, y: -30, width: 500, height: 60, fill: '#F2D48A' }],
+      ['path', { d: 'M 0 -200 q -90 -90 -120 -20 q 40 40 120 20 q 90 -90 120 -20 q -40 40 -120 20', fill: '#E63946', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linejoin': 'round' }],
+      ['rect', { x: -250, y: -200, width: 500, height: 400, rx: 18, fill: 'none', ...O }]], face: { y: 110, s: 0.5 } },
+  mailbox: { back: [], fill: [['path', { d: 'M -150 330 V -150 Q -150 -320 0 -320 Q 150 -320 150 -150 V 330 Z', fill: '#E63946', ...O }]],
+    front: [['rect', { x: -110, y: -170, width: 220, height: 40, rx: 20, fill: '#3B2B4F' }], ['rect', { x: -170, y: 280, width: 340, height: 50, rx: 14, fill: '#C1121F', ...O }],
+      ['rect', { x: -70, y: -60, width: 140, height: 90, rx: 8, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8 }], ['path', { d: 'M -70 -60 L 0 -10 L 70 -60', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8 }],
+      ['path', { d: 'M -150 -150 H 150', stroke: '#C1121F', 'stroke-width': 14 }]], face: { y: 120, s: 0.55 } },
+  mailbag: { back: [['path', { d: 'M -200 -60 Q -200 -330 0 -330 Q 200 -330 200 -60', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 50, 'stroke-linecap': 'round' }], ['path', { d: 'M -200 -60 Q -200 -330 0 -330 Q 200 -330 200 -60', fill: 'none', stroke: '#8F6440', 'stroke-width': 32, 'stroke-linecap': 'round' }]],
+    fill: [['rect', { x: -260, y: -100, width: 520, height: 300, rx: 40, fill: '#4D96FF', ...O }]],
+    front: [['rect', { x: -170, y: -150, width: 120, height: 80, rx: 6, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 6, transform: 'rotate(-10 -110 -110)' }], ['rect', { x: 30, y: -160, width: 120, height: 80, rx: 6, fill: '#FFE873', stroke: '#3B2B4F', 'stroke-width': 6, transform: 'rotate(8 90 -120)' }],
+      ['path', { d: 'M -260 -40 Q 0 60 260 -40 V -100 H -260 Z', fill: '#2F6FD6', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linejoin': 'round' }], ['circle', { cx: 0, cy: 10, r: 22, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }]], face: { y: 120, s: 0.45 } },
   // ---- rainy day (Mama & Milo ep 12) ----
   snail: { back: [[250, 30, 270, -130], [300, 40, 350, -115]].flatMap(([x1, y1, x2, y2]) => [['path', { d: `M ${x1} ${y1} L ${x2} ${y2}`, stroke: '#3B2B4F', 'stroke-width': 30, 'stroke-linecap': 'round' }], ['path', { d: `M ${x1} ${y1} L ${x2} ${y2}`, stroke: '#B5DE8A', 'stroke-width': 14, 'stroke-linecap': 'round' }]]),
     fill: [['path', { d: 'M -250 170 Q -320 170 -290 120 L 180 110 Q 230 0 310 30 Q 380 70 350 170 Z', fill: '#B5DE8A', ...O }], ['circle', { cx: -30, cy: -20, r: 175, fill: '#FF9F1C', ...O }]],
@@ -823,6 +844,15 @@ function buildTown() {
   const rtable = x => `<g transform="translate(${x} 600)"><rect x="-20" y="40" width="40" height="190" fill="#8F6440" ${ol}/><rect x="-110" y="215" width="220" height="24" rx="12" fill="#8F6440" ${ol}/>
       <path d="M -230 0 H 230 L 250 90 H -250 Z" fill="#FFFFFF" ${ol}/>${Array.from({ length: 5 }, (_, i) => `<path d="M ${-230 + i * 92 + 10} 0 h 46 l 6 90 h -48 Z" fill="#FF6B6B" opacity="0.85"/>`).join('')}
       <rect x="-60" y="-70" width="40" height="70" rx="8" fill="#9FE0FF" ${ol}/><circle cx="80" cy="-30" r="28" fill="#FFD23F" ${ol}/></g>`;
+  $('bgPost').innerHTML = `<rect width="${W}" height="${H}" fill="#E3F3FF"/><rect x="0" y="560" width="${W}" height="240" fill="#B9E0F7"/><rect x="0" y="552" width="${W}" height="16" fill="#4D96FF" ${ol}/>
+    <g transform="translate(960 300)"><rect x="-300" y="-55" width="600" height="110" rx="24" fill="#E63946" ${ol}/><text x="0" y="22" text-anchor="middle" font-size="64" font-family="Fredoka, sans-serif" font-weight="700" fill="#FFFFFF">POST OFFICE</text></g>
+    <g transform="translate(90 250)"><rect x="-20" y="-20" width="500" height="320" rx="16" fill="#B07A45" ${ol}/>${Array.from({ length: 3 }, (_, r) => Array.from({ length: 5 }, (_, c) => `<rect x="${c * 94 + 4}" y="${r * 96 + 4}" width="82" height="84" rx="8" fill="#7A4E2A"/>${(r * 5 + c) % 3 ? `<rect x="${c * 94 + 14}" y="${r * 96 + 40}" width="62" height="40" rx="4" fill="${['#FFFFFF', '#FFE873', '#FFD9E6'][(r + c) % 3]}" stroke="${I}" stroke-width="4"/>` : ''}`).join('')).join('')}</g>
+    <g transform="translate(1290 470)"><rect x="0" y="90" width="640" height="250" fill="#FFD23F" ${ol}/><rect x="-10" y="70" width="660" height="40" rx="10" fill="#E8A33C" ${ol}/>
+      <rect x="120" y="-190" width="360" height="260" rx="20" fill="#FFFFFF" ${ol}/><rect x="150" y="-160" width="300" height="200" rx="12" fill="#CDEBFF"/><path d="M 150 -60 H 450" stroke="${I}" stroke-width="6"/>
+      ${[180, 300, 420].map((x, i) => `<rect x="${x}" y="170" width="70" height="70" rx="6" fill="${['#4D96FF', '#E63946', '#4CB944'][i]}" stroke="${I}" stroke-width="6"/>`).join('')}</g>
+    ${[[620, 450], [1180, 440]].map(([x, yy]) => `<g transform="translate(${x} ${yy})"><rect x="-70" y="-50" width="140" height="100" rx="10" fill="#FFFFFF" stroke="${I}" stroke-width="6"/><path d="M -70 -50 L 0 10 L 70 -50" fill="none" stroke="${I}" stroke-width="6" stroke-linejoin="round"/><rect x="30" y="-40" width="30" height="34" fill="#E63946"/></g>`).join('')}
+    <rect x="0" y="795" width="${W}" height="285" fill="#E9D3B0"/>${Array.from({ length: 4 }, (_, r) => Array.from({ length: 13 }, (_, c) => `<rect x="${c * 150 + (r % 2) * 75 - 60}" y="${815 + r * 66}" width="140" height="56" rx="10" fill="#DCC29A"/>`).join('')).join('')}
+    <rect x="0" y="795" width="${W}" height="14" fill="#B9935F"/>`;
   $('bgRestaurant').innerHTML = `<rect width="${W}" height="${H}" fill="#FFF3DC"/>
     ${Array.from({ length: 24 }, (_, i) => `<rect x="${i * 80}" y="430" width="40" height="370" fill="#FFD9B8"/>`).join('')}<rect x="0" y="420" width="${W}" height="22" fill="#E07A5F" ${ol}/>
     <g transform="translate(700 185) scale(1 0.82)"><rect width="520" height="280" rx="20" fill="#2F4F45" stroke="#8F6440" stroke-width="22"/>
@@ -1020,7 +1050,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', river: 'bgRiver' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', river: 'bgRiver' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
