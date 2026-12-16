@@ -354,7 +354,10 @@ function render(t) {
   // talk subtitles (intro, calls, "your turn", goodbye)
   const tk = TL.talks.find(l => t >= l.start && t < l.start + l.dur + 0.3);
   if (tk && !line) {
-    const w = Math.min(V ? 1020 : 1800, tk.text.length * 26 + 100);
+    // shrink long talk lines so they always fit inside the box (phone width in Shorts)
+    const fsS = Math.min(50, ((V ? 1020 : 1800) - 60) / (tk.text.length * 0.55));
+    const w = Math.min(V ? 1020 : 1800, tk.text.length * fsS * 0.52 + 100);
+    $('subT').setAttribute('font-size', fsS.toFixed(1));
     $('subT').textContent = tk.text; $('subT').setAttribute('fill', SPEAKER[tk.who] || '#3B2B4F');
     $('subBox').setAttribute('x', CX - w / 2); $('subBox').setAttribute('y', V ? 300 : 982); $('subBox').setAttribute('width', w); $('subBox').setAttribute('height', 74);
     $('subG').style.display = '';
