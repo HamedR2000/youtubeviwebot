@@ -230,8 +230,37 @@ function buildRainbow() {
       <rect x="-34" y="-250" width="68" height="40" fill="#FFFFFF" opacity="0.5"/><circle cx="-12" cy="-170" r="8" fill="#3B2B4F"/><circle cx="12" cy="-170" r="8" fill="#3B2B4F"/>
       <path d="M -12 -145 Q 0 -133 12 -145" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g>`;
 }
+// desk (Pencil and Eraser): an easel in a sunny study; the giant pencil draws a house (verse 1), slips into a wobbly
+// line (verse 2), the giant eraser rubs the wobbly line away (verse 3), then the pencil adds a door and a sun (verse 4)
+const DESK_AT = [[-110, -40], [190, -170], [190, -170], [160, -160]];
+function buildDesk() {
+  const FY = V ? 1290 : 880;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#FFF6DD"/>${Array.from({ length: 14 }, (_, i) => `<rect x="${i * 150}" y="0" width="70" height="${FY}" fill="#FCEFC7"/>`).join('')}
+    <rect x="0" y="${FY}" width="${W}" height="${H - FY}" fill="#B98A60"/><rect x="0" y="${FY}" width="${W}" height="14" fill="#9C7049"/>
+    <g transform="${V ? 'translate(-740 300)' : ''}">
+      <g transform="translate(1690 ${FY - 130 - (V ? 300 : 0)})">${[-2, -1, 0, 1, 2].map(i => `<g transform="translate(${i * 40} 0) rotate(${i * 7})"><rect x="-14" y="-120" width="28" height="160" rx="4" fill="#FFC93C" ${O}/><path d="M -14 -120 L 0 -156 L 14 -120 Z" fill="#F5D3A6" ${O}/></g>`).join('')}
+        <rect x="-110" y="10" width="220" height="120" rx="20" fill="#4D96FF" ${O}/></g>
+      <g transform="translate(330 150)"><rect x="-140" y="-80" width="280" height="200" rx="16" fill="#FFFFFF" ${O}/><path d="M -80 90 L -80 10 L 0 -50 L 80 10 L 80 90 Z" fill="none" stroke="#6B6B80" stroke-width="10" stroke-linejoin="round"/></g>
+    </g>`;
+  const G = '#5A5A70';
+  const d = [
+    ['M -230 130 L -230 -30 L 10 -30 L 10 130 Z', 'M -260 -30 L -110 -170 L 40 -30'],
+    ['M 70 -230 q 25 -45 50 0 t 50 0 t 50 0 t 50 0 q 20 60 -40 70 q -70 10 -60 -40'],
+    [],
+    ['M -140 130 L -140 40 L -60 40 L -60 130', 'M 190 -170 m -50 0 a 50 50 0 1 0 100 0 a 50 50 0 1 0 -100 0', ...[0, 1, 2, 3, 4, 5, 6, 7].map(i => { const a = i * Math.PI / 4; return `M ${190 + Math.cos(a) * 70} ${-170 + Math.sin(a) * 70} L ${190 + Math.cos(a) * 100} ${-170 + Math.sin(a) * 100}`; })]];
+  $('tub').innerHTML = `<g transform="translate(1210 650)">
+      <path d="M -300 160 L -380 ${FY - 650} M 300 160 L 380 ${FY - 650} M 0 160 L 0 ${FY - 650}" stroke="#A0673A" stroke-width="34" stroke-linecap="round"/>
+      <rect x="-340" y="-290" width="680" height="460" rx="18" fill="#FFFFFF" ${O}/><rect x="-360" y="150" width="720" height="34" rx="12" fill="#C9A27A" ${O}/>
+      <g id="foam">${d.map((ps, i) => `<g id="pic${i}">${ps.map(p => `<path d="${p}" pathLength="1" fill="none" stroke="${i === 3 && !p.startsWith('M -140') ? '#FFB000' : G}" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1" stroke-dashoffset="1"/>`).join('')}</g>`).join('')}
+        <g id="crumbs"></g></g>
+      <g id="duck"><g transform="rotate(35)"><rect x="-34" y="-300" width="68" height="230" rx="6" fill="#FFC93C" ${O}/><rect x="-34" y="-330" width="68" height="34" fill="#C9CED6" ${O}/>
+        <rect x="-34" y="-380" width="68" height="52" rx="14" fill="#FF8FB1" ${O}/><path d="M -34 -70 L 0 0 L 34 -70 Z" fill="#F5D3A6" ${O}/><path d="M -11 -23 L 0 0 L 11 -23 Z" fill="#5A5A70"/>
+        <circle cx="-12" cy="-200" r="8" fill="#3B2B4F"/><circle cx="12" cy="-200" r="8" fill="#3B2B4F"/><path d="M -12 -175 Q 0 -163 12 -175" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g>
+      <g id="rubber" style="display:none"><g transform="rotate(-15)"><rect x="-90" y="-130" width="180" height="130" rx="26" fill="#FF8FB1" ${O}/><rect x="-90" y="-95" width="180" height="46" fill="#4D96FF" ${O}/>
+        <circle cx="-25" cy="-108" r="8" fill="#3B2B4F"/><circle cx="25" cy="-108" r="8" fill="#3B2B4F"/><path d="M -14 -22 Q 0 -10 14 -22" fill="none" stroke="#3B2B4F" stroke-width="6" stroke-linecap="round"/></g></g></g>`;
+}
 const PIC_AT = [[-170, -150], [170, -205], [150, 80], [-170, 85]];
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow };
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow, desk: buildDesk };
 
 function setup(timeline) {
   TL = timeline;
@@ -304,6 +333,19 @@ function render(t) {
     const [px, py] = tip || (vi === 3 ? RB_AT[3] : V ? [RB.x + RB.r * 0.6, RB.y - RB.r - 40] : [RB.x + RB.r + 60, RB.y - 80]);
     $('duck').setAttribute('transform', vi >= 0 ? `translate(${px + (tip ? 0 : Math.sin(t * 9) * 60)} ${py + (tip ? 0 : Math.cos(t * 7) * 30)})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`);
   }
+  if (TL.bg === 'desk') {
+    // verse 1 draws the house, verse 2 the wobbly line, verse 3 rubs it out (eraser), verse 4 the door and the sun
+    const verses = TL.sections.filter(s => s.kind === 'verse'), vi = verses.indexOf(sec);
+    const P = i => { const v = verses[i]; return !v ? 0 : t >= v.end ? 1 : t < v.start ? 0 : prog(t, v.start, v.start + (v.end - v.start) * 0.85); };
+    for (const i of [0, 3]) for (const path of $('pic' + i).children) path.setAttribute('stroke-dashoffset', 1 - P(i));
+    for (const path of $('pic1').children) { path.setAttribute('stroke-dashoffset', P(2) > 0 ? 0 : 1 - P(1)); path.setAttribute('opacity', P(2) > 0 ? Math.max(0, 1 - P(2) * 1.15) : 1); }
+    const rub = vi === 2;
+    $('rubber').style.display = rub ? '' : 'none'; $('duck').style.display = rub ? 'none' : '';
+    $('crumbs').innerHTML = rub ? Array.from({ length: 8 }, (_, i) => `<circle cx="${110 + ((i * 53 + Math.floor(t * 6) * 17) % 170)}" cy="${-120 + ((i * 37 + Math.floor(t * 6) * 11) % 60)}" r="7" fill="#FFB3C8"/>`).join('') : '';
+    const ci = vi >= 0 ? vi : -1, [px, py] = ci >= 0 ? DESK_AT[ci] : [420, 40];
+    const tr = ci >= 0 ? `translate(${px + Math.sin(t * (rub ? 14 : 9)) * (rub ? 90 : 40)} ${py + Math.cos(t * 7) * (rub ? 15 : 30)})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`;
+    $('duck').setAttribute('transform', tr); $('rubber').setAttribute('transform', tr + ' translate(0 60)');
+  }
   if (TL.bg === 'artroom') {
     // verse i draws picture i: its lines grow over the verse, the giant crayon (in that color) scribbles where it draws
     const verses = TL.sections.filter(s => s.kind === 'verse'), vi = verses.indexOf(sec);
@@ -316,7 +358,7 @@ function render(t) {
     const [px, py] = ci >= 0 ? PIC_AT[ci] : [420, 40];
     $('duck').setAttribute('transform', ci >= 0 ? `translate(${px + Math.sin(t * 9) * 40} ${py + Math.cos(t * 7) * 30})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`);
   }
-  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow'].includes(TL.bg) ? 'none' : '';
+  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow', 'desk'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 

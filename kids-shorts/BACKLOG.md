@@ -32,11 +32,13 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 5. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
-1. Pencil and Eraser
-2. Morning Exercise (jump, turn, clap)
-3. My Puppy
-4. My Red Ball
-5. Let's Share
+1. Morning Exercise (jump, turn, clap)
+2. My Puppy
+3. My Red Ball
+4. Let's Share
 
 ## New Shorts category (idea)
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
+
+## Done
+- Songs: song-09 Pencil and Eraser (2026-12-16)
