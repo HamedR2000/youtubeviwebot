@@ -1,0 +1,1685 @@
+{
+ "id": "home-13-post-office",
+ "title": "At the Post Office!",
+ "emoji": "✉️",
+ "episode": 13,
+ "series": "Mama & Milo",
+ "skill": "Post Office Words & Waiting in Line for Kids",
+ "blurb": "Milo made a picture for Grandma! Mama and Milo go to the post office. They put it in an envelope, add a stamp, weigh a parcel on the scale, post the letter in the mailbox and learn how the mail carrier delivers it. Wait in line and take turns!",
+ "learn": [
+  "post office words",
+  "letter or parcel",
+  "waiting in line",
+  "counting to 5",
+  "heavy and light"
+ ],
+ "hashtags": [
+  "postoffice",
+  "mail",
+  "toddlerlearning"
+ ],
+ "grownups": "draw a picture together and mail it to a grandparent or friend. Let your child press on the stamp and push it into the mailbox.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "envelope",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "A letter!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Ding dong! Mama, I made a picture for Grandma!"
+    ],
+    [
+     "narrator",
+     "How can Milo send his picture to Grandma? Let's go to the post office!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "post"
+    },
+    {
+     "title": "The post office!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is the post office. We send letters and parcels from here."
+    ],
+    [
+     "milo",
+     "Wow! Where do they go?"
+    ],
+    [
+     "mama",
+     "They go far, far away, to friends and family. Even to Grandma's house!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Wait in line!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look, there are people waiting. We wait in line and take turns."
+    ],
+    [
+     "milo",
+     "I can wait! One person, then the next person."
+    ],
+    [
+     "narrator",
+     "Can you stand still and wait, like Milo? Wait, wait..."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this paper pocket?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "envelope",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "title": "An envelope!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's an envelope! We put the picture inside and close it."
+    ],
+    [
+     "mama",
+     "On the front, we write Grandma's name and where she lives. That's the address!"
+    ],
+    [
+     "milo",
+     "Fold, slide in, and close!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you fold a pretend letter? Fold, fold, slide in!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great folding!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: envelope!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we put a letter in?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "An envelope!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "What is this little picture?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this little sticker with a sun?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stamp",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.756,
+     "s": 0.5
+    },
+    {
+     "title": "A stamp!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a stamp! Every letter needs a stamp in the corner."
+    ],
+    [
+     "mama",
+     "The stamp says: thank you, mail carrier, please take my letter!"
+    ],
+    [
+     "milo",
+     "Lick and stick! Or just stick!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you press a stamp in the corner? Press, press!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Perfect stamp!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: stamp!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does the stamp go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the corner!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Count the stamps!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look at all the stamps! How many?"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "stamp",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.743,
+      "s": 0.3
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five stamps!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "What is this box?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big brown box with a bow?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "parcel",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.48
+    },
+    {
+     "title": "A parcel!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a parcel! A parcel is a box we send by post."
+    ],
+    [
+     "mama",
+     "Inside is a present for Grandma, a warm red scarf!"
+    ],
+    [
+     "milo",
+     "Shh! It's a surprise!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you carry a heavy box? Lift it up! Heavy, heavy!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So strong!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: parcel!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we call a box we send by post?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A parcel!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Heavy or light?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why do we put the parcel on this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "scale",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.5
+    },
+    {
+     "title": "A scale!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a scale! It tells us how heavy the parcel is."
+    ],
+    [
+     "mama",
+     "A heavy parcel needs more stamps. A light letter needs just one."
+    ],
+    [
+     "milo",
+     "Look, the arrow moved! It's heavy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you be a scale? Hands out flat... down for heavy, up for light!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great weighing!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: scale!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Is the big parcel heavy, or light?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Heavy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Where does the letter go?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big red box with a slot?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "mailbox",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.708,
+     "s": 0.5
+    },
+    {
+     "title": "A mailbox!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a mailbox! We push our letter into the slot."
+    ],
+    [
+     "mama",
+     "Bye bye, letter! Have a good trip to Grandma!"
+    ],
+    [
+     "milo",
+     "Push, and... in it goes! Bye bye, letter!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you post a letter? Push it in the slot! Whoosh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Letter posted!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: mailbox!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we put our letter?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the mailbox!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Who brings the mail?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, who takes the letters to Grandma's house?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "mailbag",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.48
+    },
+    {
+     "title": "A mailbag!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "The mail carrier! She carries all the letters in a big mailbag."
+    ],
+    [
+     "mama",
+     "She walks from house to house, and puts the letters in each mailbox."
+    ],
+    [
+     "milo",
+     "Thank you, mail carrier!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you be a mail carrier? Bag on your shoulder, walk, walk, walk!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great delivery!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: mailbag!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Who brings letters to our house?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The mail carrier!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Letter or parcel?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Letter, or parcel?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Letter or parcel?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's flat and thin, in an envelope. Letter, or parcel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A letter!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A letter! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Letter or parcel?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a big box with a bow. Letter, or parcel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A parcel!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A parcel! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Letter or parcel?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A birthday card for a friend. Letter, or parcel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A letter!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A letter! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Letter or parcel?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A big teddy bear for Grandma. Letter, or parcel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A parcel!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A parcel! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "envelope",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.804,
+     "s": 0.36
+    },
+    {
+     "show": "parcel",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.794,
+     "s": 0.36
+    },
+    {
+     "show": "stamp",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.79,
+     "s": 0.34
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the envelope, the parcel and the stamp."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The parcel! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Post office moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do post office moves!"
+    ],
+    [
+     "narrator",
+     "Fold your letter! Fold, fold!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Press the stamp! Press!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Lift the heavy parcel! Up, up!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Post it in the mailbox! Whoosh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "Post office song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the post office song!"
+    ],
+    [
+     "narrator",
+     "Fold the letter, close it tight,"
+    ],
+    [
+     "narrator",
+     "Stamp in the corner, just right!"
+    ],
+    [
+     "narrator",
+     "Into the mailbox, off you go,"
+    ],
+    [
+     "narrator",
+     "To Grandma's house, hello, hello!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Fold the letter, close it tight,"
+    ],
+    [
+     "narrator",
+     "Stamp in the corner, just right!"
+    ],
+    [
+     "narrator",
+     "Into the mailbox, off you go,"
+    ],
+    [
+     "narrator",
+     "To Grandma's house, hello, hello!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see at the post office today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "envelope",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An envelope! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "stamp",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.756,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A stamp! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "parcel",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.48
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A parcel! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "scale",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A scale! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "mailbox",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.708,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A mailbox! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "show": "mailbag",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.48
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A mailbag! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "post"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "My picture is on its way to Grandma! Hooray!"
+    ],
+    [
+     "mama",
+     "You waited so nicely in line, Milo! Great job!"
+    ],
+    [
+     "narrator",
+     "Who would you send a letter to? Grandma? A friend?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the farm! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
