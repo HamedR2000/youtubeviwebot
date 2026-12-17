@@ -92,7 +92,7 @@ jobs:
   generate:
     if: inputs.mode == 'generate'
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     defaults:
       run:
         working-directory: kids-shorts
