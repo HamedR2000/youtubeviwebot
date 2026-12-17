@@ -1,0 +1,1805 @@
+{
+ "id": "home-14-farm",
+ "title": "On the Farm!",
+ "emoji": "🐄",
+ "episode": 14,
+ "series": "Mama & Milo",
+ "skill": "Farm Animals & Where Food Comes From for Kids",
+ "blurb": "Mama and Milo visit a farm! The hen lays eggs, the cow gives milk, the sheep's wool makes warm socks, the big tractor works in the fields, little plants grow with water and sunshine and apples grow on trees. Be gentle with animals and wash your hands!",
+ "learn": [
+  "farm animals",
+  "where food comes from",
+  "being gentle with animals",
+  "counting to 5",
+  "washing hands"
+ ],
+ "hashtags": [
+  "farmanimals",
+  "farm",
+  "toddlerlearning"
+ ],
+ "grownups": "at breakfast, ask where each food comes from: eggs from a hen, milk from a cow. Visit a petting farm and practice gentle hands and washing up after.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "animal-chicken",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Cluck cluck!"
+    },
+    {
+     "sfx": "chicken"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Cluck, cluck! Mama, who is that?"
+    ],
+    [
+     "narrator",
+     "Mama and Milo are visiting a farm today! What will they find?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "The farm!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is a farm. The farmer grows food and looks after the animals."
+    ],
+    [
+     "milo",
+     "Wow! A big red barn!"
+    ],
+    [
+     "mama",
+     "Lots of our food comes from a farm. Let's see how!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Gentle hands!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "On the farm, we are gentle with the animals. Soft hands and quiet voices."
+    ],
+    [
+     "milo",
+     "Shh... soft hands."
+    ],
+    [
+     "narrator",
+     "Can you show me soft, gentle hands? Pat, pat, softly..."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what does the hen give us?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-chicken",
+     "id": "s0",
+     "x": 0.44,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "title": "A hen!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "chicken"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a hen. A hen lays eggs in her nest!"
+    ],
+    [
+     "milo",
+     "Eggs! For breakfast!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "eggs",
+     "id": "t0",
+     "x": 0.68,
+     "y": 0.785,
+     "s": 0.55
+    },
+    {
+     "pulse": "t0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you flap like a hen? Flap, flap! Cluck, cluck!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great clucking!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: hen!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the hen give us?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Eggs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Count the eggs!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! So many eggs in the nest! How many?"
+    ],
+    [
+     "mama",
+     "Let's count them together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "dinoegg",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.781,
+      "s": 0.3
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five eggs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what does the cow give us?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-cow",
+     "id": "s1",
+     "x": 0.44,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "title": "A cow!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "cow"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a cow. The cow gives us milk!"
+    ],
+    [
+     "mama",
+     "We make cheese and yogurt from milk too."
+    ],
+    [
+     "milo",
+     "Moo! Thank you, cow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "milk",
+     "id": "t1",
+     "x": 0.68,
+     "y": 0.744,
+     "s": 0.45
+    },
+    {
+     "pulse": "t1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drink a big glass of milk? Glug, glug, glug!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Yummy milk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the cow give us?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Milk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why is the sheep so fluffy?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-sheep",
+     "id": "s2",
+     "x": 0.44,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "title": "A sheep!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "sheep"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a sheep. Her fluffy coat is called wool."
+    ],
+    [
+     "mama",
+     "The farmer gives her a haircut, and we make warm socks from the wool!"
+    ],
+    [
+     "milo",
+     "Warm, woolly socks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "socks",
+     "id": "t2",
+     "x": 0.68,
+     "y": 0.785,
+     "s": 0.55
+    },
+    {
+     "pulse": "t2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you put on your warm socks? One foot, two feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and warm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sheep!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we make from wool?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Warm socks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big green machine?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "vehicle-tractor",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.6
+    },
+    {
+     "title": "A tractor!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a tractor! The farmer drives it to work in the fields."
+    ],
+    [
+     "mama",
+     "A tractor is big and strong. We stay far away when it's moving."
+    ],
+    [
+     "milo",
+     "Brrm, brrm! I wave from far away!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drive a tractor? Hold the wheel, turn, turn! Brrm, brrm!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great driving!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: tractor!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we stay close or far from the tractor?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Far away!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Wash your hands!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "After we touch the animals, we always wash our hands with soap."
+    ],
+    [
+     "milo",
+     "Scrub, scrub, rinse! Clean hands!"
+    ],
+    [
+     "narrator",
+     "Can you wash your hands with Milo? Scrub, scrub, scrub!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this little green thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "sprout",
+     "id": "s4",
+     "x": 0.44,
+     "y": 0.806,
+     "s": 0.85
+    },
+    {
+     "title": "A little plant!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a little plant! The farmer plants seeds in the soil."
+    ],
+    [
+     "mama",
+     "With water and sunshine, it grows and grows into vegetables!"
+    ],
+    [
+     "milo",
+     "Grow, little plant, grow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "wateringcan",
+     "id": "t4",
+     "x": 0.68,
+     "y": 0.785,
+     "s": 0.55
+    },
+    {
+     "pulse": "t4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you be a plant? Start small... now grow, grow, grow, up to the sun!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So tall!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: plant!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a plant need to grow?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water and sunshine!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! What is this red fruit?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "apple",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.795,
+     "s": 0.55
+    },
+    {
+     "title": "An apple!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Apples! Apples grow on trees on the farm."
+    ],
+    [
+     "mama",
+     "We pick them when they are red and sweet."
+    ],
+    [
+     "milo",
+     "Crunch, crunch! Yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pick an apple? Reach up high, pick it, crunch!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great picking!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: apple!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do apples grow?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On trees!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who gives us...?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Who gives us this food?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who gives us...?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Who gives us eggs? A hen, or a cow?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A hen!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A hen! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who gives us...?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Who gives us milk? A cow, or a sheep?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A cow!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A cow! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who gives us...?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Who gives us wool? A sheep, or a hen?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A sheep!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sheep! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who gives us...?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where do apples grow? On a tree, or in a nest?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "On a tree!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "On a tree! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "eggs",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.811,
+     "s": 0.36
+    },
+    {
+     "show": "milk",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.32
+    },
+    {
+     "show": "apple",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.807,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the eggs, the milk and the apple."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The milk! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Farm moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do farm moves!"
+    ],
+    [
+     "narrator",
+     "Flap like a hen! Cluck, cluck!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stomp like a cow! Moo!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Drive the tractor! Brrm, brrm!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Grow like a plant! Up, up, up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Farm song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the farm song!"
+    ],
+    [
+     "narrator",
+     "Eggs from the hen, milk from the cow,"
+    ],
+    [
+     "narrator",
+     "Wool from the sheep, I know it now!"
+    ],
+    [
+     "narrator",
+     "Apples on the tree, so red and sweet,"
+    ],
+    [
+     "narrator",
+     "Thank you, farm, for food to eat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Eggs from the hen, milk from the cow,"
+    ],
+    [
+     "narrator",
+     "Wool from the sheep, I know it now!"
+    ],
+    [
+     "narrator",
+     "Apples on the tree, so red and sweet,"
+    ],
+    [
+     "narrator",
+     "Thank you, farm, for food to eat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see on the farm today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "animal-chicken",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A hen! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "animal-cow",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cow! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "animal-sheep",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A sheep! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "vehicle-tractor",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A tractor! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "sprout",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.806,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A little plant! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "apple",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.795,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An apple! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Thank you, farm! I love eggs, milk and apples!"
+    ],
+    [
+     "mama",
+     "You were so gentle with the animals, Milo! Great job!"
+    ],
+    [
+     "narrator",
+     "Which farm animal do you like best? The hen? The cow? The sheep?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go swimming! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
