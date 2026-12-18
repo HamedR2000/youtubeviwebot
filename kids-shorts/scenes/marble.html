@@ -350,7 +350,10 @@ function drawMarble(i, t, rank) {
 }
 
 function text(s, x, y, size, fill, stroke = INK, sw = 12, alpha = 1) {
-  g.save(); g.globalAlpha = alpha; g.font = `700 ${size}px Fredoka`; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.save(); g.globalAlpha = alpha; g.font = `700 ${size}px Fredoka`;
+  const fit = (W - 80) / (g.measureText(s).width + sw); // long race names shrink so they never run off the phone screen
+  if (fit < 1) { size = Math.floor(size * fit); g.font = `700 ${size}px Fredoka`; sw = Math.max(4, sw * fit); }
+  g.textAlign = 'center'; g.textBaseline = 'middle';
   g.lineJoin = 'round'; g.strokeStyle = stroke; g.lineWidth = sw; g.strokeText(s, x, y); g.fillStyle = fill; g.fillText(s, x, y); g.restore();
 }
 
