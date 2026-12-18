@@ -66,6 +66,7 @@
   <g id="bgEgypt"></g>
   <g id="bgEgyptPlain"></g>
   <g id="bgRiver"></g>
+  <g id="bgPool"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -114,6 +115,21 @@ const EXTRA_ART = {
   shprect: { back: [], fill: [['rect', { x: -330, y: -60, width: 660, height: 120, rx: 18, fill: '#4D96FF', ...O }]], front: [['rect', { x: -290, y: -40, width: 120, height: 20, rx: 10, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 0, s: 0.42 } },
   shprectshort: { back: [], fill: [['rect', { x: -150, y: -60, width: 300, height: 120, rx: 18, fill: '#4D96FF', ...O }]], front: [['rect', { x: -120, y: -40, width: 80, height: 20, rx: 10, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 0, s: 0.42 } },
   shpcircle: { back: [], fill: [['circle', { cx: 0, cy: 0, r: 160, fill: '#FF6B6B', ...O }]], front: [['ellipse', { cx: -70, cy: -80, rx: 40, ry: 22, fill: '#FFFFFF', opacity: 0.5, transform: 'rotate(-35 -70 -80)' }]], face: { y: 10, s: 0.55 } },
+  // ---- swimming pool (Mama & Milo ep 15) ----
+  swimsuit: { back: [], fill: [['path', { d: 'M -150 -230 H -96 Q -70 -120 0 -120 Q 70 -120 96 -230 H 150 Q 160 -60 200 50 Q 110 70 60 190 Q 0 160 -60 190 Q -110 70 -200 50 Q -160 -60 -150 -230 Z', fill: '#4D96FF', ...O }]],
+    front: [...[[-90, -20, 26], [70, -40, 22], [-20, 60, 24], [110, 60, 18], [-120, 90, 16], [20, -70, 14]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 6 }])], face: { y: 0, s: 0.38 } },
+  goggles: { back: [['path', { d: 'M -300 10 Q -330 -90 -190 -40 M 190 -40 Q 330 -90 300 10', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 46, 'stroke-linecap': 'round' }], ['path', { d: 'M -300 10 Q -330 -90 -190 -40 M 190 -40 Q 330 -90 300 10', fill: 'none', stroke: '#9B5DE5', 'stroke-width': 26, 'stroke-linecap': 'round' }]],
+    fill: [['ellipse', { cx: -110, cy: 0, rx: 110, ry: 90, fill: '#7FD3FF', ...O }], ['ellipse', { cx: 110, cy: 0, rx: 110, ry: 90, fill: '#7FD3FF', ...O }], ['rect', { x: -30, y: -22, width: 60, height: 36, rx: 14, fill: '#9B5DE5', ...O }]],
+    front: [...[-110, 110].flatMap(cx => [['circle', { cx, cy: 10, r: 36, fill: '#3B2B4F' }], ['circle', { cx: cx + 13, cy: -4, r: 13, fill: '#FFFFFF' }], ['ellipse', { cx: cx - 50, cy: -40, rx: 26, ry: 12, fill: '#FFFFFF', opacity: 0.7, transform: `rotate(-30 ${cx - 50} -40)` }]])], face: null },
+  armbands: { back: [], fill: [-1, 1].map(k => ['rect', { x: k * 150 - 95, y: -150, width: 190, height: 300, rx: 80, fill: '#FF9F1C', ...O }]),
+    front: [-1, 1].flatMap(k => [['rect', { x: k * 150 - 95, y: -40, width: 190, height: 70, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }], ['rect', { x: k * 150 - 95, y: -150, width: 190, height: 300, rx: 80, fill: 'none', ...O }],
+      ['rect', { x: k * 150 - 20, y: -190, width: 40, height: 46, rx: 10, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8 }], ['rect', { x: k * 150 - 60, y: -120, width: 24, height: 80, rx: 12, fill: '#FFFFFF', opacity: 0.6 }]]), face: null },
+  swimring: { back: [], fill: [['path', { d: 'M -230 0 A 230 230 0 1 0 230 0 A 230 230 0 1 0 -230 0 Z M -100 0 A 100 100 0 1 1 100 0 A 100 100 0 1 1 -100 0 Z', 'fill-rule': 'evenodd', fill: '#FF6B6B', ...O }]],
+    front: [['circle', { cx: 0, cy: 0, r: 165, fill: 'none', stroke: '#FFFFFF', 'stroke-width': 116, 'stroke-dasharray': '129.6 129.6' }], ['circle', { cx: 0, cy: 0, r: 230, fill: 'none', ...O }], ['circle', { cx: 0, cy: 0, r: 100, fill: 'none', ...O }],
+      ['path', { d: 'M -150 -120 Q -90 -170 -20 -180', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.7 }]], face: null },
+  kickboard: { back: [], fill: [['path', { d: 'M -170 -250 Q -170 -320 0 -320 Q 170 -320 170 -250 V 240 Q 170 280 130 280 H -130 Q -170 280 -170 240 Z', fill: '#4CB944', ...O }]],
+    front: [['ellipse', { cx: -80, cy: -220, rx: 44, ry: 26, fill: '#2E8B3A', stroke: '#3B2B4F', 'stroke-width': 8 }], ['ellipse', { cx: 80, cy: -220, rx: 44, ry: 26, fill: '#2E8B3A', stroke: '#3B2B4F', 'stroke-width': 8 }],
+      ['rect', { x: -130, y: -150, width: 28, height: 330, rx: 14, fill: '#FFFFFF', opacity: 0.4 }]], face: { y: 50, s: 0.5 } },
   // ---- France (trip 09) ----
   eiffel: { back: [], fill: [['path', { d: 'M -240 400 Q -100 140 -50 -200 L -24 -420 H 24 L 50 -200 Q 100 140 240 400 H 140 Q 70 250 0 250 Q -70 250 -140 400 Z', fill: '#B98A5E', ...O }]],
     front: [['rect', { x: -150, y: 120, width: 300, height: 36, rx: 8, fill: '#A0734A', ...O }], ['rect', { x: -82, y: -120, width: 164, height: 30, rx: 8, fill: '#A0734A', ...O }],
@@ -881,6 +897,21 @@ function buildTown() {
   $('bgEgyptPlain').innerHTML = $('bgEgypt').innerHTML.replace(/<g id="egyptPyr">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // Paris without the far-away tower, for scenes that show the Eiffel Tower prop up close
   $('bgParisPlain').innerHTML = $('bgParis').innerHTML.replace(/<g id="parisTower"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // indoor swimming pool (Mama & Milo ep 15): tiled wall with windows, blue water with a ladder and floats, lifeguard chair, wet tiled deck
+  $('bgPool').innerHTML = `<rect width="${W}" height="${H}" fill="#E4F6FF"/>
+    ${Array.from({ length: 9 }, (_, r) => `<path d="M 0 ${r * 64} H ${W}" stroke="#C9E9F8" stroke-width="5"/>`).join('')}${Array.from({ length: 31 }, (_, c) => `<path d="M ${c * 64} 0 V 560" stroke="#C9E9F8" stroke-width="5"/>`).join('')}
+    ${[330, 960, 1590].map(x => `<g transform="translate(${x} 200)"><rect x="-190" y="-120" width="380" height="230" rx="24" fill="#9FE0FF" ${ol}/><circle cx="110" cy="-50" r="40" fill="#FFD23F"/>${cloud(-130, -40, 0.55)}<path d="M 0 -120 V 110 M -190 0 H 190" stroke="#3B2B4F" stroke-width="10"/></g>`).join('')}
+    <g transform="translate(960 395)"><rect x="-150" y="-36" width="300" height="72" rx="20" fill="#FF6B6B" ${ol}/><text x="0" y="17" text-anchor="middle" font-size="46" font-family="Fredoka, sans-serif" font-weight="700" fill="#FFFFFF">SWIM</text></g>
+    <rect x="0" y="560" width="${W}" height="240" fill="#4DB8F0"/><rect x="0" y="548" width="${W}" height="22" fill="#FFFFFF" ${ol}/>
+    ${Array.from({ length: 3 }, (_, r) => Array.from({ length: 10 }, (_, c) => `<path d="M ${c * 200 + (r % 2) * 100 + 20} ${615 + r * 60} q 30 -14 60 0 t 60 0" fill="none" stroke="#BFEAFF" stroke-width="8" stroke-linecap="round"/>`).join('')).join('')}
+    ${Array.from({ length: 24 }, (_, i) => `<circle cx="${i * 84 + 20}" cy="690" r="17" fill="${i % 2 ? '#FFFFFF' : '#E63946'}" stroke="#3B2B4F" stroke-width="5"/>`).join('')}
+    <g transform="translate(1320 560)"><path d="M -40 120 V -60 Q -40 -110 10 -110 Q 50 -110 50 -70 M 60 120 V -60 Q 60 -110 110 -110 Q 150 -110 150 -70" fill="none" stroke="#3B2B4F" stroke-width="30" stroke-linecap="round"/><path d="M -40 120 V -60 Q -40 -110 10 -110 Q 50 -110 50 -70 M 60 120 V -60 Q 60 -110 110 -110 Q 150 -110 150 -70" fill="none" stroke="#D8E2EA" stroke-width="16" stroke-linecap="round"/>
+      ${[30, 90].map(yy => `<rect x="-40" y="${yy - 7}" width="100" height="14" rx="6" fill="#D8E2EA" stroke="#3B2B4F" stroke-width="5"/>`).join('')}</g>
+    ${[[420, 640, '#FFD23F'], [1560, 720, '#FF8FB1']].map(([x, yy, c]) => `<g transform="translate(${x} ${yy})"><circle r="34" fill="${c}" stroke="#3B2B4F" stroke-width="7"/><path d="M -34 0 Q 0 -18 34 0" fill="none" stroke="#FFFFFF" stroke-width="8"/></g>`).join('')}
+    <g transform="translate(600 800)"><path d="M -70 0 L -40 -300 M 70 0 L 40 -300 M -55 -150 H 55 M -62 -75 H 62" fill="none" stroke="#3B2B4F" stroke-width="16" stroke-linecap="round"/><path d="M -70 0 L -40 -300 M 70 0 L 40 -300 M -55 -150 H 55 M -62 -75 H 62" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+      <rect x="-80" y="-330" width="160" height="44" rx="12" fill="#E63946" ${ol}/><path d="M -50 -330 Q 0 -440 50 -330 Z" fill="#FFD23F" ${ol}/></g>
+    <rect x="0" y="795" width="${W}" height="285" fill="#F7FBFF"/>${Array.from({ length: 4 }, (_, r) => `<path d="M 0 ${805 + r * 70} H ${W}" stroke="#D6E8F2" stroke-width="5"/>`).join('')}${Array.from({ length: 16 }, (_, c) => `<path d="M ${c * 128 + 40} 795 V 1080" stroke="#D6E8F2" stroke-width="5"/>`).join('')}
+    <rect x="0" y="795" width="${W}" height="14" fill="#9FD3EE"/>${[[420, 960], [1300, 1010]].map(([x, yy]) => `<ellipse cx="${x}" cy="${yy}" rx="90" ry="16" fill="#BFE6FF" opacity="0.8"/>`).join('')}`;
   // river with a wooden bridge that has a gap in the middle (Doodle Town ep 6); the shape props fix it
   $('bgRiver').innerHTML = `<rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="1760" cy="140" r="80" fill="#FFD23F"/>${cloud(240, 150, 1.1)}${cloud(1200, 120, 0.9)}
     <path d="M 0 560 Q 300 470 640 540 T 1300 520 T 1920 540 V 820 H 0 Z" fill="#A8E6A1" ${ol}/>
@@ -1050,7 +1081,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', river: 'bgRiver' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', river: 'bgRiver', pool: 'bgPool' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
