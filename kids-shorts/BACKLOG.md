@@ -6,14 +6,13 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Bike day (teased at the end of ep 15): helmet, pedals, bell, traffic light
-2. Football in the park: kick, goal, count the goals, take turns
-3. New puppy: food, water, walk on a leash, gentle petting
-4. At the vet: the pet is sick, the animal doctor checks it
-5. Goldfish: fish bowl, feed a little, count the fish
-6. Block tower: build, count, colors; if it falls, build again
-7. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
-8. Bubbles and kite: a windy day in the yard
+1. Football in the park (teased at the end of ep 16): kick, goal, count the goals, take turns
+2. New puppy: food, water, walk on a leash, gentle petting
+3. At the vet: the pet is sick, the animal doctor checks it
+4. Goldfish: fish bowl, feed a little, count the fish
+5. Block tower: build, count, colors; if it falls, build again
+6. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
+7. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
 1. Ep 8 Sports Day (teased at the end of ep 7): running race, jumping, egg-and-spoon race; losing is OK, cheer your friend
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Songs: song-09 Pencil and Eraser (2026-12-16)
 - Mama & Milo: home-14 Farm (2026-12-17)
 - Mama & Milo: home-15 Swimming lesson (2026-12-18)
+- Mama & Milo: home-16 Bike day (2026-12-19)
