@@ -1,0 +1,1810 @@
+{
+ "id": "home-16-bike-day",
+ "title": "Bike Day!",
+ "emoji": "🚲",
+ "episode": 16,
+ "series": "Mama & Milo",
+ "skill": "Bike Safety & Trying Again for Kids",
+ "blurb": "Bike day in the park! Milo puts on his helmet and knee pads, learns the parts of a bike, rings the bell, stops at the red light and drinks from his water bottle. When he wobbles and falls, he gets up and tries again!",
+ "learn": [
+  "bike words",
+  "bike safety: helmet first",
+  "red means stop, green means go",
+  "counting to 5",
+  "trying again"
+ ],
+ "hashtags": [
+  "bikesafety",
+  "bike",
+  "toddlerlearning"
+ ],
+ "grownups": "make helmet-on a rule before every ride, even on a balance bike, and practice red-stop, green-go as a game at home. When your child wobbles, praise the trying, not only the riding.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bikebell",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Ring, ring!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Ring, ring! Mama, what is that sound?"
+    ],
+    [
+     "narrator",
+     "Today is bike day for Mama and Milo! Are you ready to ride?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Bike day!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, we are in the park. Today we ride a bike!"
+    ],
+    [
+     "milo",
+     "Yay! I love bikes!"
+    ],
+    [
+     "mama",
+     "Riding a bike is fun, and we learn to ride safely. Let's get ready!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Helmet first!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Before we ride, the most important thing: we always wear a helmet."
+    ],
+    [
+     "milo",
+     "Helmet first, every time!"
+    ],
+    [
+     "narrator",
+     "Can you say it? Helmet first!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this round hat?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "helmet",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "title": "A helmet!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a helmet! It keeps your head safe when you ride."
+    ],
+    [
+     "mama",
+     "We put it on, and click the strap. Click!"
+    ],
+    [
+     "milo",
+     "My helmet is blue!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you put on your helmet? On your head, and click!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Safe and ready!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: helmet!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What keeps our head safe?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A helmet!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what are these purple things?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "kneepads",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "title": "Knee pads!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "These are knee pads. They go on your knees."
+    ],
+    [
+     "mama",
+     "If you fall, your knees stay safe."
+    ],
+    [
+     "milo",
+     "One knee, two knees!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you touch your knees? Pat, pat, one, two!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great knees!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: knee pads!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do knee pads go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On our knees!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! My bike!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bike",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.676,
+     "s": 0.8
+    },
+    {
+     "title": "A bike!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Yes! A bike has two wheels, a seat, and pedals."
+    ],
+    [
+     "mama",
+     "You push the pedals with your feet, round and round, and the wheels go!"
+    ],
+    [
+     "milo",
+     "Round and round!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pedal with your feet? Round and round, round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Super pedaling!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bike!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How many wheels does a bike have?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Ride in the park!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, we ride in the park, on the path. Never on the road with the cars."
+    ],
+    [
+     "milo",
+     "Park path, yes! Road, no!"
+    ],
+    [
+     "narrator",
+     "Where do we ride? In the park! Can you say it? In the park!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this shiny thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bikebell",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "title": "A bell!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a bike bell! Ring, ring! We ring it to say: here I come!"
+    ],
+    [
+     "milo",
+     "Ring, ring! Excuse me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you ring the bell? Push with your thumb: ring, ring!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Ring, ring!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bell!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What sound does the bell make?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Ring, ring!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Count the rings!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, let's ring the bell! How many times?"
+    ],
+    [
+     "mama",
+     "Let's ring it five times, and count!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "bikebell",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.768,
+      "s": 0.3
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five rings!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why are we stopping?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "trafficlight",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.666,
+     "s": 0.62
+    },
+    {
+     "title": "A traffic light!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look at the traffic light. Red means stop. Green means go."
+    ],
+    [
+     "milo",
+     "Red, stop! Green, go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play! Red... stop! Freeze! Green... go, go, go!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great stopping!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: traffic light!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does red mean?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Wobble? Try again!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Oh no! I wobbled and I fell down!"
+    ],
+    [
+     "mama",
+     "That's okay, Milo. Everybody wobbles when they learn. Get up, and try again!"
+    ],
+    [
+     "milo",
+     "I can do it! Try again!"
+    ],
+    [
+     "narrator",
+     "When something is hard, what do we do? Try again!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Phew! Mama, I'm hot and thirsty!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "waterbottle",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.75
+    },
+    {
+     "title": "A water bottle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is your water bottle. After riding, we drink water."
+    ],
+    [
+     "milo",
+     "Glug, glug, glug! Ahh, yummy water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drink from your water bottle? Glug, glug, ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and fresh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: water bottle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we drink when we are thirsty?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What do we use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To keep our head safe, a helmet or a bell?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A helmet!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A helmet! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To say here I come, a bell or a water bottle?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A bell!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bell! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To keep our knees safe, knee pads or a helmet?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Knee pads!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Knee pads! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When we are thirsty, a water bottle or a bike?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A water bottle!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A water bottle! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "helmet",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "show": "bikebell",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "show": "waterbottle",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.745,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the helmet, the bell and the water bottle."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The bell! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Bike moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do bike moves!"
+    ],
+    [
+     "narrator",
+     "Pedal your feet! Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hold the handlebars! Turn left, turn right!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Ring the bell! Ring, ring!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red light! Stop! Freeze!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Bike song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the bike song!"
+    ],
+    [
+     "narrator",
+     "Helmet on my head, click, click, click,"
+    ],
+    [
+     "narrator",
+     "Pedal round and round, quick, quick, quick!"
+    ],
+    [
+     "narrator",
+     "Ring, ring, ring, here I come,"
+    ],
+    [
+     "narrator",
+     "Riding in the park is so much fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Helmet on my head, click, click, click,"
+    ],
+    [
+     "narrator",
+     "Pedal round and round, quick, quick, quick!"
+    ],
+    [
+     "narrator",
+     "Ring, ring, ring, here I come,"
+    ],
+    [
+     "narrator",
+     "Riding in the park is so much fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we use on bike day?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "helmet",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A helmet! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "kneepads",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Knee pads! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bike",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.676,
+     "s": 0.8
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bike! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bikebell",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bell! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "trafficlight",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.666,
+     "s": 0.62
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A traffic light! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "waterbottle",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A water bottle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I did it! I wobbled, but I tried again, and I rode my bike!"
+    ],
+    [
+     "mama",
+     "I'm so proud of you, Milo! Helmet on, and you stopped at the red light. Great job!"
+    ],
+    [
+     "narrator",
+     "Do you have a bike? What color is it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we play football in the park! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
