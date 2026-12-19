@@ -1091,6 +1091,16 @@
     {
      "move": "milo",
      "x": 0.86
+    },
+    {
+     "show": "eggs",
+     "id": "q33",
+     "x": 0.64,
+     "y": 0.785,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1107,11 +1117,27 @@
   {
    "do": [
     {
+     "show": "animal-chicken",
+     "id": "a34",
+     "x": 0.4,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a34"
+    },
+    {
+     "sfx": "chicken"
+    },
+    {
      "title": "A hen!"
     },
     {
      "mood": "milo",
      "m": "happy"
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1139,6 +1165,16 @@
     {
      "move": "milo",
      "x": 0.86
+    },
+    {
+     "show": "milk",
+     "id": "q35",
+     "x": 0.64,
+     "y": 0.744,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1155,11 +1191,27 @@
   {
    "do": [
     {
+     "show": "animal-cow",
+     "id": "a36",
+     "x": 0.4,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a36"
+    },
+    {
+     "sfx": "cow"
+    },
+    {
      "title": "A cow!"
     },
     {
      "mood": "milo",
      "m": "happy"
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1187,6 +1239,16 @@
     {
      "move": "milo",
      "x": 0.86
+    },
+    {
+     "show": "socks",
+     "id": "q37",
+     "x": 0.64,
+     "y": 0.785,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1203,11 +1265,27 @@
   {
    "do": [
     {
+     "show": "animal-sheep",
+     "id": "a38",
+     "x": 0.4,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a38"
+    },
+    {
+     "sfx": "sheep"
+    },
+    {
      "title": "A sheep!"
     },
     {
      "mood": "milo",
      "m": "happy"
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1235,6 +1313,16 @@
     {
      "move": "milo",
      "x": 0.86
+    },
+    {
+     "show": "apple",
+     "id": "q39",
+     "x": 0.64,
+     "y": 0.795,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
@@ -1256,6 +1344,12 @@
     {
      "mood": "milo",
      "m": "happy"
+    },
+    {
+     "pulse": "q39"
+    },
+    {
+     "cam": "wide"
     }
    ],
    "say": [
