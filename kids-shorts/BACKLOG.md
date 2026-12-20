@@ -6,13 +6,12 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Football in the park (teased at the end of ep 16): kick, goal, count the goals, take turns
-2. New puppy: food, water, walk on a leash, gentle petting
-3. At the vet: the pet is sick, the animal doctor checks it
-4. Goldfish: fish bowl, feed a little, count the fish
-5. Block tower: build, count, colors; if it falls, build again
-6. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
-7. Bubbles and kite: a windy day in the yard
+1. New puppy (teased at the end of ep 17): food, water, walk on a leash, gentle petting
+2. At the vet: the pet is sick, the animal doctor checks it
+3. Goldfish: fish bowl, feed a little, count the fish
+4. Block tower: build, count, colors; if it falls, build again
+5. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
+6. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
 1. Animal yoga (teased at the end of ep 8): cat, tree, frog poses the child copies
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-15 Swimming lesson (2026-12-18)
 - Mama & Milo: home-16 Bike day (2026-12-19)
 - Doodle Town: town-08 Sports Day (2026-12-20)
+- Mama & Milo: home-17 Football in the park (2026-12-20)
