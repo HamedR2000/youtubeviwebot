@@ -20,3 +20,6 @@
 
 ## Exam 11 — 2026-12-13 (sessions 78–84)
 1b 2d 3a 4c 5b 6d 7c 8a 9d 10b 11c 12a 13d 14b 15a 16c 17b 18d 19a 20c
+
+## Exam 12 — 2026-12-20 (sessions 85–91)
+1c 2a 3d 4b 5a 6c 7d 8b 9c 10a 11b 12d 13a 14c 15b 16d 17a 18c 19d 20b
