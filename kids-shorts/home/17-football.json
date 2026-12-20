@@ -1,0 +1,1801 @@
+{
+ "id": "home-17-football",
+ "title": "Football in the Park!",
+ "emoji": "⚽",
+ "episode": 17,
+ "series": "Mama & Milo",
+ "skill": "Football Words & Taking Turns for Kids",
+ "blurb": "Football day in the park! Milo learns about the ball, sports shoes, the goal, cones and the coach's whistle, kicks five goals, plays the freeze game and learns to take turns and pass the ball to Mama.",
+ "learn": [
+  "football words",
+  "kicking with our feet",
+  "counting to 5",
+  "taking turns and passing",
+  "stop and go with a whistle"
+ ],
+ "hashtags": [
+  "football",
+  "soccerforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "roll or gently kick a soft ball back and forth with your child and say 'my turn, your turn' each time. Turn-taking games like this build patience and sharing.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "football",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Goal!"
+    },
+    {
+     "sfx": "kids_cheer"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Kick! Goal! Mama, I scored a goal!"
+    ],
+    [
+     "narrator",
+     "Today Mama and Milo play football in the park! Are you ready to kick?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Football day!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, we are in the park. Today we play football!"
+    ],
+    [
+     "milo",
+     "Yay! I love football!"
+    ],
+    [
+     "mama",
+     "In football, we kick the ball with our feet. Let's get ready!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Warm up!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "First, we warm up our legs. March, march, march!"
+    ],
+    [
+     "narrator",
+     "Can you march with Milo? March, march, march!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this round thing?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "football",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.6
+    },
+    {
+     "title": "A football!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "boing"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a football! It's round, so it rolls and bounces."
+    ],
+    [
+     "mama",
+     "In football, we kick it with our feet, not our hands."
+    ],
+    [
+     "milo",
+     "Feet, not hands!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you kick the ball? Swing your foot, and kick!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Super kick!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: football!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we kick the football with?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Our feet!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Kick on the grass!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, we kick the ball on the grass, never at people, and never near the road."
+    ],
+    [
+     "milo",
+     "Ball on the grass!"
+    ],
+    [
+     "narrator",
+     "Where do we kick the ball? On the grass! Can you say it? On the grass!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why do I wear these shoes?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "shoes",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.75
+    },
+    {
+     "title": "Sports shoes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Sports shoes help you run fast, and kick the ball."
+    ],
+    [
+     "mama",
+     "We tie the laces tight, so they don't fall off!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you run on the spot? Fast feet, fast feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Fast feet!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: shoes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What helps us run fast?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sports shoes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this big net?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "goal",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.722,
+     "s": 0.75
+    },
+    {
+     "title": "A goal!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "kids_cheer"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a goal! When the ball goes in the net, we shout: goal!"
+    ],
+    [
+     "milo",
+     "Goal! Goal! Goal!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you shout it with your arms up high? Goal!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: goal!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do we kick the ball?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the goal!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Count the goals!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, let's kick lots of goals! How many?"
+    ],
+    [
+     "mama",
+     "Let's kick five goals, and count!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "football",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.769,
+      "s": 0.25
+     },
+     "sfx": "boing"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five goals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "kids_cheer"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many goals?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what are these orange hats?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cone",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75
+    },
+    {
+     "title": "A cone!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a cone! We run around it, and dribble the ball."
+    ],
+    [
+     "mama",
+     "Dribble means little kicks: tap, tap, tap."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you do little tap kicks? Tap, tap, tap!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great dribbling!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cone!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is the cone?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Orange!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Take turns!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I want the ball all the time! My ball!"
+    ],
+    [
+     "mama",
+     "In football, we take turns and pass the ball. You kick to me, and I kick to you!"
+    ],
+    [
+     "milo",
+     "Pass to Mama! Now Mama passes to me! That's fun!"
+    ],
+    [
+     "narrator",
+     "When we play with friends, what do we do? Take turns!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "whistle",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.7
+    },
+    {
+     "title": "A whistle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a whistle! The coach blows it to say: start, or stop!"
+    ],
+    [
+     "milo",
+     "Tweet! Stop! Tweet! Go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play! When the whistle blows, stop and freeze! Tweet! Freeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great freezing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: whistle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the coach blow?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A whistle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Phew! Mama, I'm hot and thirsty!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "waterbottle",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.75
+    },
+    {
+     "title": "A water bottle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is your water bottle. After playing, we drink water."
+    ],
+    [
+     "milo",
+     "Glug, glug, glug! Ahh, yummy water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drink from your water bottle? Glug, glug, ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and fresh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: water bottle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we drink when we are thirsty?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What do we use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To kick, a football or a whistle?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A football!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A football! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To say stop, a whistle or a cone?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A whistle!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A whistle! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To run fast, sports shoes or a goal?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sports shoes!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Sports shoes! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When we are thirsty, a water bottle or a football?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A water bottle!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A water bottle! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "football",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.769,
+     "s": 0.5
+    },
+    {
+     "show": "whistle",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.5
+    },
+    {
+     "show": "cone",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.787,
+     "s": 0.5
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the football, the whistle and the cone."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The whistle! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Football moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do football moves!"
+    ],
+    [
+     "narrator",
+     "Run on the spot! Fast feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Kick the ball! Kick!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Jump up high, and head the ball!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Goal! Arms up high!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Football song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the football song!"
+    ],
+    [
+     "narrator",
+     "Kick the ball and run, run, run,"
+    ],
+    [
+     "narrator",
+     "Pass it to a friend, football fun!"
+    ],
+    [
+     "narrator",
+     "Tap, tap, tap, and kick it in,"
+    ],
+    [
+     "narrator",
+     "Goal! Goal! Hooray, hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Kick the ball and run, run, run,"
+    ],
+    [
+     "narrator",
+     "Pass it to a friend, football fun!"
+    ],
+    [
+     "narrator",
+     "Tap, tap, tap, and kick it in,"
+    ],
+    [
+     "narrator",
+     "Goal! Goal! Hooray, hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we use to play football?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "football",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A football! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "shoes",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Sports shoes! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "goal",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.722,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A goal! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "cone",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cone! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "whistle",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A whistle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "waterbottle",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A water bottle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I kicked five goals, and I took turns with Mama!"
+    ],
+    [
+     "mama",
+     "I'm so proud of you, Milo! You played kindly and passed the ball. Great job!"
+    ],
+    [
+     "narrator",
+     "Do you have a ball at home? What color is it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we meet a new puppy! Woof, woof! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
