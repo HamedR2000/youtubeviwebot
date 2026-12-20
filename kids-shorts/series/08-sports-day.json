@@ -1,0 +1,1015 @@
+{
+ "id": "town-08-sports-day",
+ "title": "Sports Day in Doodle Town",
+ "emoji": "🏅",
+ "episode": 8,
+ "series": "Doodle Town",
+ "skill": "Running, Jumping & Being a Good Sport for Kids",
+ "blurb": "It's Sports Day in Doodle Town! Tiny is worried about being too little, but Penny says Sports Day is about trying and having fun. Ellie stops to help Tiny in the running race, Coco jumps over five cones, Smudge drops his egg in the egg and spoon race and tries again, and everybody gets a medal!",
+ "learn": [
+  "counting to 5",
+  "running, jumping and balance",
+  "helping a friend",
+  "losing is okay, try again",
+  "cheering for others"
+ ],
+ "hashtags": [
+  "kidscartoon",
+  "sportsday",
+  "doodletown"
+ ],
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "enter": "rory",
+     "x": 0.5
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "title": "Sports Day!"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Ready, set, go! It's Sports Day in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Who will run the fastest? Who will jump the highest?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "rory"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: Sports Day!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "finishline",
+     "id": "fl",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.6
+    },
+    {
+     "title": "Sports Day!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Today we have a running race, a jumping game, and an egg and spoon race!"
+    ],
+    [
+     "tiny",
+     "But I am too little. I can't win."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "tiny",
+     "m": "worried"
+    },
+    {
+     "title": "How does Tiny feel?"
+    },
+    {
+     "cam": {
+      "x": 0.2,
+      "y": 0.6,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How does Tiny feel? Happy, or worried?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Tiny feels worried."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "mood": "tiny",
+     "m": "happy"
+    },
+    {
+     "title": "Try and have fun!"
+    },
+    {
+     "cam": {
+      "x": 0.15,
+      "y": 0.6,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Sports Day is not about winning, Tiny. It's about trying, and having fun!"
+    ],
+    [
+     "tiny",
+     "Trying and having fun. I can do that!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Warm up!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's warm up with our friends! Stretch up high!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Touch your toes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Wiggle, wiggle, wiggle!"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "fl"
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "exit": "penny"
+    },
+    {
+     "exit": "coco"
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "exit": "pip"
+    },
+    {
+     "exit": "smudge"
+    },
+    {
+     "move": "rory",
+     "x": 0.07
+    },
+    {
+     "move": "ellie",
+     "x": 0.19
+    },
+    {
+     "move": "tiny",
+     "x": 0.31
+    },
+    {
+     "show": "finishline",
+     "id": "fl2",
+     "x": 0.62,
+     "y": 0.749,
+     "s": 0.6
+    },
+    {
+     "title": "Running race!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The running race! Rory, Ellie and Tiny are ready."
+    ],
+    [
+     "narrator",
+     "On your marks... get set..."
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "sfx": "bell"
+    },
+    {
+     "move": "rory",
+     "x": 0.82
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "tiny",
+     "x": 0.38
+    },
+    {
+     "title": "Go!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Go! Run, run, run! Can you run on the spot? Fast feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "cam": {
+      "x": 0.42,
+      "y": 0.6,
+      "z": 1.35
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Oh no! Tiny fell down!"
+    ],
+    [
+     "tiny",
+     "Ouch! My knee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "ellie",
+     "x": 0.46
+    },
+    {
+     "mood": "ellie",
+     "m": "happy"
+    },
+    {
+     "title": "Help a friend!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Are you okay, Tiny? Let me help you up!"
+    ],
+    [
+     "narrator",
+     "Ellie stopped to help her friend. That is very kind!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "ellie",
+     "x": 0.7
+    },
+    {
+     "move": "tiny",
+     "x": 0.62
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "title": "Cheer for your friends!"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Rory won the race! And Ellie and Tiny finished together!"
+    ],
+    [
+     "narrator",
+     "Let's cheer for our friends! Hip, hip, hooray!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "tiny",
+     "Thank you, Ellie!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "fl2"
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "exit": "rory"
+    },
+    {
+     "exit": "ellie"
+    },
+    {
+     "exit": "tiny"
+    },
+    {
+     "enter": "coco",
+     "x": 0.12
+    },
+    {
+     "enter": "pip",
+     "x": 0.88
+    },
+    {
+     "title": "Jumping game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Now the jumping game! I will jump over the cones."
+    ],
+    [
+     "narrator",
+     "Let's count the cones with Coco!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "count": {
+      "id": "cc",
+      "art": "cone",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.816,
+      "s": 0.3
+     },
+     "sfx": "boing"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five cones!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Jump, jump!"
+    },
+    {
+     "pulse": "cc"
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you jump with Coco? Jump! Jump! Jump!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pip",
+     "Great jumping, Coco!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "cc"
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "exit": "coco"
+    },
+    {
+     "exit": "pip"
+    },
+    {
+     "enter": "smudge",
+     "x": 0.3
+    },
+    {
+     "enter": "gigi",
+     "x": 0.7
+    },
+    {
+     "show": "eggspoon",
+     "id": "es",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.6
+    },
+    {
+     "title": "Egg and spoon!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The egg and spoon race! Carry the egg on a spoon. Walk slowly..."
+    ],
+    [
+     "narrator",
+     "Can you hold a pretend spoon? Wobble, wobble!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "es"
+    },
+    {
+     "show": "dinoegg",
+     "id": "de",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.3
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "title": "Oops!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Oh no! I dropped my egg. I lost!"
+    ],
+    [
+     "gigi",
+     "That's okay, Smudge! Let's try again, together!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "de"
+    },
+    {
+     "show": "eggspoon",
+     "id": "es2",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.6
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "title": "Try again!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Slowly... slowly... wobble, wobble..."
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "es2"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "title": "You did it!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Smudge did it! Losing is okay. We just try again!"
+    ],
+    [
+     "smudge",
+     "I did it! Thank you, Gigi!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "es2"
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "exit": "smudge"
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "enter": "penny",
+     "x": 0.05
+    },
+    {
+     "enter": "ellie",
+     "x": 0.14
+    },
+    {
+     "enter": "tiny",
+     "x": 0.23
+    },
+    {
+     "enter": "coco",
+     "x": 0.31
+    },
+    {
+     "enter": "rory",
+     "x": 0.69
+    },
+    {
+     "enter": "gigi",
+     "x": 0.77
+    },
+    {
+     "enter": "pip",
+     "x": 0.86
+    },
+    {
+     "enter": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "medal",
+     "id": "md",
+     "x": 0.5,
+     "y": 0.727,
+     "s": 0.6
+    },
+    {
+     "pulse": "md"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "title": "Medals for everyone!"
+    },
+    {
+     "confetti": 5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Everybody tried their best. So everybody gets a medal!"
+    ],
+    [
+     "tiny",
+     "I'm little, but I tried! I did it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sports Day song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the Sports Day song!"
+    ],
+    [
+     "narrator",
+     "Run, run, run, as fast as you can,"
+    ],
+    [
+     "narrator",
+     "Jump, jump, jump, up high again,"
+    ],
+    [
+     "narrator",
+     "Wobble, wobble, egg on a spoon,"
+    ],
+    [
+     "narrator",
+     "Sports Day fun, let's play again soon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Run on the spot!"
+    ],
+    [
+     "narrator",
+     "Run, run, run, as fast as you can,"
+    ],
+    [
+     "narrator",
+     "Jump, jump, jump, up high again,"
+    ],
+    [
+     "narrator",
+     "Wobble, wobble, egg on a spoon,"
+    ],
+    [
+     "narrator",
+     "Sports Day fun, let's play again soon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "md"
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we ran, we jumped, and we carried an egg on a spoon."
+    ],
+    [
+     "narrator",
+     "We counted five cones."
+    ],
+    [
+     "narrator",
+     "Ellie helped Tiny when Tiny fell down."
+    ],
+    [
+     "narrator",
+     "Smudge learned that losing is okay. Just try again!"
+    ],
+    [
+     "narrator",
+     "And we cheered for our friends!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.77,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Animal yoga! Can you stretch like a cat, and stand like a tree?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Bye bye, friends!"
+    ],
+    [
+     "rory",
+     "Keep trying, and have fun! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}

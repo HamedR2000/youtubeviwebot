@@ -15,11 +15,10 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 7. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
-1. Ep 8 Sports Day (teased at the end of ep 7): running race, jumping, egg-and-spoon race; losing is OK, cheer your friend
-2. Animal yoga: cat, tree, frog poses the child copies
-3. The lost cat: the friends follow clues to find the neighbour's cat
-4. Cardboard box castle: a box becomes a castle, car or rocket; imagination
-5. Take turns: two friends want the same swing or toy; patience and sharing
+1. Animal yoga (teased at the end of ep 8): cat, tree, frog poses the child copies
+2. The lost cat: the friends follow clues to find the neighbour's cat
+3. Cardboard box castle: a box becomes a castle, car or rocket; imagination
+4. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
 1. China: panda, lanterns, the Great Wall
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-14 Farm (2026-12-17)
 - Mama & Milo: home-15 Swimming lesson (2026-12-18)
 - Mama & Milo: home-16 Bike day (2026-12-19)
+- Doodle Town: town-08 Sports Day (2026-12-20)
