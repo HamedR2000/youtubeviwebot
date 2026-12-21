@@ -1,0 +1,1800 @@
+{
+ "id": "home-18-new-puppy",
+ "title": "Our New Puppy!",
+ "emoji": "🐶",
+ "episode": 18,
+ "series": "Mama & Milo",
+ "skill": "Caring for a Pet & Being Gentle for Kids",
+ "blurb": "Mama and Milo welcome a new puppy called Biscuit! Milo learns what a puppy needs: a dog bowl, a chew toy, a leash and a cozy bed. He counts five treats, learns gentle hands and to ask before petting, and washes his hands after playing.",
+ "learn": [
+  "pet care words",
+  "being gentle with animals",
+  "asking before petting a dog",
+  "counting to 5",
+  "washing hands after touching pets"
+ ],
+ "hashtags": [
+  "puppy",
+  "petsforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "practise 'gentle hands' on a soft toy, and teach your child to always ask the owner before petting a dog. If you have a pet, let your child help with one small job, like filling the water bowl.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "animal-dog",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Woof woof!"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Woof woof? Mama! Who is that in the box?"
+    ],
+    [
+     "narrator",
+     "Mama and Milo have a new puppy! Can you say hello to the puppy?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A new puppy!"
+    },
+    {
+     "show": "animal-dog",
+     "id": "pup",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is our new puppy! His name is Biscuit."
+    ],
+    [
+     "milo",
+     "Hello, Biscuit! I love you already!"
+    ],
+    [
+     "mama",
+     "A puppy is a baby dog. He needs us to take care of him. Let's learn how!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Quiet and calm!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "pup"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Biscuit is new here, and a little bit shy. So we talk softly and move slowly."
+    ],
+    [
+     "narrator",
+     "Can you whisper hello to Biscuit? Hello, Biscuit!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what does a puppy do?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-dog",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "title": "A puppy!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A puppy wags his tail when he is happy, and says woof, woof!"
+    ],
+    [
+     "mama",
+     "Puppies love to play, and they need lots of sleep."
+    ],
+    [
+     "milo",
+     "Wag, wag, woof!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you wag your tail like a happy puppy? Wag, wag, wag!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Happy puppy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: puppy!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a puppy say?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Woof, woof!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Be gentle!"
+    },
+    {
+     "show": "animal-dog",
+     "id": "pg",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, before we pet a dog, we always ask a grown-up first."
+    ],
+    [
+     "mama",
+     "Then we pet gently, on the back, like this. Soft, soft, soft."
+    ],
+    [
+     "milo",
+     "Gentle hands! Soft, soft!"
+    ],
+    [
+     "narrator",
+     "How do we pet a puppy? Gently! Can you show me gentle hands?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this red bowl?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "dogbowl",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.771,
+     "s": 0.75
+    },
+    {
+     "title": "A dog bowl!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's Biscuit's bowl! We put dog food in it, every morning and every evening."
+    ],
+    [
+     "mama",
+     "And he has another bowl with fresh water."
+    ],
+    [
+     "milo",
+     "Crunch, crunch! Biscuit likes his food!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you fill the bowl? Scoop the food, and pour it in!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Yummy dinner, Biscuit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: dog bowl!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What goes in the dog bowl?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Dog food!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the treats!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can Biscuit have a treat? He sat down so nicely!"
+    ],
+    [
+     "mama",
+     "Let's give him bones, and count!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "bone",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.789,
+      "s": 0.28
+     },
+     "sfx": "crunch"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five treats!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many treats?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Woof, woof, thank you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, why is there a bone?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bone",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.8
+    },
+    {
+     "title": "A chew toy!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a chew toy, shaped like a bone. Puppies love to chew!"
+    ],
+    [
+     "mama",
+     "We give him his chew toy, so he doesn't chew our shoes."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you throw the toy? Ready, throw! Biscuit runs to get it!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Good boy, Biscuit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: chew toy!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does Biscuit chew?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "His chew toy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this long blue strap?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "leash",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.7
+    },
+    {
+     "title": "A leash!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a leash! We clip it on Biscuit's collar, and go for a walk."
+    ],
+    [
+     "mama",
+     "The leash keeps him safe, near us, away from the road."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you walk the puppy? Hold the leash, and walk, walk, walk!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great walk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: leash!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we use to walk the dog?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A leash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Wash your hands!"
+    },
+    {
+     "show": "soap",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I played with Biscuit! Now I want a snack!"
+    ],
+    [
+     "mama",
+     "After we touch a dog, we wash our hands with soap and water."
+    ],
+    [
+     "milo",
+     "Scrub, scrub, rinse! Clean hands!"
+    ],
+    [
+     "narrator",
+     "Can you wash your hands? Scrub, scrub, scrub!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, Biscuit is yawning!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "dogbed",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.751,
+     "s": 0.7
+    },
+    {
+     "title": "A dog bed!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Puppies get tired. This soft cushion is Biscuit's bed."
+    ],
+    [
+     "mama",
+     "When he sleeps, we let him rest, and we are quiet."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you curl up like a sleepy puppy? Yawn, and close your eyes."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Shh! Sweet dreams!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: dog bed!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does Biscuit sleep?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In his dog bed!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What do we use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "dogbowl",
+     "id": "q0a",
+     "x": 0.36,
+     "y": 0.807,
+     "s": 0.45
+    },
+    {
+     "show": "leash",
+     "id": "q0b",
+     "x": 0.64,
+     "y": 0.813,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To give Biscuit his dinner, a dog bowl or a leash?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A dog bowl!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q0a"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A dog bowl! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "leash",
+     "id": "q1a",
+     "x": 0.36,
+     "y": 0.813,
+     "s": 0.4
+    },
+    {
+     "show": "dogbed",
+     "id": "q1b",
+     "x": 0.64,
+     "y": 0.795,
+     "s": 0.42
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To go for a walk, a leash or a dog bed?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A leash!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q1a"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A leash! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "bone",
+     "id": "q2a",
+     "x": 0.36,
+     "y": 0.815,
+     "s": 0.5
+    },
+    {
+     "show": "shoes",
+     "id": "q2b",
+     "x": 0.64,
+     "y": 0.8,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When Biscuit wants to chew, a chew toy or our shoes?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A chew toy!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q2a"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A chew toy! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "dogbed",
+     "id": "q3a",
+     "x": 0.36,
+     "y": 0.795,
+     "s": 0.42
+    },
+    {
+     "show": "dogbowl",
+     "id": "q3b",
+     "x": 0.64,
+     "y": 0.807,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When Biscuit is sleepy, a dog bed or a bowl?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A dog bed!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q3a"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A dog bed! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "dogbowl",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.807,
+     "s": 0.45
+    },
+    {
+     "show": "bone",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.815,
+     "s": 0.5
+    },
+    {
+     "show": "leash",
+     "id": "m2",
+     "x": 0.7,
+     "y": 0.813,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the dog bowl, the chew toy and the leash."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The chew toy! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Puppy moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do puppy moves!"
+    ],
+    [
+     "narrator",
+     "Wag your tail! Wag, wag!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sit, like a good puppy! Sit!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Roll over! Roll, roll!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pant like a puppy! Huh, huh, huh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Puppy song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the puppy song!"
+    ],
+    [
+     "narrator",
+     "My little puppy, wag, wag, wag,"
+    ],
+    [
+     "narrator",
+     "Food in the bowl, and a chew toy to grab!"
+    ],
+    [
+     "narrator",
+     "Walk on the leash, then off to bed,"
+    ],
+    [
+     "narrator",
+     "Gentle hands on my puppy's head!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "My little puppy, wag, wag, wag,"
+    ],
+    [
+     "narrator",
+     "Food in the bowl, and a chew toy to grab!"
+    ],
+    [
+     "narrator",
+     "Walk on the leash, then off to bed,"
+    ],
+    [
+     "narrator",
+     "Gentle hands on my puppy's head!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what does Biscuit need?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "animal-dog",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A puppy! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "dogbowl",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.771,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A dog bowl! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "bone",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.8
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A chew toy! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "leash",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A leash! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "dogbed",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.751,
+     "s": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A dog bed! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I fed Biscuit, I walked him, and I used gentle hands!"
+    ],
+    [
+     "mama",
+     "You are a kind friend to Biscuit, Milo. Great job!"
+    ],
+    [
+     "narrator",
+     "Do you know a dog? What is its name?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we take Biscuit to the vet! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
