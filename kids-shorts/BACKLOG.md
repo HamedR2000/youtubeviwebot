@@ -20,11 +20,10 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 4. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
-1. China: panda, lanterns, the Great Wall
-2. Australia: kangaroo, koala
-3. North Pole: penguin, polar bear, snow
-4. Rainforest: monkey, parrot, frog
-5. Airport and airplane
+1. Australia: kangaroo, koala
+2. North Pole: penguin, polar bear, snow
+3. Rainforest: monkey, parrot, frog
+4. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
 1. Morning Exercise (jump, turn, clap)
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-16 Bike day (2026-12-19)
 - Doodle Town: town-08 Sports Day (2026-12-20)
 - Mama & Milo: home-17 Football in the park (2026-12-20)
+- Trips: trip-11 China (2026-12-21)
