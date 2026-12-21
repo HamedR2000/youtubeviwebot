@@ -186,6 +186,17 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- new puppy (Mama & Milo ep 18) ----
+  dogbowl: { back: [...[[-120, -95], [-60, -110], [0, -98], [60, -112], [120, -95], [-90, -125], [30, -130], [90, -122]].map(([x, yy]) => ['circle', { cx: x, cy: yy, r: 30, fill: '#A0673A', stroke: '#3B2B4F', 'stroke-width': 8 }])],
+    fill: [['path', { d: 'M -260 -80 H 260 L 210 110 Q 200 130 170 130 H -170 Q -200 130 -210 110 Z', fill: '#E63946', ...O }]],
+    front: [['rect', { x: -275, y: -100, width: 550, height: 44, rx: 22, fill: '#FF6B6B', ...O }], ['path', { d: 'M -40 40 q 0 -26 20 -26 q 20 0 20 18 q 0 -18 20 -18 q 20 0 20 26 q 0 28 -40 50 q -40 -22 -40 -50 Z', fill: '#FFFFFF', transform: 'translate(-10 -10)' }]], face: null },
+  leash: { back: [], fill: [['path', { d: 'M -330 40 Q -180 -100 -40 20 Q 100 140 240 0', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 52, 'stroke-linecap': 'round' }], ['path', { d: 'M -330 40 Q -180 -100 -40 20 Q 100 140 240 0', fill: 'none', stroke: '#4D96FF', 'stroke-width': 34, 'stroke-linecap': 'round' }],
+      ['ellipse', { cx: -390, cy: 60, rx: 90, ry: 60, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 52 }], ['ellipse', { cx: -390, cy: 60, rx: 90, ry: 60, fill: 'none', stroke: '#4D96FF', 'stroke-width': 34 }]],
+    front: [['rect', { x: 230, y: -30, width: 70, height: 60, rx: 14, fill: '#C9CDD6', ...O }], ['path', { d: 'M 300 -18 q 70 0 70 30 q 0 30 -60 26', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 26, 'stroke-linecap': 'round' }], ['path', { d: 'M 300 -18 q 70 0 70 30 q 0 30 -60 26', fill: 'none', stroke: '#C9CDD6', 'stroke-width': 12, 'stroke-linecap': 'round' }]], face: null },
+  dogbed: { back: [], fill: [['ellipse', { cx: 0, cy: 20, rx: 400, ry: 150, fill: '#9B5DE5', ...O }]],
+    front: [['ellipse', { cx: 0, cy: 40, rx: 290, ry: 90, fill: '#C9A7F5', stroke: '#3B2B4F', 'stroke-width': 10 }], ...[[-150, 30], [0, 60], [150, 30]].map(([x, yy]) => ['path', { d: `M ${x - 18} ${yy} q -10 -26 8 -26 q 10 0 10 14 q 0 -14 10 -14 q 18 0 8 26 q -10 18 -18 24 q -8 -6 -18 -24 Z`, fill: '#FFFFFF', opacity: 0.8 }])], face: null },
+  bone: { back: [], fill: [['path', { d: 'M -200 -40 H 200 A 70 70 0 1 1 250 30 A 70 70 0 1 1 200 100 H -200 A 70 70 0 1 1 -250 30 A 70 70 0 1 1 -200 -40 Z', fill: '#FFF8EC', ...O }]],
+    front: [['path', { d: 'M -150 0 H 120', stroke: '#E8DCC6', 'stroke-width': 14, 'stroke-linecap': 'round' }]], face: { y: 40, s: 0.4 } },
   // ---- China (trip 11) ----
   greatwall: { back: [['path', { d: 'M -600 300 Q -560 120 -440 150 Q -260 0 0 110 Q 280 210 470 -60 C 540 -110 590 120 600 300 Z', fill: '#7BC86C', ...O }]],
     fill: [['path', { d: 'M -480 200 Q -260 -20 0 60 Q 260 140 470 -100', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 116 }], ['path', { d: 'M -480 200 Q -260 -20 0 60 Q 260 140 470 -100', fill: 'none', stroke: '#D9B98A', 'stroke-width': 90 }],
