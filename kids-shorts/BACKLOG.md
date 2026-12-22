@@ -12,10 +12,9 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 4. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
-1. Animal yoga (teased at the end of ep 8): cat, tree, frog poses the child copies
-2. The lost cat: the friends follow clues to find the neighbour's cat
-3. Cardboard box castle: a box becomes a castle, car or rocket; imagination
-4. Take turns: two friends want the same swing or toy; patience and sharing
+1. The lost cat (teased at the end of ep 9): the friends follow clues to find the neighbour's cat
+2. Cardboard box castle: a box becomes a castle, car or rocket; imagination
+3. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
 1. Australia: kangaroo, koala
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-18 New puppy (2026-12-21)
 - Mama & Milo: home-19 At the vet (2026-12-22)
 - Songs: song-10 Morning Exercise (2026-12-22)
+- Doodle Town: town-09 Animal yoga (2026-12-22)

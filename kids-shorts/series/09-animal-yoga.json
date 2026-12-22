@@ -1,0 +1,1500 @@
+{
+ "id": "town-09-animal-yoga",
+ "title": "Animal Yoga in Doodle Town",
+ "emoji": "🧘",
+ "episode": 9,
+ "series": "Doodle Town",
+ "skill": "Yoga Poses & Calm Breathing for Kids",
+ "blurb": "It's animal yoga day in Doodle Town! Gigi shows the cat, tree, frog and dog poses. Wiggly Smudge falls over in tree pose and feels grumpy, but a big breath and going slowly help him try again. The friends count five frogs and rest like sleepy bears.",
+ "learn": [
+  "animal yoga poses",
+  "calm breathing",
+  "balance and body control",
+  "counting to 5",
+  "trying again slowly"
+ ],
+ "hashtags": [
+  "kidsyoga",
+  "kidscartoon",
+  "doodletown"
+ ],
+ "grownups": "do the cat, tree and frog poses together, and practise 'smell the flower, blow the candle' breathing when your child feels upset.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "enter": "gigi",
+     "x": 0.5
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "show": "animal-cat",
+     "id": "hk",
+     "x": 0.72,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "title": "Animal yoga!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": {
+      "x": 0.6,
+      "y": 0.6,
+      "z": 1.3
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Meow! Can you stretch like a cat? It's animal yoga day!"
+    ],
+    [
+     "narrator",
+     "Get ready to move like the animals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: Animal Yoga!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "yogamat",
+     "id": "mat",
+     "x": 0.5,
+     "y": 0.828,
+     "s": 0.75
+    },
+    {
+     "title": "Yoga in the park!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Hello, friends! Come to the mat. Yoga helps our bodies feel strong, and calm."
+    ],
+    [
+     "smudge",
+     "Yoga? Is it fast? I like fast! Zoom, zoom!"
+    ],
+    [
+     "gigi",
+     "Yoga is slow, Smudge. Slow and gentle."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Wiggle, wiggle!"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Smudge can't stop wiggling! Wiggle, wiggle, wiggle!"
+    ],
+    [
+     "narrator",
+     "Can you wiggle like Smudge? Wiggle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Now... stop! Freeze!"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big breath!"
+    },
+    {
+     "mood": "gigi",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "First, a big breath. Smell the flower... and blow out the candle."
+    ],
+    [
+     "narrator",
+     "Can you do it too? Smell the flower..."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blow the candle! Whoosh!"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "p0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "title": "Cat pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "The cat! Hands and knees on the floor. Make your back round, like an angry cat... Meow!"
+    ],
+    [
+     "gigi",
+     "Now make your back low, like a happy cat. Purr!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "p0"
+    },
+    {
+     "title": "Cat pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you do the cat pose? Round back, low back. Meow!"
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "oaktree",
+     "id": "p1",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.5
+    },
+    {
+     "title": "Tree pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "The tree! Stand on one foot, and put your arms up high, like branches."
+    ],
+    [
+     "gigi",
+     "Stand still, and sway in the wind. Whoosh..."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "p1"
+    },
+    {
+     "title": "Tree pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you do the tree pose? Stand tall like a tree!"
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Oops!"
+    },
+    {
+     "tumble": "smudge"
+    },
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Wobble, wobble... bump! I fell down. I can't do it!"
+    ],
+    [
+     "narrator",
+     "How does Smudge feel? Happy, or grumpy?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Smudge feels grumpy."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "move": "gigi",
+     "x": 0.86
+    },
+    {
+     "move": "pip",
+     "x": 0.77
+    },
+    {
+     "mood": "gigi",
+     "m": "happy"
+    },
+    {
+     "title": "Slow and calm!"
+    },
+    {
+     "cam": {
+      "x": 0.88,
+      "y": 0.6,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Everybody wobbles, Smudge! Take a big breath, look at one spot, and go slowly."
+    ],
+    [
+     "smudge",
+     "Smell the flower... blow the candle... slowly..."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "title": "Try again!"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": {
+      "x": 0.88,
+      "y": 0.6,
+      "z": 1.45
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Look! I'm a tree! I did it!"
+    ],
+    [
+     "narrator",
+     "Smudge tried again, slowly and calmly. Hooray, Smudge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-frog",
+     "id": "p2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "title": "Frog pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "The frog! Squat down low, hands on the floor..."
+    ],
+    [
+     "gigi",
+     "And jump! Ribbit, ribbit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "p2"
+    },
+    {
+     "title": "Frog pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you do the frog pose? Squat down, and jump! Ribbit!"
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Count the frogs!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! Frogs are hopping by the pond!"
+    ],
+    [
+     "narrator",
+     "Let's count the frogs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "count": {
+      "id": "cf",
+      "art": "animal-frog",
+      "n": 5,
+      "x0": 0.36,
+      "dx": 0.07,
+      "y": 0.79,
+      "s": 0.24
+     },
+     "sfx": "boing"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five frogs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cf"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many frogs?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Can you hop five times? One, two, three, four, five!"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-dog",
+     "id": "p3",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "title": "Dog pose!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "The dog! Hands and feet on the floor, and lift your bottom up high, like a mountain."
+    ],
+    [
+     "gigi",
+     "Wag your tail! Woof, woof!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "p3"
+    },
+    {
+     "title": "Dog pose!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you do the dog pose? Bottom up high! Woof!"
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Let's play a game! I say the move, you say the animal!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Meow! A round back! Which animal?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-cat",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "pulse": "q0"
+    },
+    {
+     "title": "The cat!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The cat! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Ribbit! Squat and jump! Which animal?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-frog",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "pulse": "q1"
+    },
+    {
+     "title": "The frog!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The frog! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Woof! Bottom up high! Which animal?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-dog",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "pulse": "q2"
+    },
+    {
+     "title": "The dog!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The dog! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-bear",
+     "id": "rb",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "mood": "tiny",
+     "m": "happy"
+    },
+    {
+     "title": "Sleepy bear!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Gigi, I'm a little bit tired."
+    ],
+    [
+     "gigi",
+     "Then it's time for the last pose: the sleepy bear! Lie down, and close your eyes."
+    ],
+    [
+     "narrator",
+     "Lie down like a sleepy bear. Breathe in... and out..."
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Wake up, little bears! Stretch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "sg1",
+     "x": 0.42,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "show": "animal-frog",
+     "id": "sg2",
+     "x": 0.58,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "title": "Yoga song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the yoga song!"
+    ],
+    [
+     "narrator",
+     "Stretch like a cat, meow, meow, meow,"
+    ],
+    [
+     "narrator",
+     "Stand like a tree, tall and slow,"
+    ],
+    [
+     "narrator",
+     "Hop like a frog, ribbit, hop!"
+    ],
+    [
+     "narrator",
+     "Breathe in, breathe out, and stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Move with your friends!"
+    ],
+    [
+     "narrator",
+     "Stretch like a cat, meow, meow, meow,"
+    ],
+    [
+     "narrator",
+     "Stand like a tree, tall and slow,"
+    ],
+    [
+     "narrator",
+     "Hop like a frog, ribbit, hop!"
+    ],
+    [
+     "narrator",
+     "Breathe in, breathe out, and stop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "hide": "sg1"
+    },
+    {
+     "hide": "sg2"
+    },
+    {
+     "show": "yogamat",
+     "id": "mat2",
+     "x": 0.5,
+     "y": 0.835,
+     "s": 0.6
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we did animal yoga: the cat, the tree, the frog, the dog, and the sleepy bear."
+    ],
+    [
+     "narrator",
+     "We counted five frogs."
+    ],
+    [
+     "narrator",
+     "Smudge learned to go slowly, and try again."
+    ],
+    [
+     "narrator",
+     "And a big breath helps us feel calm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "cam": {
+      "x": 0.08,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Oh no! The neighbour's cat is lost! Can you help us find her?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Bye bye, friends! Namaste!"
+    ],
+    [
+     "gigi",
+     "Breathe in, breathe out. Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
