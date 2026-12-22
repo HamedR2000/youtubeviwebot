@@ -67,6 +67,8 @@
   <g id="bgEgyptPlain"></g>
   <g id="bgChina"></g>
   <g id="bgChinaPlain"></g>
+  <g id="bgAus"></g>
+  <g id="bgAusPlain"></g>
   <g id="bgRiver"></g>
   <g id="bgPool"></g>
   <g id="bus"></g>
@@ -186,6 +188,30 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- Australia (trip 12) ----
+  kangaroo: { back: [['path', { d: 'M -110 200 Q -260 230 -360 300 Q -250 300 -90 260 Z', fill: '#C9824A', ...O }], ['ellipse', { cx: -45, cy: -330, rx: 34, ry: 80, fill: '#C9824A', ...O, transform: 'rotate(-12 -45 -330)' }], ['ellipse', { cx: 55, cy: -330, rx: 34, ry: 80, fill: '#C9824A', ...O, transform: 'rotate(12 55 -330)' }]],
+    fill: [['ellipse', { cx: 0, cy: 285, rx: 190, ry: 36, fill: '#B36F3A', ...O }], ['ellipse', { cx: 0, cy: 90, rx: 150, ry: 200, fill: '#C9824A', ...O }], ['circle', { cx: 0, cy: -200, r: 110, fill: '#C9824A', ...O }]],
+    front: [['ellipse', { cx: 0, cy: 120, rx: 95, ry: 140, fill: '#F2C89B' }], ['path', { d: 'M -70 140 Q 0 200 70 140', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 9, 'stroke-linecap': 'round' }],
+      ...[-1, 1].map(k => ['ellipse', { cx: k * 110, cy: 20, rx: 28, ry: 60, fill: '#C9824A', ...O, transform: `rotate(${k * -20} ${k * 110} 20)` }]),
+      ...[-45, 55].map(x => ['ellipse', { cx: x, cy: -330, rx: 14, ry: 46, fill: '#F2B5A0', transform: `rotate(${x < 0 ? -12 : 12} ${x} -330)` }]),
+      ['ellipse', { cx: 0, cy: -150, rx: 60, ry: 42, fill: '#F2C89B' }], ['ellipse', { cx: 0, cy: -168, rx: 18, ry: 12, fill: '#3B2B4F' }],
+      ...[-1, 1].map(k => ['circle', { cx: k * 44, cy: -222, r: 20, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 44 + 6, cy: -229, r: 7, fill: '#FFFFFF' }]),
+      ['path', { d: 'M -22 -140 Q 0 -122 22 -140', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linecap': 'round' }]], face: null },
+  koala: { back: [...[-1, 1].map(k => ['circle', { cx: k * 175, cy: -250, r: 95, fill: '#9AA3B5', ...O }])],
+    fill: [['ellipse', { cx: 0, cy: 150, rx: 170, ry: 150, fill: '#9AA3B5', ...O }], ['circle', { cx: 0, cy: -140, r: 185, fill: '#9AA3B5', ...O }]],
+    front: [...[-1, 1].map(k => ['circle', { cx: k * 175, cy: -250, r: 55, fill: '#F2F2F7' }]), ['ellipse', { cx: 0, cy: 170, rx: 100, ry: 100, fill: '#E3E6EE' }],
+      ...[-1, 1].map(k => ['ellipse', { cx: k * 95, cy: 270, rx: 60, ry: 38, fill: '#9AA3B5', ...O }]),
+      ['ellipse', { cx: 0, cy: -105, rx: 56, ry: 74, fill: '#3B2B4F' }], ['ellipse', { cx: -16, cy: -130, rx: 14, ry: 20, fill: '#FFFFFF', opacity: 0.5 }],
+      ...[-1, 1].map(k => ['circle', { cx: k * 92, cy: -170, r: 22, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 92 + 7, cy: -177, r: 8, fill: '#FFFFFF' }]),
+      ...[-1, 1].map(k => ['circle', { cx: k * 120, cy: -100, r: 22, fill: '#FF9BB0', opacity: 0.6 }]),
+      ['path', { d: 'M -24 -20 Q 0 0 24 -20', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linecap': 'round' }]], face: null },
+  operahouse: { back: [['path', { d: 'M -380 150 Q -360 -140 -160 -190 Q -230 10 -190 150 Z', fill: '#FFFFFF', ...O }], ['path', { d: 'M -200 150 Q -150 -260 80 -300 Q -10 -60 20 150 Z', fill: '#FFFFFF', ...O }],
+      ['path', { d: 'M 40 150 Q 110 -170 300 -200 Q 220 0 250 150 Z', fill: '#FFFFFF', ...O }], ['path', { d: 'M 240 150 Q 290 -40 410 -60 Q 360 40 380 150 Z', fill: '#FFFFFF', ...O }]],
+    fill: [['rect', { x: -440, y: 140, width: 880, height: 120, rx: 14, fill: '#E9C99A', ...O }]],
+    front: [...[-1, 0, 1].map(k => ['path', { d: `M ${k * 230 - 60} 150 Q ${k * 230 - 10} 40 ${k * 230 + 40} 150`, fill: 'none', stroke: '#C9CED6', 'stroke-width': 8 }]),
+      ...[-300, -150, 0, 150, 300].map(x => ['rect', { x: x - 30, y: 170, width: 60, height: 60, rx: 8, fill: '#7FD3FF', stroke: '#3B2B4F', 'stroke-width': 7 }])], face: null },
+  boomerang: { back: [], fill: [['path', { d: 'M -300 -90 Q -20 -40 0 120 Q 20 -40 300 -90 Q 320 -40 290 -20 Q 40 0 0 200 Q -40 0 -290 -20 Q -320 -40 -300 -90 Z', fill: '#E07A3C', ...O }]],
+    front: [...[[-220, -45], [-140, -30], [-60, 0], [60, 0], [140, -30], [220, -45], [0, 110]].map(([cx, cy], i) => ['circle', { cx, cy, r: 13, fill: ['#FFFFFF', '#FFD23F'][i % 2] }])], face: { y: 50, s: 0.32 } },
   // ---- animal yoga (Doodle Town ep 9) ----
   yogamat: { back: [], fill: [['rect', { x: -300, y: -50, width: 560, height: 96, rx: 30, fill: '#B07CF0', ...O }], ['circle', { cx: 250, cy: -40, r: 86, fill: '#9B5DE5', ...O }]],
     front: [['circle', { cx: 250, cy: -40, r: 46, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10 }], ['rect', { x: -270, y: -32, width: 400, height: 14, rx: 7, fill: '#FFFFFF', opacity: 0.45 }]], face: null },
@@ -1014,6 +1040,14 @@ function buildTown() {
     <rect x="0" y="800" width="${W}" height="280" fill="#8CD47E"/><rect x="0" y="800" width="${W}" height="12" fill="#6FB862"/>
     ${Array.from({ length: 14 }, (_, i) => `<path d="M ${i * 150 + 30} ${880 + (i % 3) * 60} l 8 -24 l 8 24 l 8 -18" stroke="#5FA855" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}`;
   $('bgChinaPlain').innerHTML = $('bgChina').innerHTML.replace(/<g id="chinaWall">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // Australia: the red outback with Uluru, gum trees and a big blue sky
+  $('bgAus').innerHTML = `<rect width="${W}" height="${H}" fill="#9EDCF7"/><circle cx="1720" cy="160" r="90" fill="#FFD23F"/><circle cx="1720" cy="160" r="125" fill="#FFD23F" opacity="0.25"/>${cloud(260, 150, 0.8)}${cloud(1100, 120, 0.65)}
+    <path d="M -20 720 Q 480 640 960 690 T 1940 660 V 1080 H -20 Z" fill="#E8955A" ${ol}/>
+    <g id="ausRock"><path d="M 560 700 Q 560 560 700 530 Q 900 495 1160 520 Q 1330 540 1360 700 Z" fill="#C8552E" ${ol}/>${[650, 760, 880, 1000, 1120, 1240].map(x => `<path d="M ${x} 560 Q ${x + 20} 620 ${x + 5} 690" fill="none" stroke="#A94322" stroke-width="10" stroke-linecap="round"/>`).join('')}</g>
+    ${[[200, 720], [1650, 700]].map(([x, yy]) => `<rect x="${x - 14}" y="${yy - 150}" width="28" height="160" rx="10" fill="#F2EDE4" ${ol}/>${[[-60, -170, 70], [50, -180, 75], [0, -230, 80]].map(([dx, dy, r]) => `<circle cx="${x + dx}" cy="${yy + dy}" r="${r}" fill="#8FBF6A" ${ol}/>`).join('')}`).join('')}
+    <rect x="0" y="800" width="${W}" height="280" fill="#D9824A"/><rect x="0" y="800" width="${W}" height="12" fill="#C06A36"/>
+    ${Array.from({ length: 14 }, (_, i) => `<path d="M ${i * 150 + 30} ${880 + (i % 3) * 60} l 8 -24 l 8 24 l 8 -18" stroke="#B9A24A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}`;
+  $('bgAusPlain').innerHTML = $('bgAus').innerHTML.replace(/<g id="ausRock">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // Paris without the far-away tower, for scenes that show the Eiffel Tower prop up close
   $('bgParisPlain').innerHTML = $('bgParis').innerHTML.replace(/<g id="parisTower"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // indoor swimming pool (Mama & Milo ep 15): tiled wall with windows, blue water with a ladder and floats, lifeguard chair, wet tiled deck
@@ -1200,7 +1234,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', river: 'bgRiver', pool: 'bgPool' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
