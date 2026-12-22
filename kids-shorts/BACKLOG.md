@@ -17,10 +17,9 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 3. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
-1. Australia: kangaroo, koala
-2. North Pole: penguin, polar bear, snow
-3. Rainforest: monkey, parrot, frog
-4. Airport and airplane
+1. North Pole: penguin, polar bear, snow
+2. Rainforest: monkey, parrot, frog
+3. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
 1. My Puppy
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-19 At the vet (2026-12-22)
 - Songs: song-10 Morning Exercise (2026-12-22)
 - Doodle Town: town-09 Animal yoga (2026-12-22)
+- Trips: trip-12 Australia (2026-12-22)

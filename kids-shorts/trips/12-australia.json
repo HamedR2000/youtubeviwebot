@@ -1,0 +1,1461 @@
+{
+ "id": "trip-12-australia",
+ "title": "Let's Go to Australia!",
+ "emoji": "🦘",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "Australia and its animals",
+  "kangaroos, koalas and sea turtles",
+  "the words g'day and mate",
+  "counting to 4",
+  "sun safety: hat and sun cream"
+ ],
+ "hashtags": [
+  "australia",
+  "kangaroo",
+  "fieldtrip"
+ ],
+ "grownups": "find Australia on a map, hop like kangaroos together, and talk about why we wear a hat and sun cream on sunny days.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "ausplain"
+    },
+    {
+     "show": "kangaroo",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.682,
+     "s": 0.6
+    },
+    {
+     "title": "Who is this?"
+    },
+    {
+     "sfx": "boing"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Boing, boing! Who hops on big feet, and carries a baby in a pocket?"
+    ],
+    [
+     "narrator",
+     "It's a kangaroo! Let's go to Australia!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to Australia, to see kangaroos and koalas!"
+    ],
+    [
+     "coco",
+     "Australia? Wow!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To Australia!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to Australia!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look! The ground is red, and the sky is so big and blue!"
+    ],
+    [
+     "penny",
+     "We are here! In Australia, people say hello like this. G'day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "aus"
+    },
+    {
+     "title": "Australia!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are in Australia! Look at the red sand, and the giant red rock."
+    ],
+    [
+     "narrator",
+     "Can you wave and say g'day? G'day, Australia!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sun safe!"
+    },
+    {
+     "show": "sunhat",
+     "id": "hat",
+     "x": 0.5,
+     "y": 0.602,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Phew! The sun is very hot here!"
+    ],
+    [
+     "penny",
+     "In Australia, we wear a hat, and put on sun cream, so the sun doesn't burn our skin."
+    ],
+    [
+     "narrator",
+     "Can you put on a pretend hat? And rub on sun cream, rub, rub!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "Who is hopping?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has big strong legs, a long tail, and hops, hops, hops?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "kangaroo",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.697,
+     "s": 0.55
+    },
+    {
+     "title": "A kangaroo!"
+    },
+    {
+     "sfx": "boing"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A kangaroo!"
+    ],
+    [
+     "narrator",
+     "Kangaroos hop on their big back feet. They can jump very far!"
+    ],
+    [
+     "narrator",
+     "A mommy kangaroo carries her baby, called a joey, in a pocket on her tummy."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you hop like a kangaroo? Feet together, and hop, hop, hop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Super hopping!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: kangaroo!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does the baby kangaroo ride?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In mommy's pocket!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "Count the kangaroos!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! Kangaroos are hopping by! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "st",
+      "art": "kangaroo",
+      "n": 4,
+      "x0": 0.25,
+      "dx": 0.13,
+      "y": 0.763,
+      "s": 0.3
+     },
+     "sfx": "boing"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four kangaroos!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "st"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many kangaroos?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Can you hop four times? One, two, three, four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "Who is fluffy?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is grey and fluffy, with round ears and a big black nose?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "koala",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.5
+    },
+    {
+     "title": "A koala!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A koala!"
+    ],
+    [
+     "narrator",
+     "Koalas live up in the trees. They eat leaves, called gum leaves."
+    ],
+    [
+     "narrator",
+     "Koalas sleep almost all day long. Shh, sleepy koala!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you hug a tree like a koala? Hug, and close your eyes. Shh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a sleepy koala!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: koala!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do koalas live?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Up in the trees!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "What is this building?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What white building looks like big sails on a boat?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "operahouse",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.716,
+     "s": 0.6
+    },
+    {
+     "title": "The Opera House!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The Sydney Opera House!"
+    ],
+    [
+     "narrator",
+     "It is a famous building, next to the sea. Its roof looks like white sails."
+    ],
+    [
+     "narrator",
+     "Inside, people sing, dance, and play music!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a roof like a sail? Put your hands together, up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Beautiful sails!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: Opera House!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do people do inside the Opera House?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sing, dance, and play music!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "beach"
+    },
+    {
+     "title": "Who swims in the sea?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who swims in the warm blue sea, and comes to the beach? It has a shell on its back!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "turtle",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.42
+    },
+    {
+     "title": "A sea turtle!"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sea turtle!"
+    ],
+    [
+     "narrator",
+     "Australia has a big, beautiful reef in the sea, with coral and colorful fish."
+    ],
+    [
+     "narrator",
+     "Sea turtles swim there, slowly, slowly, with their flippers."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you swim like a turtle? Flap your flippers, slowly!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great swimming!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: turtle!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a turtle carry on its back?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A shell!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is bent like a banana, and flies round and comes back?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "boomerang",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.758,
+     "s": 0.55
+    },
+    {
+     "title": "A boomerang!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A boomerang!"
+    ],
+    [
+     "narrator",
+     "The first people of Australia made boomerangs, a long, long time ago."
+    ],
+    [
+     "narrator",
+     "When you throw it the right way, it flies round, and comes back to you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you throw a pretend boomerang? Throw... and catch it!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great catch!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: boomerang!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a boomerang do?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "It comes back!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "aus"
+    },
+    {
+     "title": "G'day, mate!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's learn words from Australia! G'day means hello."
+    ],
+    [
+     "narrator",
+     "Wave and say g'day!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "And mate means friend!"
+    ],
+    [
+     "narrator",
+     "Say g'day, mate! Hello, friend!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "G'day, mate! Wonderful!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Be gentle!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Kangaroos and koalas are wild animals. We look at them, but we don't touch them."
+    ],
+    [
+     "narrator",
+     "Can you wave hello to the koala from far away? Bye, bye, koala!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great! We are kind to animals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "kangaroo",
+     "id": "m0",
+     "x": 0.27,
+     "y": 0.771,
+     "s": 0.3
+    },
+    {
+     "show": "koala",
+     "id": "m1",
+     "x": 0.46,
+     "y": 0.777,
+     "s": 0.3
+    },
+    {
+     "show": "boomerang",
+     "id": "m2",
+     "x": 0.65,
+     "y": 0.805,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the kangaroo, the koala and the boomerang."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.46
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The koala! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "aus"
+    },
+    {
+     "title": "Australia moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do Australia moves!"
+    ],
+    [
+     "narrator",
+     "Hop like a kangaroo! Boing, boing!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hug a tree like a koala! Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swim like a turtle! Flap, flap!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Throw a boomerang, and catch it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Australia song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the Australia song!"
+    ],
+    [
+     "narrator",
+     "G'day, Australia, hello, hello!"
+    ],
+    [
+     "narrator",
+     "Kangaroos hop, and off they go!"
+    ],
+    [
+     "narrator",
+     "Koalas sleep up in the tree,"
+    ],
+    [
+     "narrator",
+     "Turtles swim in the big blue sea!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "G'day, Australia, hello, hello!"
+    ],
+    [
+     "narrator",
+     "Kangaroos hop, and off they go!"
+    ],
+    [
+     "narrator",
+     "Koalas sleep up in the tree,"
+    ],
+    [
+     "narrator",
+     "Turtles swim in the big blue sea!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see in Australia today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "show": "kangaroo",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.697,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A kangaroo! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "show": "koala",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A koala! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "show": "operahouse",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.716,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "The Opera House! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "beach"
+    },
+    {
+     "show": "turtle",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.378
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A sea turtle! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "ausplain"
+    },
+    {
+     "show": "boomerang",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.758,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A boomerang! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, Australia!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What an amazing trip! In Australia, people say, see you later, mate!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing in Australia?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the kangaroos! Boing, boing!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}
