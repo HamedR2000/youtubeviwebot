@@ -186,6 +186,13 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- animal yoga (Doodle Town ep 9) ----
+  yogamat: { back: [], fill: [['rect', { x: -300, y: -50, width: 560, height: 96, rx: 30, fill: '#B07CF0', ...O }], ['circle', { cx: 250, cy: -40, r: 86, fill: '#9B5DE5', ...O }]],
+    front: [['circle', { cx: 250, cy: -40, r: 46, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10 }], ['rect', { x: -270, y: -32, width: 400, height: 14, rx: 7, fill: '#FFFFFF', opacity: 0.45 }]], face: null },
+  oaktree: { back: [['rect', { x: -55, y: -60, width: 110, height: 360, rx: 26, fill: '#A0673A', ...O }]],
+    fill: [...[[-150, -200, 150], [150, -210, 150], [0, -330, 175], [0, -150, 150]].map(([cx, cy, r]) => ['circle', { cx, cy, r, fill: '#4CB944', ...O }])],
+    front: [...[[-150, -200, 150], [150, -210, 150], [0, -330, 175], [0, -150, 150]].map(([cx, cy, r]) => ['circle', { cx, cy, r: r - 6, fill: '#4CB944' }]),
+      ['ellipse', { cx: -60, cy: -380, rx: 60, ry: 34, fill: '#FFFFFF', opacity: 0.35 }], ...[[-120, -170], [90, -260], [150, -140]].map(([cx, cy]) => ['circle', { cx, cy, r: 22, fill: '#FF6B6B', ...O, 'stroke-width': 8 }])], face: null },
   // ---- at the vet (Mama & Milo ep 19) ----
   carrier: { back: [['path', { d: 'M -150 -200 Q -150 -330 0 -330 Q 150 -330 150 -200', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 56, 'stroke-linecap': 'round' }], ['path', { d: 'M -150 -200 Q -150 -330 0 -330 Q 150 -330 150 -200', fill: 'none', stroke: '#4D96FF', 'stroke-width': 32, 'stroke-linecap': 'round' }]],
     fill: [['rect', { x: -320, y: -210, width: 640, height: 410, rx: 70, fill: '#FFB84D', ...O }]],
