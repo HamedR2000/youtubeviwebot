@@ -186,6 +186,14 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- at the vet (Mama & Milo ep 19) ----
+  carrier: { back: [['path', { d: 'M -150 -200 Q -150 -330 0 -330 Q 150 -330 150 -200', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 56, 'stroke-linecap': 'round' }], ['path', { d: 'M -150 -200 Q -150 -330 0 -330 Q 150 -330 150 -200', fill: 'none', stroke: '#4D96FF', 'stroke-width': 32, 'stroke-linecap': 'round' }]],
+    fill: [['rect', { x: -320, y: -210, width: 640, height: 410, rx: 70, fill: '#FFB84D', ...O }]],
+    front: [['rect', { x: -190, y: -140, width: 380, height: 290, rx: 36, fill: '#E8F7FF', stroke: '#3B2B4F', 'stroke-width': 12 }],
+      ...[-120, -60, 0, 60, 120].map(x => ['rect', { x: x - 9, y: -140, width: 18, height: 290, fill: '#9AA3B5' }]),
+      ['rect', { x: -190, y: -140, width: 380, height: 290, rx: 36, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12 }],
+      ...[-260, 260].map(x => ['circle', { cx: x, cy: 0, r: 22, fill: '#FFFFFF', opacity: 0.6 }]),
+      ['rect', { x: -280, y: -190, width: 200, height: 22, rx: 11, fill: '#FFFFFF', opacity: 0.45 }]], face: null },
   // ---- new puppy (Mama & Milo ep 18) ----
   dogbowl: { back: [...[[-120, -95], [-60, -110], [0, -98], [60, -112], [120, -95], [-90, -125], [30, -130], [90, -122]].map(([x, yy]) => ['circle', { cx: x, cy: yy, r: 30, fill: '#A0673A', stroke: '#3B2B4F', 'stroke-width': 8 }])],
     fill: [['path', { d: 'M -260 -80 H 260 L 210 110 Q 200 130 170 130 H -170 Q -200 130 -210 110 Z', fill: '#E63946', ...O }]],

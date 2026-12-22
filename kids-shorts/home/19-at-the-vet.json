@@ -1,0 +1,2067 @@
+{
+ "id": "home-19-at-the-vet",
+ "title": "At the Vet!",
+ "emoji": "🐾",
+ "episode": 19,
+ "series": "Mama & Milo",
+ "skill": "Visiting the Vet & Caring for Pets for Kids",
+ "blurb": "Biscuit the puppy has a sore paw, so Mama and Milo take him to the vet! Doctor Gigi shows the pet carrier, the scale, the stethoscope, the thermometer and a bandage. Milo counts four pets in the waiting room, learns to ask before petting, and helps Biscuit rest and get better.",
+ "learn": [
+  "vet and pet care words",
+  "what a vet does",
+  "asking before petting animals",
+  "counting to 4",
+  "calm breathing when worried"
+ ],
+ "hashtags": [
+  "vet",
+  "petsforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "play vet with a soft toy: listen to its heart, wrap a pretend bandage and let it rest. It helps children feel calm before a real visit to the vet or the doctor.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "animal-dog",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Oh no, Biscuit!"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama! Biscuit is not running. He is holding up his paw!"
+    ],
+    [
+     "narrator",
+     "Biscuit the puppy has a sore paw. Who can help him?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "To the vet!"
+    },
+    {
+     "show": "animal-dog",
+     "id": "pup",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Biscuit's paw hurts. Today we take him to the vet."
+    ],
+    [
+     "milo",
+     "The vet? What is a vet, Mama?"
+    ],
+    [
+     "mama",
+     "A vet is a doctor for animals. The vet helps pets get better."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big breath!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I feel a little worried for Biscuit."
+    ],
+    [
+     "mama",
+     "When we feel worried, we take a big breath. Smell the flower. Blow the candle."
+    ],
+    [
+     "narrator",
+     "Can you do it too? Smell the flower... blow the candle!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "milo",
+     "Ahh. I feel better!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this orange box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "carrier",
+     "id": "c0",
+     "x": 0.5,
+     "y": 0.759,
+     "s": 0.55
+    },
+    {
+     "title": "A pet carrier!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a pet carrier! Biscuit rides in it, safe and cozy, to the vet."
+    ],
+    [
+     "mama",
+     "It has a door, a handle, and little windows, so he can see out."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "c0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you carry the carrier? Hold the handle, and lift, slowly!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Nice and gentle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: pet carrier!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does Biscuit ride to the vet?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In his pet carrier!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "The vet!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Here we are, at the vet!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.12
+    },
+    {
+     "enter": "milo",
+     "x": 0.86
+    },
+    {
+     "enter": "gigi",
+     "x": 0.27
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "show": "animal-dog",
+     "id": "pup2",
+     "x": 0.52,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Hello, Milo! Hello, Biscuit! I'm Doctor Gigi, the vet. Welcome!"
+    ],
+    [
+     "milo",
+     "Hello, Doctor Gigi! Biscuit's paw hurts."
+    ],
+    [
+     "gigi",
+     "Let's check him. I will show you everything I use."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "In the waiting room"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look, Milo! Other pets are waiting for the vet too."
+    ],
+    [
+     "mama",
+     "Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cp",
+      "art": [
+       "animal-cat",
+       "animal-bird",
+       "animal-mouse",
+       "animal-dog"
+      ],
+      "n": 4,
+      "x0": 0.38,
+      "dx": 0.13,
+      "y": 0.74,
+      "s": 0.32
+     }
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four pets!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cp"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many pets are waiting?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! A cat, a bird, a mouse, and a dog!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Ask first!"
+    },
+    {
+     "show": "animal-cat",
+     "id": "pg",
+     "x": 0.52,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "pg"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I pet the cat?"
+    ],
+    [
+     "mama",
+     "Good question! We always ask first. Other pets may feel scared at the vet."
+    ],
+    [
+     "gigi",
+     "Today, the cat wants to rest. We just wave hello."
+    ],
+    [
+     "narrator",
+     "Can you wave hello to the cat? Hello, kitty!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "scale",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.641,
+     "s": 0.85
+    },
+    {
+     "title": "A scale!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a scale! Biscuit stands on it, and we see how much he weighs."
+    ],
+    [
+     "gigi",
+     "He is growing big and strong!"
+    ],
+    [
+     "milo",
+     "Stand still, Biscuit! Good boy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you stand still, like Biscuit? Still, still, still!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Very still!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: scale!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Do we jump on the scale, or stand still?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We stand still!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "stethoscope",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.6
+    },
+    {
+     "title": "A stethoscope!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a stethoscope! I listen to Biscuit's heart. Boom-boom, boom-boom!"
+    ],
+    [
+     "milo",
+     "Puppies have a heart too?"
+    ],
+    [
+     "gigi",
+     "Yes! Every animal has a heart, just like you."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you put your hand on your heart? Boom-boom, boom-boom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "A happy heart!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: stethoscope!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we listen to with a stethoscope?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The heart!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "thermometer",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.6,
+     "s": 0.5
+    },
+    {
+     "title": "A thermometer!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a thermometer! It tells us if Biscuit is too hot."
+    ],
+    [
+     "gigi",
+     "Biscuit is not hot. He is not sick, just a sore paw."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you feel your forehead? Is it hot, or just right?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Just right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: thermometer!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What tells us if we are too hot?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A thermometer!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, why does Biscuit's paw hurt?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bandage",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.681,
+     "s": 0.65
+    },
+    {
+     "title": "A bandage!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "He has a little scratch on his paw. First, we clean it."
+    ],
+    [
+     "gigi",
+     "Then we wrap it with a bandage. Round and round. All better!"
+    ],
+    [
+     "milo",
+     "Biscuit is so brave!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you wrap a bandage? Round and round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Great job, nurse Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: bandage!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we wrap on a sore paw?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A bandage!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "Rest and get better!"
+    },
+    {
+     "show": "animal-dog",
+     "id": "pr",
+     "x": 0.52,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Milo, Biscuit needs to rest his paw for a few days. No running and jumping."
+    ],
+    [
+     "milo",
+     "I will help him! I will bring his water, and his bed."
+    ],
+    [
+     "mama",
+     "That's very kind, Milo. Resting helps us get better."
+    ],
+    [
+     "narrator",
+     "When you feel sick, what do you do? We rest!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Doctor Gigi, what is that bone?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "bone",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.694,
+     "s": 0.7
+    },
+    {
+     "title": "A treat!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "It's a treat for brave puppies! Biscuit was very brave today."
+    ],
+    [
+     "milo",
+     "Crunch, crunch! Good boy, Biscuit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Can you give Biscuit a high five? Paw up, high five!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "gigi",
+     "Brave puppy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: treat!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a brave puppy get?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A treat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What do we use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "stethoscope",
+     "id": "q0a",
+     "x": 0.45,
+     "y": 0.676,
+     "s": 0.36
+    },
+    {
+     "show": "bandage",
+     "id": "q0b",
+     "x": 0.68,
+     "y": 0.711,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To listen to the heart, a stethoscope or a bandage?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A stethoscope!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q0a"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A stethoscope! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "bandage",
+     "id": "q1a",
+     "x": 0.45,
+     "y": 0.711,
+     "s": 0.4
+    },
+    {
+     "show": "scale",
+     "id": "q1b",
+     "x": 0.68,
+     "y": 0.697,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "For a sore paw, a bandage or a scale?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A bandage!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q1a"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bandage! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "carrier",
+     "id": "q2a",
+     "x": 0.45,
+     "y": 0.693,
+     "s": 0.36
+    },
+    {
+     "show": "dogbowl",
+     "id": "q2b",
+     "x": 0.68,
+     "y": 0.711,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To ride to the vet, a pet carrier or a dog bowl?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A pet carrier!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q2a"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A pet carrier! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "thermometer",
+     "id": "q3a",
+     "x": 0.45,
+     "y": 0.657,
+     "s": 0.32
+    },
+    {
+     "show": "leash",
+     "id": "q3b",
+     "x": 0.68,
+     "y": 0.716,
+     "s": 0.36
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To see if we are hot, a thermometer or a leash?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A thermometer!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q3a"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A thermometer! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.12
+    },
+    {
+     "move": "gigi",
+     "x": 0.27
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "show": "stethoscope",
+     "id": "m0",
+     "x": 0.45,
+     "y": 0.676,
+     "s": 0.36
+    },
+    {
+     "show": "bandage",
+     "id": "m1",
+     "x": 0.6,
+     "y": 0.711,
+     "s": 0.4
+    },
+    {
+     "show": "carrier",
+     "id": "m2",
+     "x": 0.73,
+     "y": 0.704,
+     "s": 0.3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the stethoscope, the bandage and the pet carrier."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The bandage! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Vet moves!"
+    },
+    {
+     "exit": "gigi"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do vet moves!"
+    ],
+    [
+     "narrator",
+     "Listen to the heart! Boom-boom, boom-boom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wrap the bandage! Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pet the puppy, gently! Soft, soft!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wag like a happy puppy! Wag, wag!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Vet song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the vet song!"
+    ],
+    [
+     "narrator",
+     "Biscuit's paw is sore today,"
+    ],
+    [
+     "narrator",
+     "To the vet, we're on our way!"
+    ],
+    [
+     "narrator",
+     "Listen to his heart, boom-boom,"
+    ],
+    [
+     "narrator",
+     "A bandage and a rest, he's better soon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Biscuit's paw is sore today,"
+    ],
+    [
+     "narrator",
+     "To the vet, we're on our way!"
+    ],
+    [
+     "narrator",
+     "Listen to his heart, boom-boom,"
+    ],
+    [
+     "narrator",
+     "A bandage and a rest, he's better soon!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see at the vet?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "carrier",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.759,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A pet carrier! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "scale",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A scale! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "stethoscope",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.722,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A stethoscope! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "thermometer",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.701,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A thermometer! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "bandage",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.65
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bandage! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "animal-dog",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Biscuit's paw is getting better! Thank you, Doctor Gigi!"
+    ],
+    [
+     "mama",
+     "You were a kind helper today, Milo. Great job!"
+    ],
+    [
+     "narrator",
+     "Do you have a pet, or a soft toy pet? How do you take care of it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we get a goldfish! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
