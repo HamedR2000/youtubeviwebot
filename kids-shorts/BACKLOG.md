@@ -6,11 +6,10 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. At the vet with Biscuit the puppy (teased at the end of ep 18): the pet is sick, the animal doctor checks it
-2. Goldfish: fish bowl, feed a little, count the fish
-3. Block tower: build, count, colors; if it falls, build again
-4. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
-5. Bubbles and kite: a windy day in the yard
+1. Goldfish (teased at the end of ep 19): fish bowl, feed a little, count the fish
+2. Block tower: build, count, colors; if it falls, build again
+3. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
+4. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
 1. Animal yoga (teased at the end of ep 8): cat, tree, frog poses the child copies
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-17 Football in the park (2026-12-20)
 - Trips: trip-11 China (2026-12-21)
 - Mama & Milo: home-18 New puppy (2026-12-21)
+- Mama & Milo: home-19 At the vet (2026-12-22)
