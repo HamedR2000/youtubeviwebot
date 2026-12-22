@@ -24,10 +24,9 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 4. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
-1. Morning Exercise (jump, turn, clap)
-2. My Puppy
-3. My Red Ball
-4. Let's Share
+1. My Puppy
+2. My Red Ball
+3. Let's Share
 
 ## New Shorts category (idea)
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Trips: trip-11 China (2026-12-21)
 - Mama & Milo: home-18 New puppy (2026-12-21)
 - Mama & Milo: home-19 At the vet (2026-12-22)
+- Songs: song-10 Morning Exercise (2026-12-22)
