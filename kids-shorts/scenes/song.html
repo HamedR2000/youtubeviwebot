@@ -274,8 +274,42 @@ function buildGym() {
       <g id="stars">${[[-200, -330], [200, -330], [-260, -170], [260, -170]].map(([x, y], i) => `<path transform="translate(${x} ${y})" d="M 0 -48 L 14 -16 L 48 -14 L 22 8 L 30 44 L 0 24 L -30 44 L -22 8 L -48 -14 L -14 -16 Z" fill="${['#FFD23F', '#FF6B6B', '#4CB944', '#9B5DE5'][i]}" ${O}/>`).join('')}</g>
       <g id="duck"><g id="coach"></g></g></g>`;
 }
+function buildYard() {
+  const FY = V ? 1180 : 880;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#BDEBFF"/><circle cx="${V ? 880 : 1760}" cy="${V ? 210 : 150}" r="85" fill="#FFD23F" ${O}/>
+    ${[[V ? 220 : 380, 170], [V ? 620 : 1050, 110]].map(([x, y]) => `<path d="M ${x - 110} ${y + 30} q -20 -70 50 -70 q 20 -60 90 -30 q 60 -40 90 30 q 50 10 30 70 Z" fill="#FFFFFF" stroke="#9FD8F0" stroke-width="10" stroke-linejoin="round"/>`).join('')}
+    ${Array.from({ length: Math.ceil(W / 90) + 1 }, (_, i) => `<path d="M ${i * 90 + 10} ${FY - 40} V ${FY - 230} l 30 -36 l 30 36 V ${FY - 40} Z" fill="#FFFFFF" stroke="#C9B8A6" stroke-width="6"/>`).join('')}
+    <rect x="0" y="${FY - 200}" width="${W}" height="22" fill="#FFFFFF" stroke="#C9B8A6" stroke-width="6"/><rect x="0" y="${FY - 110}" width="${W}" height="22" fill="#FFFFFF" stroke="#C9B8A6" stroke-width="6"/>
+    <rect x="0" y="${FY - 50}" width="${W}" height="${H - FY + 50}" fill="#6CC24A"/><path d="M 0 ${FY - 50} H ${W}" stroke="#4CA83A" stroke-width="10"/>
+    ${Array.from({ length: 9 }, (_, i) => `<g transform="translate(${80 + i * (W - 160) / 8} ${FY + 70 + (i % 2) * 70})"><circle r="16" fill="${['#FF8FB1', '#FFFFFF', '#FFD23F'][i % 3]}" stroke="#3B2B4F" stroke-width="5"/><circle r="6" fill="#FF9F1C"/></g>`).join('')}`;
+  const house = `<g transform="translate(${V ? -330 : -320} 0)"><path d="M -170 0 V -230 L 0 -360 L 170 -230 V 0 Z" fill="#FF6B6B" ${O}/><path d="M -200 -215 L 0 -380 L 200 -215" fill="none" stroke="#4D96FF" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><path d="M -80 0 V -110 a 80 80 0 0 1 160 0 V 0 Z" fill="#3B2B4F"/><rect x="-60" y="-300" width="120" height="44" rx="12" fill="#FFFFFF" ${O}/><text x="0" y="-267" text-anchor="middle" font-size="34" fill="#FF6B6B">PUP</text></g>`;
+  $('tub').innerHTML = `<g transform="translate(1280 ${FY + (V ? -290 : 20)})">
+      <g id="foam">${house}</g>
+      <g id="bowl" transform="translate(${V ? 400 : 500} 0)"><path d="M -95 -70 H 95 L 75 0 H -75 Z" fill="#4D96FF" ${O}/><ellipse cx="0" cy="-70" rx="95" ry="18" fill="#8B5A3C" ${O}/><path d="M -20 -45 q 20 -25 40 0 q -20 20 -40 0" fill="#FFFFFF"/></g>
+      <g id="ball"><circle r="42" fill="#FFD23F" ${O}/><path d="M -38 -14 Q 0 10 38 -14 M -38 14 Q 0 -10 38 14" fill="none" stroke="#FF6B6B" stroke-width="9"/></g>
+      <g id="zzz" font-size="70" fill="#9B5DE5"><text x="120" y="-300">Z</text><text x="190" y="-380" font-size="54">z</text><text x="240" y="-440" font-size="40">z</text></g>
+      <g id="duck"><g id="pup"></g></g></g>`;
+}
+// side-view puppy standing on y = 0, facing right: wag = tail angle, eyes 0..1, mouth: 'smile' | 'open' | 'eat'
+function puppy({ wag = 0, eyes = 1, mouth = 'smile', tongue = false, lie = 0 }) {
+  const OO = 'stroke="#3B2B4F" stroke-width="12" stroke-linejoin="round"';
+  const legs = lie ? '' : [[-110, 0], [-60, 0], [60, 0], [110, 0]].map(([x], i) => `<rect x="${x - 22}" y="-110" width="44" height="110" rx="20" fill="${i % 3 ? '#C98A55' : '#D9A066'}" ${OO}/>`).join('');
+  const by = lie ? -70 : -150;
+  const ey = by - 120;
+  return `<g transform="translate(0 0)">${legs}
+    <g transform="translate(-160 ${by - 20}) rotate(${-40 + wag})"><path d="M 0 0 Q -30 -80 10 -130" fill="none" stroke="#3B2B4F" stroke-width="44" stroke-linecap="round"/><path d="M 0 0 Q -30 -80 10 -130" fill="none" stroke="#D9A066" stroke-width="22" stroke-linecap="round"/></g>
+    <ellipse cx="0" cy="${by}" rx="190" ry="95" fill="#D9A066" ${OO}/><ellipse cx="-30" cy="${by - 10}" rx="70" ry="45" fill="#8B5A3C" opacity="0.7"/>
+    <rect x="95" y="${by - 50}" width="110" height="26" rx="12" fill="#FF6B6B" ${OO}/><circle cx="150" cy="${by - 15}" r="16" fill="#FFD23F" ${OO}/>
+    <circle cx="190" cy="${ey}" r="110" fill="#D9A066" ${OO}/>
+    <ellipse cx="120" cy="${ey + 10}" rx="42" ry="85" fill="#8B5A3C" ${OO} transform="rotate(${18 + wag * 0.3} 120 ${ey - 60})"/>
+    <ellipse cx="270" cy="${ey + 40}" rx="62" ry="48" fill="#F1D3A8" ${OO}/><ellipse cx="315" cy="${ey + 18}" rx="24" ry="18" fill="#3B2B4F"/>
+    ${eyes > 0.3 ? `<circle cx="215" cy="${ey - 25}" r="20" fill="#3B2B4F"/><circle cx="222" cy="${ey - 32}" r="7" fill="#FFFFFF"/>` : `<path d="M 195 ${ey - 25} q 20 16 40 0" fill="none" stroke="#3B2B4F" stroke-width="10" stroke-linecap="round"/>`}
+    <circle cx="165" cy="${ey + 30}" r="16" fill="#FF8FB1" opacity="0.7"/>
+    ${mouth === 'open' ? `<path d="M 240 ${ey + 62} q 35 40 70 0 Z" fill="#B23A48" ${OO}/>` : mouth === 'eat' ? `<path d="M 245 ${ey + 70} h 55" stroke="#3B2B4F" stroke-width="10" stroke-linecap="round"/>` : `<path d="M 245 ${ey + 62} q 30 26 60 0" fill="none" stroke="#3B2B4F" stroke-width="10" stroke-linecap="round"/>`}
+    ${tongue ? `<path d="M 262 ${ey + 72} q 14 60 32 0" fill="#FF6B8B" ${OO}/>` : ''}</g>`;
+}
 const PIC_AT = [[-170, -150], [170, -205], [150, 80], [-170, 85]];
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow, desk: buildDesk, gym: buildGym };
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow, desk: buildDesk, gym: buildGym, yard: buildYard };
 
 function setup(timeline) {
   TL = timeline;
@@ -341,6 +375,21 @@ function render(t) {
     $('stars').setAttribute('opacity', vi === 2 ? onBeat : 0);
     $('stars').setAttribute('transform', `scale(${0.8 + 0.3 * onBeat})`);
   }
+  if (TL.bg === 'yard') {
+    // the puppy does the verse: wags (0), chases the ball (1), eats from the bowl (2), sleeps by the dog house (3)
+    const vi = TL.sections.filter(s => s.kind === 'verse').indexOf(sec), sb = Math.sin(bt * Math.PI);
+    const K = 0.8, home = V ? 80 : 60;
+    let x = home, y = -onBeat * 18, o = { wag: sb * 35, mouth: 'smile', tongue: singing };
+    $('ball').style.display = 'none'; $('zzz').style.display = 'none';
+    if (vi === 0) { o.wag = Math.sin(bt * Math.PI * 4) * 45; o.mouth = 'open'; }
+    if (vi === 1) { const ph = (bt / 4) % 1, bx = (V ? 0 : 0) + Math.abs(ph * 2 - 1) * (V ? 260 : 520);
+      x = bx - 140; y = -Math.abs(Math.sin(bt * Math.PI)) * 70; o.wag = Math.sin(bt * Math.PI * 3) * 40; o.mouth = 'open';
+      $('ball').style.display = ''; $('ball').setAttribute('transform', `translate(${bx + 140} ${-42 - Math.abs(Math.sin(bt * Math.PI)) * 160})`); }
+    if (vi === 2) { x = (V ? 400 : 500) - 270 * K; y = Math.abs(sb) * 20; o.mouth = 'eat'; o.tongue = false; }
+    if (vi === 3) { x = V ? -60 : -60; y = 0; o = { wag: 0, eyes: 0, mouth: 'smile', lie: 1 }; $('zzz').style.display = ''; $('zzz').setAttribute('opacity', 0.4 + 0.6 * onBeat); }
+    $('pup').innerHTML = puppy(o);
+    $('duck').setAttribute('transform', `translate(${x} ${y}) scale(${K})`);
+  }
   if (TL.bg === 'breakfast') {
     // each verse lifts its own food (cereal, toast, banana, milk) and makes it bounce on the beat
     const vi = TL.sections.filter(s => s.kind === 'verse').indexOf(sec);
@@ -386,7 +435,7 @@ function render(t) {
     const [px, py] = ci >= 0 ? PIC_AT[ci] : [420, 40];
     $('duck').setAttribute('transform', ci >= 0 ? `translate(${px + Math.sin(t * 9) * 40} ${py + Math.cos(t * 7) * 30})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`);
   }
-  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow', 'desk', 'gym'].includes(TL.bg) ? 'none' : '';
+  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow', 'desk', 'gym', 'yard'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 

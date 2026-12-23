@@ -21,9 +21,9 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 3. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
-1. My Puppy
-2. My Red Ball
-3. Let's Share
+1. My Red Ball
+2. Let's Share
+3. Bubbles Song
 
 ## New Shorts category (idea)
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
@@ -42,3 +42,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Doodle Town: town-09 Animal yoga (2026-12-22)
 - Trips: trip-12 Australia (2026-12-22)
 - Mama & Milo: home-20 Goldfish (2026-12-23)
+- Songs: song-11 My Puppy, yard scene (2026-12-23)
