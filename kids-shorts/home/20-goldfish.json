@@ -1,0 +1,1641 @@
+{
+ "id": "home-20-goldfish",
+ "title": "Our Goldfish!",
+ "emoji": "🐠",
+ "episode": 20,
+ "series": "Mama & Milo",
+ "skill": "Caring for a Fish & Being Gentle for Kids",
+ "blurb": "Mama and Milo get a goldfish called Goldie! Milo learns about the fish bowl, fish food and the fish net, feeds just a little pinch, learns not to tap the glass, counts five fish, and washes his hands after helping.",
+ "learn": [
+  "pet fish words",
+  "feeding just a little",
+  "being quiet and gentle with pets",
+  "counting to 5",
+  "washing hands after pet care"
+ ],
+ "hashtags": [
+  "goldfish",
+  "petsforkids",
+  "toddlerlearning"
+ ],
+ "grownups": "if you visit a pet shop or an aquarium, practise looking quietly without tapping the glass. At home, let your child do the 'tiny pinch' with a pretend fish.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "fishbowl",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.839,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "pulse": "hook"
+    },
+    {
+     "title": "Blub, blub!"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Blub, blub! Mama, look! Who is swimming in the bowl?"
+    ],
+    [
+     "narrator",
+     "Mama and Milo have a new goldfish! Can you wave hello to the fish?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A new pet!"
+    },
+    {
+     "show": "fishbowl",
+     "id": "b1",
+     "x": 0.5,
+     "y": 0.841,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is our new goldfish. Her name is Goldie!"
+    ],
+    [
+     "milo",
+     "Hello, Goldie! You are so shiny and orange!"
+    ],
+    [
+     "mama",
+     "A fish is a pet too. Let's learn how to take care of her."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is a goldfish?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fishbowl",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.83,
+     "s": 0.85
+    },
+    {
+     "title": "A goldfish!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A goldfish is a little orange fish. She lives in water, all the time."
+    ],
+    [
+     "mama",
+     "She swims with her fins, and wags her tail. Swish, swish!"
+    ],
+    [
+     "milo",
+     "Blub, blub! She makes bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you swim like a fish? Make fish lips, and wiggle your hands like fins!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a great fish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: goldfish!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where does a fish live?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this round glass?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fishbowl",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.839,
+     "s": 0.6
+    },
+    {
+     "title": "A fish bowl!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a fish bowl! Goldie's home. It has water, little stones, and a green plant."
+    ],
+    [
+     "mama",
+     "The glass is clear, so we can see Goldie swim."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you draw a big round bowl in the air? Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "A perfect round bowl!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fish bowl!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What is inside the fish bowl?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water, stones, a plant, and Goldie!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Don't tap the glass!"
+    },
+    {
+     "show": "fishbowl",
+     "id": "tg",
+     "x": 0.5,
+     "y": 0.841,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Knock, knock! Hello, Goldie!"
+    ],
+    [
+     "mama",
+     "Oh, Milo! We don't tap on the glass. It is very loud for a little fish, and it makes her scared."
+    ],
+    [
+     "mama",
+     "We just look, and wave. Quietly."
+    ],
+    [
+     "milo",
+     "Sorry, Goldie. Hello, quietly!"
+    ],
+    [
+     "narrator",
+     "Can you wave quietly to Goldie? Hello, Goldie!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is in this yellow pot?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fishfood",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.6
+    },
+    {
+     "title": "Fish food!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's fish food! Tiny, tiny flakes for Goldie to eat."
+    ],
+    [
+     "mama",
+     "We give her just a little pinch. One pinch, once a day."
+    ],
+    [
+     "milo",
+     "Only a little bit? She is a little fish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you make a tiny pinch with your fingers? Pinch, and sprinkle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Just a little pinch. Perfect!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fish food!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How much food does a fish need?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Just a little pinch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the fish!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, at the pet shop there were lots of fish bowls, with a fish in each one!"
+    ],
+    [
+     "mama",
+     "Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cf",
+      "art": "fishbowl",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.776,
+      "s": 0.3
+     },
+     "sfx": "bubbles"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five fish bowls, five fish!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cf"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many fish?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Blub, blub, hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this blue stick with a net?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "fishnet",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.708,
+     "s": 0.55
+    },
+    {
+     "title": "A fish net!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a fish net. When we clean the bowl, a grown-up helps Goldie into a cup of water."
+    ],
+    [
+     "mama",
+     "Then we give her bowl fresh, clean water. Splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you scoop with a pretend net? Gently, scoop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Very gentle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: fish net!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Who cleans the fish bowl?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A grown-up helps!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Wash your hands!"
+    },
+    {
+     "show": "soap",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, I helped clean Goldie's bowl!"
+    ],
+    [
+     "mama",
+     "Great helping! Now we wash our hands with soap and water."
+    ],
+    [
+     "milo",
+     "Scrub, scrub, rinse! Clean hands!"
+    ],
+    [
+     "narrator",
+     "Can you wash your hands? Scrub, scrub, scrub!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Yes or no?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Is it good for Goldie? Say yes, or no!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Yes or no?"
+    },
+    {
+     "show": "fishbowl",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.843,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Give Goldie a little pinch of food. Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yes!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Yes! A little pinch! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Yes or no?"
+    },
+    {
+     "show": "fishbowl",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.843,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Tap, tap, tap on the glass. Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "No!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "pulse": "q1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "No! We don't tap the glass! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Yes or no?"
+    },
+    {
+     "show": "fishbowl",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.843,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Give Goldie clean water. Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yes!"
+    },
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "pulse": "q2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Yes! Clean water! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Yes or no?"
+    },
+    {
+     "show": "fishbowl",
+     "id": "q3",
+     "x": 0.5,
+     "y": 0.843,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Give Goldie a whole box of food. Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "No!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "pulse": "q3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "No! Just a little pinch! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "fishfood",
+     "id": "m0",
+     "x": 0.3,
+     "y": 0.802,
+     "s": 0.4
+    },
+    {
+     "show": "fishbowl",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.846,
+     "s": 0.42
+    },
+    {
+     "show": "fishnet",
+     "id": "m2",
+     "x": 0.72,
+     "y": 0.75,
+     "s": 0.4
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the fish food, the fish bowl and the fish net."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m0"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m0"
+    },
+    {
+     "pulse": "m0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The fish food! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Fish moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do fish moves!"
+    ],
+    [
+     "narrator",
+     "Make fish lips! Blub, blub!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swim with your fins! Swish, swish!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wiggle your tail! Wiggle, wiggle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blow bubbles! Pop, pop, pop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Goldfish song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "fishbowl",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.846,
+     "s": 0.42
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the goldfish song!"
+    ],
+    [
+     "narrator",
+     "Little goldfish, swish, swish, swish,"
+    ],
+    [
+     "narrator",
+     "A tiny pinch, that's all you wish!"
+    ],
+    [
+     "narrator",
+     "Clean water, no tap, tap, tap,"
+    ],
+    [
+     "narrator",
+     "Blub, blub, Goldie, let's all clap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Little goldfish, swish, swish, swish,"
+    ],
+    [
+     "narrator",
+     "A tiny pinch, that's all you wish!"
+    ],
+    [
+     "narrator",
+     "Clean water, no tap, tap, tap,"
+    ],
+    [
+     "narrator",
+     "Blub, blub, Goldie, let's all clap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what does Goldie need?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "fishbowl",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.83,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A goldfish! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "fishbowl",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.839,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A fish bowl! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "fishfood",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Fish food! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "fishnet",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.708,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A fish net! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "fishbowl",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.844,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Goldie has clean water, a little food, and a quiet home!"
+    ],
+    [
+     "mama",
+     "You are a great pet helper, Milo!"
+    ],
+    [
+     "narrator",
+     "If you had a fish, what would you call it?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we build a big block tower! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}

@@ -6,10 +6,9 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Goldfish (teased at the end of ep 19): fish bowl, feed a little, count the fish
-2. Block tower: build, count, colors; if it falls, build again
-3. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
-4. Bubbles and kite: a windy day in the yard
+1. Block tower (teased at the end of ep 20): build, count, colors; if it falls, build again
+2. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
+3. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
 1. The lost cat (teased at the end of ep 9): the friends follow clues to find the neighbour's cat
@@ -42,3 +41,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Songs: song-10 Morning Exercise (2026-12-22)
 - Doodle Town: town-09 Animal yoga (2026-12-22)
 - Trips: trip-12 Australia (2026-12-22)
+- Mama & Milo: home-20 Goldfish (2026-12-23)

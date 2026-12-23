@@ -112,6 +112,11 @@ const FACE = (mouth = true) => {
   ${eye(-95)}${eye(95)}` + (mouth ? '<path d="M -55 75 Q 0 150 55 75 Z" fill="#E63946" stroke="#3B2B4F" stroke-width="12" stroke-linejoin="round"/><ellipse cx="0" cy="112" rx="22" ry="12" fill="#FF8FA3"/>' : '');
 };
 const O = { stroke: '#3B2B4F', 'stroke-width': 16, 'stroke-linejoin': 'round' };
+// a goldfish drawn from flat parts, placed with translate+scale (used by the goldfish, fish bowl and fish food art)
+const FISH = (tx, ty, k) => [['path', { d: 'M 170 0 L 330 -120 Q 300 0 330 120 Z', fill: '#FF8A1F' }], ['path', { d: 'M -40 -120 Q 40 -220 120 -110 Z', fill: '#FF8A1F' }],
+  ['ellipse', { cx: 0, cy: 0, rx: 210, ry: 135, fill: '#FFA62B' }], ['circle', { cx: -100, cy: -30, r: 34, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8 }], ['circle', { cx: -95, cy: -30, r: 18, fill: '#3B2B4F' }],
+  ['path', { d: 'M -175 35 Q -150 60 -120 40', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 9, 'stroke-linecap': 'round' }], ['path', { d: 'M 30 -60 Q 60 0 30 60 M 90 -50 Q 120 0 90 50', fill: 'none', stroke: '#E0701A', 'stroke-width': 10, 'stroke-linecap': 'round' }]]
+  .map(([t, a], i) => [t, { ...(i < 3 ? { stroke: '#3B2B4F', 'stroke-width': 16 / Math.max(k, 0.5), 'stroke-linejoin': 'round' } : {}), ...a, transform: `translate(${tx} ${ty}) scale(${k})` }]);
 const EXTRA_ART = {
   // ---- shape blocks (Doodle Town ep 6: fixing the bridge) ----
   shpsquare: { back: [], fill: [['rect', { x: -150, y: -150, width: 300, height: 300, rx: 22, fill: '#FF9F1C', ...O }]], front: [['rect', { x: -110, y: -120, width: 70, height: 26, rx: 13, fill: '#FFFFFF', opacity: 0.5 }]], face: { y: 10, s: 0.55 } },
@@ -188,6 +193,22 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- goldfish (Mama & Milo ep 20) ----
+  goldfish: { back: [], fill: [...FISH(0, 0, 1)], front: [['circle', { cx: -300, cy: -150, r: 26, fill: '#B8E0FF', stroke: '#3B2B4F', 'stroke-width': 6 }], ['circle', { cx: -350, cy: -230, r: 16, fill: '#B8E0FF', stroke: '#3B2B4F', 'stroke-width': 6 }]], face: null },
+  fishbowl: { back: [['circle', { cx: 0, cy: -230, r: 260, fill: '#E8F7FF', ...O }]],
+    fill: [['path', { d: 'M -250 -160 Q 0 -120 250 -160 A 260 260 0 0 1 -250 -160 Z', fill: '#7FD3FF' }],
+      ...[[-150, -20, '#FF6B6B'], [-80, -5, '#FFD23F'], [-10, 0, '#9B5DE5'], [60, -5, '#4CB944'], [130, -15, '#4D96FF']].map(([cx, cy, c]) => ['circle', { cx, cy: cy - 20, r: 30, fill: c, stroke: '#3B2B4F', 'stroke-width': 6 }]),
+      ['path', { d: 'M 150 -40 Q 120 -120 160 -180 Q 200 -240 170 -300', fill: 'none', stroke: '#4CB944', 'stroke-width': 18, 'stroke-linecap': 'round' }],
+      ...FISH(-30, -200, 0.42)],
+    front: [['circle', { cx: 0, cy: -230, r: 260, fill: 'none', ...O }], ['ellipse', { cx: 0, cy: -470, rx: 140, ry: 30, fill: '#E8F7FF', ...O }],
+      ['path', { d: 'M -190 -330 Q -170 -400 -110 -430', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 22, 'stroke-linecap': 'round', opacity: 0.8 }], ['rect', { x: -150, y: 10, width: 300, height: 30, rx: 12, fill: '#4D96FF', ...O }]], face: null },
+  fishfood: { back: [], fill: [['rect', { x: -110, y: -200, width: 220, height: 360, rx: 40, fill: '#FFD23F', ...O }], ['rect', { x: -125, y: -260, width: 250, height: 80, rx: 22, fill: '#FF6B6B', ...O }]],
+    front: [...[-60, 0, 60].map(x => ['circle', { cx: x, cy: -222, r: 12, fill: '#3B2B4F' }]), ['rect', { x: -80, y: -110, width: 160, height: 150, rx: 24, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 7 }],
+      ...FISH(-5, -35, 0.28), ...[[-60, 100], [-20, 120], [30, 95], [70, 125]].map(([cx, cy]) => ['circle', { cx, cy, r: 10, fill: '#C97A2B' }])], face: null },
+  fishnet: { back: [['rect', { x: -20, y: -60, width: 40, height: 420, rx: 18, fill: '#4D96FF', ...O, transform: 'rotate(35 0 150)' }]],
+    fill: [['ellipse', { cx: -120, cy: -180, rx: 150, ry: 130, fill: '#E8F7FF', ...O }]],
+    front: [...[-200, -150, -100, -50, 0].map(x => ['path', { d: `M ${x} -300 L ${x - 20} -60`, stroke: '#9AA3B5', 'stroke-width': 7 }]), ...[-260, -210, -160, -110].map(yy => ['path', { d: `M -260 ${yy} H 20`, stroke: '#9AA3B5', 'stroke-width': 7 }]),
+      ['ellipse', { cx: -120, cy: -180, rx: 150, ry: 130, fill: 'none', stroke: '#4D96FF', 'stroke-width': 24 }]], face: null },
   // ---- Australia (trip 12) ----
   kangaroo: { back: [['path', { d: 'M -110 200 Q -260 230 -360 300 Q -250 300 -90 260 Z', fill: '#C9824A', ...O }], ['ellipse', { cx: -45, cy: -330, rx: 34, ry: 80, fill: '#C9824A', ...O, transform: 'rotate(-12 -45 -330)' }], ['ellipse', { cx: 55, cy: -330, rx: 34, ry: 80, fill: '#C9824A', ...O, transform: 'rotate(12 55 -330)' }]],
     fill: [['ellipse', { cx: 0, cy: 285, rx: 190, ry: 36, fill: '#B36F3A', ...O }], ['ellipse', { cx: 0, cy: 90, rx: 150, ry: 200, fill: '#C9824A', ...O }], ['circle', { cx: 0, cy: -200, r: 110, fill: '#C9824A', ...O }]],
