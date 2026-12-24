@@ -193,6 +193,9 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- the lost cat (Doodle Town ep 10) ----
+  pawprint: { back: [], fill: [['ellipse', { cx: 0, cy: 40, rx: 70, ry: 60, fill: '#8B5A3C', ...O }], ...[[-70, -40], [-25, -80], [25, -80], [70, -40]].map(([cx, cy]) => ['ellipse', { cx, cy, rx: 26, ry: 32, fill: '#8B5A3C', ...O }])], front: [], face: null },
+  yarn: { back: [['path', { d: 'M 90 60 Q 200 120 260 60 Q 300 20 340 70', fill: 'none', stroke: '#FF6B8B', 'stroke-width': 14, 'stroke-linecap': 'round' }]], fill: [['circle', { cx: 0, cy: 0, r: 120, fill: '#FF8FB1', ...O }], ['path', { d: 'M -100 -50 Q 0 -10 100 -60 M -115 10 Q 0 50 115 0 M -90 70 Q 0 100 90 60 M -40 -110 Q -10 0 -50 110 M 40 -110 Q 70 0 30 112', fill: 'none', stroke: '#E0567A', 'stroke-width': 10, 'stroke-linecap': 'round' }]], front: [], face: null },
   // ---- block tower (Mama & Milo ep 21) ----
   tower: { back: [], fill: [...['#FF6B6B', '#4D96FF', '#FFD23F', '#4CB944', '#9B5DE5'].flatMap((c, i) => [['rect', { x: -(150 - i * 16), y: 300 - 125 * (i + 1), width: 2 * (150 - i * 16), height: 120, rx: 18, fill: c, ...O }], ['text', { x: 0, y: 300 - 125 * i - 32, 'text-anchor': 'middle', 'font-size': 70, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 6, 'paint-order': 'stroke' }, 'ABCDE'[i]]])], front: [], face: null },
   cube: { back: [], fill: [['rect', { x: -120, y: -120, width: 240, height: 240, rx: 26, fill: '#FF9F1C', ...O }], ['path', { d: 'M 0 -62 L 18 -20 L 62 -18 L 28 10 L 38 54 L 0 30 L -38 54 L -28 10 L -62 -18 L -18 -20 Z', fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linejoin': 'round' }]], front: [], face: null },
