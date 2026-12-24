@@ -1,0 +1,1638 @@
+{
+ "id": "home-21-block-tower",
+ "title": "Our Block Tower!",
+ "emoji": "🧱",
+ "episode": 21,
+ "series": "Mama & Milo",
+ "skill": "Building, Taking Turns & Trying Again for Kids",
+ "blurb": "Milo's block tower falls down! Mama helps him try again: big blocks at the bottom, small blocks at the top. They count five blocks, compare tall and short towers, take turns, and tidy the blocks into the toy box.",
+ "learn": [
+  "stacking and building",
+  "big and small, tall and short",
+  "counting to 5",
+  "taking turns",
+  "trying again when things go wrong",
+  "tidying up"
+ ],
+ "hashtags": [
+  "blocksforkids",
+  "toddlerlearning",
+  "takingturns"
+ ],
+ "grownups": "build a tower together and take turns adding blocks. When it falls, show how to take a big breath and try again.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "tower",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.639,
+     "s": 0.8
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "title": "Up, up, up!"
+    },
+    {
+     "sfx": "drum"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Up, up, up! My tower is so tall!"
+    ],
+    [
+     "narrator",
+     "Milo is building a block tower! How tall can it go?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "hook"
+    },
+    {
+     "show": "blocks",
+     "id": "cr1",
+     "x": 0.44,
+     "y": 0.787,
+     "s": 0.35
+    },
+    {
+     "show": "cube",
+     "id": "cq1",
+     "x": 0.6,
+     "y": 0.828,
+     "s": 0.3
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "title": "Crash!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Oh no! Crash! It fell down!"
+    ],
+    [
+     "narrator",
+     "Uh-oh! Can Mama help Milo build a strong tower?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Try again!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my tower fell down. I feel sad."
+    ],
+    [
+     "mama",
+     "That's OK, Milo. Towers fall sometimes. We take a big breath, and we try again!"
+    ],
+    [
+     "milo",
+     "Big breath... OK! Let's try again!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what are these?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "blocks",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.733,
+     "s": 0.6
+    },
+    {
+     "title": "Blocks!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "drum"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "These are blocks! Square blocks, in blue, green and yellow."
+    ],
+    [
+     "mama",
+     "We stack them, one on top of the other, to build things."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you stack your fists? One on top, and one on top!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great stacking!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: blocks!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we do with blocks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We stack them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, which block goes first?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "cube",
+     "id": "s1",
+     "x": 0.4,
+     "y": 0.778,
+     "s": 0.75
+    },
+    {
+     "show": "cube",
+     "id": "sm",
+     "x": 0.64,
+     "y": 0.826,
+     "s": 0.32
+    },
+    {
+     "title": "A big block!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Big blocks go at the bottom. They make the tower strong."
+    ],
+    [
+     "mama",
+     "Small blocks go at the top. Big at the bottom, small at the top!"
+    ],
+    [
+     "milo",
+     "Big at the bottom, small at the top!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you make your arms big? Now make them small!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Big and small! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: big block!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the big blocks go?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "At the bottom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the blocks!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's build together! We count every block."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "cube",
+      "n": 5,
+      "x0": 0.29,
+      "dx": 0.105,
+      "y": 0.775,
+      "s": 0.36
+     },
+     "sfx": "drum"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five blocks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many blocks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! What did we build?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "tower",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.653,
+     "s": 0.75
+    },
+    {
+     "title": "A tower!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A tower! It's tall and strong, because we built it slowly and carefully."
+    ],
+    [
+     "mama",
+     "It has letters too. A, B, C, D, E!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you be a tall tower? Stand up tall, and stretch your arms up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a tall tower!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: tower!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "How do we build a strong tower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Slowly and carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tall or short?"
+    },
+    {
+     "show": "tower",
+     "id": "tt",
+     "x": 0.36,
+     "y": 0.653,
+     "s": 0.75
+    },
+    {
+     "show": "tower",
+     "id": "ts",
+     "x": 0.64,
+     "y": 0.75,
+     "s": 0.4
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "pulse": "tt"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look, Milo! Two towers. Which one is tall?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "This one is tall!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "ts"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And which one is short?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "This one is short! Tall and short!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Take turns!"
+    },
+    {
+     "show": "tower",
+     "id": "tk",
+     "x": 0.5,
+     "y": 0.694,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "cheeky"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, can I knock it down? Crash!"
+    ],
+    [
+     "mama",
+     "It's our tower, so we ask first, and we take turns."
+    ],
+    [
+     "mama",
+     "My turn to add a block... now your turn!"
+    ],
+    [
+     "milo",
+     "My turn! Thank you, Mama!"
+    ],
+    [
+     "narrator",
+     "Can you say: my turn, your turn?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "tk"
+    },
+    {
+     "show": "blocks",
+     "id": "cr2",
+     "x": 0.44,
+     "y": 0.787,
+     "s": 0.35
+    },
+    {
+     "show": "cube",
+     "id": "cq2",
+     "x": 0.6,
+     "y": 0.828,
+     "s": 0.3
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "title": "Crash!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Ready? One, two, three..."
+    ],
+    [
+     "milo",
+     "Crash! Ha ha ha! That was fun!"
+    ],
+    [
+     "mama",
+     "We knock down only our own tower, gently, and never at a friend."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, where do the blocks sleep?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "toybox",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.6
+    },
+    {
+     "title": "A toy box!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "In the toy box! When we finish playing, we put the blocks back."
+    ],
+    [
+     "mama",
+     "Then our room is tidy, and we can find them tomorrow."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you pretend to put the blocks away? In the box, in the box!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "So tidy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: toy box!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do the blocks go after we play?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the toy box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! What do we use?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "show": "blocks",
+     "id": "qa0",
+     "x": 0.36,
+     "y": 0.755,
+     "s": 0.5
+    },
+    {
+     "show": "toycar",
+     "id": "qb0",
+     "x": 0.64,
+     "y": 0.809,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To build a tower, blocks or a toy car?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "qa0"
+    },
+    {
+     "title": "Blocks!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Blocks! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What do we use?"
+    },
+    {
+     "show": "toybox",
+     "id": "qa1",
+     "x": 0.36,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "show": "tower",
+     "id": "qb1",
+     "x": 0.64,
+     "y": 0.722,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "To put toys away, a toy box or a tower?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "qa1"
+    },
+    {
+     "title": "A toy box!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A toy box! Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "show": "cube",
+     "id": "m0",
+     "x": 0.34,
+     "y": 0.817,
+     "s": 0.4
+    },
+    {
+     "show": "toycar",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.815,
+     "s": 0.4
+    },
+    {
+     "show": "toybox",
+     "id": "m2",
+     "x": 0.66,
+     "y": 0.798,
+     "s": 0.4
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the block, the toy car and the toy box."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The toy car! Did you remember? Vroom, vroom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tower moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's be block towers!"
+    ],
+    [
+     "narrator",
+     "Crouch down small, like one block!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Grow, grow, grow, up tall!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wobble, wobble, wobble!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And... fall down! Crash! Ha ha!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Block song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "tower",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.694,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the block song!"
+    ],
+    [
+     "narrator",
+     "Block on block, up we go,"
+    ],
+    [
+     "narrator",
+     "Big at the bottom, nice and slow!"
+    ],
+    [
+     "narrator",
+     "My turn, your turn, tall and true,"
+    ],
+    [
+     "narrator",
+     "Crash! Let's build it, me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Block on block, up we go,"
+    ],
+    [
+     "narrator",
+     "Big at the bottom, nice and slow!"
+    ],
+    [
+     "narrator",
+     "My turn, your turn, tall and true,"
+    ],
+    [
+     "narrator",
+     "Crash! Let's build it, me and you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we play with today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "blocks",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.733,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Blocks! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "cube",
+     "id": "r1",
+     "x": 0.4,
+     "y": 0.778,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A big block! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "tower",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.653,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A tower! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toybox",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A toy box! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "toybox",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.782,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "All the blocks are back in the toy box!"
+    ],
+    [
+     "mama",
+     "Great building, and great tidying, Milo!"
+    ],
+    [
+     "narrator",
+     "What will you build with your blocks? A house? A tower? A bridge?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we go to the toy shop! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
