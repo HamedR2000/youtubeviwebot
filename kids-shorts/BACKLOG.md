@@ -6,7 +6,7 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Block tower (teased at the end of ep 20): build, count, colors; if it falls, build again
+1. At the toy shop (teased at the end of ep 21): choosing, paying, saying thank you
 2. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
 3. Bubbles and kite: a windy day in the yard
 
