@@ -11,9 +11,8 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 3. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
-1. The lost cat (teased at the end of ep 9): the friends follow clues to find the neighbour's cat
-2. Cardboard box castle: a box becomes a castle, car or rocket; imagination
-3. Take turns: two friends want the same swing or toy; patience and sharing
+1. Cardboard box castle (teased at the end of ep 10): a box becomes a castle, car or rocket; imagination
+2. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
 1. North Pole: penguin, polar bear, snow
@@ -44,3 +43,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-20 Goldfish (2026-12-23)
 - Songs: song-11 My Puppy, yard scene (2026-12-23)
 - Mama & Milo: home-21 Block tower (2026-12-24)
+- Doodle Town: town-10 The lost cat (2026-12-24)

@@ -1,0 +1,1541 @@
+{
+ "id": "town-10-lost-cat",
+ "title": "The Lost Cat in Doodle Town",
+ "emoji": "🐱",
+ "episode": 10,
+ "series": "Doodle Town",
+ "skill": "Helping, Listening & Being Gentle with Animals for Kids",
+ "blurb": "Mittens the cat is lost! The friends follow clues: five paw prints and a ball of yarn. They listen for a meow and find Mittens stuck in a tree. Smudge learns to walk slowly and talk softly around animals, and a grown-up helps Mittens down with a ladder.",
+ "learn": [
+  "looking and listening carefully",
+  "animal sounds",
+  "counting to 5",
+  "being gentle and quiet with animals",
+  "asking a grown-up for help"
+ ],
+ "hashtags": [
+  "lostcat",
+  "kidscartoon",
+  "doodletown"
+ ],
+ "grownups": "play a 'listen carefully' game with animal sounds, and practise slow walking and soft voices around pets.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "enter": "penny",
+     "x": 0.5
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "title": "Where is Mittens?"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Mittens! Mittens! Where are you? Meow?"
+    ],
+    [
+     "narrator",
+     "Oh no! The neighbour's cat is lost. Can you help find her?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "penny"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: The Lost Cat!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "pic",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "title": "The lost cat"
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Friends, our neighbour Mrs. Plum lost her cat, Mittens. She is very sad."
+    ],
+    [
+     "ellie",
+     "What does Mittens look like?"
+    ],
+    [
+     "penny",
+     "She is a little orange cat, with a blue collar and a yellow bell."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "pic"
+    },
+    {
+     "title": "A blue collar!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A blue collar, with a yellow bell. Ding, ding!"
+    ],
+    [
+     "narrator",
+     "Can you say: blue collar?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "pic"
+    },
+    {
+     "title": "Let's help!"
+    },
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Let's help! We work together, like a team."
+    ],
+    [
+     "rory",
+     "We look carefully, and we listen carefully."
+    ],
+    [
+     "narrator",
+     "Can you make detective eyes? Look left... look right!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Zoom, zoom!"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I will find her! Here, kitty kitty! Zoom, zoom! MEOW!"
+    ],
+    [
+     "gigi",
+     "Oh, Smudge! Loud voices and running can scare a cat."
+    ],
+    [
+     "gigi",
+     "We walk slowly, and we talk softly. Shh."
+    ],
+    [
+     "smudge",
+     "Oops. Sorry. Shh... slowly, softly."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Shh!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you whisper with Smudge? Shh... here, kitty..."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Clue number one!"
+    },
+    {
+     "show": "pawprint",
+     "id": "pw0",
+     "x": 0.42,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "show": "pawprint",
+     "id": "pw1",
+     "x": 0.5,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "show": "pawprint",
+     "id": "pw2",
+     "x": 0.58,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! Little marks on the path!"
+    ],
+    [
+     "rory",
+     "Those are paw prints! A cat walked here."
+    ],
+    [
+     "narrator",
+     "Let's count the paw prints!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cpw",
+      "art": "pawprint",
+      "n": 5,
+      "x0": 0.36,
+      "dx": 0.07,
+      "y": 0.819,
+      "s": 0.3
+     },
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five paw prints!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cpw"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many paw prints?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! They go this way, to the park!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "yarn",
+     "id": "yn",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.45
+    },
+    {
+     "title": "Clue number two!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! A ball of pink yarn!"
+    ],
+    [
+     "pip",
+     "Cats love to play with yarn. Bat, bat, bat!"
+    ],
+    [
+     "narrator",
+     "Can you play like a kitten? Bat, bat, bat with your paws!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Listen carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Now let's listen carefully. Which animal is that?"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "dog"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-dog",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q0"
+    },
+    {
+     "title": "A dog!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A dog! Woof, woof! Not Mittens."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "bird"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-bird",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q1"
+    },
+    {
+     "title": "A bird!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bird! Tweet, tweet! Not Mittens."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-cat",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q2"
+    },
+    {
+     "title": "A cat!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A cat! Meow! It's Mittens!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "oaktree",
+     "id": "tree",
+     "x": 0.55,
+     "y": 0.61,
+     "s": 0.9
+    },
+    {
+     "show": "animal-cat",
+     "id": "up",
+     "x": 0.55,
+     "y": 0.43,
+     "s": 0.24
+    },
+    {
+     "title": "Up in the tree!"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Look! Up in the tree! It's Mittens!"
+    ],
+    [
+     "tiny",
+     "She is scared. She can't come down."
+    ],
+    [
+     "narrator",
+     "How does Mittens feel? Happy, or scared?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Mittens feels scared."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "title": "Ask a grown-up!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I can climb up and get her!"
+    ],
+    [
+     "gigi",
+     "No, Smudge. Climbing trees is not safe for us. When an animal is stuck, we ask a grown-up to help."
+    ],
+    [
+     "rory",
+     "I will call Mrs. Plum, and she brings her ladder!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "ladder",
+     "id": "ld",
+     "x": 0.47,
+     "y": 0.711,
+     "s": 0.7
+    },
+    {
+     "title": "A ladder!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mrs. Plum climbs the ladder, slowly and carefully."
+    ],
+    [
+     "narrator",
+     "And everybody is very quiet. Shh..."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "up"
+    },
+    {
+     "hide": "ld"
+    },
+    {
+     "show": "animal-cat",
+     "id": "down",
+     "x": 0.44,
+     "y": 0.74,
+     "s": 0.42
+    },
+    {
+     "title": "Mittens is safe!"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Hooray! Mittens is safe!"
+    ],
+    [
+     "penny",
+     "Welcome home, Mittens!"
+    ],
+    [
+     "narrator",
+     "Meow! Thank you, friends!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Gentle hands!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Can I pet her?"
+    ],
+    [
+     "penny",
+     "Let's ask Mrs. Plum first... She says yes! Gently, with soft hands."
+    ],
+    [
+     "narrator",
+     "Can you show me gentle hands? Soft, soft, soft."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "pawprint",
+     "id": "m0",
+     "x": 0.38,
+     "y": 0.824,
+     "s": 0.45
+    },
+    {
+     "show": "yarn",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.819,
+     "s": 0.42
+    },
+    {
+     "show": "ladder",
+     "id": "m2",
+     "x": 0.62,
+     "y": 0.77,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A paw print, a ball of yarn, and a ladder."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The ball of yarn! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "title": "Kitty song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the kitty song!"
+    ],
+    [
+     "narrator",
+     "Look and listen, where's the cat?"
+    ],
+    [
+     "narrator",
+     "Paw prints here, and yarn over there!"
+    ],
+    [
+     "narrator",
+     "Walk so slowly, talk so soft,"
+    ],
+    [
+     "narrator",
+     "Mittens is home, meow, meow, meow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Look and listen, where's the cat?"
+    ],
+    [
+     "narrator",
+     "Paw prints here, and yarn over there!"
+    ],
+    [
+     "narrator",
+     "Walk so slowly, talk so soft,"
+    ],
+    [
+     "narrator",
+     "Mittens is home, meow, meow, meow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we helped find Mittens, the lost cat."
+    ],
+    [
+     "narrator",
+     "We counted five paw prints, and we listened carefully."
+    ],
+    [
+     "narrator",
+     "Smudge learned to walk slowly and talk softly around animals."
+    ],
+    [
+     "narrator",
+     "And when an animal is stuck, we ask a grown-up to help!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.31,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look at this big cardboard box! What can it be? A castle? A rocket?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Bye bye, friends! Thank you for helping!"
+    ],
+    [
+     "smudge",
+     "Bye bye! Shh... softly! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
