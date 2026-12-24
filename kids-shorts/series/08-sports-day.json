@@ -173,7 +173,8 @@
      "id": "fl",
      "x": 0.5,
      "y": 0.749,
-     "s": 0.6
+     "s": 0.6,
+     "scenery": true
     },
     {
      "title": "Sports Day!"
@@ -339,7 +340,8 @@
      "id": "fl2",
      "x": 0.62,
      "y": 0.749,
-     "s": 0.6
+     "s": 0.6,
+     "scenery": true
     },
     {
      "title": "Running race!"

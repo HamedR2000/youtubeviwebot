@@ -1146,7 +1146,7 @@ function setup(timeline) {
       if (a.unerase) erases.push({ id: a.unerase, t: a.t, on: false });
       if (a.point) for (const [idx, li] of a.point.items) points.push({ id: a.point.id, idx, t: b.lines[li].start, end: b.lines[li].start + 1.6 });
       for (const k of ['enter', 'move', 'exit']) if (a[k]) (chars[a[k]] ||= []).push({ t: a.t, kind: k, x: a.x });
-      if (a.show) props.push({ id: a.id, art: a.show, x: a.x, y: a.y, s: a.s, t: a.t + 0.1, n: 0 });
+      if (a.show) props.push({ id: a.id, art: a.show, x: a.x, y: a.y, s: a.s, t: a.t + 0.1, n: 0, scenery: !!a.scenery });
       if (a.tumble) tumbles.push({ id: a.tumble, t: a.t });  // a tower falls over (crash!)
       if (a.count) { const c = a.count; for (let i = 0; i < c.n; i++) props.push({ id: c.id, art: Array.isArray(c.art) ? c.art[i % c.art.length] : c.art, x: c.x0 + i * (c.dx || 0), y: c.y + i * (c.dy || 0), s: c.s, t: a.times[i], n: c.label === false ? 0 : i + 1, idx: i }); }
       if (a.tint) a.tint.colors.forEach((col, i) => { const p = props.filter(p => p.id === a.tint.id)[i]; if (p) (p.tints ||= []).push({ t: a.times[i], col }); });
@@ -1211,7 +1211,8 @@ function vTarget(t) {
   const VIS = VW / 2.05;
   const line = S.lines.find(l => t >= l.start - 0.3 && t < l.start + l.dur + 0.3);
   const st = line && CAST.includes(line.who) ? charState(line.who, t) : null, sx = st ? st.x * W : null;
-  const vis = S.props.filter(p => p.t <= t && !(p.hideT && p.hideT <= t));
+  // scenery props (a finish line, a goal) set the stage but never pull the phone camera away from the pals
+  const vis = S.props.filter(p => p.t <= t && !(p.hideT && p.hideT <= t) && !p.scenery);
   const newest = vis.reduce((a, p) => (!a || p.t > a.t ? p : a), null);
   const forced = S.cams.find(c => t >= c.t && t < c.end);
   const pair = (f, other, preferF) => other == null ? f : Math.abs(f - other) < VIS * 0.75 ? (f + other) / 2 : (preferF ? f : other);
