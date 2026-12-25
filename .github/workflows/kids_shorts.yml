@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "generate (render into a Release), publish (upload an approved date), playlists, thumbnails, sublinks (add the one-click subscribe link to every published video), or mega (daily ~14 min learning video, a new mix of sections each day, from published Shorts, added to that date's Release)"
+        description: "generate (render into a Release), publish (upload an approved date), playlists, thumbnails, sublinks (add the one-click subscribe link to every published video), mega (daily ~14 min learning video, a new mix of sections each day, from published Shorts, added to that date's Release), or marathon (~14 min video joining published long episodes of one kind, added to that date's Release)"
         type: choice
-        options: [generate, publish, playlists, thumbnails, mega, sublinks, hashtags]
+        options: [generate, publish, playlists, thumbnails, mega, marathon, sublinks, hashtags]
         default: generate
       date:
         description: "YYYY-MM-DD. generate: defaults to today (UTC). publish: required."
@@ -78,6 +78,10 @@ on:
         default: "auto"
       publish_at:
         description: "publish: HH:MM Berlin time when public videos go live today (empty = immediately, the owner's choice)"
+        type: string
+        default: ""
+      marathon_kind:
+        description: "marathon: trip, home, town or song (empty = the kind whose last marathon is oldest)"
         type: string
         default: ""
 
@@ -378,3 +382,59 @@ jobs:
           gh release download "shorts-$DATE" --dir day -p batch.json
           python3 -c "import json;b=json.load(open('day/batch.json'));m=json.load(open('out/mega-$DATE.json'));b['videos']=[v for v in b['videos'] if v['id']!=m['id']]+[m];json.dump(b,open('day/batch.json','w'),indent=2)"
           gh release upload "shorts-$DATE" "out/mega-$DATE.mp4" "out/mega-$DATE.srt" day/batch.json --clobber
+
+  marathon:
+    if: inputs.mode == 'marathon'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: kids-shorts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          pip install numpy kokoro-onnx==0.4.9 soundfile
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Cache narrator voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/kokoro
+          key: kokoro-v1.0
+      - name: Download narrator voice model (Kokoro TTS, Apache-2.0)
+        run: |
+          mkdir -p ~/kokoro && cd ~/kokoro
+          base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -f kokoro-v1.0.onnx ] || curl -sSL -o kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
+          [ -f voices-v1.0.bin ] || curl -sSL -o voices-v1.0.bin $base/voices-v1.0.bin
+      - name: Download every published long episode
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for tag in $(gh release list --limit 200 --json tagName -q '.[].tagName' | grep '^shorts-'); do
+            d="rel/$tag"; mkdir -p "$d"
+            gh release download "$tag" --dir "$d" -p batch.json 2>/dev/null || true  # titles, and which episodes earlier marathons used
+            gh release download "$tag" --dir "$d" -p uploaded.json 2>/dev/null || continue
+            for id in $(python3 -c "import json;[print(u['id']) for u in json.load(open('$d/uploaded.json')) if u['id'].startswith(('trip-','home-','town-','song-'))]"); do
+              gh release download "$tag" --dir "$d" -p "$id.mp4" -p "$id.srt" 2>/dev/null || true
+            done
+          done
+      - name: Build the marathon video and add it to the day's Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DATE="${{ inputs.date }}"; DATE="${DATE:-$(date -u +%F)}"
+          KOKORO_DIR=~/kokoro node marathon.js rel "$DATE" out ${{ inputs.marathon_kind }}
+          f=$(ls out/marathon-*-"$DATE".json 2>/dev/null | head -1); [ -n "$f" ] || exit 0
+          id=$(basename "$f" .json)
+          gh release download "shorts-$DATE" --dir day -p batch.json
+          python3 -c "import json;b=json.load(open('day/batch.json'));m=json.load(open('$f'));b['videos']=[v for v in b['videos'] if v['id']!=m['id']]+[m];json.dump(b,open('day/batch.json','w'),indent=2)"
+          gh release upload "shorts-$DATE" "out/$id.mp4" "out/$id.srt" day/batch.json --clobber
