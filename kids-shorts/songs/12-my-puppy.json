@@ -1,23 +1,23 @@
 {
- "id": "song-10-morning-exercise",
- "title": "Morning Exercise Song",
- "emoji": "🤸",
- "bpm": 108,
- "key": 0,
- "bg": "gym",
- "hello": "Good morning, friends! Let's move our bodies! Stand up and move with me!",
- "bye": "Great moves! You are strong and happy! Bye bye!",
- "banner": "Morning moves!",
+ "id": "song-12-my-puppy",
+ "title": "My Puppy Song",
+ "emoji": "🐶",
+ "bpm": 104,
+ "key": 2,
+ "bg": "yard",
+ "hello": "Hello, friends! Meet my puppy! Let's sing and play with him!",
+ "bye": "Good night, puppy! Thank you for singing! Bye bye!",
+ "banner": "My puppy!",
  "learn": [
-  "gross motor skills",
+  "pet care words",
+  "being gentle with animals",
   "action words",
-  "following directions",
   "counting to 3"
  ],
  "hashtags": [
-  "exerciseforkids",
+  "puppysong",
   "kidssongs",
-  "movementsong"
+  "petsforkids"
  ],
  "melody": {
   "chorus": [
@@ -67,79 +67,79 @@
  "chorus": [
   [
    [
-    "Wake",
+    "My",
     1
    ],
    [
-    "up,",
+    "puppy,",
     1
    ],
    [
-    "wake",
+    "my",
     1
    ],
    [
-    "up!",
+    "puppy,",
     1
    ],
    [
-    "Stretch",
+    "woof,",
     1
    ],
    [
-    "and",
+    "woof,",
     1
    ],
    [
-    "shine!",
+    "woof!",
     2
    ]
   ],
   [
    [
-    "Morning",
+    "Gentle",
     1
    ],
    [
-    "moves,",
+    "hands",
     1
    ],
    [
-    "we",
+    "and",
     2
    ],
    [
-    "feel",
+    "a",
     1
    ],
    [
-    "so",
+    "waggy",
     1
    ],
    [
-    "fine!",
+    "tail!",
     2
    ]
   ],
   [
    [
-    "Jump",
+    "Wag,",
     1
    ],
    [
-    "and",
+    "wag,",
     1
    ],
    [
-    "turn",
+    "wag",
     1
    ],
    [
-    "and",
+    "your",
     1
    ],
    [
-    "clap",
+    "tail",
     1
    ],
    [
@@ -153,15 +153,15 @@
   ],
   [
    [
-    "Strong",
+    "Woof,",
     1
    ],
    [
-    "and",
+    "woof,",
     1
    ],
    [
-    "happy,",
+    "woof,",
     2
    ],
    [
@@ -180,125 +180,23 @@
  ],
  "verses": [
   {
-   "action": "Jump up high!",
+   "action": "Wag your tail!",
    "lines": [
     [
      [
-      "Jump",
+      "Wag,",
       1
      ],
      [
-      "up",
+      "wag,",
       1
      ],
      [
-      "high,",
+      "wag,",
       2
      ],
      [
-      "jump",
-      1
-     ],
-     [
-      "up",
-      1
-     ],
-     [
-      "high!",
-      2
-     ]
-    ],
-    [
-     [
-      "Hop,",
-      1
-     ],
-     [
-      "hop,",
-      1
-     ],
-     [
-      "hop,",
-      2
-     ],
-     [
-      "up",
-      1
-     ],
-     [
-      "to",
-      1
-     ],
-     [
-      "the sky!",
-      2
-     ]
-    ]
-   ]
-  },
-  {
-   "action": "Turn around!",
-   "lines": [
-    [
-     [
-      "Turn,",
-      1
-     ],
-     [
-      "turn,",
-      1
-     ],
-     [
-      "around,",
-      2
-     ],
-     [
-      "touch",
-      1
-     ],
-     [
-      "the",
-      1
-     ],
-     [
-      "ground!",
-      2
-     ]
-    ],
-    [
-     [
-      "Spin,",
-      1
-     ],
-     [
-      "spin,",
-      1
-     ],
-     [
-      "spin,",
-      2
-     ],
-     [
-      "and",
-      1
-     ],
-     [
-      "then",
-      1
-     ],
-     [
-      "stop!",
-      2
-     ]
-    ]
-   ]
-  },
-  {
-   "action": "Clap, clap, clap!",
-   "lines": [
-    [
-     [
-      "Clap",
+      "wag",
       1
      ],
      [
@@ -306,82 +204,44 @@
       1
      ],
      [
-      "hands,",
-      2
-     ],
-     [
-      "clap,",
-      1
-     ],
-     [
-      "clap,",
-      1
-     ],
-     [
-      "clap!",
+      "tail!",
       2
      ]
     ],
     [
      [
-      "Clap",
+      "Happy",
       1
      ],
      [
-      "up",
+      "puppy",
       1
      ],
      [
-      "high,",
+      "says",
       2
      ],
      [
-      "clap",
+      "hello",
       1
      ],
      [
-      "down",
+      "to",
       1
      ],
      [
-      "low!",
+      "all!",
       2
      ]
     ]
    ]
   },
   {
-   "action": "Stretch up tall!",
+   "action": "Fetch the ball!",
    "lines": [
     [
      [
-      "Stretch",
-      1
-     ],
-     [
-      "up",
-      1
-     ],
-     [
-      "tall,",
-      2
-     ],
-     [
-      "like",
-      1
-     ],
-     [
-      "a",
-      1
-     ],
-     [
-      "tree!",
-      2
-     ]
-    ],
-    [
-     [
-      "Reach",
+      "Throw",
       1
      ],
      [
@@ -389,19 +249,159 @@
       1
      ],
      [
-      "sun,",
+      "ball,",
       2
      ],
      [
-      "one,",
+      "fetch",
       1
      ],
      [
-      "two,",
+      "the",
       1
      ],
      [
-      "three!",
+      "ball!",
+      2
+     ]
+    ],
+    [
+     [
+      "Run,",
+      1
+     ],
+     [
+      "run,",
+      1
+     ],
+     [
+      "run,",
+      2
+     ],
+     [
+      "bring",
+      1
+     ],
+     [
+      "it",
+      1
+     ],
+     [
+      "back!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Dinner time!",
+   "lines": [
+    [
+     [
+      "Crunch,",
+      1
+     ],
+     [
+      "crunch,",
+      1
+     ],
+     [
+      "crunch,",
+      2
+     ],
+     [
+      "in",
+      1
+     ],
+     [
+      "the",
+      1
+     ],
+     [
+      "bowl!",
+      2
+     ]
+    ],
+    [
+     [
+      "Drink",
+      1
+     ],
+     [
+      "some",
+      1
+     ],
+     [
+      "water,",
+      2
+     ],
+     [
+      "slurp,",
+      1
+     ],
+     [
+      "slurp,",
+      1
+     ],
+     [
+      "slurp!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Sleepy puppy!",
+   "lines": [
+    [
+     [
+      "Shh,",
+      1
+     ],
+     [
+      "shh,",
+      1
+     ],
+     [
+      "shh,",
+      2
+     ],
+     [
+      "puppy's",
+      1
+     ],
+     [
+      "tired",
+      1
+     ],
+     [
+      "now,",
+      2
+     ]
+    ],
+    [
+     [
+      "Close",
+      1
+     ],
+     [
+      "your",
+      1
+     ],
+     [
+      "eyes,",
+      2
+     ],
+     [
+      "night",
+      1
+     ],
+     [
+      "night,",
+      1
+     ],
+     [
+      "pup!",
       2
      ]
     ]
