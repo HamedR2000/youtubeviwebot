@@ -72,6 +72,9 @@
   <g id="bgRiver"></g>
   <g id="bgPool"></g>
   <g id="bgToyShop"></g>
+  <g id="bgArctic"></g>
+  <g id="bgArcticPlain"></g>
+  <g id="bgArcticNight"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -194,6 +197,22 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- North Pole (trip 13) ----
+  polarbear: { back: [...[-1, 1].map(k => ['circle', { cx: k * 90, cy: -290, r: 42, fill: '#FFF6E6', ...O }])],
+    fill: [['ellipse', { cx: 0, cy: 90, rx: 200, ry: 170, fill: '#FFF6E6', ...O }], ...[-1, 1].map(k => ['ellipse', { cx: k * 110, cy: 245, rx: 70, ry: 40, fill: '#F7EBD5', ...O }]), ['circle', { cx: 0, cy: -190, r: 130, fill: '#FFF6E6', ...O }]],
+    front: [...[-1, 1].map(k => ['circle', { cx: k * 90, cy: -290, r: 18, fill: '#C9D3E0' }]), ['ellipse', { cx: 0, cy: -140, rx: 66, ry: 48, fill: '#E3E9F1' }], ['ellipse', { cx: 0, cy: -160, rx: 26, ry: 17, fill: '#3B2B4F' }],
+      ...[-1, 1].map(k => ['circle', { cx: k * 50, cy: -215, r: 20, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 50 + 6, cy: -222, r: 7, fill: '#FFFFFF' }]),
+      ['path', { d: 'M -24 -128 Q 0 -108 24 -128', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linecap': 'round' }], ...[-1, 1].map(k => ['ellipse', { cx: k * 160, cy: 60, rx: 40, ry: 85, fill: '#FFF6E6', ...O, transform: `rotate(${k * -18} ${k * 160} 60)` }])], face: null },
+  arcticfox: { back: [['path', { d: 'M 120 150 Q 330 130 340 0 Q 300 70 160 90 Z', fill: '#FFFFFF', ...O }], ...[-1, 1].map(k => ['path', { d: `M ${k * 40} -250 L ${k * 120} -390 L ${k * 140} -210 Z`, fill: '#FFFFFF', ...O }])],
+    fill: [['ellipse', { cx: 0, cy: 90, rx: 140, ry: 150, fill: '#FFFFFF', ...O }], ['path', { d: 'M -150 -200 Q 0 -330 150 -200 Q 120 -90 0 -60 Q -120 -90 -150 -200 Z', fill: '#FFFFFF', ...O }], ...[-1, 1].map(k => ['ellipse', { cx: k * 70, cy: 230, rx: 45, ry: 25, fill: '#F2F5FA', ...O }])],
+    front: [...[-1, 1].map(k => ['path', { d: `M ${k * 60} -255 L ${k * 115} -350 L ${k * 125} -235 Z`, fill: '#FFC2D1' }]), ['ellipse', { cx: 0, cy: -90, rx: 18, ry: 13, fill: '#3B2B4F' }],
+      ...[-1, 1].map(k => ['circle', { cx: k * 55, cy: -175, r: 18, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 55 + 5, cy: -181, r: 6, fill: '#FFFFFF' }]), ['path', { d: 'M -20 -78 Q 0 -62 20 -78', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 7, 'stroke-linecap': 'round' }]], face: null },
+  seal: { back: [['path', { d: 'M 230 120 L 340 60 L 330 170 Z', fill: '#9AA8BC', ...O }]], fill: [['path', { d: 'M -250 140 Q -260 -60 -120 -110 Q 60 -150 200 60 Q 260 150 180 160 Z', fill: '#B8C4D4', ...O }], ['circle', { cx: -170, cy: -80, r: 100, fill: '#B8C4D4', ...O }], ['path', { d: 'M -60 60 Q -20 150 -110 170', fill: '#9AA8BC', ...O }]],
+    front: [...[-1, 1].map(k => ['circle', { cx: -170 + k * 38, cy: -100, r: 18, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: -165 + k * 38, cy: -106, r: 6, fill: '#FFFFFF' }]), ['ellipse', { cx: -170, cy: -58, rx: 16, ry: 11, fill: '#3B2B4F' }],
+      ['path', { d: 'M -230 -50 h -50 M -230 -40 l -48 12 M -110 -50 h 50 M -110 -40 l 48 12', stroke: '#3B2B4F', 'stroke-width': 5, 'stroke-linecap': 'round' }]], face: null },
+  igloo: { back: [], fill: [['path', { d: 'M -260 160 A 260 260 0 0 1 260 160 Z', fill: '#F4FBFF', ...O }], ...[-30, 50, 110].map(yy => ['path', { d: `M ${-Math.round(Math.sqrt(260 * 260 - (160 - yy) ** 2))} ${yy} H ${Math.round(Math.sqrt(260 * 260 - (160 - yy) ** 2))}`, stroke: '#BFE3F7', 'stroke-width': 8 }]), ['path', { d: 'M -80 160 V 90 A 80 80 0 0 1 80 90 V 160 Z', fill: '#3B5B7F', ...O }]], front: [], face: null },
+  mittens: { back: [], fill: [-1, 1].map(k => ['path', { d: `M ${k * 120 - 80} 160 V -60 Q ${k * 120 - 80} -170 ${k * 120} -170 Q ${k * 120 + 80} -170 ${k * 120 + 80} -60 V 160 Z`, fill: '#FF6B6B', ...O, transform: `rotate(${k * 8} ${k * 120} 0)` }]),
+    front: [...[-1, 1].map(k => ['rect', { x: k * 120 - 90, y: 120, width: 180, height: 60, rx: 20, fill: '#FFFFFF', ...O, transform: `rotate(${k * 8} ${k * 120} 0)` }]), ...[-1, 1].map(k => ['ellipse', { cx: k * 120 + k * 95, cy: -10, rx: 40, ry: 70, fill: '#FF6B6B', ...O, transform: `rotate(${k * 30} ${k * 215} -10)` }])], face: null },
   // ---- toy shop (Mama & Milo ep 22) ----
   coin: { back: [], fill: [['circle', { cx: 0, cy: 0, r: 120, fill: '#FFD23F', ...O }], ['circle', { cx: 0, cy: 0, r: 86, fill: 'none', stroke: '#E8A33C', 'stroke-width': 12 }], ['path', { d: 'M 0 -50 L 15 -16 L 50 -14 L 22 8 L 32 44 L 0 24 L -32 44 L -22 8 L -50 -14 L -15 -16 Z', fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linejoin': 'round' }]], front: [], face: null },
   piggy: { back: [...[-110, -40, 50, 120].map(x => ['rect', { x: x - 26, y: 60, width: 52, height: 90, rx: 18, fill: '#F58FB5', ...O }]), ['path', { d: 'M 200 -20 q 50 -20 40 30 q -10 30 -40 10', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linecap': 'round' }]],
@@ -1054,6 +1073,19 @@ function buildTown() {
       ${[-300, 300].map(x => `<path transform="translate(${x} 0)" d="M 0 -34 L 10 -10 L 34 -8 L 16 8 L 22 32 L 0 18 L -22 32 L -16 8 L -34 -8 L -10 -10 Z" fill="#FFD23F" stroke="#3B2B4F" stroke-width="6" stroke-linejoin="round"/>`).join('')}</g>
     <rect x="0" y="795" width="${W}" height="285" fill="#FFD9B8"/>${Array.from({ length: 4 }, (_, r) => Array.from({ length: 13 }, (_, c) => `<rect x="${c * 150 + (r % 2) * 75 - 60}" y="${815 + r * 66}" width="140" height="56" rx="10" fill="${(r + c) % 2 ? '#FFC79A' : '#FFE3C8'}"/>`).join('')).join('')}
     <rect x="0" y="795" width="${W}" height="14" fill="#E8A374"/>`;
+  // North Pole (trip 13): snow field, icy sea with icebergs, an igloo group (removed for the plain variant), and a night sky with northern lights
+  $('bgArctic').innerHTML = `<rect id="arcSky" width="${W}" height="${H}" fill="#CDEFFF"/><circle cx="1700" cy="170" r="80" fill="#FFF3B0"/>${cloud(300, 150, 0.7)}${cloud(1150, 110, 0.6)}
+    <rect x="0" y="560" width="${W}" height="160" fill="#7FC8F0"/><path d="M 0 560 H ${W}" stroke="#5AAFE0" stroke-width="8"/>
+    ${[[220, 560, 1], [900, 560, 0.7], [1500, 560, 1.2]].map(([x, yy, k]) => `<path d="M ${x - 140 * k} ${yy} L ${x - 60 * k} ${yy - 150 * k} L ${x} ${yy - 110 * k} L ${x + 70 * k} ${yy - 200 * k} L ${x + 160 * k} ${yy} Z" fill="#F4FBFF" ${ol}/><path d="M ${x + 70 * k} ${yy - 200 * k} L ${x + 30 * k} ${yy} M ${x - 60 * k} ${yy - 150 * k} L ${x - 30 * k} ${yy}" stroke="#BFE3F7" stroke-width="12" stroke-linecap="round"/>`).join('')}
+    <path d="M -20 700 Q 480 650 960 690 T 1940 680 V 1080 H -20 Z" fill="#FFFFFF" ${ol}/>
+    <g id="arcIgloo"><g transform="translate(1560 780)"><path d="M -230 0 A 230 210 0 0 1 230 0 Z" fill="#F4FBFF" ${ol}/>${[-150, -70, 0].map(dy => `<path d="M ${-Math.sqrt(Math.max(0, 230 * 230 - (dy * 230 / 210) ** 2))} ${dy - 10} H ${Math.sqrt(Math.max(0, 230 * 230 - (dy * 230 / 210) ** 2))}" stroke="#BFE3F7" stroke-width="8"/>`).join('')}<path d="M -70 0 V -60 A 70 70 0 0 1 70 -60 V 0 Z" fill="#3B5B7F" ${ol}/></g></g>
+    <rect x="0" y="800" width="${W}" height="280" fill="#F4FBFF"/><rect x="0" y="800" width="${W}" height="10" fill="#D6EEFA"/>
+    ${Array.from({ length: 12 }, (_, i) => `<ellipse cx="${i * 170 + 60}" cy="${880 + (i % 3) * 60}" rx="70" ry="12" fill="#DDF0FA"/>`).join('')}`;
+  $('bgArcticPlain').innerHTML = $('bgArctic').innerHTML.replace(/<g id="arcIgloo">[\s\S]*?<\/g><\/g>/, '').replace(/id="[^"]*"/g, '');
+  $('bgArcticNight').innerHTML = $('bgArcticPlain').innerHTML.replace(/<g transform="translate\([^)]*\) scale\([^)]*\)" fill="#fff"[^>]*>(<circle[^>]*\/?>(<\/circle>)?)+<\/g>/g, '')
+    .replace(/<circle cx="1700" cy="170" r="80" fill="#FFF3B0"(\/>|><\/circle>)/, '')
+    .replace(/(<rect width="\d+" height="\d+" fill=")#CDEFFF("(\/>|><\/rect>))/, `$1#1B2A55$2${Array.from({ length: 40 }, (_, i) => `<circle cx="${(i * 197) % 1920}" cy="${(i * 89) % 420 + 20}" r="${3 + (i % 3)}" fill="#FFFFFF" opacity="0.8"/>`).join('')}<circle cx="1720" cy="110" r="60" fill="#F4F1DE"/>
+      <g opacity="0.9">${[['#4CE0A0', 150, 0], ['#7FFFD0', 230, 1], ['#B58CFF', 310, 2]].map(([c, yy, k]) => `<path d="M -50 ${yy + 60} C 300 ${yy - 60}, 600 ${yy + 140}, 960 ${yy} S 1600 ${yy - 40}, 1980 ${yy + 80}" fill="none" stroke="${c}" stroke-width="${70 - k * 15}" stroke-linecap="round" opacity="${0.75 - k * 0.15}"/>`).join('')}</g>`);
   $('bgRestaurant').innerHTML = `<rect width="${W}" height="${H}" fill="#FFF3DC"/>
     ${Array.from({ length: 24 }, (_, i) => `<rect x="${i * 80}" y="430" width="40" height="370" fill="#FFD9B8"/>`).join('')}<rect x="0" y="420" width="${W}" height="22" fill="#E07A5F" ${ol}/>
     <g transform="translate(700 185) scale(1 0.82)"><rect width="520" height="280" rx="20" fill="#2F4F45" stroke="#8F6440" stroke-width="22"/>
@@ -1285,7 +1317,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop', arctic: 'bgArctic', arcticplain: 'bgArcticPlain', arcticnight: 'bgArcticNight' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
