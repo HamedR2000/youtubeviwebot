@@ -1,0 +1,1338 @@
+{
+ "id": "trip-13-north-pole",
+ "title": "Let's Go to the North Pole!",
+ "emoji": "🐻‍❄️",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "the North Pole and Arctic animals",
+  "polar bears, arctic foxes and seals",
+  "igloos and the northern lights",
+  "counting to 5",
+  "dressing warmly in the cold"
+ ],
+ "hashtags": [
+  "northpole",
+  "polarbear",
+  "fieldtrip"
+ ],
+ "grownups": "find the North Pole on a globe, stomp like polar bears together, and talk about what we wear to stay warm on cold days.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "show": "polarbear",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.702,
+     "s": 0.6
+    },
+    {
+     "title": "Who is this?"
+    },
+    {
+     "sfx": "bear"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Brrr! Who is big and white, and lives in the snow and ice?"
+    ],
+    [
+     "narrator",
+     "It's a polar bear! Let's go to the North Pole!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we are going to the North Pole!"
+    ],
+    [
+     "penny",
+     "It is the coldest place, at the top of the world!"
+    ],
+    [
+     "coco",
+     "The North Pole? Brrr!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's get on the bus!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To the North Pole!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round, round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to the North Pole!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "title": "Beep beep!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look! Everything is white! Snow, snow, everywhere!"
+    ],
+    [
+     "penny",
+     "We are here! At the North Pole!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "arctic"
+    },
+    {
+     "title": "The North Pole!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are at the North Pole! Look at the snow, the ice, and the icy sea."
+    ],
+    [
+     "narrator",
+     "Can you shiver like it's cold? Brrr, brrr, brrr!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bundle up!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "mittens",
+     "id": "mt",
+     "x": 0.47,
+     "y": 0.769,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Brrr! My hands are so cold!"
+    ],
+    [
+     "penny",
+     "When it's cold, we bundle up! A warm coat, a hat, and mittens on our hands."
+    ],
+    [
+     "narrator",
+     "Can you put on pretend mittens? One hand, two hands! Warm and cozy!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Who is big and white?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is big and white, with a black nose, and swims in the icy sea?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "polarbear",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.715,
+     "s": 0.55
+    },
+    {
+     "title": "A polar bear!"
+    },
+    {
+     "sfx": "bear"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A polar bear!"
+    ],
+    [
+     "narrator",
+     "Polar bears have thick white fur. It keeps them warm, and helps them hide in the snow."
+    ],
+    [
+     "narrator",
+     "They are great swimmers, and they walk on the ice with big, wide paws."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you walk like a polar bear? Big, slow, heavy steps! Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a strong bear!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: polar bear!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is a polar bear's fur?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "White!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Who has a fluffy tail?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is small and white, with pointy ears and a big fluffy tail?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "arcticfox",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.55
+    },
+    {
+     "title": "An arctic fox!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An arctic fox!"
+    ],
+    [
+     "narrator",
+     "In winter, its fur is white like snow. In summer, it turns brown!"
+    ],
+    [
+     "narrator",
+     "It curls up and wraps its fluffy tail around itself, like a blanket."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you curl up like a sleepy fox, and wrap your tail around you?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "So cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: arctic fox!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does the fox use like a blanket?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Its fluffy tail!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Who is on the ice?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has flippers and whiskers, and lies on the ice?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "seal",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.6
+    },
+    {
+     "title": "A seal!"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A seal!"
+    ],
+    [
+     "narrator",
+     "Seals swim in the cold sea, and rest on the ice."
+    ],
+    [
+     "narrator",
+     "They have a thick layer of fat to keep them warm, and long whiskers on their face."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you clap your flippers like a seal? Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great clapping!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: seal!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do seals rest?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On the ice!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Count the seals!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! Seals are resting on the ice! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cs",
+      "art": "seal",
+      "n": 5,
+      "x0": 0.25,
+      "dx": 0.11,
+      "y": 0.794,
+      "s": 0.25
+     },
+     "sfx": "splash"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five seals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cs"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many seals?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Can you clap five times? One, two, three, four, five!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is a round house, made of blocks of snow?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "igloo",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.764,
+     "s": 0.65
+    },
+    {
+     "title": "An igloo!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An igloo!"
+    ],
+    [
+     "narrator",
+     "People in the far north built igloos from blocks of snow, for a shelter in the cold."
+    ],
+    [
+     "narrator",
+     "Inside, out of the wind, it can feel warmer!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a round igloo with your arms? Big and round, over your head!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A perfect igloo!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: igloo!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What is an igloo made of?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Snow blocks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticnight"
+    },
+    {
+     "title": "Northern lights!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look up! The night sky is dancing with colors!"
+    ],
+    [
+     "penny",
+     "These are the northern lights. Green, and blue, and purple lights, way up high in the sky."
+    ],
+    [
+     "narrator",
+     "Can you wave your arms slowly, like the dancing lights? Swish... swish..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Beautiful!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Penguins?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Where are the penguins?"
+    ],
+    [
+     "penny",
+     "Fun fact! Penguins don't live at the North Pole. They live far away, at the South Pole, at the bottom of the world!"
+    ],
+    [
+     "narrator",
+     "North Pole: polar bears. South Pole: penguins!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "polarbear",
+     "id": "m0",
+     "x": 0.28,
+     "y": 0.773,
+     "s": 0.33
+    },
+    {
+     "show": "seal",
+     "id": "m1",
+     "x": 0.47,
+     "y": 0.8,
+     "s": 0.38
+    },
+    {
+     "show": "igloo",
+     "id": "m2",
+     "x": 0.66,
+     "y": 0.804,
+     "s": 0.38
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the polar bear, the seal and the igloo."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m0"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.28
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m0"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The polar bear! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arctic"
+    },
+    {
+     "title": "North Pole moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do North Pole moves!"
+    ],
+    [
+     "narrator",
+     "Stomp like a polar bear! Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Clap like a seal! Clap, clap!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Shiver in the cold! Brrr!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Slide on the ice! Wheee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "North Pole song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the North Pole song!"
+    ],
+    [
+     "narrator",
+     "Brrr, brrr, the North Pole's cold,"
+    ],
+    [
+     "narrator",
+     "Polar bears are big and bold!"
+    ],
+    [
+     "narrator",
+     "Seals on the ice, and snow so white,"
+    ],
+    [
+     "narrator",
+     "Lights that dance in the sky at night!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Brrr, brrr, the North Pole's cold,"
+    ],
+    [
+     "narrator",
+     "Polar bears are big and bold!"
+    ],
+    [
+     "narrator",
+     "Seals on the ice, and snow so white,"
+    ],
+    [
+     "narrator",
+     "Lights that dance in the sky at night!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see at the North Pole today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "show": "polarbear",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.715,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A polar bear! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "show": "arcticfox",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.495
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An arctic fox! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "show": "seal",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.54
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A seal! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "arcticplain"
+    },
+    {
+     "show": "igloo",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.764,
+     "s": 0.585
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An igloo! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "road"
+    },
+    {
+     "clear": true
+    },
+    {
+     "title": "Bye bye, North Pole!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What a cold and amazing trip! Bye bye, North Pole!"
+    ],
+    [
+     "narrator",
+     "What was your favorite thing at the North Pole?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the polar bear! Stomp, stomp!"
+    ],
+    [
+     "penny",
+     "See you on our next trip! Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}
