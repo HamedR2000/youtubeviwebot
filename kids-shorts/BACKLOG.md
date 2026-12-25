@@ -14,9 +14,8 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 2. Take turns: two friends want the same swing or toy; patience and sharing
 
 ## Trips (`trips/`)
-1. North Pole: penguin, polar bear, snow
-2. Rainforest: monkey, parrot, frog
-3. Airport and airplane
+1. Rainforest: monkey, parrot, frog
+2. Airport and airplane
 
 ## Songs (`songs/`, chant only, never sung)
 1. My Red Ball
@@ -44,3 +43,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Mama & Milo: home-21 Block tower (2026-12-24)
 - Doodle Town: town-10 The lost cat (2026-12-24)
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
+- Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
