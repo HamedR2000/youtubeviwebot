@@ -22,6 +22,18 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 2. Let's Share
 3. Bubbles Song
 
+## Owner-approved formats (2026-12-25), build in this order
+Ideas from the most-viewed toddler videos (formats only: our own characters, words and art).
+1. Repetitive dance song: song-12 The Doodle Dance (animals hop, waddle, stomp, flap, wiggle). More Doodle Dance songs later (farm animals, sea animals).
+2. Long marathon videos (~14 min while the channel has the 15 min upload limit): join already-published long episodes of one kind (trips, Mama & Milo, Doodle Town, songs) with a title card. No re-render.
+3. Vehicle sounds song: fire truck, ambulance, train, helicopter, tractor, each with its real sound.
+4. "Who says that?" animal sounds game: hear the sound first, guess, then the animal appears.
+5. First words (ages 1-3): one big picture, the word said slowly three times, a pause to repeat it.
+6. Surprise eggs / mystery box: an egg cracks open and an animal or color pops out (good for Shorts).
+7. Colors with cars and balls: cars drive through paint and change color, balls drop into matching buckets.
+8. Daily routine songs with Mama & Milo: put on shoes, nap time, potty, tidy up.
+9. Bedtime lullaby: one calm long video a week.
+
 ## New Shorts category (idea)
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
 
@@ -44,3 +56,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Doodle Town: town-10 The lost cat (2026-12-24)
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
+- Songs: song-12 The Doodle Dance, new dance stage scene (2026-12-25)
