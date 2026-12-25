@@ -1,0 +1,1549 @@
+{
+ "id": "home-22-toy-shop",
+ "title": "At the Toy Shop!",
+ "emoji": "🧸",
+ "episode": 22,
+ "series": "Mama & Milo",
+ "skill": "Saving, Choosing & Shop Manners for Kids",
+ "blurb": "Milo's piggy bank is full! He counts five coins and goes to the toy shop with Mama. He looks with his eyes, feels sad when he can't buy the big rocket, takes a big breath, chooses one toy car, waits in line and says thank you.",
+ "learn": [
+  "saving coins",
+  "counting to 5",
+  "choosing one thing",
+  "coping with disappointment",
+  "waiting in line",
+  "saying please and thank you"
+ ],
+ "hashtags": [
+  "toyshop",
+  "toddlerlearning",
+  "mannersforkids"
+ ],
+ "grownups": "let your child put coins in a jar and count them together. Before a shop visit, agree on 'one toy' and practise waiting in line.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "piggy",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "title": "Clink, clink!"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Clink, clink! My piggy bank is full of coins!"
+    ],
+    [
+     "narrator",
+     "Milo saved his coins. Where will he go today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A piggy bank!"
+    },
+    {
+     "show": "piggy",
+     "id": "pb",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, this is your piggy bank. You put coins in it, one by one, to save them."
+    ],
+    [
+     "milo",
+     "I saved lots of coins! Can we go to the toy shop?"
+    ],
+    [
+     "mama",
+     "Yes! Today you can buy one toy with your coins."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the coins!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's count your coins first!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cc",
+      "art": "coin",
+      "n": 5,
+      "x0": 0.3,
+      "dx": 0.1,
+      "y": 0.781,
+      "s": 0.3
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five coins!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cc"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many coins?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five coins! Clink, clink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "The toy shop!"
+    },
+    {
+     "exit": "mama"
+    },
+    {
+     "exit": "milo"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Here we are, at the toy shop! Wow! So many toys!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "enter": "mama",
+     "x": 0.36
+    },
+    {
+     "enter": "milo",
+     "x": 0.62
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Balls, and blocks, and cars, and teddy bears!"
+    ],
+    [
+     "mama",
+     "In a shop, we look with our eyes. We ask before we touch."
+    ],
+    [
+     "narrator",
+     "Can you make looking eyes? Look up... look down... look all around!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this soft toy?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "teddy",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.5
+    },
+    {
+     "title": "A teddy bear!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a teddy bear! It's soft and cuddly. You can hug it at bedtime."
+    ],
+    [
+     "milo",
+     "It's so soft! Hello, teddy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you give a big bear hug? Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "What a cozy hug!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: teddy bear!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Which toy is soft and cuddly?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The teddy bear!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! What is this red one?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "toycar",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.6
+    },
+    {
+     "title": "A toy car!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's a toy car! It has four wheels. Push it, and it goes vroom!"
+    ],
+    [
+     "milo",
+     "Vroom, vroom! It's fast!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you drive a pretend car? Hold the wheel, and turn! Vroom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Great driving!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: toy car!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What sound does a car make?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Vroom, vroom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama! A big rocket! I want it!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rocket",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.676,
+     "s": 0.8
+    },
+    {
+     "title": "A big rocket!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Wow, it's a big rocket! But it costs a lot of coins. More than you have."
+    ],
+    [
+     "milo",
+     "But I want it! I want the rocket!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "sad"
+    },
+    {
+     "title": "Big feelings!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Milo feels sad. He can't buy the big rocket."
+    ],
+    [
+     "mama",
+     "It's OK to feel sad, Milo. Let's take a big breath together."
+    ],
+    [
+     "narrator",
+     "Smell the flower... blow the candle..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "milo",
+     "m": "happy"
+    },
+    {
+     "title": "Next time!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We can save more coins for the rocket."
+    ],
+    [
+     "mama",
+     "Today, you can choose one small toy."
+    ],
+    [
+     "milo",
+     "OK, Mama. I will save for the rocket. Today I choose... the toy car!"
+    ],
+    [
+     "narrator",
+     "Good choosing, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Wait in line!"
+    },
+    {
+     "show": "register",
+     "id": "rg",
+     "x": 0.5,
+     "y": 0.775,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now we pay at the counter."
+    ],
+    [
+     "mama",
+     "People are in front of us, so we wait in line."
+    ],
+    [
+     "milo",
+     "Wait, wait, wait... my turn!"
+    ],
+    [
+     "narrator",
+     "Can you wait patiently? Stand still, and count to three. One, two, three!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "rg"
+    },
+    {
+     "title": "A cash register!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is a cash register. The shop keeper puts the money inside. Ding!"
+    ],
+    [
+     "milo",
+     "Here are my five coins. Thank you!"
+    ],
+    [
+     "mama",
+     "Great job! We always say please and thank you."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "show": "shopbag",
+     "id": "bg",
+     "x": 0.5,
+     "y": 0.759,
+     "s": 0.55
+    },
+    {
+     "title": "A shopping bag!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And here is a shopping bag, to carry the toy home."
+    ],
+    [
+     "milo",
+     "My toy car is in the bag! Thank you, Mama!"
+    ],
+    [
+     "narrator",
+     "Say it with me: shopping bag!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Is it a toy?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a game! Is it a toy? Say yes or no!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Is it a toy?"
+    },
+    {
+     "show": "teddy",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Is it a toy? Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q0"
+    },
+    {
+     "title": "Yes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Yes! A teddy bear is a toy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Is it a toy?"
+    },
+    {
+     "show": "register",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.775,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Is it a toy? Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q1"
+    },
+    {
+     "title": "No!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "No! A cash register is not a toy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Is it a toy?"
+    },
+    {
+     "show": "cube",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Is it a toy? Yes or no?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q2"
+    },
+    {
+     "title": "Yes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Yes! A block is a toy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "coin",
+     "id": "m0",
+     "x": 0.33,
+     "y": 0.811,
+     "s": 0.45
+    },
+    {
+     "show": "piggy",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.5
+    },
+    {
+     "show": "toycar",
+     "id": "m2",
+     "x": 0.67,
+     "y": 0.803,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the coin, the piggy bank and the toy car."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The piggy bank! Did you remember? Oink, oink!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Toy moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's be toys!"
+    ],
+    [
+     "narrator",
+     "Drive like a car! Vroom, vroom!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bounce like a ball! Boing, boing!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blast off like a rocket! Three, two, one, whoosh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Hug like a teddy! Squeeze!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "toyshop"
+    },
+    {
+     "title": "Toy shop song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "shopbag",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.42
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the toy shop song!"
+    ],
+    [
+     "narrator",
+     "Clink, clink, coins in my bank,"
+    ],
+    [
+     "narrator",
+     "Off to the toy shop, thank, thank, thank!"
+    ],
+    [
+     "narrator",
+     "Look with my eyes, choose just one,"
+    ],
+    [
+     "narrator",
+     "Wait my turn, and then, what fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Clink, clink, coins in my bank,"
+    ],
+    [
+     "narrator",
+     "Off to the toy shop, thank, thank, thank!"
+    ],
+    [
+     "narrator",
+     "Look with my eyes, choose just one,"
+    ],
+    [
+     "narrator",
+     "Wait my turn, and then, what fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we see today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "piggy",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A piggy bank! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "coin",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.794,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A coin! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toycar",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A toy car! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "register",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.775,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A cash register! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "toycar",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.803,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.86
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Vroom, vroom! I love my new toy car! And I will save for the rocket!"
+    ],
+    [
+     "mama",
+     "You chose well, you waited, and you said thank you. Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "If you went to the toy shop, which one toy would you choose?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we tidy up all our toys! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}

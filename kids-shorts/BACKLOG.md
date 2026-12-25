@@ -6,9 +6,8 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. At the toy shop (teased at the end of ep 21): choosing, paying, saying thank you
-2. Toy tidy-up sort: every toy goes in its box (colors, shapes, sorting)
-3. Bubbles and kite: a windy day in the yard
+1. Toy tidy-up sort (teased at the end of ep 22): every toy goes in its box (colors, shapes, sorting)
+2. Bubbles and kite: a windy day in the yard
 
 ## Doodle Town (`series/`)
 1. Cardboard box castle (teased at the end of ep 10): a box becomes a castle, car or rocket; imagination
@@ -44,3 +43,4 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 - Songs: song-11 My Puppy, yard scene (2026-12-23)
 - Mama & Milo: home-21 Block tower (2026-12-24)
 - Doodle Town: town-10 The lost cat (2026-12-24)
+- Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
