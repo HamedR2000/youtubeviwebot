@@ -1,0 +1,436 @@
+{
+ "id": "song-12-doodle-dance",
+ "title": "The Doodle Dance",
+ "emoji": "💃",
+ "bpm": 112,
+ "key": 2,
+ "bg": "dance",
+ "hello": "Hi friends! It's time for the Doodle Dance! Stand up and dance like the animals!",
+ "bye": "Great dancing! You moved like all the animals! Bye bye!",
+ "banner": "Doodle Dance!",
+ "learn": [
+  "animal moves",
+  "gross motor skills",
+  "action words",
+  "animal sounds"
+ ],
+ "hashtags": [
+  "dancesong",
+  "kidssongs",
+  "animalsong"
+ ],
+ "melody": {
+  "chorus": [
+   [
+    67,
+    67,
+    72,
+    71,
+    67
+   ],
+   [
+    65,
+    65,
+    67,
+    69,
+    67,
+    64
+   ],
+   [
+    67,
+    67,
+    72,
+    71,
+    67
+   ],
+   [
+    72,
+    71,
+    69,
+    67
+   ]
+  ],
+  "verse": [
+   [
+    60,
+    62,
+    64,
+    65,
+    67,
+    67,
+    67
+   ],
+   [
+    67,
+    65,
+    64,
+    62,
+    60
+   ]
+  ]
+ },
+ "chorus": [
+  [
+   [
+    "Dance,",
+    1
+   ],
+   [
+    "dance,",
+    1
+   ],
+   [
+    "do the",
+    2
+   ],
+   [
+    "Doodle",
+    2
+   ],
+   [
+    "Dance!",
+    2
+   ]
+  ],
+  [
+   [
+    "Hands",
+    1
+   ],
+   [
+    "up",
+    1
+   ],
+   [
+    "high,",
+    2
+   ],
+   [
+    "and",
+    1
+   ],
+   [
+    "turn",
+    1
+   ],
+   [
+    "around!",
+    2
+   ]
+  ],
+  [
+   [
+    "Dance,",
+    1
+   ],
+   [
+    "dance,",
+    1
+   ],
+   [
+    "do the",
+    2
+   ],
+   [
+    "Doodle",
+    2
+   ],
+   [
+    "Dance!",
+    2
+   ]
+  ],
+  [
+   [
+    "Everybody",
+    2
+   ],
+   [
+    "dance",
+    1
+   ],
+   [
+    "with",
+    1
+   ],
+   [
+    "me!",
+    4
+   ]
+  ]
+ ],
+ "verses": [
+  {
+   "action": "Hop like a frog!",
+   "animal": "frog",
+   "move": "hop",
+   "sfx": "frog",
+   "lines": [
+    [
+     [
+      "Hop",
+      1
+     ],
+     [
+      "like",
+      1
+     ],
+     [
+      "a",
+      1
+     ],
+     [
+      "frog,",
+      1
+     ],
+     [
+      "hop,",
+      1
+     ],
+     [
+      "hop,",
+      1
+     ],
+     [
+      "hop!",
+      2
+     ]
+    ],
+    [
+     [
+      "Hop,",
+      1
+     ],
+     [
+      "hop,",
+      1
+     ],
+     [
+      "hop,",
+      2
+     ],
+     [
+      "and",
+      2
+     ],
+     [
+      "stop!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Waddle like a duck!",
+   "animal": "duck",
+   "move": "waddle",
+   "sfx": "duck",
+   "lines": [
+    [
+     [
+      "Waddle",
+      2
+     ],
+     [
+      "like",
+      1
+     ],
+     [
+      "a",
+      1
+     ],
+     [
+      "duck,",
+      1
+     ],
+     [
+      "quack,",
+      1
+     ],
+     [
+      "quack!",
+      2
+     ]
+    ],
+    [
+     [
+      "Waddle,",
+      2
+     ],
+     [
+      "waddle,",
+      2
+     ],
+     [
+      "quack,",
+      2
+     ],
+     [
+      "quack!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Stomp like an elephant!",
+   "animal": "elephant",
+   "move": "stomp",
+   "sfx": "elephant",
+   "lines": [
+    [
+     [
+      "Stomp",
+      1
+     ],
+     [
+      "like",
+      1
+     ],
+     [
+      "an",
+      1
+     ],
+     [
+      "elephant,",
+      2
+     ],
+     [
+      "stomp,",
+      1
+     ],
+     [
+      "stomp!",
+      2
+     ]
+    ],
+    [
+     [
+      "Stomp,",
+      2
+     ],
+     [
+      "stomp,",
+      2
+     ],
+     [
+      "big",
+      2
+     ],
+     [
+      "feet!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Flap like a bird!",
+   "animal": "bird",
+   "move": "flap",
+   "sfx": "bird",
+   "lines": [
+    [
+     [
+      "Flap",
+      1
+     ],
+     [
+      "like",
+      1
+     ],
+     [
+      "a",
+      1
+     ],
+     [
+      "bird,",
+      1
+     ],
+     [
+      "flap,",
+      1
+     ],
+     [
+      "flap,",
+      1
+     ],
+     [
+      "flap!",
+      2
+     ]
+    ],
+    [
+     [
+      "Fly",
+      2
+     ],
+     [
+      "up",
+      2
+     ],
+     [
+      "in the",
+      2
+     ],
+     [
+      "sky!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "Wiggle like a snake!",
+   "animal": "snake",
+   "move": "wiggle",
+   "sfx": "snake",
+   "lines": [
+    [
+     [
+      "Wiggle",
+      2
+     ],
+     [
+      "like",
+      1
+     ],
+     [
+      "a",
+      1
+     ],
+     [
+      "snake,",
+      1
+     ],
+     [
+      "hiss,",
+      1
+     ],
+     [
+      "hiss!",
+      2
+     ]
+    ],
+    [
+     [
+      "Wiggle,",
+      2
+     ],
+     [
+      "wiggle,",
+      2
+     ],
+     [
+      "all the",
+      2
+     ],
+     [
+      "way!",
+      2
+     ]
+    ]
+   ]
+  }
+ ]
+}

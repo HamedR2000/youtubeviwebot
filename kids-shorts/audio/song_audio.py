@@ -61,7 +61,7 @@ def talk(who, text, at):
     return len(x) / SR
 
 
-def block(kind, lines, melody, voices, gaps=False, action=None):
+def block(kind, lines, melody, voices, gaps=False, action=None, extra=None):
     global t
     start = t
     for li, line in enumerate(lines):
@@ -81,7 +81,7 @@ def block(kind, lines, melody, voices, gaps=False, action=None):
             bt += length
         t = bt
     sections.append({'kind': kind, 'start': round(start, 3), 'end': round(t, 3), 'lines': [[w for w, _ in l] for l in lines],
-                     'action': action, 'gaps': gaps})
+                     'action': action, 'gaps': gaps, **(extra or {})})
 
 
 BAR = 4 * BEAT
@@ -96,7 +96,8 @@ block('chorus', CH, MEL['chorus'], order[0])
 for k, v in enumerate(song['verses']):
     t += BAR  # one bar: the action is shown and called out
     talk('coco' if k % 2 else 'narrator', v['action'], t - BAR + 0.2)
-    block('verse', v['lines'], MEL['verse'], order[1 + k % 3], action=v['action'])
+    block('verse', v['lines'], MEL['verse'], order[1 + k % 3], action=v['action'],
+          extra={x: v[x] for x in ('animal', 'move', 'sfx') if x in v})  # dance song: the verse's animal, its move and its real sound
     block('chorus', CH, MEL['chorus'], order[0])
 # your turn
 talk('penny', "Now you sing! Fill in the words!", t + 0.3)
@@ -169,6 +170,10 @@ if song.get('bg') in ('bath', 'sink'):
     if sp is not None:
         for sec in sections:
             if sec['kind'] == 'verse': add(voc, sp * 0.6, max(0, sec['start'] - BAR - 0.1))
+for sec in sections:  # a verse with a real animal sound plays it right after its call-out
+    if sec.get('sfx'):
+        sx = real(sec['sfx'], 1.6)
+        if sx is not None: add(voc, sx * 0.7, max(0, sec['start'] - BAR + 1.7))
 for at, c in clips:
     add(voc, c, at)
 env = np.convolve(np.abs(voc) > 0.02, np.ones(int(0.2 * SR)) / int(0.2 * SR), mode='same')
