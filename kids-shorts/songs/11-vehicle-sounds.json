@@ -1,0 +1,429 @@
+{
+ "id": "song-11-vehicle-sounds",
+ "title": "The Vehicle Sounds Song",
+ "emoji": "🚒",
+ "bpm": 112,
+ "key": 4,
+ "bg": "road",
+ "hello": "Hi friends! Listen! Lots of vehicles are coming down the street! Let's make their sounds!",
+ "bye": "Great sounds! Beep beep, see you next time! Bye bye!",
+ "banner": "Beep beep!",
+ "learn": [
+  "vehicle names",
+  "vehicle sounds",
+  "car, fire truck, train, tractor and helicopter",
+  "listening"
+ ],
+ "hashtags": [
+  "vehiclesounds",
+  "kidssongs",
+  "firetruck"
+ ],
+ "melody": {
+  "chorus": [
+   [
+    64,
+    64,
+    64,
+    67,
+    69,
+    67
+   ],
+   [
+    65,
+    65,
+    64,
+    62,
+    60
+   ],
+   [
+    64,
+    64,
+    64,
+    67,
+    69,
+    67
+   ],
+   [
+    62,
+    62,
+    64,
+    65,
+    64,
+    62
+   ]
+  ],
+  "verse": [
+   [
+    60,
+    62,
+    64,
+    64,
+    64,
+    64,
+    67
+   ],
+   [
+    67,
+    67,
+    65,
+    64,
+    62,
+    60
+   ]
+  ]
+ },
+ "chorus": [
+  [
+   [
+    "Beep,",
+    1
+   ],
+   [
+    "beep,",
+    1
+   ],
+   [
+    "beep,",
+    2
+   ],
+   [
+    "on the",
+    2
+   ],
+   [
+    "street!",
+    2
+   ]
+  ],
+  [
+   [
+    "Big",
+    1
+   ],
+   [
+    "ones,",
+    1
+   ],
+   [
+    "small",
+    2
+   ],
+   [
+    "ones,",
+    2
+   ],
+   [
+    "go!",
+    2
+   ]
+  ],
+  [
+   [
+    "Beep,",
+    1
+   ],
+   [
+    "beep,",
+    1
+   ],
+   [
+    "beep,",
+    2
+   ],
+   [
+    "on the",
+    2
+   ],
+   [
+    "street!",
+    2
+   ]
+  ],
+  [
+   [
+    "What",
+    1
+   ],
+   [
+    "sound",
+    1
+   ],
+   [
+    "does",
+    1
+   ],
+   [
+    "it",
+    1
+   ],
+   [
+    "make?",
+    4
+   ]
+  ]
+ ],
+ "verses": [
+  {
+   "action": "The car says beep beep!",
+   "animal": "vehicle-car",
+   "move": "drive",
+   "sfx": "car_horn",
+   "lines": [
+    [
+     [
+      "The",
+      1
+     ],
+     [
+      "car",
+      1
+     ],
+     [
+      "goes",
+      2
+     ],
+     [
+      "beep,",
+      1
+     ],
+     [
+      "beep,",
+      1
+     ],
+     [
+      "beep!",
+      2
+     ]
+    ],
+    [
+     [
+      "Beep,",
+      1
+     ],
+     [
+      "beep,",
+      1
+     ],
+     [
+      "beep,",
+      2
+     ],
+     [
+      "all",
+      2
+     ],
+     [
+      "day!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "The fire truck says wee-woo!",
+   "animal": "vehicle-firetruck",
+   "move": "drive",
+   "lines": [
+    [
+     [
+      "The",
+      1
+     ],
+     [
+      "fire truck",
+      2
+     ],
+     [
+      "goes",
+      1
+     ],
+     [
+      "wee-woo,",
+      2
+     ],
+     [
+      "wee-woo!",
+      2
+     ]
+    ],
+    [
+     [
+      "Wee-woo,",
+      2
+     ],
+     [
+      "wee-woo,",
+      2
+     ],
+     [
+      "out of the",
+      2
+     ],
+     [
+      "way!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "The train says choo choo!",
+   "animal": "vehicle-train",
+   "move": "drive",
+   "sfx": "train",
+   "lines": [
+    [
+     [
+      "The",
+      1
+     ],
+     [
+      "train",
+      1
+     ],
+     [
+      "goes",
+      2
+     ],
+     [
+      "choo,",
+      1
+     ],
+     [
+      "choo,",
+      1
+     ],
+     [
+      "choo!",
+      2
+     ]
+    ],
+    [
+     [
+      "Choo,",
+      1
+     ],
+     [
+      "choo,",
+      1
+     ],
+     [
+      "choo,",
+      2
+     ],
+     [
+      "down the",
+      2
+     ],
+     [
+      "track!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "The tractor says chug chug!",
+   "animal": "vehicle-tractor",
+   "move": "drive",
+   "lines": [
+    [
+     [
+      "The",
+      1
+     ],
+     [
+      "tractor",
+      2
+     ],
+     [
+      "goes",
+      1
+     ],
+     [
+      "chug,",
+      1
+     ],
+     [
+      "chug,",
+      1
+     ],
+     [
+      "chug!",
+      2
+     ]
+    ],
+    [
+     [
+      "Chug,",
+      1
+     ],
+     [
+      "chug,",
+      1
+     ],
+     [
+      "chug,",
+      2
+     ],
+     [
+      "on the",
+      2
+     ],
+     [
+      "farm!",
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "action": "The helicopter says whirr!",
+   "animal": "vehicle-helicopter",
+   "move": "fly",
+   "lines": [
+    [
+     [
+      "The",
+      1
+     ],
+     [
+      "helicopter",
+      3
+     ],
+     [
+      "goes",
+      1
+     ],
+     [
+      "whirr,",
+      1
+     ],
+     [
+      "whirr!",
+      2
+     ]
+    ],
+    [
+     [
+      "Whirr,",
+      2
+     ],
+     [
+      "whirr,",
+      2
+     ],
+     [
+      "up so",
+      2
+     ],
+     [
+      "high!",
+      2
+     ]
+    ]
+   ]
+  }
+ ]
+}

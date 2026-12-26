@@ -26,7 +26,7 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 Ideas from the most-viewed toddler videos (formats only: our own characters, words and art).
 1. Repetitive dance song: song-10 The Doodle Dance (animals hop, waddle, stomp, flap, wiggle). More Doodle Dance songs later (farm animals, sea animals).
 2. Long marathon videos (~14 min while the channel has the 15 min upload limit): join already-published long episodes of one kind (trips, Mama & Milo, Doodle Town, songs) with a title card. No re-render.
-3. Vehicle sounds song: fire truck, ambulance, train, helicopter, tractor, each with its real sound.
+3. Vehicle sounds song: song-11 The Vehicle Sounds Song (car, fire truck, train, tractor, helicopter on a new road scene). Done.
 4. "Who says that?" animal sounds game: hear the sound first, guess, then the animal appears.
 5. First words (ages 1-3): one big picture, the word said slowly three times, a pause to repeat it.
 6. Surprise eggs / mystery box: an egg cracks open and an animal or color pops out (good for Shorts).
@@ -47,14 +47,15 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Trips: trip-11 China (2026-12-21)
 - Mama & Milo: home-18 New puppy (2026-12-21)
 - Mama & Milo: home-19 At the vet (2026-12-22)
-- Songs: song-11 Morning Exercise (2026-12-22)
+- Songs: song-12 Morning Exercise (2026-12-22)
 - Doodle Town: town-09 Animal yoga (2026-12-22)
 - Trips: trip-12 Australia (2026-12-22)
 - Mama & Milo: home-20 Goldfish (2026-12-23)
-- Songs: song-12 My Puppy, yard scene (2026-12-23)
+- Songs: song-13 My Puppy, yard scene (2026-12-23)
 - Mama & Milo: home-21 Block tower (2026-12-24)
 - Doodle Town: town-10 The lost cat (2026-12-24)
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)
+- Songs: song-11 The Vehicle Sounds Song, road scene, next after the Doodle Dance (2026-12-26)
