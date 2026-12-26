@@ -310,6 +310,21 @@ function puppy({ wag = 0, eyes = 1, mouth = 'smile', tongue = false, lie = 0 }) 
     ${tongue ? `<path d="M 262 ${ey + 72} q 14 60 32 0" fill="#FF6B8B" ${OO}/>` : ''}</g>`;
 }
 const PIC_AT = [[-170, -150], [170, -205], [150, 80], [-170, 85]];
+function buildRoad() {
+  // a sunny town street for the vehicle song: sky, hills, houses, a road; the verse's vehicle (Shorts topic art) drives or flies over it
+  const FY = V ? 1290 : 880;
+  const house = (x, w, h, c, r) => `<rect x="${x}" y="${FY - 60 - h}" width="${w}" height="${h}" fill="${c}" ${O}/><path d="M ${x - 20} ${FY - 60 - h} L ${x + w / 2} ${FY - 60 - h - 90} L ${x + w + 20} ${FY - 60 - h} Z" fill="${r}" ${O}/>
+    ${[0, 1].map(k => `<rect x="${x + 25 + k * (w - 95)}" y="${FY - 60 - h + 40}" width="45" height="50" rx="6" fill="#BDE8FF" stroke="#3B2B4F" stroke-width="8"/>`).join('')}`;
+  $('bg').innerHTML = `<rect width="${W}" height="${H}" fill="#BDEBFF"/><circle cx="${V ? 880 : 1760}" cy="${V ? 210 : 150}" r="85" fill="#FFD23F" ${O}/>
+    ${[[V ? 220 : 380, 170], [V ? 620 : 1050, 110]].map(([x, y]) => `<path d="M ${x - 110} ${y + 30} q -20 -70 50 -70 q 20 -60 90 -30 q 60 -40 90 30 q 50 10 30 70 Z" fill="#FFFFFF" stroke="#9FD8F0" stroke-width="10" stroke-linejoin="round"/>`).join('')}
+    <path d="M 0 ${FY - 120} Q ${W * 0.3} ${FY - 260} ${W * 0.6} ${FY - 140} T ${W} ${FY - 160} V ${H} H 0 Z" fill="#8FD86A" ${O}/>
+    ${house(W * 0.05, 200, 170, '#FFB3C8', '#E63946')}${house(W * 0.62, 230, 200, '#FFE08A', '#4D96FF')}${house(W * 0.84, 180, 150, '#C9A7FF', '#FF9F1C')}
+    <rect x="0" y="${FY - 60}" width="${W}" height="${H - FY + 60}" fill="#6CC24A"/>
+    <rect x="0" y="${FY - 40}" width="${W}" height="200" fill="#5B5F73" ${O}/>
+    ${Array.from({ length: 12 }, (_, i) => `<rect x="${i * W / 11 - 50}" y="${FY + 52}" width="100" height="16" rx="8" fill="#FFD23F"/>`).join('')}`;
+  $('tub').innerHTML = `<g transform="translate(1280 ${FY + 70 - (V ? 300 : 0)})"><g id="foam"></g><g id="stars"></g>
+      <g id="duck"><g id="ani" transform="translate(0 -120) scale(0.72)"></g></g></g>`; // wheels on the road (the tub is moved down 300 in Shorts)
+}
 function buildDance() {
   // a dance stage: curtains, moving spot lights, a round dance mat; the verse's animal (Shorts topic art) dances on it
   const FY = V ? 1290 : 880;
@@ -335,13 +350,13 @@ const FACE_S = (mouth = true) => {
 function drawAnimal(name, parent) {
   // the same animal drawings as the animal Shorts (topics.js), flat [tag, attrs] layers plus the big cartoon eyes
   parent.innerHTML = '';
-  const t = window.TOPICS.find(x => x.id === 'animal-' + name);
+  const t = window.TOPICS.find(x => x.id === (name.includes('-') ? name : 'animal-' + name)); // 'frog' or a full topic id such as 'vehicle-train'
   const art = t && (t.artData || t);
   if (!art) return;
   for (const layer of ['back', 'fill', 'front']) for (const [tag, attrs, txt] of (art[layer] || [])) { const e = el(tag, attrs, parent); if (txt) e.textContent = txt; }
   if (art.face) { const f = el('g', { transform: `translate(${art.face.x || 0} ${art.face.y}) scale(${art.face.s * 1.25})` }, parent); f.innerHTML = FACE_S(art.face.mouth !== false); }
 }
-const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow, desk: buildDesk, gym: buildGym, yard: buildYard, dance: buildDance };
+const BUILD = { bath: buildBath, playroom: buildPlayroom, sink: buildSink, bedroom: buildBedroom, breakfast: buildBreakfast, artroom: buildArtroom, rainbow: buildRainbow, desk: buildDesk, gym: buildGym, yard: buildYard, dance: buildDance, road: buildRoad };
 
 function setup(timeline) {
   TL = timeline;
@@ -467,7 +482,7 @@ function render(t) {
     const [px, py] = ci >= 0 ? PIC_AT[ci] : [420, 40];
     $('duck').setAttribute('transform', ci >= 0 ? `translate(${px + Math.sin(t * 9) * 40} ${py + Math.cos(t * 7) * 30})` : `translate(${px} ${py - onBeat * 20}) rotate(${Math.sin(t * 1.6) * 10})`);
   }
-  if (TL.bg === 'dance') {
+  if (TL.bg === 'dance' || TL.bg === 'road') {
     // the verse's animal does its move on the beat (hop, waddle, stomp, flap, wiggle); in the chorus the last one bounces along
     const verses = TL.sections.filter(s => s.kind === 'verse');
     const cur = verses.includes(sec) ? sec : verses.filter(v => v.end <= t).pop() || verses[0];
@@ -479,17 +494,19 @@ function render(t) {
     if (move === 'stomp') tr = `translate(${Math.sin(t * 40) * 6 * onBeat} ${-Math.abs(sb) * 50}) scale(${1 + onBeat * 0.12} ${1 - onBeat * 0.12})`;
     if (move === 'flap') tr = `translate(${Math.sin(bt * Math.PI / 2) * 80} ${-90 - Math.sin(bt * Math.PI * 2) * 45}) rotate(${sb * 10})`;
     if (move === 'wiggle') tr = `skewX(${Math.sin(bt * Math.PI * 2) * 18}) translate(0 ${-onBeat * 20})`;
+    if (move === 'drive') tr = `translate(${Math.sin(bt * Math.PI / 4) * (V ? 120 : 260)} ${-onBeat * 12}) rotate(${Math.sin(bt * Math.PI * 2) * 2})`;
+    if (move === 'fly') tr = `translate(${Math.sin(bt * Math.PI / 4) * (V ? 120 : 240)} ${-170 - Math.sin(bt * Math.PI / 2) * 50}) rotate(${Math.sin(bt * Math.PI / 4) * 6})`;
     $('duck').setAttribute('transform', `${tr} scale(${V ? 1.2 : 1})`);
     $('stars').setAttribute('opacity', 0.35 + 0.65 * onBeat);
     $('stars').setAttribute('transform', `translate(0 ${-onBeat * 20})`);
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 5 && TL.bg === 'dance'; i++) {
       const b = $('beam' + i), x = W * (0.12 + i * 0.19);
       b.setAttribute('transform', `rotate(${Math.sin(t * 0.9 + i * 1.3) * 18} ${x} -20)`);
       b.setAttribute('opacity', (0.1 + 0.2 * (Math.floor(bt) % 5 === i ? 1 : onBeat * 0.4)).toFixed(3));
       $('dot' + i).setAttribute('opacity', Math.floor(bt) % 5 === i ? 1 : 0.35);
     }
   }
-  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow', 'desk', 'gym', 'yard', 'dance'].includes(TL.bg) ? 'none' : '';
+  $('bubbles').style.display = ['playroom', 'bedroom', 'breakfast', 'artroom', 'rainbow', 'desk', 'gym', 'yard', 'dance', 'road'].includes(TL.bg) ? 'none' : '';
   S.bubbles.forEach(b => { const k = (t * b.sp / 700 + b.ph) % 1; b.g.setAttribute('cx', b.x + Math.sin(t * 2 + b.x) * 30); b.g.setAttribute('cy', (V ? 1020 : 720) - k * 760);
     b.g.setAttribute('opacity', Math.sin(k * Math.PI) * 0.9); });
 
