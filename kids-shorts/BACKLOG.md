@@ -6,8 +6,8 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Toy tidy-up sort (teased at the end of ep 22): every toy goes in its box (colors, shapes, sorting)
-2. Bubbles and kite: a windy day in the yard
+1. Bubbles and kite (teased at the end of ep 23): a windy day in the yard
+2. Put on my shoes: left and right, velcro and laces (daily routine)
 
 ## Doodle Town (`series/`)
 1. Cardboard box castle (teased at the end of ep 10): a box becomes a castle, car or rocket; imagination
@@ -57,3 +57,4 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
+- Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)

@@ -197,6 +197,16 @@ const EXTRA_ART = {
     fill: [['path', { d: 'M -230 -60 H 60 A 130 130 0 1 1 -60 110 V 50 H -230 Z', fill: '#FFD23F', ...O }]],
     front: [['rect', { x: -30, y: -90, width: 70, height: 40, rx: 10, fill: '#3B2B4F' }],
       ['path', { d: 'M -180 -30 H 20', stroke: '#FFFFFF', 'stroke-width': 14, 'stroke-linecap': 'round', opacity: 0.7 }]], face: { y: 70, s: 0.35 } },
+  // ---- toy tidy-up (Mama & Milo ep 23): colour bins (bin-<c> whole, binfront-<c> only the front, drawn again over a toy to put it "inside"), a blue ball ----
+  ...Object.fromEntries([['red', '#FF6B6B', '#C94848'], ['blue', '#4D96FF', '#2F6FD0'], ['yellow', '#FFD23F', '#D9A800']].flatMap(([c, col, dk]) => {
+    const body = ['path', { d: 'M -250 -170 L 250 -170 L 215 160 L -215 160 Z', fill: col, ...O }];
+    const front = [['path', { d: 'M -250 -170 L 250 -170 L 246 -130 L -246 -130 Z', fill: dk }], ['circle', { cx: 0, cy: 10, r: 78, fill: '#FFFFFF', stroke: '#3B2B4F', 'stroke-width': 10 }],
+      ['circle', { cx: 0, cy: 10, r: 44, fill: col, stroke: '#3B2B4F', 'stroke-width': 8 }], ['rect', { x: -180, y: -110, width: 40, height: 220, rx: 20, fill: '#FFFFFF', opacity: 0.25 }]];
+    return [[`bin-${c}`, { back: [['ellipse', { cx: 0, cy: -170, rx: 250, ry: 46, fill: '#3B2B4F', opacity: 0.85 }]], fill: [body], front, face: null }],
+            [`binfront-${c}`, { back: [], fill: [body], front, face: null }]];
+  })),
+  'ball-blue': { back: [], fill: [['circle', { r: 120, fill: '#4D96FF', ...O }]], front: [['path', { d: 'M -118 -10 Q 0 50 118 -10', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 20 }],
+    ['path', { d: 'M -20 -118 Q 40 0 -20 118', fill: 'none', stroke: '#FFFFFF', 'stroke-width': 20 }], ['ellipse', { cx: -50, cy: -60, rx: 30, ry: 16, fill: '#FFFFFF', opacity: 0.6 }]], face: null },
   // ---- North Pole (trip 13) ----
   polarbear: { back: [...[-1, 1].map(k => ['circle', { cx: k * 90, cy: -290, r: 42, fill: '#FFF6E6', ...O }])],
     fill: [['ellipse', { cx: 0, cy: 90, rx: 200, ry: 170, fill: '#FFF6E6', ...O }], ...[-1, 1].map(k => ['ellipse', { cx: k * 110, cy: 245, rx: 70, ry: 40, fill: '#F7EBD5', ...O }]), ['circle', { cx: 0, cy: -190, r: 130, fill: '#FFF6E6', ...O }]],
