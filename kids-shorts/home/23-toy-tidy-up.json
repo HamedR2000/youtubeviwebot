@@ -1,0 +1,1802 @@
+{
+ "id": "home-23-toy-tidy-up",
+ "title": "Toy Tidy-Up!",
+ "emoji": "🧺",
+ "episode": 23,
+ "series": "Mama & Milo",
+ "skill": "Sorting Colors & Tidying Up for Kids",
+ "blurb": "Crash! Milo's toys are all over the floor. Mama makes tidying up a game: red toys go in the red box, blue toys in the blue box and yellow toys in the yellow box. Then they count blocks, find the round shape and sing the tidy-up song.",
+ "learn": [
+  "sorting by color",
+  "red, blue and yellow",
+  "tidying up",
+  "counting to 4",
+  "circle and star shapes",
+  "staying safe: no toys on the floor"
+ ],
+ "hashtags": [
+  "tidyup",
+  "learncolors",
+  "toddlerlearning"
+ ],
+ "grownups": "give your child three boxes or baskets and sort toys by color together. Make tidy-up a game with a song.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toycar",
+     "id": "h0",
+     "x": 0.24,
+     "y": 0.797,
+     "s": 0.55
+    },
+    {
+     "show": "ball-blue",
+     "id": "h1",
+     "x": 0.37,
+     "y": 0.808,
+     "s": 0.45
+    },
+    {
+     "show": "block-star",
+     "id": "h2",
+     "x": 0.5,
+     "y": 0.809,
+     "s": 0.48
+    },
+    {
+     "show": "rubberduck",
+     "id": "h3",
+     "x": 0.63,
+     "y": 0.788,
+     "s": 0.42
+    },
+    {
+     "show": "block-square",
+     "id": "h4",
+     "x": 0.44,
+     "y": 0.815,
+     "s": 0.42
+    },
+    {
+     "show": "block-circle",
+     "id": "h5",
+     "x": 0.75,
+     "y": 0.813,
+     "s": 0.42
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "sfx": "crash"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Oops! Crash! My toys are everywhere!"
+    ],
+    [
+     "narrator",
+     "Toys on the floor, toys all around! What can Milo do?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tidy-up time!"
+    },
+    {
+     "show": "toycar",
+     "id": "m0",
+     "x": 0.24,
+     "y": 0.797,
+     "s": 0.55
+    },
+    {
+     "show": "ball-blue",
+     "id": "m1",
+     "x": 0.37,
+     "y": 0.808,
+     "s": 0.45
+    },
+    {
+     "show": "block-star",
+     "id": "m2",
+     "x": 0.5,
+     "y": 0.809,
+     "s": 0.48
+    },
+    {
+     "show": "rubberduck",
+     "id": "m3",
+     "x": 0.63,
+     "y": 0.788,
+     "s": 0.42
+    },
+    {
+     "show": "block-square",
+     "id": "m4",
+     "x": 0.44,
+     "y": 0.815,
+     "s": 0.42
+    },
+    {
+     "show": "block-circle",
+     "id": "m5",
+     "x": 0.75,
+     "y": 0.813,
+     "s": 0.42
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, it's tidy-up time! Toys on the floor can make us trip and fall."
+    ],
+    [
+     "milo",
+     "But there are so many toys, Mama!"
+    ],
+    [
+     "mama",
+     "Let's make it a game! Every toy goes in its box."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Three boxes!"
+    },
+    {
+     "show": "bin-red",
+     "id": "binred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-blue",
+     "id": "binblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-yellow",
+     "id": "binyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look! A red box, a blue box, and a yellow box."
+    ],
+    [
+     "narrator",
+     "Can you point to the red box? Now the blue box! Now the yellow box!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "milo",
+     "Red toys in the red box! Blue toys in the blue box! Yellow toys in the yellow box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "bin-red",
+     "id": "binred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-blue",
+     "id": "binblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-yellow",
+     "id": "binyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "toycar",
+     "id": "t0",
+     "x": 0.74,
+     "y": 0.792,
+     "s": 0.6
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A red toy car!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! A red toy car! Which box?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t0"
+    },
+    {
+     "show": "toycar",
+     "id": "in0",
+     "x": 0.255,
+     "y": 0.729,
+     "s": 0.33
+    },
+    {
+     "show": "binfront-red",
+     "id": "bf0",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binred"
+    },
+    {
+     "title": "The red box!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The red box! Vroom, into the box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "ball-blue",
+     "id": "t1",
+     "x": 0.74,
+     "y": 0.802,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A blue ball!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A blue ball! Which box does it go in?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t1"
+    },
+    {
+     "show": "ball-blue",
+     "id": "in1",
+     "x": 0.415,
+     "y": 0.734,
+     "s": 0.275
+    },
+    {
+     "show": "binfront-blue",
+     "id": "bf1",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binblue"
+    },
+    {
+     "title": "The blue box!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "boing"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The blue box! Boing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "block-star",
+     "id": "t2",
+     "x": 0.74,
+     "y": 0.801,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A yellow star!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! A yellow star! Which box?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t2"
+    },
+    {
+     "show": "block-star",
+     "id": "in2",
+     "x": 0.575,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "binfront-yellow",
+     "id": "bf2",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binyellow"
+    },
+    {
+     "title": "The yellow box!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The yellow box! Twinkle, twinkle!"
+    ],
+    [
+     "mama",
+     "Great sorting, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Clean-up song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Clean up, clean up, toys in the box!"
+    ],
+    [
+     "narrator",
+     "Clean up, clean up, tick, tock, tick, tock!"
+    ]
+   ],
+   "min": 7
+  },
+  {
+   "do": [
+    {
+     "show": "block-square",
+     "id": "t3",
+     "x": 0.74,
+     "y": 0.801,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A red block!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A red block! Which box does it go in?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t3"
+    },
+    {
+     "show": "block-square",
+     "id": "in3",
+     "x": 0.28500000000000003,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "binfront-red",
+     "id": "bf3",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binred"
+    },
+    {
+     "title": "The red box!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The red box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rubberduck",
+     "id": "t4",
+     "x": 0.74,
+     "y": 0.791,
+     "s": 0.4
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A yellow duck!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, look! A yellow duck! Which box?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t4"
+    },
+    {
+     "show": "rubberduck",
+     "id": "in4",
+     "x": 0.605,
+     "y": 0.728,
+     "s": 0.22
+    },
+    {
+     "show": "binfront-yellow",
+     "id": "bf4",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binyellow"
+    },
+    {
+     "title": "The yellow box!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The yellow box! Quack, quack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "block-circle",
+     "id": "t5",
+     "x": 0.74,
+     "y": 0.802,
+     "s": 0.52
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "A blue circle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A blue circle! Which box does it go in?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "t5"
+    },
+    {
+     "show": "block-circle",
+     "id": "in5",
+     "x": 0.445,
+     "y": 0.734,
+     "s": 0.286
+    },
+    {
+     "show": "binfront-blue",
+     "id": "bf5",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "pulse": "binblue"
+    },
+    {
+     "title": "The blue box!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The blue box!"
+    ],
+    [
+     "mama",
+     "Great sorting, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All tidy!"
+    },
+    {
+     "show": "bin-red",
+     "id": "binred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-blue",
+     "id": "binblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-yellow",
+     "id": "binyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "toycar",
+     "id": "fi0",
+     "x": 0.255,
+     "y": 0.729,
+     "s": 0.33
+    },
+    {
+     "show": "ball-blue",
+     "id": "fi1",
+     "x": 0.415,
+     "y": 0.734,
+     "s": 0.275
+    },
+    {
+     "show": "block-star",
+     "id": "fi2",
+     "x": 0.575,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "block-square",
+     "id": "fi3",
+     "x": 0.28500000000000003,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "rubberduck",
+     "id": "fi4",
+     "x": 0.605,
+     "y": 0.728,
+     "s": 0.22
+    },
+    {
+     "show": "block-circle",
+     "id": "fi5",
+     "x": 0.445,
+     "y": 0.734,
+     "s": 0.286
+    },
+    {
+     "show": "binfront-red",
+     "id": "ffred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-blue",
+     "id": "ffblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-yellow",
+     "id": "ffyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "The floor is clean! Every toy is in its box!"
+    ],
+    [
+     "mama",
+     "Hooray! Now nobody will trip, and we can find our toys again."
+    ],
+    [
+     "narrator",
+     "Give yourself a big clap! Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Count the blocks!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here are more blocks. Let's count them, and put them away!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "block-square",
+      "n": 4,
+      "x0": 0.32,
+      "dx": 0.12,
+      "y": 0.787,
+      "s": 0.42
+     },
+     "sfx": "drum"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four blocks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many blocks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Can you stomp four times? One, two, three, four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Which one is round?"
+    },
+    {
+     "show": "block-square",
+     "id": "g0",
+     "x": 0.32,
+     "y": 0.796,
+     "s": 0.6
+    },
+    {
+     "show": "block-circle",
+     "id": "g1",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.6
+    },
+    {
+     "show": "block-star",
+     "id": "g2",
+     "x": 0.68,
+     "y": 0.796,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now a shape game! Which one is round, like a ball?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g1"
+    },
+    {
+     "title": "The circle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The circle! It's round! It can roll!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Which one is a star?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which one is a star?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g2"
+    },
+    {
+     "title": "The star!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The star! It has five points! Twinkle, twinkle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "toycar",
+     "id": "k0",
+     "x": 0.32,
+     "y": 0.792,
+     "s": 0.6
+    },
+    {
+     "show": "rubberduck",
+     "id": "k1",
+     "x": 0.5,
+     "y": 0.778,
+     "s": 0.48
+    },
+    {
+     "show": "ball-blue",
+     "id": "k2",
+     "x": 0.68,
+     "y": 0.796,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the toy car, the duck and the ball."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k2"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k2"
+    },
+    {
+     "pulse": "k2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The blue ball! Did you remember? Boing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tidy-up moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's tidy up!"
+    ],
+    [
+     "narrator",
+     "Bend down, and pick up a toy!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Walk to the box, step, step, step!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Drop it in! Plop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wipe your hands, all done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tidy-up song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "bin-red",
+     "id": "binred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-blue",
+     "id": "binblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-yellow",
+     "id": "binyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "toycar",
+     "id": "fi0",
+     "x": 0.255,
+     "y": 0.729,
+     "s": 0.33
+    },
+    {
+     "show": "ball-blue",
+     "id": "fi1",
+     "x": 0.415,
+     "y": 0.734,
+     "s": 0.275
+    },
+    {
+     "show": "block-star",
+     "id": "fi2",
+     "x": 0.575,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "block-square",
+     "id": "fi3",
+     "x": 0.28500000000000003,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "rubberduck",
+     "id": "fi4",
+     "x": 0.605,
+     "y": 0.728,
+     "s": 0.22
+    },
+    {
+     "show": "block-circle",
+     "id": "fi5",
+     "x": 0.445,
+     "y": 0.734,
+     "s": 0.286
+    },
+    {
+     "show": "binfront-red",
+     "id": "ffred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-blue",
+     "id": "ffblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-yellow",
+     "id": "ffyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the tidy-up song!"
+    ],
+    [
+     "narrator",
+     "Red in red and blue in blue,"
+    ],
+    [
+     "narrator",
+     "Yellow in yellow, I can do!"
+    ],
+    [
+     "narrator",
+     "Pick it up and put it away,"
+    ],
+    [
+     "narrator",
+     "Tidy room, now let's play!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "binblue"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Red in red and blue in blue,"
+    ],
+    [
+     "narrator",
+     "Yellow in yellow, I can do!"
+    ],
+    [
+     "narrator",
+     "Pick it up and put it away,"
+    ],
+    [
+     "narrator",
+     "Tidy room, now let's play!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we tidy up today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toycar",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.757,
+     "s": 0.9
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A toy car! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "ball-blue",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.8
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A ball! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "block-star",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.768,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A star block! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "rubberduck",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A duck! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "bin-red",
+     "id": "binred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-blue",
+     "id": "binblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "bin-yellow",
+     "id": "binyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "toycar",
+     "id": "fi0",
+     "x": 0.255,
+     "y": 0.729,
+     "s": 0.33
+    },
+    {
+     "show": "ball-blue",
+     "id": "fi1",
+     "x": 0.415,
+     "y": 0.734,
+     "s": 0.275
+    },
+    {
+     "show": "block-star",
+     "id": "fi2",
+     "x": 0.575,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "block-square",
+     "id": "fi3",
+     "x": 0.28500000000000003,
+     "y": 0.734,
+     "s": 0.303
+    },
+    {
+     "show": "rubberduck",
+     "id": "fi4",
+     "x": 0.605,
+     "y": 0.728,
+     "s": 0.22
+    },
+    {
+     "show": "block-circle",
+     "id": "fi5",
+     "x": 0.445,
+     "y": 0.734,
+     "s": 0.286
+    },
+    {
+     "show": "binfront-red",
+     "id": "ffred",
+     "x": 0.27,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-blue",
+     "id": "ffblue",
+     "x": 0.43,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "show": "binfront-yellow",
+     "id": "ffyellow",
+     "x": 0.59,
+     "y": 0.796,
+     "s": 0.42
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I sorted all my toys by color! Red, blue, and yellow!"
+    ],
+    [
+     "mama",
+     "You did it all by yourself. Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "Can you tidy up one toy at your home today?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we blow bubbles and fly a kite! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
