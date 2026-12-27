@@ -6,8 +6,8 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Bubbles and kite (teased at the end of ep 23): a windy day in the yard
-2. Put on my shoes: left and right, velcro and laces (daily routine)
+1. Put on my shoes (teased at the end of ep 24): left and right, velcro and laces (daily routine)
+2. Picnic in the park: a blanket, sandwiches and fruit; sharing and washing hands
 
 ## Doodle Town (`series/`)
 1. Cardboard box castle (teased at the end of ep 10): a box becomes a castle, car or rocket; imagination
@@ -59,3 +59,4 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)
 - Songs: song-11 The Vehicle Sounds Song, road scene, next after the Doodle Dance (2026-12-26)
+- Mama & Milo: home-24 Bubbles and kite (2026-12-27)
