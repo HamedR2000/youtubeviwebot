@@ -1,0 +1,1843 @@
+{
+ "id": "home-25-who-says-that",
+ "title": "Who Says That?",
+ "emoji": "🐮",
+ "episode": 25,
+ "series": "Mama & Milo",
+ "skill": "Animal Sounds Guessing Game for Kids",
+ "blurb": "A sound comes from the magic box... who says that? Milo and Mama play a listening game with real animal sounds: the cow, duck, pig, sheep, dog, cat, horse and rooster on the farm, then the lion, elephant and monkey at the zoo.",
+ "learn": [
+  "animal sounds (real recordings)",
+  "farm and zoo animal names",
+  "listening carefully",
+  "loud and quiet",
+  "counting to 3",
+  "memory"
+ ],
+ "hashtags": [
+  "animalsounds",
+  "guessinggame",
+  "farmanimals"
+ ],
+ "grownups": "play the guessing game at home: make an animal sound and let your child guess, then swap.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "hb",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shh... listen!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "What was that? Who is in the box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "A sound game!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "b0",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, let's play a listening game! An animal is hiding in the magic box."
+    ],
+    [
+     "mama",
+     "Listen to the sound, and guess who it is!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Put your hand by your ear and listen!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q0"
+    },
+    {
+     "show": "animal-cow",
+     "id": "a0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a0"
+    },
+    {
+     "title": "The cow!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the cow! The cow says moo!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Moo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Quack! Quack!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q1"
+    },
+    {
+     "show": "animal-duck",
+     "id": "a1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a1"
+    },
+    {
+     "title": "The duck!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the duck! The duck says quack!"
+    ],
+    [
+     "animal",
+     "Quack! Quack!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Quack!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Oink! Oink!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q2"
+    },
+    {
+     "show": "animal-pig",
+     "id": "a2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a2"
+    },
+    {
+     "title": "The pig!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the pig! The pig says oink!"
+    ],
+    [
+     "animal",
+     "Oink! Oink!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Oink!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q3",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Baa! Baa!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q3"
+    },
+    {
+     "show": "animal-sheep",
+     "id": "a3",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a3"
+    },
+    {
+     "title": "The sheep!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the sheep! The sheep says baa!"
+    ],
+    [
+     "animal",
+     "Baa! Baa!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Baa!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Animal song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ]
+   ],
+   "min": 7
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q4",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Woof! Woof!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q4"
+    },
+    {
+     "show": "animal-dog",
+     "id": "a4",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a4"
+    },
+    {
+     "title": "The dog!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the dog! The dog says woof!"
+    ],
+    [
+     "animal",
+     "Woof! Woof!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Woof!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q5",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Meow! Meow!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q5"
+    },
+    {
+     "show": "animal-cat",
+     "id": "a5",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a5"
+    },
+    {
+     "title": "The cat!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the cat! The cat says meow!"
+    ],
+    [
+     "animal",
+     "Meow! Meow!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Meow!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q6",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Neigh!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q6"
+    },
+    {
+     "show": "animal-horse",
+     "id": "a6",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a6"
+    },
+    {
+     "title": "The horse!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the horse! The horse says neigh!"
+    ],
+    [
+     "animal",
+     "Neigh!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Neigh!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q7",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Cock-a-doodle-doo!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q7"
+    },
+    {
+     "show": "animal-rooster",
+     "id": "a7",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a7"
+    },
+    {
+     "title": "The rooster!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the rooster! The rooster says cock-a-doodle-doo!"
+    ],
+    [
+     "animal",
+     "Cock-a-doodle-doo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Cock-a-doodle-doo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "How many?"
+    },
+    {
+     "count": {
+      "id": "cd",
+      "art": "animal-duck",
+      "n": 3,
+      "x0": 0.36,
+      "dx": 0.14,
+      "y": 0.74,
+      "s": 0.45
+     },
+     "sfx": "duck"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Count the ducks with me!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Three ducks! Quack, quack, quack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "title": "Wild animals!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now let's go to the zoo! The wild animals want to play too!"
+    ],
+    [
+     "milo",
+     "I'm ready! I'm listening!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q8",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Roar!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q8"
+    },
+    {
+     "show": "animal-lion",
+     "id": "a8",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a8"
+    },
+    {
+     "title": "The lion!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the lion! The lion says roar!"
+    ],
+    [
+     "animal",
+     "Roar!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Roar!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q9",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Pawoo!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q9"
+    },
+    {
+     "show": "animal-elephant",
+     "id": "a9",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a9"
+    },
+    {
+     "title": "The elephant!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the elephant! The elephant trumpets!"
+    ],
+    [
+     "animal",
+     "Pawoo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Pawoo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q10",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Ooh ooh, ah ah!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q10"
+    },
+    {
+     "show": "animal-monkey",
+     "id": "a10",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a10"
+    },
+    {
+     "title": "The monkey!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the monkey! The monkey says ooh ooh, ah ah!"
+    ],
+    [
+     "animal",
+     "Ooh ooh, ah ah!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Ooh ooh, ah ah!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who is loud?"
+    },
+    {
+     "show": "animal-lion",
+     "id": "l0",
+     "x": 0.35,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "show": "animal-cat",
+     "id": "l1",
+     "x": 0.65,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which animal is loud? The lion or the cat?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "l0"
+    },
+    {
+     "title": "The lion is loud!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Roar!"
+    ],
+    [
+     "narrator",
+     "The lion is loud! The cat is quiet. Meow..."
+    ],
+    [
+     "narrator",
+     "Can you roar loud like a lion? Now meow quietly like a cat!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "show": "animal-cow",
+     "id": "k0",
+     "x": 0.32,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "show": "animal-pig",
+     "id": "k1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "show": "animal-sheep",
+     "id": "k2",
+     "x": 0.68,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game! Look: the cow, the pig and the sheep."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k1"
+    },
+    {
+     "title": "Who is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "Who is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k1"
+    },
+    {
+     "pulse": "k1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The pig! Oink, oink! Great remembering!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Animal moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's move like the animals!"
+    ],
+    [
+     "narrator",
+     "Waddle like a duck! Quack, quack!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Gallop like a horse! Neigh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stomp like an elephant! Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Jump like a monkey! Ooh ooh, ah ah!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Animal song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "animal-cow",
+     "id": "sg0",
+     "x": 0.36,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-duck",
+     "id": "sg1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "show": "animal-dog",
+     "id": "sg2",
+     "x": 0.64,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the animal song!"
+    ],
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ],
+    [
+     "narrator",
+     "Moo and quack and woof and neigh,"
+    ],
+    [
+     "narrator",
+     "Animal sounds every day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ],
+    [
+     "narrator",
+     "Moo and quack and woof and neigh,"
+    ],
+    [
+     "narrator",
+     "Animal sounds every day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Last one!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "qz",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "One last sound! Listen carefully!"
+    ],
+    [
+     "animal",
+     "Ribbit! Ribbit!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "qz"
+    },
+    {
+     "show": "animal-frog",
+     "id": "fz",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "fz"
+    },
+    {
+     "title": "The frog!"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the frog! Ribbit, ribbit! Hop, hop, hop!"
+    ],
+    [
+     "animal",
+     "Ribbit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "animal-cow",
+     "id": "e0",
+     "x": 0.36,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-pig",
+     "id": "e1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-sheep",
+     "id": "e2",
+     "x": 0.64,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I guessed all the animals, just by listening!"
+    ],
+    [
+     "mama",
+     "You have great ears, Milo! And so do you, friends!"
+    ],
+    [
+     "narrator",
+     "Which animal sound do you like best? Make it now!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, I put on my shoes all by myself! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
