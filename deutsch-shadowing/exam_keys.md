@@ -23,3 +23,6 @@
 
 ## Exam 12 — 2026-12-20 (sessions 85–91)
 1c 2a 3d 4b 5a 6c 7d 8b 9c 10a 11b 12d 13a 14c 15b 16d 17a 18c 19d 20b
+
+## Exam 13 — 2026-12-27 (sessions 92–94; daily lessons paused after 94)
+1d 2b 3a 4c 5b 6d 7a 8c 9d 10a 11c 12b 13d 14a 15c 16b 17a 18d 19b 20c
