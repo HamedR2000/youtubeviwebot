@@ -228,6 +228,12 @@ const EXTRA_ART = {
     front: [['circle', { r: 26, fill: '#FFFFFF', ...O }]], face: null },
   leaf: { back: [], fill: [['path', { d: 'M -150 60 Q -120 -140 150 -90 Q 120 110 -150 60 Z', fill: '#FF9F1C', ...O }]],
     front: [['path', { d: 'M -170 75 Q 0 0 130 -80', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 9, 'stroke-linecap': 'round' }]], face: null },
+  // ---- who says that? (Mama & Milo ep 25): a mystery box with a big question mark; the animal hides inside until the child guesses ----
+  mysterybox: { back: [['path', { d: 'M -260 -150 L -150 -250 L 150 -250 L 260 -150 Z', fill: '#C9A7FF', ...O }]],
+    fill: [['rect', { x: -260, y: -150, width: 520, height: 400, rx: 26, fill: '#9B5DE5', ...O }]],
+    front: [['rect', { x: -40, y: -150, width: 80, height: 400, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 10 }],
+      ['circle', { cx: 0, cy: 50, r: 120, fill: '#FFFFFF', ...O }], ['text', { x: 0, y: 105, 'text-anchor': 'middle', 'font-size': 170, fill: '#FF6FA8' }, '?'],
+      ...[[-200, -200], [200, -200]].map(([cx, cy]) => ['path', { d: `M ${cx} ${cy - 40} l 12 28 l 30 3 l -23 20 l 7 30 l -26 -16 l -26 16 l 7 -30 l -23 -20 l 30 -3 Z`, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 6 }])], face: null },
   // ---- North Pole (trip 13) ----
   polarbear: { back: [...[-1, 1].map(k => ['circle', { cx: k * 90, cy: -290, r: 42, fill: '#FFF6E6', ...O }])],
     fill: [['ellipse', { cx: 0, cy: 90, rx: 200, ry: 170, fill: '#FFF6E6', ...O }], ...[-1, 1].map(k => ['ellipse', { cx: k * 110, cy: 245, rx: 70, ry: 40, fill: '#F7EBD5', ...O }]), ['circle', { cx: 0, cy: -190, r: 130, fill: '#FFF6E6', ...O }]],
