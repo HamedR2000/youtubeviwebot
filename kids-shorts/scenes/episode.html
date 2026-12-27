@@ -234,6 +234,32 @@ const EXTRA_ART = {
     front: [['rect', { x: -40, y: -150, width: 80, height: 400, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 10 }],
       ['circle', { cx: 0, cy: 50, r: 120, fill: '#FFFFFF', ...O }], ['text', { x: 0, y: 105, 'text-anchor': 'middle', 'font-size': 170, fill: '#FF6FA8' }, '?'],
       ...[[-200, -200], [200, -200]].map(([cx, cy]) => ['path', { d: `M ${cx} ${cy - 40} l 12 28 l 30 3 l -23 20 l 7 30 l -26 -16 l -26 16 l 7 -30 l -23 -20 l 30 -3 Z`, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 6 }])], face: null },
+  // ---- cardboard box (Doodle Town ep 11): one big box that becomes a castle, a car and a rocket; all stand on y = 200 (wheels: 262) ----
+  ...(() => {
+    const K = '#D9A066', KD = '#B98545';
+    const box = [['rect', { x: -260, y: -180, width: 520, height: 380, rx: 14, fill: K, ...O }]];
+    const tape = ['rect', { x: -40, y: -180, width: 80, height: 380, fill: '#E8C48C', opacity: 0.8 }];
+    const flaps = [['path', { d: 'M -260 -180 L -330 -260 L -40 -260 L 0 -180 Z', fill: KD, ...O }], ['path', { d: 'M 260 -180 L 330 -260 L 40 -260 L 0 -180 Z', fill: KD, ...O }]];
+    const tower = x => [['rect', { x: x - 80, y: -330, width: 160, height: 530, fill: K, ...O }],
+      ['path', { d: `M ${x - 80} -330 v -50 h 40 v 50 h 40 v -50 h 40 v 50 h 40 v -50`, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linejoin': 'round' }],
+      ['rect', { x: x - 25, y: -260, width: 50, height: 70, rx: 25, fill: '#3B2B4F' }]];
+    return {
+      cardbox: { back: flaps, fill: box, front: [tape, ['path', { d: 'M -200 120 h 60 M 140 120 h 60', stroke: KD, 'stroke-width': 10, 'stroke-linecap': 'round' }]], face: null },
+      boxcastle: { back: [...tower(-280), ...tower(280), ['path', { d: 'M 280 -380 V -520 L 380 -490 L 280 -460', fill: '#FF6B6B', stroke: '#3B2B4F', 'stroke-width': 10, 'stroke-linejoin': 'round' }]],
+        fill: box, front: [['path', { d: 'M -260 -180 v -50 h 52 v 50 h 52 v -50 h 52 v 50 h 52 v -50 h 52 v 50 h 52 v -50 h 52 v 50 h 52 v -50 h 52 v 50 h 52 v -50', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linejoin': 'round' }],
+          ['path', { d: 'M -80 200 V 20 A 80 80 0 0 1 80 20 V 200 Z', fill: '#8F6440', stroke: '#3B2B4F', 'stroke-width': 12 }],
+          ...[-1, 1].map(k => ['path', { d: `M ${k * 170} -70 l 22 44 l 48 6 l -36 32 l 10 48 l -44 -24 l -44 24 l 10 -48 l -36 -32 l 48 -6 Z`, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }])], face: null },
+      boxcar: { back: [], fill: [['rect', { x: -300, y: -60, width: 600, height: 230, rx: 30, fill: K, ...O }]],
+        front: [['path', { d: 'M -160 -60 L -110 -200 L 120 -200 L 180 -60 Z', fill: '#BDE8FF', ...O }], ['path', { d: 'M 0 -200 V -60', stroke: '#3B2B4F', 'stroke-width': 12 }],
+          ...[-190, 190].flatMap(x => [['circle', { cx: x, cy: 170, r: 92, fill: '#FFFFFF', ...O }], ['circle', { cx: x, cy: 170, r: 36, fill: '#FF6B6B', stroke: '#3B2B4F', 'stroke-width': 8 }]]),
+          ['circle', { cx: 270, cy: 10, r: 26, fill: '#FFD23F', stroke: '#3B2B4F', 'stroke-width': 8 }]], face: null },
+      boxrocket: { back: [...[-1, 1].map(k => ['path', { d: `M ${k * 160} 60 L ${k * 290} 210 L ${k * 160} 200 Z`, fill: '#FF6B6B', ...O }])],
+        fill: [['rect', { x: -160, y: -320, width: 320, height: 520, rx: 12, fill: K, ...O }]],
+        front: [['path', { d: 'M -175 -320 L 0 -540 L 175 -320 Z', fill: '#FF6B6B', ...O }], ['circle', { cx: 0, cy: -150, r: 80, fill: '#BDE8FF', stroke: '#3B2B4F', 'stroke-width': 14 }],
+          ['path', { d: 'M -100 60 h 200 M -100 110 h 200', stroke: KD, 'stroke-width': 12, 'stroke-linecap': 'round' }]], face: null },
+      boxflame: { back: [], fill: [['path', { d: 'M -110 0 Q -90 160 0 260 Q 90 160 110 0 Z', fill: '#FF9F1C', ...O }]], front: [['path', { d: 'M -55 0 Q -45 100 0 170 Q 45 100 55 0 Z', fill: '#FFD23F' }]], face: null },
+    };
+  })(),
   // ---- North Pole (trip 13) ----
   polarbear: { back: [...[-1, 1].map(k => ['circle', { cx: k * 90, cy: -290, r: 42, fill: '#FFF6E6', ...O }])],
     fill: [['ellipse', { cx: 0, cy: 90, rx: 200, ry: 170, fill: '#FFF6E6', ...O }], ...[-1, 1].map(k => ['ellipse', { cx: k * 110, cy: 245, rx: 70, ry: 40, fill: '#F7EBD5', ...O }]), ['circle', { cx: 0, cy: -190, r: 130, fill: '#FFF6E6', ...O }]],
