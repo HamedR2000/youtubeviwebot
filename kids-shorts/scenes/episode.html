@@ -75,6 +75,8 @@
   <g id="bgArctic"></g>
   <g id="bgArcticPlain"></g>
   <g id="bgArcticNight"></g>
+  <g id="bgJungle"></g>
+  <g id="bgJunglePlain"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -330,6 +332,25 @@ const EXTRA_ART = {
       ...[-300, -150, 0, 150, 300].map(x => ['rect', { x: x - 30, y: 170, width: 60, height: 60, rx: 8, fill: '#7FD3FF', stroke: '#3B2B4F', 'stroke-width': 7 }])], face: null },
   boomerang: { back: [], fill: [['path', { d: 'M -300 -90 Q -20 -40 0 120 Q 20 -40 300 -90 Q 320 -40 290 -20 Q 40 0 0 200 Q -40 0 -290 -20 Q -320 -40 -300 -90 Z', fill: '#E07A3C', ...O }]],
     front: [...[[-220, -45], [-140, -30], [-60, 0], [60, 0], [140, -30], [220, -45], [0, 110]].map(([cx, cy], i) => ['circle', { cx, cy, r: 13, fill: ['#FFFFFF', '#FFD23F'][i % 2] }])], face: { y: 50, s: 0.32 } },
+  // ---- rainforest (trip 14) ----
+  parrot: { back: [['path', { d: 'M -40 150 L -90 360 L 0 330 L 50 360 L 30 150 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M -20 170 L -40 330 L 10 310 Z', fill: '#FFD23F' }]],
+    fill: [['ellipse', { cx: 0, cy: 40, rx: 150, ry: 190, fill: '#E63946', ...O }], ['circle', { cx: 0, cy: -170, r: 130, fill: '#E63946', ...O }]],
+    front: [...[-1, 1].map(k => ['path', { d: `M ${k * 110} -40 Q ${k * 210} 60 ${k * 150} 200 Q ${k * 90} 120 ${k * 80} 20 Z`, fill: '#FFD23F', ...O }]),
+      ...[-1, 1].map(k => ['path', { d: `M ${k * 150} 200 Q ${k * 120} 120 ${k * 100} 60 L ${k * 130} 150 Z`, fill: '#4D96FF' }]),
+      ['ellipse', { cx: 0, cy: -200, rx: 70, ry: 55, fill: '#FFFFFF' }], ...[-1, 1].map(k => ['circle', { cx: k * 34, cy: -205, r: 20, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 34 + 6, cy: -212, r: 7, fill: '#FFFFFF' }]),
+      ['path', { d: 'M -38 -160 Q 0 -178 38 -160 Q 48 -120 10 -92 Q 18 -120 0 -132 Q -20 -132 -38 -160 Z', fill: '#FFD23F', ...O }], ['path', { d: 'M -22 -128 Q 0 -112 18 -122', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 6, 'stroke-linecap': 'round' }],
+      ...[-1, 1].map(k => ['path', { d: `M ${k * 40} 225 L ${k * 40} 260 M ${k * 40} 260 L ${k * 40 - 22} 278 M ${k * 40} 260 L ${k * 40 + 22} 278`, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10, 'stroke-linecap': 'round' }])], face: null },
+  sloth: { back: [['rect', { x: -380, y: -330, width: 760, height: 46, rx: 22, fill: '#8B5A3C', ...O }], ...[-1, 1].map(k => ['path', { d: `M ${k * 120} -60 Q ${k * 190} -200 ${k * 150} -300`, fill: 'none', stroke: '#A9744F', 'stroke-width': 56, 'stroke-linecap': 'round' }])],
+    fill: [['ellipse', { cx: 0, cy: 60, rx: 165, ry: 200, fill: '#A9744F', ...O }], ['circle', { cx: 0, cy: -120, r: 125, fill: '#A9744F', ...O }]],
+    front: [...[-1, 1].map(k => ['path', { d: `M ${k * 120} -60 Q ${k * 190} -200 ${k * 150} -300`, fill: 'none', stroke: '#A9744F', 'stroke-width': 42, 'stroke-linecap': 'round' }]),
+      ...[-1, 1].map(k => ['path', { d: `M ${k * 135} -300 q ${k * -12} -30 ${k * 10} -40 M ${k * 160} -300 q ${k * -6} -32 ${k * 18} -36`, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linecap': 'round' }]),
+      ['ellipse', { cx: 0, cy: -110, rx: 100, ry: 78, fill: '#F2DEC0' }], ...[-1, 1].map(k => ['ellipse', { cx: k * 45, cy: -120, rx: 36, ry: 22, fill: '#6B4428', transform: `rotate(${k * -15} ${k * 45} -120)` }]),
+      ...[-1, 1].map(k => ['circle', { cx: k * 45, cy: -120, r: 13, fill: '#3B2B4F' }]), ...[-1, 1].map(k => ['circle', { cx: k * 45 + 4, cy: -124, r: 5, fill: '#FFFFFF' }]),
+      ['ellipse', { cx: 0, cy: -85, rx: 16, ry: 11, fill: '#3B2B4F' }], ['path', { d: 'M -26 -60 Q 0 -40 26 -60', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 8, 'stroke-linecap': 'round' }],
+      ['ellipse', { cx: 0, cy: 90, rx: 95, ry: 120, fill: '#C49A6C' }], ...[-1, 1].map(k => ['ellipse', { cx: k * 100, cy: 250, rx: 60, ry: 36, fill: '#A9744F', ...O }])], face: null },
+  bigleaf: { back: [['path', { d: 'M 0 260 Q 10 120 0 40', fill: 'none', stroke: '#3D8442', 'stroke-width': 16, 'stroke-linecap': 'round' }]],
+    fill: [['path', { d: 'M 0 40 Q -230 -40 -150 -260 Q -60 -360 0 -300 Q 60 -360 150 -260 Q 230 -40 0 40 Z', fill: '#4CB944', ...O }]],
+    front: [['path', { d: 'M 0 30 V -290 M 0 -60 L -110 -150 M 0 -60 L 110 -150 M 0 -160 L -90 -230 M 0 -160 L 90 -230', fill: 'none', stroke: '#2F8A3A', 'stroke-width': 9, 'stroke-linecap': 'round' }]], face: null },
   // ---- animal yoga (Doodle Town ep 9) ----
   yogamat: { back: [], fill: [['rect', { x: -300, y: -50, width: 560, height: 96, rx: 30, fill: '#B07CF0', ...O }], ['circle', { cx: 250, cy: -40, r: 86, fill: '#9B5DE5', ...O }]],
     front: [['circle', { cx: 250, cy: -40, r: 46, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10 }], ['rect', { x: -270, y: -32, width: 400, height: 14, rx: 7, fill: '#FFFFFF', opacity: 0.45 }]], face: null },
@@ -1193,6 +1214,15 @@ function buildTown() {
     <rect x="0" y="800" width="${W}" height="280" fill="#D9824A"/><rect x="0" y="800" width="${W}" height="12" fill="#C06A36"/>
     ${Array.from({ length: 14 }, (_, i) => `<path d="M ${i * 150 + 30} ${880 + (i % 3) * 60} l 8 -24 l 8 24 l 8 -18" stroke="#B9A24A" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}`;
   $('bgAusPlain').innerHTML = $('bgAus').innerHTML.replace(/<g id="ausRock">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // rainforest (trip 14): tall trees, big leaves, hanging vines and a waterfall
+  $('bgJungle').innerHTML = `<rect width="${W}" height="${H}" fill="#BFEFD0"/><circle cx="1700" cy="150" r="80" fill="#FFF3B0"/>
+    <path d="M -20 660 Q 300 560 640 620 T 1300 600 T 1940 610 V 1080 H -20 Z" fill="#5FB86A" ${ol}/>
+    <g id="jungleFall"><path d="M 700 820 Q 690 520 760 400 Q 830 330 960 330 Q 1090 330 1160 400 Q 1230 520 1220 820 Z" fill="#8A9AA6" ${ol}/><path d="M 760 400 Q 830 330 960 330 Q 1090 330 1160 400 Q 1060 380 960 385 Q 860 380 760 400 Z" fill="#4CB944" ${ol}/><path d="M 880 380 Q 960 372 1040 380 L 1050 800 L 870 800 Z" fill="#8FDBFF" ${ol}/>${[905, 945, 985, 1020].map((x, k) => `<path d="M ${x} ${395 + k * 10} V 790" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.85"/>`).join('')}<ellipse cx="960" cy="808" rx="170" ry="30" fill="#8FDBFF" ${ol}/>${[[820, 780], [1100, 785], [960, 770]].map(([x, yy]) => `<circle cx="${x}" cy="${yy}" r="22" fill="#FFFFFF" opacity="0.9"/>`).join('')}</g>
+    ${[[120, 760], [470, 780], [1440, 780], [1800, 760]].map(([x, yy]) => `<rect x="${x - 22}" y="${yy - 520}" width="44" height="540" rx="14" fill="#8B5A3C" ${ol}/>${[[-110, -540, 130], [100, -560, 140], [0, -650, 150]].map(([dx, dy, r]) => `<circle cx="${x + dx}" cy="${yy + dy}" r="${r}" fill="#2F9E4F" ${ol}/>`).join('')}`).join('')}
+    ${[300, 640, 1270, 1620].map((x, i) => `<path d="M ${x} -10 Q ${x + 30} ${150 + i * 30} ${x - 10} ${300 + i * 40}" fill="none" stroke="#3FA34D" stroke-width="12" stroke-linecap="round"/>${[0.35, 0.7].map(t => `<ellipse cx="${x + 12}" cy="${(300 + i * 40) * t}" rx="26" ry="14" fill="#6BCB77" ${ol} transform="rotate(30 ${x + 12} ${(300 + i * 40) * t})"/>`).join('')}`).join('')}
+    <rect x="0" y="800" width="${W}" height="280" fill="#4E9A52"/><rect x="0" y="800" width="${W}" height="12" fill="#3D8442"/>
+    ${[[60, 930, -30], [330, 1010, 20], [1600, 1000, -20], [1870, 920, 30], [760, 1050, 10], [1180, 1050, -10]].map(([x, yy, r]) => `<ellipse cx="${x}" cy="${yy}" rx="120" ry="44" fill="#6BCB77" ${ol} transform="rotate(${r} ${x} ${yy})"/><path d="M ${x - 100} ${yy} H ${x + 100}" stroke="#3D8442" stroke-width="7" transform="rotate(${r} ${x} ${yy})"/>`).join('')}`;
+  $('bgJunglePlain').innerHTML = $('bgJungle').innerHTML.replace(/<g id="jungleFall">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // Paris without the far-away tower, for scenes that show the Eiffel Tower prop up close
   $('bgParisPlain').innerHTML = $('bgParis').innerHTML.replace(/<g id="parisTower"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // indoor swimming pool (Mama & Milo ep 15): tiled wall with windows, blue water with a ladder and floats, lifeguard chair, wet tiled deck
@@ -1380,7 +1410,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop', arctic: 'bgArctic', arcticplain: 'bgArcticPlain', arcticnight: 'bgArcticNight' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop', arctic: 'bgArctic', arcticplain: 'bgArcticPlain', arcticnight: 'bgArcticNight', jungle: 'bgJungle', jungleplain: 'bgJunglePlain' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle

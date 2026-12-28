@@ -14,8 +14,17 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 2. Take turns on the swing: two friends want the same swing; patience and kind words
 
 ## Trips (`trips/`)
-1. Rainforest: monkey, parrot, frog
-2. Airport and airplane
+1. Airport and airplane (teased at the end of trip 14): check-in, suitcase, pilot, take-off
+2. African safari: lion, giraffe, zebra, elephant
+3. Japan: cherry blossoms, Mount Fuji, sushi, bowing hello
+4. India: elephants, peacocks, colorful kites, the Taj Mahal
+5. Mexico: cacti, piñatas, maracas, the words hola and gracias
+6. Italy: pizza, gondolas in Venice, the leaning tower
+7. Canada forest: moose, beaver, maple leaves, a lake
+8. Aquarium: fish, jellyfish, octopus, a big glass tank
+9. Mountain train ride: tunnels, bridges, goats, snowy tops
+10. Orchard: apple trees, picking fruit, baskets, counting apples
+11. Science museum: magnets, bubbles, planets, a big skeleton
 
 ## Songs (`songs/`, chant only, never sung)
 1. My Red Ball
@@ -56,6 +65,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Doodle Town: town-10 The lost cat (2026-12-24)
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
+- Trips: trip-14 Rainforest: monkey, parrot, frog, sloth, rainforest background with a waterfall (2026-12-28)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)
 - Songs: song-11 The Vehicle Sounds Song, road scene, next after the Doodle Dance (2026-12-26)
