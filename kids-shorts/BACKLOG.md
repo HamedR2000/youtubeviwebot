@@ -1,11 +1,15 @@
 # Story backlog
 
+Since 2026-12-28 (owner's choice) every new long episode runs 12-15 minutes (parents leave one video playing):
+one new long episode a day, rotating Mama & Milo -> trip -> Doodle Town. Write each script for ~12.5 minutes of audio
+(about 3x the old length: three stories in one, or more items per trip). Songs are out of the auto rotation.
+
 Scripts still to write, in order. Write the next one of a kind when that kind runs low
 (keep at least 2 unused of each: Mama & Milo, trips, songs, Doodle Town). Take items from the
 top; strike them out (move them to "Done") once the script is merged. Ideas approved by the
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
-## Mama & Milo (`home/`, one a day)
+## Mama & Milo (`home/`)
 1. Put on my shoes (teased at the end of ep 26): left and right, velcro and laces (daily routine)
 2. Nap time: a calm routine, a story and a cuddly toy
 
@@ -65,6 +69,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Doodle Town: town-10 The lost cat (2026-12-24)
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
+- Mama & Milo: home-24 Animal Sounds, First Words & Bubbles = the old ep 25 + 26 + 24 scripts joined into one 12-minute episode (2026-12-28)
 - Trips: trip-14 Rainforest: monkey, parrot, frog, sloth, rainforest background with a waterfall (2026-12-28)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)

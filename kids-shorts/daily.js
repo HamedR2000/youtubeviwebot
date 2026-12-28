@@ -587,11 +587,15 @@ function metadata(t) {
     console.log(`[short] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: 'short-' + ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), long: false, fullOf: ep.id, ...episodeShortMetadata(ep, tl.sounds, kind) });
   }
+  // long episodes should run 12-15 minutes (owner's choice: parents leave one video playing)
+  const tooShort = (tag, id, d) => { if (d < 720 || d > 890) console.log(`[${tag}] WARNING ${id} is ${(d / 60).toFixed(1)} min, outside 12-15 min`); };
   const lastOf = pre => Object.entries(used).filter(([k]) => k.startsWith(pre)).map(([, d]) => d).sort().pop() || '';
   // used on this same date counts as free, so a re-render of today (e.g. after a fix) makes the same video again
   const usedBefore = k => used[k] && String(used[k]).slice(0, 10) !== DATE;
   const unusedIn = (dir, pre) => fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json') && !usedBefore(pre + JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).id)).sort() : [];
-  const kinds = [['song', 'song:', 'songs'], ['trip', 'trip:', 'trips'], ['series', 'series:', 'series']]
+  // since 2026-12-28 (owner's choice): ONE new long episode a day, 12-15 minutes, rotating Mama & Milo -> trip -> Doodle Town.
+  // Songs are too short for that, so they are no longer in the auto rotation (make one with an explicit --songs N).
+  const kinds = [['home', 'home:', 'home'], ['trip', 'trip:', 'trips'], ['series', 'series:', 'series']]
     .filter(([k]) => k !== 'series' || today >= SERIES_START)
     .map(([k, pre, dir]) => ({ k, last: lastOf(pre).slice(0, 10), left: unusedIn(path.join(__dirname, dir), pre).length }));
   const madeToday = kinds.some(x => x.last === today);
@@ -609,7 +613,7 @@ function metadata(t) {
     fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
     withOutro(mp4, 'landscape');
     await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
-    console.log(`[trip] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    tooShort('trip', ep.id, tl.duration); console.log(`[trip] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...tripMetadata(ep, tl.sounds) });
     used['trip:' + ep.id] = DATE;
     try { await episodeShort(path.join(tripDir, next), ep, 'trip'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
@@ -685,14 +689,14 @@ function metadata(t) {
     fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
     withOutro(mp4, 'landscape');
     await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
-    console.log(`[series] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    tooShort('series', ep.id, tl.duration); console.log(`[series] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...seriesMetadata(ep, tl.sounds) });
     used['series:' + ep.id] = DATE;
     try { await episodeShort(path.join(seriesDir, next), ep, 'series'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
   }
-  // Mama & Milo (every day, on top of the rotation): ~7-minute episodes about home and the world outside
+  // Mama & Milo (in the long-video rotation): episodes about home and the world outside
   const HOME = flag('--home', '0'), homeDir = path.join(__dirname, 'home');
-  const homeDue = HOME === 'auto' ? 1 : Number(HOME) || 0;
+  const homeDue = HOME === 'auto' ? (autoKind === 'home' ? 1 : 0) : Number(HOME) || 0;
   for (let k = 0; k < homeDue; k++) {
     const next = unusedIn(homeDir, 'home:')[0];
     if (!next) { console.log('[home] no unused Mama & Milo episode left — write a new one in home/'); break; }
@@ -704,7 +708,7 @@ function metadata(t) {
     fs.rmSync(mp4.replace(/\.mp4$/, '') + '.work', { recursive: true, force: true });
     withOutro(mp4, 'landscape');
     await renderThumbnail(ep, mp4.replace(/\.mp4$/, '.jpg'), browser);
-    console.log(`[home] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
+    tooShort('home', ep.id, tl.duration); console.log(`[home] ${ep.id} ${tl.duration.toFixed(0)}s (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
     batch.push({ id: ep.id, file: path.basename(mp4), captions: path.basename(mp4).replace(/\.mp4$/, '.srt'), thumbnail: path.basename(mp4).replace(/\.mp4$/, '.jpg'), long: true, ...homeMetadata(ep, tl.sounds) });
     used['home:' + ep.id] = DATE;
     try { await episodeShort(path.join(homeDir, next), ep, 'home'); } catch (e) { console.log('[short] failed, the long video is kept:', e.message); }
