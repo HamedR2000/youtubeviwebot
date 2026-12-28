@@ -1,0 +1,4737 @@
+{
+ "id": "home-24-animal-sounds-first-words",
+ "title": "Animal Sounds, First Words & Bubbles!",
+ "emoji": "🐮",
+ "episode": 24,
+ "series": "Mama & Milo",
+ "skill": "Animal Sounds Game, First Words & Windy Day Play for Toddlers",
+ "blurb": "Three stories in one long video! First, a sound comes from the magic box... who says that? Milo guesses real animal sounds on the farm and at the zoo. Then Milo learns his first words with Mama: toys, food, clothes and animals, said slowly so your toddler can repeat them. Last, it's a windy day: they blow a giant bubble and fly a kite high in the sky.",
+ "learn": [
+  "animal sounds (real recordings)",
+  "farm and zoo animal names",
+  "14 first words",
+  "listening and repeating",
+  "what wind is",
+  "blowing gently (breathing)",
+  "counting to 5",
+  "big and small"
+ ],
+ "hashtags": [
+  "animalsounds",
+  "firstwords",
+  "toddlerlearning"
+ ],
+ "grownups": "play the guessing game at home with animal sounds, pause the video so your toddler can say each word, and blow bubbles together with a slow, gentle breath.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "hb",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shh... listen!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "What was that? Who is in the box?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "A sound game!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "b0",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, let's play a listening game! An animal is hiding in the magic box."
+    ],
+    [
+     "mama",
+     "Listen to the sound, and guess who it is!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Put your hand by your ear and listen!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q0"
+    },
+    {
+     "show": "animal-cow",
+     "id": "a0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a0"
+    },
+    {
+     "title": "The cow!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the cow! The cow says moo!"
+    ],
+    [
+     "animal",
+     "Moo! Moo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Moo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Quack! Quack!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q1"
+    },
+    {
+     "show": "animal-duck",
+     "id": "a1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a1"
+    },
+    {
+     "title": "The duck!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the duck! The duck says quack!"
+    ],
+    [
+     "animal",
+     "Quack! Quack!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Quack!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Oink! Oink!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q2"
+    },
+    {
+     "show": "animal-pig",
+     "id": "a2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a2"
+    },
+    {
+     "title": "The pig!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the pig! The pig says oink!"
+    ],
+    [
+     "animal",
+     "Oink! Oink!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Oink!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q3",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Baa! Baa!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q3"
+    },
+    {
+     "show": "animal-sheep",
+     "id": "a3",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a3"
+    },
+    {
+     "title": "The sheep!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the sheep! The sheep says baa!"
+    ],
+    [
+     "animal",
+     "Baa! Baa!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Baa!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Animal song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ]
+   ],
+   "min": 7
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q4",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Woof! Woof!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q4"
+    },
+    {
+     "show": "animal-dog",
+     "id": "a4",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a4"
+    },
+    {
+     "title": "The dog!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the dog! The dog says woof!"
+    ],
+    [
+     "animal",
+     "Woof! Woof!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Woof!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q5",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Meow! Meow!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q5"
+    },
+    {
+     "show": "animal-cat",
+     "id": "a5",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a5"
+    },
+    {
+     "title": "The cat!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the cat! The cat says meow!"
+    ],
+    [
+     "animal",
+     "Meow! Meow!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Meow!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q6",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Neigh!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q6"
+    },
+    {
+     "show": "animal-horse",
+     "id": "a6",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a6"
+    },
+    {
+     "title": "The horse!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the horse! The horse says neigh!"
+    ],
+    [
+     "animal",
+     "Neigh!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Neigh!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q7",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Cock-a-doodle-doo!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q7"
+    },
+    {
+     "show": "animal-rooster",
+     "id": "a7",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a7"
+    },
+    {
+     "title": "The rooster!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the rooster! The rooster says cock-a-doodle-doo!"
+    ],
+    [
+     "animal",
+     "Cock-a-doodle-doo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Cock-a-doodle-doo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "How many?"
+    },
+    {
+     "count": {
+      "id": "cd",
+      "art": "animal-duck",
+      "n": 3,
+      "x0": 0.36,
+      "dx": 0.14,
+      "y": 0.74,
+      "s": 0.45
+     },
+     "sfx": "duck"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Count the ducks with me!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Three ducks! Quack, quack, quack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "title": "Wild animals!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now let's go to the zoo! The wild animals want to play too!"
+    ],
+    [
+     "milo",
+     "I'm ready! I'm listening!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q8",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Roar!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q8"
+    },
+    {
+     "show": "animal-lion",
+     "id": "a8",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a8"
+    },
+    {
+     "title": "The lion!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the lion! The lion says roar!"
+    ],
+    [
+     "animal",
+     "Roar!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Roar!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q9",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Pawoo!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q9"
+    },
+    {
+     "show": "animal-elephant",
+     "id": "a9",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a9"
+    },
+    {
+     "title": "The elephant!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the elephant! The elephant trumpets!"
+    ],
+    [
+     "animal",
+     "Pawoo!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Pawoo!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "zoo"
+    },
+    {
+     "show": "mysterybox",
+     "id": "q10",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen!"
+    ],
+    [
+     "animal",
+     "Ooh ooh, ah ah!",
+     "? ? ?"
+    ],
+    [
+     "milo",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "q10"
+    },
+    {
+     "show": "animal-monkey",
+     "id": "a10",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "a10"
+    },
+    {
+     "title": "The monkey!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "confetti": 2
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the monkey! The monkey says ooh ooh, ah ah!"
+    ],
+    [
+     "animal",
+     "Ooh ooh, ah ah!"
+    ],
+    [
+     "narrator",
+     "Can you say it too? Ooh ooh, ah ah!"
+    ],
+    [
+     "pause",
+     "1.2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Who is loud?"
+    },
+    {
+     "show": "animal-lion",
+     "id": "l0",
+     "x": 0.35,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "show": "animal-cat",
+     "id": "l1",
+     "x": 0.65,
+     "y": 0.74,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which animal is loud? The lion or the cat?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "l0"
+    },
+    {
+     "title": "The lion is loud!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "animal",
+     "Roar!"
+    ],
+    [
+     "narrator",
+     "The lion is loud! The cat is quiet. Meow..."
+    ],
+    [
+     "narrator",
+     "Can you roar loud like a lion? Now meow quietly like a cat!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "show": "animal-cow",
+     "id": "k0",
+     "x": 0.32,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "show": "animal-pig",
+     "id": "k1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "show": "animal-sheep",
+     "id": "k2",
+     "x": 0.68,
+     "y": 0.74,
+     "s": 0.5
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game! Look: the cow, the pig and the sheep."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k1"
+    },
+    {
+     "title": "Who is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "Who is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k1"
+    },
+    {
+     "pulse": "k1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The pig! Oink, oink! Great remembering!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Animal moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's move like the animals!"
+    ],
+    [
+     "narrator",
+     "Waddle like a duck! Quack, quack!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Gallop like a horse! Neigh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stomp like an elephant! Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Jump like a monkey! Ooh ooh, ah ah!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Animal song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "animal-cow",
+     "id": "sg0",
+     "x": 0.36,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-duck",
+     "id": "sg1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "show": "animal-dog",
+     "id": "sg2",
+     "x": 0.64,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the animal song!"
+    ],
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ],
+    [
+     "narrator",
+     "Moo and quack and woof and neigh,"
+    ],
+    [
+     "narrator",
+     "Animal sounds every day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Listen, listen, who can it be?"
+    ],
+    [
+     "narrator",
+     "Guess the sound, and then you'll see!"
+    ],
+    [
+     "narrator",
+     "Moo and quack and woof and neigh,"
+    ],
+    [
+     "narrator",
+     "Animal sounds every day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "Last one!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "qz",
+     "x": 0.5,
+     "y": 0.66,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "One last sound! Listen carefully!"
+    ],
+    [
+     "animal",
+     "Ribbit! Ribbit!",
+     "? ? ?"
+    ],
+    [
+     "narrator",
+     "Who says that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "qz"
+    },
+    {
+     "show": "animal-frog",
+     "id": "fz",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.6
+    },
+    {
+     "pulse": "fz"
+    },
+    {
+     "title": "The frog!"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's the frog! Ribbit, ribbit! Hop, hop, hop!"
+    ],
+    [
+     "animal",
+     "Ribbit!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "farm"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "animal-cow",
+     "id": "e0",
+     "x": 0.36,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-pig",
+     "id": "e1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "show": "animal-sheep",
+     "id": "e2",
+     "x": 0.64,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I guessed all the animals, just by listening!"
+    ],
+    [
+     "mama",
+     "You have great ears, Milo! And so do you, friends!"
+    ],
+    [
+     "narrator",
+     "Which animal sound do you like best? Make it now!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "mama",
+     "Now, Milo, let's learn some new words!"
+    ],
+    [
+     "milo",
+     "Yay! Words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "ball-blue",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.701,
+     "s": 1.439
+    },
+    {
+     "title": "Ball!"
+    },
+    {
+     "sfx": "boing"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Ball! Ball! Mama, I can say ball!"
+    ],
+    [
+     "narrator",
+     "Milo is learning new words! Can you learn them too?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "living"
+    },
+    {
+     "title": "First words!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Today we learn first words! Look at the picture, listen, and say it with me."
+    ],
+    [
+     "milo",
+     "Look, listen, and say it! I'm ready!"
+    ],
+    [
+     "narrator",
+     "Are you ready? Let's go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Toys!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's learn toy words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "ball-blue",
+     "id": "w1",
+     "x": 0.5,
+     "y": 0.683,
+     "s": 1.6
+    },
+    {
+     "title": "Ball!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "boing"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Ball."
+    ],
+    [
+     "narrator",
+     "Ball!"
+    ],
+    [
+     "mama",
+     "Can you say ball?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Ball! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "rubberduck",
+     "id": "w2",
+     "x": 0.5,
+     "y": 0.702,
+     "s": 0.951
+    },
+    {
+     "title": "Duck!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "duck"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Duck."
+    ],
+    [
+     "narrator",
+     "Duck!"
+    ],
+    [
+     "milo",
+     "Say it with me: duck!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Duck! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "teddy",
+     "id": "w3",
+     "x": 0.5,
+     "y": 0.674,
+     "s": 0.661
+    },
+    {
+     "title": "Teddy!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Teddy."
+    ],
+    [
+     "narrator",
+     "Teddy!"
+    ],
+    [
+     "mama",
+     "Can you say teddy?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Teddy! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toycar",
+     "id": "w4",
+     "x": 0.5,
+     "y": 0.692,
+     "s": 1.391
+    },
+    {
+     "title": "Car!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "car_horn"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Car."
+    ],
+    [
+     "narrator",
+     "Car!"
+    ],
+    [
+     "milo",
+     "Say it with me: car!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Car! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where is the duck?"
+    },
+    {
+     "show": "ball-blue",
+     "id": "q00",
+     "x": 0.33,
+     "y": 0.764,
+     "s": 0.871
+    },
+    {
+     "show": "rubberduck",
+     "id": "q01",
+     "x": 0.5,
+     "y": 0.789,
+     "s": 0.432
+    },
+    {
+     "show": "teddy",
+     "id": "q02",
+     "x": 0.67,
+     "y": 0.761,
+     "s": 0.354
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where is the duck? Can you point to the duck?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q01"
+    },
+    {
+     "title": "The duck!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "There it is! The duck! Great pointing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Food!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's learn food words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "apple",
+     "id": "w5",
+     "x": 0.5,
+     "y": 0.7,
+     "s": 0.903
+    },
+    {
+     "title": "Apple!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Apple."
+    ],
+    [
+     "narrator",
+     "Apple!"
+    ],
+    [
+     "mama",
+     "Can you say apple?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Apple! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "banana",
+     "id": "w6",
+     "x": 0.5,
+     "y": 0.692,
+     "s": 1.04
+    },
+    {
+     "title": "Banana!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Banana."
+    ],
+    [
+     "narrator",
+     "Banana!"
+    ],
+    [
+     "milo",
+     "Say it with me: banana!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Banana! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "milk",
+     "id": "w7",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.679
+    },
+    {
+     "title": "Milk!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Milk."
+    ],
+    [
+     "narrator",
+     "Milk!"
+    ],
+    [
+     "mama",
+     "Can you say milk?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Milk! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "bread",
+     "id": "w8",
+     "x": 0.5,
+     "y": 0.683,
+     "s": 1.416
+    },
+    {
+     "title": "Bread!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Bread."
+    ],
+    [
+     "narrator",
+     "Bread!"
+    ],
+    [
+     "milo",
+     "Say it with me: bread!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Bread! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "cup",
+     "id": "w9",
+     "x": 0.5,
+     "y": 0.682,
+     "s": 0.987
+    },
+    {
+     "title": "Cup!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Cup."
+    ],
+    [
+     "narrator",
+     "Cup!"
+    ],
+    [
+     "mama",
+     "Can you say cup?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Cup! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where is the banana?"
+    },
+    {
+     "show": "apple",
+     "id": "q10",
+     "x": 0.33,
+     "y": 0.775,
+     "s": 0.483
+    },
+    {
+     "show": "banana",
+     "id": "q11",
+     "x": 0.5,
+     "y": 0.789,
+     "s": 0.445
+    },
+    {
+     "show": "milk",
+     "id": "q12",
+     "x": 0.67,
+     "y": 0.768,
+     "s": 0.363
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where is the banana? Can you point to the banana?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q11"
+    },
+    {
+     "title": "The banana!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "There it is! The banana! Great pointing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Clothes!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's learn clothes words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "shoes",
+     "id": "w10",
+     "x": 0.5,
+     "y": 0.714,
+     "s": 1.203
+    },
+    {
+     "title": "Shoes!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shoes."
+    ],
+    [
+     "narrator",
+     "Shoes!"
+    ],
+    [
+     "milo",
+     "Say it with me: shoes!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Shoes! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "socks",
+     "id": "w11",
+     "x": 0.5,
+     "y": 0.703,
+     "s": 1.098
+    },
+    {
+     "title": "Socks!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Socks."
+    ],
+    [
+     "narrator",
+     "Socks!"
+    ],
+    [
+     "mama",
+     "Can you say socks?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Socks! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "sunhat",
+     "id": "w12",
+     "x": 0.5,
+     "y": 0.704,
+     "s": 1.461
+    },
+    {
+     "title": "Hat!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Hat."
+    ],
+    [
+     "narrator",
+     "Hat!"
+    ],
+    [
+     "milo",
+     "Say it with me: hat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Hat! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Where are the socks?"
+    },
+    {
+     "show": "shoes",
+     "id": "q20",
+     "x": 0.33,
+     "y": 0.817,
+     "s": 0.361
+    },
+    {
+     "show": "socks",
+     "id": "q21",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 0.423
+    },
+    {
+     "show": "sunhat",
+     "id": "q22",
+     "x": 0.67,
+     "y": 0.814,
+     "s": 0.438
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Where are the socks? Can you point to the socks?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q21"
+    },
+    {
+     "title": "The socks!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "There it is! The socks! Great pointing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Animals!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's learn animal words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "animal-dog",
+     "id": "w13",
+     "x": 0.5,
+     "y": 0.678,
+     "s": 0.839
+    },
+    {
+     "title": "Dog!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "dog"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Dog."
+    ],
+    [
+     "narrator",
+     "Dog!"
+    ],
+    [
+     "mama",
+     "Can you say dog?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Dog! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "animal-cat",
+     "id": "w14",
+     "x": 0.5,
+     "y": 0.707,
+     "s": 0.703
+    },
+    {
+     "title": "Cat!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "sfx": "cat"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Cat."
+    ],
+    [
+     "narrator",
+     "Cat!"
+    ],
+    [
+     "milo",
+     "Say it with me: cat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Cat! Yay!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Word moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's play with our words!"
+    ],
+    [
+     "narrator",
+     "Throw the ball! Whee!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Drink from your cup! Gulp, gulp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Put on your hat!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pet the dog. Soft, soft!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Word song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "ball-blue",
+     "id": "s0",
+     "x": 0.33,
+     "y": 0.777,
+     "s": 0.758
+    },
+    {
+     "show": "apple",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.779,
+     "s": 0.462
+    },
+    {
+     "show": "shoes",
+     "id": "s2",
+     "x": 0.67,
+     "y": 0.817,
+     "s": 0.361
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the word song!"
+    ],
+    [
+     "narrator",
+     "Ball and duck and teddy too,"
+    ],
+    [
+     "narrator",
+     "Apple, banana, milk for you!"
+    ],
+    [
+     "narrator",
+     "Shoes and socks and hat on top,"
+    ],
+    [
+     "narrator",
+     "Say the words, then hop, hop, hop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "s1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Ball and duck and teddy too,"
+    ],
+    [
+     "narrator",
+     "Apple, banana, milk for you!"
+    ],
+    [
+     "narrator",
+     "Shoes and socks and hat on top,"
+    ],
+    [
+     "narrator",
+     "Say the words, then hop, hop, hop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What is this?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play a fast game! What is this?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "teddy",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.674,
+     "s": 0.661
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Teddy! You know so many words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "banana",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.692,
+     "s": 1.04
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Banana! You know so many words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "toycar",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.692,
+     "s": 1.391
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Car! You know so many words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "sunhat",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.704,
+     "s": 1.461
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Hat! You know so many words!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "teddy",
+     "id": "e0",
+     "x": 0.4,
+     "y": 0.748,
+     "s": 0.4
+    },
+    {
+     "show": "ball-blue",
+     "id": "e1",
+     "x": 0.58,
+     "y": 0.79,
+     "s": 0.644
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I learned so many words! Ball, duck, apple, shoes, dog!"
+    ],
+    [
+     "mama",
+     "You are a great talker, Milo! And so are you, friends!"
+    ],
+    [
+     "narrator",
+     "Which word do you like best? Say it out loud!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "Mama, look outside! The wind is blowing!"
+    ],
+    [
+     "mama",
+     "Let's go to the park and play!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "show": "bubble",
+     "id": "h0",
+     "x": 0.24,
+     "y": 0.32,
+     "s": 1.0
+    },
+    {
+     "show": "bubble",
+     "id": "h1",
+     "x": 0.42,
+     "y": 0.2,
+     "s": 0.6
+    },
+    {
+     "show": "bubble",
+     "id": "h2",
+     "x": 0.58,
+     "y": 0.36,
+     "s": 1.2
+    },
+    {
+     "show": "bubble",
+     "id": "h3",
+     "x": 0.76,
+     "y": 0.24,
+     "s": 0.75
+    },
+    {
+     "show": "bubble",
+     "id": "h4",
+     "x": 0.34,
+     "y": 0.55,
+     "s": 0.55
+    },
+    {
+     "show": "bubble",
+     "id": "h5",
+     "x": 0.68,
+     "y": 0.56,
+     "s": 0.65
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "title": "Bubbles!"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Wow! Look at all the bubbles!"
+    ],
+    [
+     "narrator",
+     "Big bubbles, little bubbles, floating in the air! Where did they come from?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "title": "A windy day!"
+    },
+    {
+     "show": "leaf",
+     "id": "lf0",
+     "x": 0.4,
+     "y": 0.3,
+     "s": 0.3,
+     "scenery": true
+    },
+    {
+     "show": "leaf",
+     "id": "lf1",
+     "x": 0.6,
+     "y": 0.22,
+     "s": 0.25,
+     "scenery": true
+    },
+    {
+     "show": "pinwheel",
+     "id": "pw",
+     "x": 0.5,
+     "y": 0.645,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bird"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, the leaves are flying! The pinwheel is spinning!"
+    ],
+    [
+     "mama",
+     "It's a windy day, Milo! Wind is moving air. We can't see it, but we can feel it."
+    ],
+    [
+     "narrator",
+     "Can you feel the wind? Blow on your hand. Whoo!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bubblebottle",
+     "id": "it0",
+     "x": 0.5,
+     "y": 0.678,
+     "s": 0.75
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "Bubble bottle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "mama",
+     "It's a bubble bottle! It has soapy water inside."
+    ],
+    [
+     "narrator",
+     "Say it with me: bubble bottle!"
+    ],
+    [
+     "pause",
+     "1.8"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bubblewand",
+     "id": "it1",
+     "x": 0.5,
+     "y": 0.69,
+     "s": 0.7
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "Bubble wand!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "And what is this ring?"
+    ],
+    [
+     "mama",
+     "It's a bubble wand! We dip it in the soapy water."
+    ],
+    [
+     "narrator",
+     "Say it with me: bubble wand!"
+    ],
+    [
+     "pause",
+     "1.8"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Blow gently!"
+    },
+    {
+     "pulse": "it1"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is the secret. Take a big breath in..."
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "mama",
+     "And blow slowly, very gently. Whooo..."
+    ],
+    [
+     "narrator",
+     "If you blow too hard, the bubble pops! Blow gently, and it grows big!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bubble",
+     "id": "bb",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 1.7
+    },
+    {
+     "title": "A big bubble!"
+    },
+    {
+     "sfx": "bubbles"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I did it! A giant bubble!"
+    ],
+    [
+     "narrator",
+     "Let's blow bubbles too! Big breath in... and blow gently. Whooo!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "diamond-kite",
+     "id": "it2",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.75
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "title": "Kite!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, what is this?"
+    ],
+    [
+     "mama",
+     "It's a kite! The wind can lift it up, up into the sky."
+    ],
+    [
+     "narrator",
+     "Say it with me: kite!"
+    ],
+    [
+     "pause",
+     "1.8"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Count the bubbles!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look, so many bubbles! Let's count them."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "bubble",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.42,
+      "s": 0.62
+     },
+     "sfx": "bubbles"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many bubbles?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Can you pop them? Clap your hands! Pop, pop, pop, pop, pop!"
+    ]
+   ],
+   "min": 6
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Big or small?"
+    },
+    {
+     "show": "bubble",
+     "id": "g0",
+     "x": 0.36,
+     "y": 0.42,
+     "s": 1.5
+    },
+    {
+     "show": "bubble",
+     "id": "g1",
+     "x": 0.64,
+     "y": 0.55,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now a game! Which bubble is big?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g0"
+    },
+    {
+     "title": "Big!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "This one! It's big!"
+    ],
+    [
+     "mama",
+     "And which one is small?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "g1"
+    },
+    {
+     "title": "Small!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "This one! It's small! Big and small!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Kite time!"
+    },
+    {
+     "show": "diamond-kite",
+     "id": "k",
+     "x": 0.5,
+     "y": 0.45,
+     "s": 0.7
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now let's fly the kite! But first, a safety rule."
+    ],
+    [
+     "mama",
+     "We fly kites in a big open place, far away from trees, roads and wires."
+    ],
+    [
+     "milo",
+     "And I hold the string tight with both hands!"
+    ],
+    [
+     "narrator",
+     "Can you show me two hands holding tight? Great!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "kitesky-a",
+     "id": "ks0",
+     "x": 0.64,
+     "y": 0.5,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.15
+    },
+    {
+     "move": "milo",
+     "x": 0.4
+    },
+    {
+     "title": "Run, run!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Milo runs, and the wind catches the kite!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "kitesky-b",
+     "id": "ks1",
+     "x": 0.64,
+     "y": 0.35,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.15
+    },
+    {
+     "move": "milo",
+     "x": 0.4
+    },
+    {
+     "title": "Up!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Up, up! Higher!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "kitesky",
+     "id": "ks2",
+     "x": 0.64,
+     "y": 0.2,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.15
+    },
+    {
+     "move": "milo",
+     "x": 0.4
+    },
+    {
+     "title": "Up, up, up!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Wow! The kite is flying high in the sky!"
+    ],
+    [
+     "milo",
+     "Look, Mama! My kite is dancing with the wind!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "bubblebottle",
+     "id": "m0",
+     "x": 0.32,
+     "y": 0.727,
+     "s": 0.55
+    },
+    {
+     "show": "bubblewand",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.727,
+     "s": 0.55
+    },
+    {
+     "show": "diamond-kite",
+     "id": "m2",
+     "x": 0.68,
+     "y": 0.45,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the bubble bottle, the wand and the kite."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m2"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m2"
+    },
+    {
+     "pulse": "m2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The kite! Did you remember? Whoosh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Windy moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's move like the wind!"
+    ],
+    [
+     "narrator",
+     "Sway like a tree in the wind! Swish, swish!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Arms out wide, and fly like a kite!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Float on your tiptoes, like a bubble!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And jump! Pop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Bubble song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "kitesky",
+     "id": "sk",
+     "x": 0.64,
+     "y": 0.2,
+     "s": 0.5
+    },
+    {
+     "show": "bubble",
+     "id": "sb0",
+     "x": 0.24,
+     "y": 0.32,
+     "s": 0.7
+    },
+    {
+     "show": "bubble",
+     "id": "sb1",
+     "x": 0.42,
+     "y": 0.2,
+     "s": 0.42
+    },
+    {
+     "show": "bubble",
+     "id": "sb2",
+     "x": 0.58,
+     "y": 0.36,
+     "s": 0.84
+    },
+    {
+     "show": "bubble",
+     "id": "sb3",
+     "x": 0.76,
+     "y": 0.24,
+     "s": 0.5249999999999999
+    },
+    {
+     "move": "mama",
+     "x": 0.15
+    },
+    {
+     "move": "milo",
+     "x": 0.4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the bubble song!"
+    ],
+    [
+     "narrator",
+     "Blow, blow, bubbles go,"
+    ],
+    [
+     "narrator",
+     "Up and up, soft and slow!"
+    ],
+    [
+     "narrator",
+     "Wind, wind, make my kite fly,"
+    ],
+    [
+     "narrator",
+     "Up, up, in the sky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sk"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Blow, blow, bubbles go,"
+    ],
+    [
+     "narrator",
+     "Up and up, soft and slow!"
+    ],
+    [
+     "narrator",
+     "Wind, wind, make my kite fly,"
+    ],
+    [
+     "narrator",
+     "Up, up, in the sky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we play with today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bubble",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 1.4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bubble! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "bubblewand",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.653,
+     "s": 0.85
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A bubble wand! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "diamond-kite",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A kite! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "pinwheel",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.626,
+     "s": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A pinwheel! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "show": "kitesky",
+     "id": "ad",
+     "x": 0.64,
+     "y": 0.2,
+     "s": 0.5
+    },
+    {
+     "move": "mama",
+     "x": 0.15
+    },
+    {
+     "move": "milo",
+     "x": 0.4
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I blew a giant bubble, and my kite flew so high!"
+    ],
+    [
+     "mama",
+     "You blew gently and held on tight. Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "Next time it's windy, can you feel the wind on your face?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we play a guessing game with animal sounds! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
