@@ -6,7 +6,7 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`, one a day)
-1. Put on my shoes (teased at the end of ep 25): left and right, velcro and laces (daily routine)
+1. Put on my shoes (teased at the end of ep 26): left and right, velcro and laces (daily routine)
 2. Nap time: a calm routine, a story and a cuddly toy
 
 ## Doodle Town (`series/`)
@@ -28,7 +28,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 2. Long marathon videos (~14 min while the channel has the 15 min upload limit): join already-published long episodes of one kind (trips, Mama & Milo, Doodle Town, songs) with a title card. No re-render.
 3. Vehicle sounds song: song-11 The Vehicle Sounds Song (car, fire truck, train, tractor, helicopter on a new road scene). Done.
 4. "Who says that?" animal sounds game: Mama & Milo ep 25 (a mystery box, real sounds, farm then zoo). Done.
-5. First words (ages 1-3): one big picture, the word said slowly three times, a pause to repeat it.
+5. First words (ages 1-3): Mama & Milo ep 26 (14 words in four groups, a pause to repeat each, pointing games). Done.
 6. Surprise eggs / mystery box: an egg cracks open and an animal or color pops out (good for Shorts).
 7. Colors with cars and balls: cars drive through paint and change color, balls drop into matching buckets.
 8. Daily routine songs with Mama & Milo: put on shoes, nap time, potty, tidy up.
@@ -62,3 +62,4 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Mama & Milo: home-24 Bubbles and kite (2026-12-27)
 - Mama & Milo: home-25 Who says that? (2026-12-27)
 - Doodle Town: town-11 The Magic Box (2026-12-27)
+- Mama & Milo: home-26 First words (2026-12-28)
