@@ -1,7 +1,7 @@
 // Marathon: one long (~14 min while the channel has the 15 min upload limit) 16:9 video joining already-published
 // long episodes of one kind (trips, Mama & Milo, Doodle Town, songs), taken from the Release files (no re-render).
 // Each episode's end card is cut off; a title card opens the video and one end card closes it. Chapters per episode.
-// The kind rotates (the one whose last marathon is oldest goes next) and episodes least used in earlier marathons go first.
+// Every other marathon is Mama & Milo; otherwise the kind rotates (the one whose last marathon is oldest goes next) and episodes least used in earlier marathons go first.
 // Usage (CI): node marathon.js <releases-dir> <date> <out-dir> [kind]
 //   <releases-dir>/<tag>/{batch.json,uploaded.json,<id>.mp4,<id>.srt}  (downloaded by the workflow)
 // Writes <out-dir>/marathon-<kind>-<date>.{mp4,srt,json}; the json is the batch.json entry.
@@ -68,6 +68,9 @@ const shortName = title => title.split('|')[0].replace(/[\u{1F000}-\u{1FAFF}\u{2
   const kinds = (want ? [want] : Object.keys(KINDS)).filter(k => KINDS[k] && avail(k).length >= 2)
     .sort((a, b) => (kindLast[a] || '').localeCompare(kindLast[b] || '') || Object.keys(KINDS).indexOf(a) - Object.keys(KINDS).indexOf(b));
   if (!kinds.length) { console.log('[marathon] not enough published long episodes'); return; }
+  // Mama & Milo marathons do best: every other marathon is Mama & Milo, the rest rotate
+  const lastKind = Object.keys(kindLast).sort((a, b) => kindLast[b].localeCompare(kindLast[a]))[0];
+  if (!want && lastKind && lastKind !== 'home' && kinds.includes('home')) kinds.unshift(...kinds.splice(kinds.indexOf('home'), 1));
   const kind = kinds[0], [, label, emoji, tagLine, learn] = KINDS[kind];
   // least used first, then least recently used, then the oldest episode; fill up to the limit
   const order = avail(kind).sort((a, b) => (epUses[a] || 0) - (epUses[b] || 0) || (epLast[a] || '').localeCompare(epLast[b] || '') || a.localeCompare(b));
