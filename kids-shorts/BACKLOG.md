@@ -14,8 +14,10 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 2. Nap time: a calm routine, a story and a cuddly toy
 
 ## Doodle Town (`series/`)
-1. Picnic in the park (teased at the end of ep 11): a blanket, sandwiches and fruit; sharing food and washing hands
-2. Take turns on the swing: two friends want the same swing; patience and kind words
+Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
+1. Take turns on the swing (teased at the end of town-10): two friends want the same swing; patience and kind words
+2. Rory's lost tooth / a trip to the dentist: brushing teeth, being brave
+3. Gigi's garden of colors: planting, watering, colors of flowers
 
 ## Trips (`trips/`)
 1. Airport and airplane (teased at the end of trip 14): check-in, suitcase, pilot, take-off
@@ -70,6 +72,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Mama & Milo: home-22 Toy shop, new toyshop background (2026-12-25)
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
 - Mama & Milo: home-24 Animal Sounds, First Words & Bubbles = the old ep 25 + 26 + 24 scripts joined into one 12-minute episode (2026-12-28)
+- Doodle Town: town-10 Lost Cat, Magic Box & Picnic = old town-10 + town-11 + a new picnic story (sharing, washing hands, please and thank you, sun safety, ants, tidying up), joined into one 12-minute episode (2026-12-29)
 - Trips: trip-14 Rainforest: monkey, parrot, frog, sloth, rainforest background with a waterfall (2026-12-28)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)
