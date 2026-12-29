@@ -20,6 +20,7 @@ Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
 3. Gigi's garden of colors: planting, watering, colors of flowers
 
 ## Trips (`trips/`)
+Each new trip film runs ~12.5 minutes: two places in one trip, or one place with 7-8 animals/sights.
 1. Airport and airplane (teased at the end of trip 14): check-in, suitcase, pilot, take-off
 2. African safari: lion, giraffe, zebra, elephant
 3. Japan: cherry blossoms, Mount Fuji, sushi, bowing hello
@@ -73,7 +74,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - Trips: trip-13 North Pole, arctic and northern-lights backgrounds (2026-12-25)
 - Mama & Milo: home-24 Animal Sounds, First Words & Bubbles = the old ep 25 + 26 + 24 scripts joined into one 12-minute episode (2026-12-28)
 - Doodle Town: town-10 Lost Cat, Magic Box & Picnic = old town-10 + town-11 + a new picnic story (sharing, washing hands, please and thank you, sun safety, ants, tidying up), joined into one 12-minute episode (2026-12-29)
-- Trips: trip-14 Rainforest: monkey, parrot, frog, sloth, rainforest background with a waterfall (2026-12-28)
+- Trips: trip-14 Rainforest: monkey, parrot, toucan, frog, snake, sloth, rainforest background with a waterfall (2026-12-28); joined with trip-13 North Pole into one 12-minute trip, trip-13-north-pole-and-rainforest (2026-12-29)
 - Songs: song-10 The Doodle Dance, new dance stage scene, moved first in line (2026-12-25)
 - Mama & Milo: home-23 Toy tidy-up, color bins (2026-12-26)
 - Songs: song-11 The Vehicle Sounds Song, road scene, next after the Doodle Dance (2026-12-26)
