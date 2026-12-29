@@ -1,0 +1,4741 @@
+{
+ "id": "town-10-lost-cat-magic-box-picnic",
+ "title": "The Lost Cat, the Magic Box & a Picnic",
+ "emoji": "🐱",
+ "episode": 10,
+ "series": "Doodle Town",
+ "skill": "Kindness, Taking Turns & Sharing for Kids",
+ "blurb": "Three Doodle Town stories in one long video! First the friends help find Mittens, the lost cat, by following paw prints and listening carefully. Then Coco's big cardboard box becomes a castle, a car and a rocket, and Smudge learns to take turns. Last, a picnic in the park: Smudge forgot his food, so everybody shares!",
+ "learn": [
+  "being gentle with animals",
+  "listening carefully",
+  "imagination and taking turns",
+  "sharing food",
+  "washing hands before eating",
+  "please and thank you",
+  "counting to 5",
+  "tidying up"
+ ],
+ "hashtags": [
+  "kindness",
+  "sharing",
+  "doodletown"
+ ],
+ "grownups": "look for animal footprints on a walk, give your child a big box to imagine with, and have a little picnic where you share a snack and wash hands together.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "town"
+    },
+    {
+     "enter": "penny",
+     "x": 0.5
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "title": "Where is Mittens?"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.6,
+      "z": 1.4
+     }
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Mittens! Mittens! Where are you? Meow?"
+    ],
+    [
+     "narrator",
+     "Oh no! The neighbour's cat is lost. Can you help find her?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "exit": "penny"
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town! Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: The Lost Cat!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "pic",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "title": "The lost cat"
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Friends, our neighbour Mrs. Plum lost her cat, Mittens. She is very sad."
+    ],
+    [
+     "ellie",
+     "What does Mittens look like?"
+    ],
+    [
+     "penny",
+     "She is a little orange cat, with a blue collar and a yellow bell."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "pic"
+    },
+    {
+     "title": "A blue collar!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A blue collar, with a yellow bell. Ding, ding!"
+    ],
+    [
+     "narrator",
+     "Can you say: blue collar?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "pic"
+    },
+    {
+     "title": "Let's help!"
+    },
+    {
+     "mood": "penny",
+     "m": "happy"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Let's help! We work together, like a team."
+    ],
+    [
+     "rory",
+     "We look carefully, and we listen carefully."
+    ],
+    [
+     "narrator",
+     "Can you make detective eyes? Look left... look right!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Zoom, zoom!"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I will find her! Here, kitty kitty! Zoom, zoom! MEOW!"
+    ],
+    [
+     "gigi",
+     "Oh, Smudge! Loud voices and running can scare a cat."
+    ],
+    [
+     "gigi",
+     "We walk slowly, and we talk softly. Shh."
+    ],
+    [
+     "smudge",
+     "Oops. Sorry. Shh... slowly, softly."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Shh!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you whisper with Smudge? Shh... here, kitty..."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Clue number one!"
+    },
+    {
+     "show": "pawprint",
+     "id": "pw0",
+     "x": 0.42,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "show": "pawprint",
+     "id": "pw1",
+     "x": 0.5,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "show": "pawprint",
+     "id": "pw2",
+     "x": 0.58,
+     "y": 0.845,
+     "s": 0.32
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Look! Little marks on the path!"
+    ],
+    [
+     "rory",
+     "Those are paw prints! A cat walked here."
+    ],
+    [
+     "narrator",
+     "Let's count the paw prints!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cpw",
+      "art": "pawprint",
+      "n": 5,
+      "x0": 0.36,
+      "dx": 0.07,
+      "y": 0.819,
+      "s": 0.3
+     },
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five paw prints!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cpw"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many paw prints?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! They go this way, to the park!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "yarn",
+     "id": "yn",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.45
+    },
+    {
+     "title": "Clue number two!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! A ball of pink yarn!"
+    ],
+    [
+     "pip",
+     "Cats love to play with yarn. Bat, bat, bat!"
+    ],
+    [
+     "narrator",
+     "Can you play like a kitten? Bat, bat, bat with your paws!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Listen carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Now let's listen carefully. Which animal is that?"
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "dog"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-dog",
+     "id": "q0",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q0"
+    },
+    {
+     "title": "A dog!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A dog! Woof, woof! Not Mittens."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "bird"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-bird",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q1"
+    },
+    {
+     "title": "A bird!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bird! Tweet, tweet! Not Mittens."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Which animal?"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen... which animal is that?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-cat",
+     "id": "q2",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.45
+    },
+    {
+     "pulse": "q2"
+    },
+    {
+     "title": "A cat!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A cat! Meow! It's Mittens!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "oaktree",
+     "id": "tree",
+     "x": 0.55,
+     "y": 0.61,
+     "s": 0.9
+    },
+    {
+     "show": "animal-cat",
+     "id": "up",
+     "x": 0.55,
+     "y": 0.43,
+     "s": 0.24
+    },
+    {
+     "title": "Up in the tree!"
+    },
+    {
+     "sfx": "cat"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Look! Up in the tree! It's Mittens!"
+    ],
+    [
+     "tiny",
+     "She is scared. She can't come down."
+    ],
+    [
+     "narrator",
+     "How does Mittens feel? Happy, or scared?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Mittens feels scared."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "title": "Ask a grown-up!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I can climb up and get her!"
+    ],
+    [
+     "gigi",
+     "No, Smudge. Climbing trees is not safe for us. When an animal is stuck, we ask a grown-up to help."
+    ],
+    [
+     "rory",
+     "I will call Mrs. Plum, and she brings her ladder!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "ladder",
+     "id": "ld",
+     "x": 0.47,
+     "y": 0.711,
+     "s": 0.7
+    },
+    {
+     "title": "A ladder!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mrs. Plum climbs the ladder, slowly and carefully."
+    ],
+    [
+     "narrator",
+     "And everybody is very quiet. Shh..."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "up"
+    },
+    {
+     "hide": "ld"
+    },
+    {
+     "show": "animal-cat",
+     "id": "down",
+     "x": 0.44,
+     "y": 0.74,
+     "s": 0.42
+    },
+    {
+     "title": "Mittens is safe!"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Hooray! Mittens is safe!"
+    ],
+    [
+     "penny",
+     "Welcome home, Mittens!"
+    ],
+    [
+     "narrator",
+     "Meow! Thank you, friends!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Gentle hands!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Can I pet her?"
+    ],
+    [
+     "penny",
+     "Let's ask Mrs. Plum first... She says yes! Gently, with soft hands."
+    ],
+    [
+     "narrator",
+     "Can you show me gentle hands? Soft, soft, soft."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "pawprint",
+     "id": "m0",
+     "x": 0.38,
+     "y": 0.824,
+     "s": 0.45
+    },
+    {
+     "show": "yarn",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.819,
+     "s": 0.42
+    },
+    {
+     "show": "ladder",
+     "id": "m2",
+     "x": 0.62,
+     "y": 0.77,
+     "s": 0.45
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A paw print, a ball of yarn, and a ladder."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The ball of yarn! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "title": "Kitty song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the kitty song!"
+    ],
+    [
+     "narrator",
+     "Look and listen, where's the cat?"
+    ],
+    [
+     "narrator",
+     "Paw prints here, and yarn over there!"
+    ],
+    [
+     "narrator",
+     "Walk so slowly, talk so soft,"
+    ],
+    [
+     "narrator",
+     "Mittens is home, meow, meow, meow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Look and listen, where's the cat?"
+    ],
+    [
+     "narrator",
+     "Paw prints here, and yarn over there!"
+    ],
+    [
+     "narrator",
+     "Walk so slowly, talk so soft,"
+    ],
+    [
+     "narrator",
+     "Mittens is home, meow, meow, meow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-cat",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.4
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we helped find Mittens, the lost cat."
+    ],
+    [
+     "narrator",
+     "We counted five paw prints, and we listened carefully."
+    ],
+    [
+     "narrator",
+     "Smudge learned to walk slowly and talk softly around animals."
+    ],
+    [
+     "narrator",
+     "And when an animal is stuck, we ask a grown-up to help!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "coco",
+     "Friends! Come and see what I found by the park!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "cardbox",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.727,
+     "s": 0.7
+    },
+    {
+     "title": "A big box!"
+    },
+    {
+     "sfx": "knock"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Knock, knock! Is anybody in there?"
+    ],
+    [
+     "narrator",
+     "A big cardboard box! It's empty... What can it be?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "cardbox",
+     "id": "bx",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.6
+    },
+    {
+     "title": "A cardboard box!"
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Friends, look what I found! A big cardboard box!"
+    ],
+    [
+     "narrator",
+     "Can you say: box? Box!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "pip",
+     "It's just a box. It's empty."
+    ],
+    [
+     "coco",
+     "An empty box can be anything! We just use our imagination!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "title": "Mine!"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Mine! Mine! I want the box! I go first!"
+    ],
+    [
+     "gigi",
+     "Smudge, everybody wants to play. We take turns."
+    ],
+    [
+     "gigi",
+     "Coco found it, so Coco goes first. Then Penny, then you."
+    ],
+    [
+     "smudge",
+     "But waiting is hard!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Take turns!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Waiting is hard. But when we take turns, everybody gets to play!"
+    ],
+    [
+     "narrator",
+     "Can you say: my turn, your turn?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Coco's turn!"
+    },
+    {
+     "erase": "bx"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "My turn! I paint some towers, and some stars... Swish, swish!"
+    ],
+    [
+     "narrator",
+     "What is Coco making?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "boxcastle",
+     "id": "cs",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.6
+    },
+    {
+     "title": "A castle!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A castle! With two tall towers and a red flag!"
+    ],
+    [
+     "coco",
+     "I am the queen of the castle!"
+    ],
+    [
+     "narrator",
+     "Can you march like a knight? Step, step, step!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Count the towers!"
+    },
+    {
+     "pulse": "cs"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many towers does the castle have?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Two towers! One, two!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "boxcar",
+     "id": "cr",
+     "x": 0.5,
+     "y": 0.711,
+     "s": 0.6
+    },
+    {
+     "title": "Penny's turn!"
+    },
+    {
+     "sfx": "car_horn"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "My turn! I add four paper plates for wheels... now it's a car!"
+    ],
+    [
+     "narrator",
+     "Beep, beep! A cardboard car!"
+    ],
+    [
+     "narrator",
+     "Hold your steering wheel, and drive! Turn left... turn right... beep beep!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Round wheels!"
+    },
+    {
+     "pulse": "cr"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What shape are the wheels? Round, like a circle!"
+    ],
+    [
+     "narrator",
+     "And the box is a square. Square box, round wheels!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Waiting..."
+    },
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Is it my turn yet? Waiting is so hard!"
+    ],
+    [
+     "gigi",
+     "When waiting is hard, we take a big breath and count to five. Let's help Smudge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "count": {
+      "id": "cst",
+      "art": "block-star",
+      "n": 5,
+      "x0": 0.36,
+      "dx": 0.07,
+      "y": 0.811,
+      "s": 0.45
+     },
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "smudge",
+     "I did it! I waited!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "boxrocket",
+     "id": "rk",
+     "x": 0.5,
+     "y": 0.742,
+     "s": 0.6
+    },
+    {
+     "title": "Smudge's turn!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Now it's my turn! Thank you for waiting with me, friends!"
+    ],
+    [
+     "smudge",
+     "I stand the box up tall, and add a pointy top... A rocket!"
+    ],
+    [
+     "narrator",
+     "Get ready to blast off! Count down with Smudge!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "5, 4, 3, 2, 1!"
+    },
+    {
+     "pulse": "rk"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Five, four, three, two, one..."
+    ],
+    [
+     "narrator",
+     "Blast off! Jump up high!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "moon"
+    },
+    {
+     "show": "boxrocket",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.5
+    },
+    {
+     "show": "boxflame",
+     "id": "fl",
+     "x": 0.5,
+     "y": 0.5676851851851852,
+     "s": 0.5
+    },
+    {
+     "title": "To the moon!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Whee! Up, up, up into space! Smudge's rocket flies to the moon!"
+    ],
+    [
+     "smudge",
+     "Hello, moon! Hello, stars! I'm a space explorer!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "cardbox",
+     "id": "bk",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.6
+    },
+    {
+     "title": "Back home!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "And now... it's a box again!"
+    ],
+    [
+     "gigi",
+     "One box, and so many games! A castle, a car, and a rocket!"
+    ],
+    [
+     "rory",
+     "And when we are done, we can recycle it. Cardboard goes in the recycling bin!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "boxcastle",
+     "id": "m0",
+     "x": 0.385,
+     "y": 0.78,
+     "s": 0.42
+    },
+    {
+     "show": "boxcar",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.761,
+     "s": 0.4
+    },
+    {
+     "show": "boxrocket",
+     "id": "m2",
+     "x": 0.615,
+     "y": 0.778,
+     "s": 0.42
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A castle, a car, and a rocket."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The car! Beep, beep! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Box moves!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's play pretend!"
+    ],
+    [
+     "narrator",
+     "March like a knight in a castle! Step, step!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Drive a car! Beep, beep!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Crouch down low like a rocket... five, four, three, two, one, blast off! Jump!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "boxrocket",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.762,
+     "s": 0.5
+    },
+    {
+     "title": "Box song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the box song!"
+    ],
+    [
+     "narrator",
+     "A box, a box, what can it be?"
+    ],
+    [
+     "narrator",
+     "A castle, a car, for you and me!"
+    ],
+    [
+     "narrator",
+     "My turn, your turn, wait and see,"
+    ],
+    [
+     "narrator",
+     "A rocket to the moon! Whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "A box, a box, what can it be?"
+    ],
+    [
+     "narrator",
+     "A castle, a car, for you and me!"
+    ],
+    [
+     "narrator",
+     "My turn, your turn, wait and see,"
+    ],
+    [
+     "narrator",
+     "A rocket to the moon! Whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "cardbox",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.765,
+     "s": 0.5
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today one box became a castle, a car, and a rocket!"
+    ],
+    [
+     "narrator",
+     "We used our imagination, and we took turns."
+    ],
+    [
+     "narrator",
+     "Smudge learned that waiting is hard, but a big breath and counting helps."
+    ],
+    [
+     "narrator",
+     "What can you make with a box at home?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "tiny",
+     "All this playing makes me hungry!"
+    ],
+    [
+     "gigi",
+     "Then let's have a picnic!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "basket",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.763,
+     "s": 0.7
+    },
+    {
+     "title": "Crunch, crunch!"
+    },
+    {
+     "sfx": "crunch"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Crunch, crunch! Mmm!"
+    ],
+    [
+     "narrator",
+     "A picnic basket! What yummy food is inside?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "title": "A picnic!"
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "What a sunny day! Let's have a picnic in the park!"
+    ],
+    [
+     "gigi",
+     "First, we put down a big blanket. Red and white squares!"
+    ],
+    [
+     "narrator",
+     "Can you say: picnic? Picnic!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "tiny",
+     "And everybody brought some food to share!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "apple",
+     "id": "f0",
+     "x": 0.5,
+     "y": 0.704,
+     "s": 0.62
+    },
+    {
+     "title": "Apples!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "I brought apples! Red, round and crunchy!"
+    ],
+    [
+     "narrator",
+     "Can you take a big bite? Crunch, crunch!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "f0"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: apple!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color are the apples?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "sandwich",
+     "id": "f1",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.65
+    },
+    {
+     "title": "Sandwiches!"
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "I brought sandwiches! Bread, cheese, tomato and lettuce!"
+    ],
+    [
+     "narrator",
+     "Can you make a sandwich with your hands? Bread, cheese, bread! Squish!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "f1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: sandwich!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What is in a sandwich?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bread, cheese, tomato and lettuce!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "banana",
+     "id": "f2",
+     "x": 0.5,
+     "y": 0.733,
+     "s": 0.5
+    },
+    {
+     "title": "Bananas!"
+    },
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "I brought bananas! Long and yellow. Peel, peel, peel!"
+    ],
+    [
+     "narrator",
+     "Can you peel a pretend banana? Peel, peel, peel, and munch!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "f2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: banana!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is a banana?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "cheese",
+     "id": "f3",
+     "x": 0.5,
+     "y": 0.747,
+     "s": 0.5
+    },
+    {
+     "title": "Cheese!"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "I brought cheese! Yellow cheese, with little holes!"
+    ],
+    [
+     "narrator",
+     "Can you give me a big cheesy smile? Say cheese!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "f3"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: cheese!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What color is the cheese?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "cup",
+     "id": "f4",
+     "x": 0.5,
+     "y": 0.706,
+     "s": 0.6
+    },
+    {
+     "title": "Water!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I brought water, to drink when we are thirsty!"
+    ],
+    [
+     "narrator",
+     "Can you take a little sip? Sip, sip! Ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "f4"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: water!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do we drink when we are thirsty?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Oh no... I forgot to bring food. My basket is empty."
+    ],
+    [
+     "narrator",
+     "Smudge has no food. How does Smudge feel?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sad. What can the friends do?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Let's share!"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "sandwich",
+     "id": "sm",
+     "x": 0.5,
+     "y": 0.768,
+     "s": 0.55
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Smudge, you can have half of my sandwich! Let's share!"
+    ],
+    [
+     "tiny",
+     "And an apple from me!"
+    ],
+    [
+     "smudge",
+     "Thank you, friends! Sharing is so kind!"
+    ],
+    [
+     "narrator",
+     "When we share, everybody can eat. Can you say: let's share!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "basket",
+     "id": "pb",
+     "x": 0.5,
+     "y": 0.756,
+     "s": 0.4
+    },
+    {
+     "title": "Please and thank you!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Can I have a banana?"
+    ],
+    [
+     "gigi",
+     "Pip, what is the magic word?"
+    ],
+    [
+     "pip",
+     "Oh! Please! Can I have a banana, please?"
+    ],
+    [
+     "gigi",
+     "Here you are, Pip!"
+    ],
+    [
+     "pip",
+     "Thank you!"
+    ],
+    [
+     "narrator",
+     "Please and thank you! Can you say them? Please! Thank you!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Happy again!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.9,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at Smudge now. How does Smudge feel?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Happy! Sharing made Smudge happy, and it made the friends happy too!"
+    ],
+    [
+     "smudge",
+     "Next time, I will bring food to share with you!"
+    ],
+    [
+     "narrator",
+     "Can you show me a big happy smile?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Sunny day!"
+    },
+    {
+     "show": "sunhat",
+     "id": "sh",
+     "x": 0.5,
+     "y": 0.799,
+     "s": 0.6
+    },
+    {
+     "mood": "rory",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Phew! The sun is so hot today!"
+    ],
+    [
+     "gigi",
+     "When the sun is strong, we sit in the shade under a tree, and wear a sun hat."
+    ],
+    [
+     "narrator",
+     "Can you put on a pretend sun hat? Pull it down, nice and snug!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And take a sip of water. Sip, sip! Cool and fresh!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "soap",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.809,
+     "s": 0.5
+    },
+    {
+     "title": "Wash your hands!"
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Wait! Before we eat, we wash our hands with soap and water."
+    ],
+    [
+     "narrator",
+     "Let's wash our hands! Rub, rub, rub the front. Rub, rub, rub the back."
+    ],
+    [
+     "narrator",
+     "Rinse with water, and dry. All clean!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Count the sandwiches!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Let's count the sandwiches on the blanket!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "count": {
+      "id": "cs",
+      "art": "sandwich",
+      "n": 5,
+      "x0": 0.37,
+      "dx": 0.065,
+      "y": 0.79,
+      "s": 0.28
+     },
+     "sfx": "pop"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five sandwiches! Enough for everybody!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yum, yum!"
+    },
+    {
+     "pulse": "cs"
+    },
+    {
+     "sfx": "crunch"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody eats. Munch, munch, munch! Yum, yum!"
+    ],
+    [
+     "narrator",
+     "Can you rub your tummy? Yum, yum, yum!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "ant",
+     "id": "a0",
+     "x": 0.4,
+     "y": 0.779,
+     "s": 0.32
+    },
+    {
+     "show": "ant",
+     "id": "a1",
+     "x": 0.5,
+     "y": 0.779,
+     "s": 0.32
+    },
+    {
+     "show": "ant",
+     "id": "a2",
+     "x": 0.6,
+     "y": 0.779,
+     "s": 0.32
+    },
+    {
+     "title": "Ants!"
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Look! Little ants on the blanket!"
+    ],
+    [
+     "rory",
+     "The ants love crumbs! How many ants can you see?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Three ants! One, two, three!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "a0"
+    },
+    {
+     "erase": "a1"
+    },
+    {
+     "erase": "a2"
+    },
+    {
+     "show": "trashbin",
+     "id": "tb",
+     "x": 0.62,
+     "y": 0.775,
+     "s": 0.4
+    },
+    {
+     "title": "Tidy up!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "When we finish, we tidy up. Crumbs and wrappers go in the bin."
+    ],
+    [
+     "narrator",
+     "Let's help! Pick up, and put it in the bin. Pick up, and in the bin!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "A clean park for everybody, and for the ants too!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "title": "Cloud shapes!"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "After lunch, let's lie on the blanket and look at the clouds!"
+    ],
+    [
+     "ellie",
+     "That cloud looks like a bunny! And that one looks like a big fish!"
+    ],
+    [
+     "narrator",
+     "Look up at the sky. What shape can you see in the clouds?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "What a lovely picture!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "apple",
+     "id": "m0",
+     "x": 0.39,
+     "y": 0.791,
+     "s": 0.4
+    },
+    {
+     "show": "sandwich",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.829,
+     "s": 0.4
+    },
+    {
+     "show": "banana",
+     "id": "m2",
+     "x": 0.61,
+     "y": 0.804,
+     "s": 0.36
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An apple, a sandwich, and a banana."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m2"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m2"
+    },
+    {
+     "pulse": "m2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The banana! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Picnic moves!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do picnic moves!"
+    ],
+    [
+     "narrator",
+     "Shake out the blanket! Shake, shake!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wash your hands! Rub, rub!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Crunch an apple! Crunch, crunch!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pick up the trash! Pick up, and in the bin!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "picnicblanket",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.802,
+     "s": 0.7,
+     "scenery": true
+    },
+    {
+     "show": "basket",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.742,
+     "s": 0.5
+    },
+    {
+     "title": "Picnic song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the picnic song!"
+    ],
+    [
+     "narrator",
+     "Picnic, picnic, in the sun,"
+    ],
+    [
+     "narrator",
+     "Food to share with everyone!"
+    ],
+    [
+     "narrator",
+     "Wash our hands and munch, munch, munch,"
+    ],
+    [
+     "narrator",
+     "Thank you, friends, for a yummy lunch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Picnic, picnic, in the sun,"
+    ],
+    [
+     "narrator",
+     "Food to share with everyone!"
+    ],
+    [
+     "narrator",
+     "Wash our hands and munch, munch, munch,"
+    ],
+    [
+     "narrator",
+     "Thank you, friends, for a yummy lunch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "basket",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.5
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we had a picnic in the park!"
+    ],
+    [
+     "narrator",
+     "We shared our food with Smudge, washed our hands, and tidied up."
+    ],
+    [
+     "narrator",
+     "What food would you bring to a picnic?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "cam": {
+      "x": 0.86,
+      "y": 0.6,
+      "z": 1.5
+     }
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Next time, two friends want the same swing! What can they do?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Bye bye, friends! Crunch, crunch!"
+    ],
+    [
+     "smudge",
+     "Bye bye! Thank you for sharing! Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
