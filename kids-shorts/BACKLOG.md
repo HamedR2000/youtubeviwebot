@@ -10,8 +10,8 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`)
-1. Put on my shoes (teased at the end of ep 26): left and right, velcro and laces (daily routine)
-2. Nap time: a calm routine, a story and a cuddly toy
+1. Make a pizza with Mama (teased at the end of ep 25): wash hands, dough, sauce, toppings by color, count, wait while it bakes (oven is hot)
+2. Surprise box day (format 6): a mystery box with a new surprise in each story
 
 ## Doodle Town (`series/`)
 Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
@@ -54,6 +54,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
 
 ## Done
+- Mama & Milo: home-25 Shoes On, Snack Time & Nap Time, 12 min, three stories in one (written 2026-12-29)
 - Songs: song-09 Pencil and Eraser (2026-12-16)
 - Mama & Milo: home-14 Farm (2026-12-17)
 - Mama & Milo: home-15 Swimming lesson (2026-12-18)

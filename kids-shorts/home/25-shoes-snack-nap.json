@@ -1,0 +1,4541 @@
+{
+ "id": "home-25-shoes-snack-nap",
+ "title": "Shoes On, Snack Time & Nap Time!",
+ "emoji": "👟",
+ "episode": 25,
+ "series": "Mama & Milo",
+ "skill": "Daily Routines for Toddlers: Getting Dressed, Washing Hands & Nap Time",
+ "blurb": "One big day in three stories! First, Milo's shoes are on the wrong feet: Mama shows him left and right, socks first, sticky straps, a warm hat and mittens. Back from the park, they wash their hands, count apple pieces, share a healthy snack and say please and thank you. Last, a calm nap: a soft pillow, Teddy, a short story, slow breathing and five sleepy sheep.",
+ "learn": [
+  "left and right shoes",
+  "socks first, then shoes",
+  "things that come in pairs",
+  "washing hands step by step",
+  "healthy snacks and sharing",
+  "please and thank you",
+  "counting to 5",
+  "calm breathing for nap time"
+ ],
+ "hashtags": [
+  "dailyroutine",
+  "toddlerlearning",
+  "naptime"
+ ],
+ "grownups": "let your child try one step alone each day (socks, a sticky strap, a mitten), sing the handwashing song while they scrub, and use the slow flower-and-candle breathing to calm down before a nap.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "shoes",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.788,
+     "s": 0.823
+    },
+    {
+     "title": "Oops!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "move": "milo",
+     "x": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama! My shoes feel funny! My feet go this way and that way!"
+    ],
+    [
+     "narrator",
+     "Uh oh! Milo's shoes are on the wrong feet! Can we help him?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A big day!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Today is a big day, Milo! First we go to the park. Then we have a snack."
+    ],
+    [
+     "mama",
+     "And then, a little nap."
+    ],
+    [
+     "milo",
+     "Park, snack, nap! I want to go to the park first!"
+    ],
+    [
+     "narrator",
+     "Three stories in one day! Come along!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "It's cold outside!"
+    },
+    {
+     "show": "mittens",
+     "id": "c0",
+     "x": 0.5,
+     "y": 0.731,
+     "s": 0.707
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Brr! It is cold outside today."
+    ],
+    [
+     "mama",
+     "We need warm clothes, and shoes on the right feet."
+    ],
+    [
+     "milo",
+     "I can do it all by myself! Well, maybe with a little help."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Socks first!"
+    },
+    {
+     "show": "socks",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.723,
+     "s": 0.944
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What goes on our feet first? Socks or shoes?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Socks first! Socks keep our toes warm and soft."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "socks",
+     "id": "cs",
+     "x": 0.5,
+     "y": 0.723,
+     "s": 0.944
+    },
+    {
+     "pulse": "cs"
+    },
+    {
+     "title": "A pair!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One sock!"
+    ],
+    [
+     "narrator",
+     "Two socks!"
+    ],
+    [
+     "mama",
+     "Two socks that match make a pair! One for each foot."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Wiggle your toes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Socks on! I can wiggle my toes!"
+    ],
+    [
+     "narrator",
+     "Can you wiggle your toes? Wiggle, wiggle, wiggle!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Two shoes!"
+    },
+    {
+     "show": "shoes",
+     "id": "sh",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 1.074
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now the shoes! Shoes have a left and a right."
+    ],
+    [
+     "milo",
+     "How do I know which is which, Mama?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "sh"
+    },
+    {
+     "title": "Shoe friends!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Here is a trick. Put your shoes side by side."
+    ],
+    [
+     "mama",
+     "When they are right, the shoes look like two friends, smiling at each other."
+    ],
+    [
+     "narrator",
+     "Toes to the outside, smiles in the middle!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Left foot!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you lift your left foot? This one!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Now your right foot!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Left, right! Left, right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Big or small?"
+    },
+    {
+     "show": "shoes",
+     "id": "bs0",
+     "x": 0.35,
+     "y": 0.762,
+     "s": 0.81
+    },
+    {
+     "show": "shoes",
+     "id": "bs1",
+     "x": 0.68,
+     "y": 0.813,
+     "s": 0.392
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look! Mama's shoes, and Milo's shoes. Which shoes are big?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Mama's shoes are big!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "bs1"
+    },
+    {
+     "title": "Small shoes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "And Milo's shoes are small!"
+    ],
+    [
+     "milo",
+     "When I grow, my feet grow too! Then I need bigger shoes."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Try again!"
+    },
+    {
+     "show": "shoes",
+     "id": "sh2",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 1.074
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I take them off, and swap them."
+    ],
+    [
+     "milo",
+     "Left shoe on the left foot, right shoe on the right foot!"
+    ],
+    [
+     "narrator",
+     "Ta-da! Now they feel just right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Rrrip! Stick!"
+    },
+    {
+     "pulse": "sh2"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "These shoes have sticky straps. Pull the strap over, and press."
+    ],
+    [
+     "mama",
+     "Rrrip, stick!"
+    ],
+    [
+     "milo",
+     "Rrrip, stick! Rrrip, stick! I did it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Loop and pull!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Mama's shoes have laces. Make a loop, go around, and pull it tight!"
+    ],
+    [
+     "milo",
+     "When I'm bigger, I can tie laces too!"
+    ],
+    [
+     "mama",
+     "Yes! Little by little, every day."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A warm jacket!"
+    },
+    {
+     "show": "jacket",
+     "id": "j",
+     "x": 0.5,
+     "y": 0.681,
+     "s": 0.819
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now a warm jacket. One arm in, two arms in, and zip it up! Zzzip!"
+    ],
+    [
+     "narrator",
+     "Can you do it too? One arm, two arms, zip!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A warm hat!"
+    },
+    {
+     "show": "beanie",
+     "id": "bn",
+     "x": 0.5,
+     "y": 0.757,
+     "s": 0.758
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "A hat for my head! It covers my ears."
+    ],
+    [
+     "narrator",
+     "Pull it down, over your ears. So warm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Mittens!"
+    },
+    {
+     "show": "mittens",
+     "id": "mt",
+     "x": 0.5,
+     "y": 0.718,
+     "s": 0.777
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And mittens for your hands!"
+    ],
+    [
+     "mama",
+     "Thumb in the little pocket, fingers in the big pocket."
+    ],
+    [
+     "milo",
+     "My hands are so cozy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Rain boots!"
+    },
+    {
+     "show": "rainboots",
+     "id": "rb",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.768
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And on rainy days, we wear rain boots! They keep our feet dry."
+    ],
+    [
+     "milo",
+     "Splash, splash, in the puddles! My feet stay dry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Things in pairs!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Socks, shoes, mittens. They all come in twos! Let's count."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "socks",
+     "id": "p0",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 0.894
+    },
+    {
+     "pulse": "p0"
+    },
+    {
+     "title": "Two socks!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Two socks, a pair!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "shoes",
+     "id": "p1",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 1.176
+    },
+    {
+     "pulse": "p1"
+    },
+    {
+     "title": "Two shoes!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Two shoes, a pair!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "mittens",
+     "id": "p2",
+     "x": 0.5,
+     "y": 0.705,
+     "s": 0.848
+    },
+    {
+     "pulse": "p2"
+    },
+    {
+     "title": "Two mittens!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Two mittens, a pair!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on first?"
+    },
+    {
+     "show": "shoes",
+     "id": "q230",
+     "x": 0.3,
+     "y": 0.805,
+     "s": 0.457
+    },
+    {
+     "show": "socks",
+     "id": "q231",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.534
+    },
+    {
+     "show": "mittens",
+     "id": "q232",
+     "x": 0.7,
+     "y": 0.761,
+     "s": 0.544
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What goes on first, socks or shoes?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q231"
+    },
+    {
+     "title": "Socks!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Socks! First socks, then shoes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on our head?"
+    },
+    {
+     "show": "mittens",
+     "id": "q250",
+     "x": 0.3,
+     "y": 0.761,
+     "s": 0.544
+    },
+    {
+     "show": "jacket",
+     "id": "q251",
+     "x": 0.5,
+     "y": 0.747,
+     "s": 0.517
+    },
+    {
+     "show": "beanie",
+     "id": "q252",
+     "x": 0.7,
+     "y": 0.782,
+     "s": 0.578
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "What goes on our head?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q252"
+    },
+    {
+     "title": "The warm hat!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The warm hat! It keeps our ears warm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What goes on our hands?"
+    },
+    {
+     "show": "beanie",
+     "id": "q270",
+     "x": 0.3,
+     "y": 0.782,
+     "s": 0.578
+    },
+    {
+     "show": "mittens",
+     "id": "q271",
+     "x": 0.5,
+     "y": 0.761,
+     "s": 0.544
+    },
+    {
+     "show": "socks",
+     "id": "q272",
+     "x": 0.7,
+     "y": 0.783,
+     "s": 0.534
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What goes on our hands?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q271"
+    },
+    {
+     "title": "Mittens!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mittens! Thumb in, fingers in!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What do we wear in the rain?"
+    },
+    {
+     "show": "shoes",
+     "id": "q290",
+     "x": 0.3,
+     "y": 0.805,
+     "s": 0.457
+    },
+    {
+     "show": "socks",
+     "id": "q291",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.534
+    },
+    {
+     "show": "rainboots",
+     "id": "q292",
+     "x": 0.7,
+     "y": 0.786,
+     "s": 0.457
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "What do we wear when it rains?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q292"
+    },
+    {
+     "title": "Rain boots!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Rain boots! Splash, splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "shoes",
+     "id": "k320",
+     "x": 0.33,
+     "y": 0.816,
+     "s": 0.366
+    },
+    {
+     "show": "beanie",
+     "id": "k321",
+     "x": 0.5,
+     "y": 0.796,
+     "s": 0.478
+    },
+    {
+     "show": "mittens",
+     "id": "k322",
+     "x": 0.67,
+     "y": 0.781,
+     "s": 0.435
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the shoes, the hat, and the mittens."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k321"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k321"
+    },
+    {
+     "pulse": "k321"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The warm hat! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Shoe moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shoes on? Let's move!"
+    ],
+    [
+     "narrator",
+     "Stomp, stomp, stomp your feet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Tip-toe, tip-toe, very quiet!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "March, march, to the door!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And jump! Ready to go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Shoes-on song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "shoes",
+     "id": "ss",
+     "x": 0.5,
+     "y": 0.747,
+     "s": 0.931
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the shoes-on song!"
+    ],
+    [
+     "narrator",
+     "Socks on first, then shoes on two,"
+    ],
+    [
+     "narrator",
+     "Left and right, I know what to do!"
+    ],
+    [
+     "narrator",
+     "Hat and mittens, zip it tight,"
+    ],
+    [
+     "narrator",
+     "Out we go, into the light!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "ss"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Socks on first, then shoes on two,"
+    ],
+    [
+     "narrator",
+     "Left and right, I know what to do!"
+    ],
+    [
+     "narrator",
+     "Hat and mittens, zip it tight,"
+    ],
+    [
+     "narrator",
+     "Out we go, into the light!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "To the park!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "sfx": "footsteps"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Look, Mama! My shoes are on the right feet, and I can run fast!"
+    ],
+    [
+     "mama",
+     "You got ready all by yourself. Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "Milo runs, and jumps, and slides at the park. What fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hungry!"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, my tummy is rumbling! Grrr!"
+    ],
+    [
+     "mama",
+     "All that running made you hungry! Let's go home, for snack time!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Snack time!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Back home, in the kitchen!"
+    ],
+    [
+     "milo",
+     "Snack, snack, snack! Can I eat now?"
+    ],
+    [
+     "mama",
+     "First, shoes off, and then, what do we do before we eat?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Wash our hands!"
+    },
+    {
+     "show": "soap",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.861
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We wash our hands!"
+    ],
+    [
+     "mama",
+     "The park was fun, but our hands touched lots of things."
+    ],
+    [
+     "narrator",
+     "Washing hands sends the germs away!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Water on!"
+    },
+    {
+     "show": "soap",
+     "id": "wh0",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Turn on the water, and wet your hands. Splash!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Soap!"
+    },
+    {
+     "show": "soap",
+     "id": "wh1",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bubbles"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A little soap. Rub, rub, make the bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Scrub!"
+    },
+    {
+     "show": "soap",
+     "id": "wh2",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Scrub the front, scrub the back, scrub between the fingers!"
+    ],
+    [
+     "narrator",
+     "Can you do it too? Rub your hands like this!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Rinse!"
+    },
+    {
+     "show": "soap",
+     "id": "wh3",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Rinse the bubbles away. Bye bye, bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Dry!"
+    },
+    {
+     "show": "towel",
+     "id": "wh4",
+     "x": 0.5,
+     "y": 0.754,
+     "s": 0.837
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Dry your hands with a soft towel. Pat, pat, pat!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Handwashing song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "show": "soap",
+     "id": "sps",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Wash, wash, wash your hands,"
+    ],
+    [
+     "narrator",
+     "Bubbles big and small!"
+    ],
+    [
+     "narrator",
+     "Wash, wash, wash your hands,"
+    ],
+    [
+     "narrator",
+     "Clean hands, one and all!"
+    ]
+   ],
+   "min": 7
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Clean hands!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Look, Mama! Clean hands! Now can I eat?"
+    ],
+    [
+     "mama",
+     "Yes! Let's choose a healthy snack. What shall we have?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "An apple!"
+    },
+    {
+     "show": "apple",
+     "id": "fd0",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.739
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An apple! Crunchy and red! Crunch, crunch!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "A banana!"
+    },
+    {
+     "show": "banana",
+     "id": "fd1",
+     "x": 0.5,
+     "y": 0.721,
+     "s": 0.848
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A banana! Yellow and soft. Peel it, like this!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Cheese!"
+    },
+    {
+     "show": "cheese",
+     "id": "fd2",
+     "x": 0.5,
+     "y": 0.724,
+     "s": 1.004
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Cheese! Cheese makes our bones and teeth strong!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Milk!"
+    },
+    {
+     "show": "milk",
+     "id": "fd3",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 0.558
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Milk! A cup of milk, cold and yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Count the bananas!"
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "banana",
+      "n": 3,
+      "x0": 0.32,
+      "dx": 0.18,
+      "y": 0.756,
+      "s": 0.471
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Here are some bananas. Let's count them!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Three bananas!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many bananas?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Three! Can you jump three times? One, two, three!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Little apples!"
+    },
+    {
+     "show": "apple",
+     "id": "ap",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.677
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look, little apples! Mama washes them first, under the water."
+    ],
+    [
+     "milo",
+     "Splash, splash! Clean apples!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "count": {
+      "id": "ca",
+      "art": "apple",
+      "n": 4,
+      "x0": 0.305,
+      "dx": 0.13,
+      "y": 0.759,
+      "s": 0.41
+     },
+     "sfx": "drum"
+    },
+    {
+     "title": "Count the apples!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's count the apples!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four apples!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ca"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many apples?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Can you clap four times? One, two, three, four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Let's share!"
+    },
+    {
+     "show": "apple",
+     "id": "sa0",
+     "x": 0.32,
+     "y": 0.794,
+     "s": 0.369
+    },
+    {
+     "show": "apple",
+     "id": "sa1",
+     "x": 0.44,
+     "y": 0.794,
+     "s": 0.369
+    },
+    {
+     "show": "apple",
+     "id": "sa2",
+     "x": 0.56,
+     "y": 0.794,
+     "s": 0.369
+    },
+    {
+     "show": "apple",
+     "id": "sa3",
+     "x": 0.6799999999999999,
+     "y": 0.794,
+     "s": 0.369
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, let's share! Two for you, and two for me!"
+    ],
+    [
+     "mama",
+     "That is so kind, Milo! Sharing makes snack time happy."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Please and thank you!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Can I have some cheese, please?"
+    ],
+    [
+     "mama",
+     "Here you go!"
+    ],
+    [
+     "milo",
+     "Thank you, Mama!"
+    ],
+    [
+     "narrator",
+     "Please and thank you, the magic words! Can you say them? Please!"
+    ],
+    [
+     "narrator",
+     "Thank you!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Sit and chew!"
+    },
+    {
+     "show": "plate",
+     "id": "pl",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.742
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "crunch"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We sit down to eat, and chew slowly. Chew, chew, chew."
+    ],
+    [
+     "milo",
+     "Small bites! Chew, chew, crunch!"
+    ],
+    [
+     "narrator",
+     "Can you pretend to chew? Chew, chew, chew!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Which one is yellow?"
+    },
+    {
+     "show": "apple",
+     "id": "q610",
+     "x": 0.3,
+     "y": 0.754,
+     "s": 0.595
+    },
+    {
+     "show": "banana",
+     "id": "q611",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.56
+    },
+    {
+     "show": "cheese",
+     "id": "q612",
+     "x": 0.7,
+     "y": 0.78,
+     "s": 0.594
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which snack is yellow?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q611"
+    },
+    {
+     "title": "The banana!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The banana! Yellow and yummy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "What do we drink?"
+    },
+    {
+     "show": "milk",
+     "id": "q630",
+     "x": 0.3,
+     "y": 0.745,
+     "s": 0.45
+    },
+    {
+     "show": "apple",
+     "id": "q631",
+     "x": 0.5,
+     "y": 0.754,
+     "s": 0.595
+    },
+    {
+     "show": "plate",
+     "id": "q632",
+     "x": 0.7,
+     "y": 0.807,
+     "s": 0.594
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "What do we drink?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q630"
+    },
+    {
+     "title": "Milk!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Milk! In a cup! Glug, glug!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "What do we wash with?"
+    },
+    {
+     "show": "cheese",
+     "id": "q650",
+     "x": 0.3,
+     "y": 0.78,
+     "s": 0.594
+    },
+    {
+     "show": "soap",
+     "id": "q651",
+     "x": 0.5,
+     "y": 0.788,
+     "s": 0.668
+    },
+    {
+     "show": "banana",
+     "id": "q652",
+     "x": 0.7,
+     "y": 0.769,
+     "s": 0.56
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we wash our hands with?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q651"
+    },
+    {
+     "title": "Soap!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Soap! Bubbles, bubbles!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "apple",
+     "id": "k680",
+     "x": 0.33,
+     "y": 0.772,
+     "s": 0.493
+    },
+    {
+     "show": "banana",
+     "id": "k681",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.448
+    },
+    {
+     "show": "milk",
+     "id": "k682",
+     "x": 0.67,
+     "y": 0.765,
+     "s": 0.372
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the apple, the banana, and the milk."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k680"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k680"
+    },
+    {
+     "pulse": "k680"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The apple! Crunch, crunch! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Snack moves!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Stand up! Let's move like our snacks!"
+    ],
+    [
+     "narrator",
+     "Stand tall and round, like an apple!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bend into a curve, like a banana!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Shake, shake, like milk in a cup!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Rub your tummy. Yum, yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Snack song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "count": {
+      "id": "sg",
+      "art": "apple",
+      "n": 3,
+      "x0": 0.37,
+      "dx": 0.13,
+      "y": 0.77,
+      "s": 0.349
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the snack song!"
+    ],
+    [
+     "narrator",
+     "Wash my hands and take a seat,"
+    ],
+    [
+     "narrator",
+     "Apples, bananas, good to eat!"
+    ],
+    [
+     "narrator",
+     "Share with friends and chew it slow,"
+    ],
+    [
+     "narrator",
+     "Healthy snacks help me grow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Wash my hands and take a seat,"
+    ],
+    [
+     "narrator",
+     "Apples, bananas, good to eat!"
+    ],
+    [
+     "narrator",
+     "Share with friends and chew it slow,"
+    ],
+    [
+     "narrator",
+     "Healthy snacks help me grow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Tidy up!"
+    },
+    {
+     "show": "plate",
+     "id": "tp",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.742
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "All done! The plate and the cup go to the sink."
+    ],
+    [
+     "milo",
+     "I can carry my plate! Slowly, slowly."
+    ],
+    [
+     "narrator",
+     "Good helping, Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Peel in the bin!"
+    },
+    {
+     "show": "trashbin",
+     "id": "tb",
+     "x": 0.5,
+     "y": 0.716,
+     "s": 0.657
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Where does my banana peel go, Mama?"
+    ],
+    [
+     "mama",
+     "In the bin! We keep our kitchen clean."
+    ],
+    [
+     "narrator",
+     "Drop it in! Plop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yawn!"
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Yaaawn! Mama, my eyes feel heavy."
+    ],
+    [
+     "mama",
+     "A busy morning, and a full tummy. I think it's time for a little nap."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Nap time!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shh! It's nap time."
+    ],
+    [
+     "milo",
+     "But Mama, I'm not sleepy! Yaaawn!"
+    ],
+    [
+     "mama",
+     "Our bodies need rest, to grow and to play again."
+    ],
+    [
+     "mama",
+     "Let's get ready, calm and slow."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Quiet voice!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "At nap time, we use a quiet voice. Like this. Hello, Milo."
+    ],
+    [
+     "milo",
+     "Hello, Mama."
+    ],
+    [
+     "narrator",
+     "Can you whisper? Say, hello, in a tiny quiet voice."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's play loud or quiet! A drum goes boom, boom! Is that loud or quiet?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Loud!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Loud or quiet?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A whisper goes, shh. Is that loud or quiet?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Quiet! And nap time is quiet time."
+    ],
+    [
+     "milo",
+     "Shh. Quiet like a little mouse."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Comfy clothes!"
+    },
+    {
+     "show": "pajamas",
+     "id": "pj",
+     "x": 0.5,
+     "y": 0.693,
+     "s": 0.764
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Shoes off, jacket off. Comfy clothes on!"
+    ],
+    [
+     "milo",
+     "Left shoe off, right shoe off! I remember left and right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A soft pillow!"
+    },
+    {
+     "show": "pillow",
+     "id": "pw",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.746
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A soft pillow for Milo's head."
+    ],
+    [
+     "milo",
+     "So soft, like a cloud!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Teddy!"
+    },
+    {
+     "show": "teddy",
+     "id": "td",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.635
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "And Teddy! Teddy naps with me. Big hug!"
+    ],
+    [
+     "narrator",
+     "Do you have a soft toy for a cuddle? Give it a big hug!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A little light!"
+    },
+    {
+     "show": "nightlamp",
+     "id": "nl",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 0.541
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We close the curtains, and turn on the little lamp."
+    ],
+    [
+     "mama",
+     "Not too bright, not too dark."
+    ],
+    [
+     "narrator",
+     "Cozy and calm."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "A short story!"
+    },
+    {
+     "show": "storybook",
+     "id": "sb",
+     "x": 0.5,
+     "y": 0.733,
+     "s": 0.777
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And now, a short story. Once upon a time, a little bunny had a busy day."
+    ],
+    [
+     "mama",
+     "He hopped in the park, he ate a crunchy carrot, and then, he curled up in his warm nest."
+    ],
+    [
+     "milo",
+     "Just like me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "The end!"
+    },
+    {
+     "pulse": "sb"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And the little bunny slept, all snug and warm. The end."
+    ],
+    [
+     "milo",
+     "Yaaawn. I like that story."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Slow breathing!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's breathe slowly, to make our bodies calm."
+    ],
+    [
+     "narrator",
+     "Breathe in through your nose, like smelling a flower."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "And breathe out slowly, like blowing a candle."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Again. Smell the flower."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Blow the candle."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Count the sheep!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Shall we count sleepy sheep? Slowly, slowly."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "count": {
+      "id": "ch",
+      "art": "animal-sheep",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.756,
+      "s": 0.269
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One sheep."
+    ],
+    [
+     "narrator",
+     "Two sheep."
+    ],
+    [
+     "narrator",
+     "Three sheep."
+    ],
+    [
+     "narrator",
+     "Four sheep."
+    ],
+    [
+     "narrator",
+     "Five sleepy sheep."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ch"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many sheep?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! Baa, baa, goodnight, sheep."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Who naps with Milo?"
+    },
+    {
+     "show": "pillow",
+     "id": "q910",
+     "x": 0.3,
+     "y": 0.793,
+     "s": 0.552
+    },
+    {
+     "show": "teddy",
+     "id": "q911",
+     "x": 0.5,
+     "y": 0.736,
+     "s": 0.439
+    },
+    {
+     "show": "storybook",
+     "id": "q912",
+     "x": 0.7,
+     "y": 0.776,
+     "s": 0.517
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Who naps with Milo?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q911"
+    },
+    {
+     "title": "Teddy!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Teddy! Soft and cuddly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What do we read?"
+    },
+    {
+     "show": "storybook",
+     "id": "q930",
+     "x": 0.3,
+     "y": 0.776,
+     "s": 0.517
+    },
+    {
+     "show": "nightlamp",
+     "id": "q931",
+     "x": 0.5,
+     "y": 0.764,
+     "s": 0.365
+    },
+    {
+     "show": "pajamas",
+     "id": "q932",
+     "x": 0.7,
+     "y": 0.739,
+     "s": 0.554
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "What do we read before a nap?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q930"
+    },
+    {
+     "title": "A storybook!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A storybook! Once upon a time..."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What helps us rest?"
+    },
+    {
+     "show": "teddy",
+     "id": "q950",
+     "x": 0.3,
+     "y": 0.736,
+     "s": 0.439
+    },
+    {
+     "show": "pillow",
+     "id": "q951",
+     "x": 0.5,
+     "y": 0.793,
+     "s": 0.552
+    },
+    {
+     "show": "nightlamp",
+     "id": "q952",
+     "x": 0.7,
+     "y": 0.764,
+     "s": 0.365
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "What makes a soft little light at nap time?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q952"
+    },
+    {
+     "title": "The little lamp!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The little lamp! Not too bright, not too dark."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you remember Milo's day? First, what did Milo put on?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Shoes!"
+    },
+    {
+     "show": "shoes",
+     "id": "dy0",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 1.074
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "First, socks and shoes, to go to the park!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Snack!"
+    },
+    {
+     "show": "apple",
+     "id": "dy1",
+     "x": 0.5,
+     "y": 0.75,
+     "s": 0.616
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What came next?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Next, wash our hands, and a healthy snack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Nap!"
+    },
+    {
+     "show": "pillow",
+     "id": "dy2",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 1.018
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What came next?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And now, a quiet nap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Nap song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "show": "teddy",
+     "id": "ns",
+     "x": 0.5,
+     "y": 0.715,
+     "s": 0.514
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the nap song, softly."
+    ],
+    [
+     "narrator",
+     "Close your eyes, it's time to rest,"
+    ],
+    [
+     "narrator",
+     "Teddy close, a cozy nest."
+    ],
+    [
+     "narrator",
+     "Breathing slow, so calm and deep,"
+    ],
+    [
+     "narrator",
+     "Little Milo, off to sleep."
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "title": "Softly again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "ns"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Once more, very softly."
+    ],
+    [
+     "narrator",
+     "Close your eyes, it's time to rest,"
+    ],
+    [
+     "narrator",
+     "Teddy close, a cozy nest."
+    ],
+    [
+     "narrator",
+     "Breathing slow, so calm and deep,"
+    ],
+    [
+     "narrator",
+     "Little Milo, off to sleep."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Shh..."
+    },
+    {
+     "show": "pillow",
+     "id": "zz",
+     "x": 0.5,
+     "y": 0.777,
+     "s": 0.678
+    },
+    {
+     "show": "teddy",
+     "id": "zt",
+     "x": 0.62,
+     "y": 0.775,
+     "s": 0.303
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 1.25
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Shh. Milo is sleeping. Sweet dreams, Milo."
+    ],
+    [
+     "pause",
+     "3"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Wake up!"
+    },
+    {
+     "sfx": "bird"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Tweet, tweet! Nap time is over!"
+    ],
+    [
+     "milo",
+     "Good afternoon, Mama! I feel great! Full of energy!"
+    ],
+    [
+     "mama",
+     "A little rest makes us strong and happy."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big stretch!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Wake up your body! Stretch your arms up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Wiggle your fingers, wiggle your toes!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And a big smile!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "What did we learn?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we learn today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "shoes",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.717,
+     "s": 1.176
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Shoes on the right feet! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "soap",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.755,
+     "s": 0.968
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Washing our hands! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "apple",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.739
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A healthy snack! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "show": "teddy",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.706,
+     "s": 0.545
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A calm nap! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I put on my shoes, I washed my hands, I shared my snack, and I had a nap!"
+    ],
+    [
+     "mama",
+     "What a big day! Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "Can you put on your shoes, all by yourself, today?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "milo",
+     "Next time, we make a pizza with Mama! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
