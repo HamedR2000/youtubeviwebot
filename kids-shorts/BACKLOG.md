@@ -15,9 +15,9 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Doodle Town (`series/`)
 Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
-1. Take turns on the swing (teased at the end of town-10): two friends want the same swing; patience and kind words
-2. Rory's lost tooth / a trip to the dentist: brushing teeth, being brave
-3. Gigi's garden of colors: planting, watering, colors of flowers
+1. Penny's kite flies away (teased at the end of town-11): following the wind, asking for help, looking high and low
+2. The music parade: loud and quiet, fast and slow, everybody plays a part
+3. Snow day in Doodle Town: warm clothes, a snowman, footprints in the snow
 
 ## Trips (`trips/`)
 Each new trip film runs ~12.5 minutes: two places in one trip, or one place with 7-8 animals/sights.
@@ -54,6 +54,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 - "Guess the sport": show the equipment (ball, racket, bike), the child names the sport.
 
 ## Done
+- Doodle Town: town-11 Taking Turns, a Wiggly Tooth & a Garden of Colors, 12 min, three stories in one (written 2026-12-30)
 - Mama & Milo: home-25 Shoes On, Snack Time & Nap Time, 12 min, three stories in one (written 2026-12-29)
 - Songs: song-09 Pencil and Eraser (2026-12-16)
 - Mama & Milo: home-14 Farm (2026-12-17)
