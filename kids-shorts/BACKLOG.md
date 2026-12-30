@@ -12,29 +12,34 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 ## Mama & Milo (`home/`)
 1. Make a pizza with Mama (teased at the end of ep 25): wash hands, dough, sauce, toppings by color, count, wait while it bakes (oven is hot)
 2. Surprise box day (format 6): a mystery box with a new surprise in each story
+3. Potty time (owner-approved 2026-12-30, high demand for ages 2-3): I need to go, potty or toilet, wipe, flush, wash hands, little accidents are OK, a proud sticker
+4. Morning and bedtime routine (format 8): wake up, breakfast, get dressed, brush teeth; bath, pajamas, story, sleep. A repeating routine chant
 
 ## Doodle Town (`series/`)
 Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
 1. Penny's kite flies away (teased at the end of town-11): following the wind, asking for help, looking high and low
 2. The music parade: loud and quiet, fast and slow, everybody plays a part
 3. Snow day in Doodle Town: warm clothes, a snowman, footprints in the snow
+4. Big feelings (owner-approved 2026-12-30): Rory gets angry, Gigi is sad, Pip is scared; take a deep breath, count to five, ask for help, a calm-down corner, say sorry
 
 ## Trips (`trips/`)
 Each new trip film runs ~12.5 minutes: two places in one trip, or one place with 7-8 animals/sights.
 1. Japan (teased at the end of trip-14): cherry blossoms, Mount Fuji, sushi, bowing hello
-2. India: elephants, peacocks, colorful kites, the Taj Mahal
-3. Mexico: cacti, piñatas, maracas, the words hola and gracias
-4. Italy: pizza, gondolas in Venice, the leaning tower
-5. Canada forest: moose, beaver, maple leaves, a lake
-6. Aquarium: fish, jellyfish, octopus, a big glass tank
-7. Mountain train ride: tunnels, bridges, goats, snowy tops
-8. Orchard: apple trees, picking fruit, baskets, counting apples
-9. Science museum: magnets, bubbles, planets, a big skeleton
+2. Construction site and recycling center (owner-approved 2026-12-30, the top Blippi-style topic): excavator, dump truck, crane, cement mixer, road roller, garbage truck, sorting paper, plastic and glass
+3. India: elephants, peacocks, colorful kites, the Taj Mahal
+4. Mexico: cacti, piñatas, maracas, the words hola and gracias
+5. Italy: pizza, gondolas in Venice, the leaning tower
+6. Canada forest: moose, beaver, maple leaves, a lake
+7. Aquarium: fish, jellyfish, octopus, a big glass tank
+8. Mountain train ride: tunnels, bridges, goats, snowy tops
+9. Orchard: apple trees, picking fruit, baskets, counting apples
+10. Science museum: magnets, bubbles, planets, a big skeleton
 
 ## Songs (`songs/`, chant only, never sung)
-1. My Red Ball
-2. Let's Share
-3. Bubbles Song
+1. Classic nursery rhymes pack (owner-approved 2026-12-30): a ~12 min chant video of public-domain rhymes, chanted, with our own art and characters: Old MacDonald, Five Little Ducks, Twinkle Twinkle, Row Row Your Boat, Head Shoulders Knees and Toes
+2. My Red Ball
+3. Let's Share
+4. Bubbles Song
 
 ## Owner-approved formats (2026-12-25), build in this order
 Ideas from the most-viewed toddler videos (formats only: our own characters, words and art).
