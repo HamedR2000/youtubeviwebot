@@ -1,0 +1,3377 @@
+{
+ "id": "trip-14-airport-and-safari",
+ "title": "Let's Fly to Africa! Airport & Safari",
+ "emoji": "✈️",
+ "series": "Doodle Pals Trips",
+ "learn": [
+  "the airport: suitcase, check-in, passport, ticket and gate",
+  "flying on an airplane: seat belts, take-off, clouds and landing",
+  "safari animals: lions, elephants, giraffes, zebras, hippos, monkeys and rhinos",
+  "counting to 4",
+  "packing for a hot place"
+ ],
+ "hashtags": [
+  "airport",
+  "safari",
+  "fieldtrip"
+ ],
+ "grownups": "pack a pretend suitcase together, play airplane with a seat belt click and a countdown, then roar, stretch and gallop like the safari animals.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "sky"
+    },
+    {
+     "show": "airplane",
+     "id": "hook",
+     "x": 0.5,
+     "y": 0.42,
+     "s": 0.6
+    },
+    {
+     "title": "What is this?"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Zoom! What flies high, high up in the sky?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An airplane! Let's fly away on a big trip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Doodle Pals!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hi! We're the Doodle Pals!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A big trip!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Guess what? Today we go far, far away, to Africa!"
+    ],
+    [
+     "coco",
+     "Africa! How do we get there?"
+    ],
+    [
+     "ellie",
+     "It's too far for the bus. We go by airplane!"
+    ],
+    [
+     "narrator",
+     "Are you ready? First, let's pack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bedroomday"
+    },
+    {
+     "title": "Let's pack!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "suitcase",
+     "id": "sc",
+     "x": 0.5,
+     "y": 0.724,
+     "s": 0.6
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "This is my suitcase! It has wheels, and a handle."
+    ],
+    [
+     "narrator",
+     "A suitcase is a big bag for a trip. We put our things inside."
+    ],
+    [
+     "narrator",
+     "Africa is hot and sunny. What do we pack?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "A T-shirt!"
+    },
+    {
+     "show": "tshirt",
+     "id": "p0",
+     "x": 0.5,
+     "y": 0.783,
+     "s": 0.42
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A cool T-shirt, for a hot day."
+    ],
+    [
+     "narrator",
+     "In it goes! Into the suitcase!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "A sun hat!"
+    },
+    {
+     "show": "sunhat",
+     "id": "p1",
+     "x": 0.5,
+     "y": 0.81,
+     "s": 0.5
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sun hat, to keep the sun off our head."
+    ],
+    [
+     "narrator",
+     "In it goes! Into the suitcase!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "A water bottle!"
+    },
+    {
+     "show": "waterbottle",
+     "id": "p2",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.6
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A water bottle, so we can drink lots of water."
+    ],
+    [
+     "narrator",
+     "In it goes! Into the suitcase!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Zip it up!"
+    },
+    {
+     "show": "suitcase",
+     "id": "sc",
+     "x": 0.5,
+     "y": 0.724,
+     "s": 0.6
+    },
+    {
+     "pulse": "sc"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A T-shirt, a sun hat, and a water bottle. Can you zip the suitcase? Zip!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "coco",
+     "All packed! Let's go to the airport!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Hot or cold?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Quiz time! Africa is hot. Which one do we pack for a hot, sunny day?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Mittens, a sun hat, or rain boots?"
+    },
+    {
+     "show": "mittens",
+     "id": "q0",
+     "x": 0.36,
+     "y": 0.789,
+     "s": 0.4
+    },
+    {
+     "show": "sunhat",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.817,
+     "s": 0.42
+    },
+    {
+     "show": "rainboots",
+     "id": "q2",
+     "x": 0.64,
+     "y": 0.805,
+     "s": 0.35
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mittens, a sun hat, or rain boots?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The sun hat! Mittens are for cold, snowy days."
+    ],
+    [
+     "narrator",
+     "A sun hat is for hot, sunny days!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "road"
+    },
+    {
+     "title": "To the airport!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The wheels on the bus go round and round, round and round,"
+    ],
+    [
+     "narrator",
+     "round and round!"
+    ],
+    [
+     "narrator",
+     "The wheels on the bus go round and round, all the way to the airport!"
+    ]
+   ],
+   "min": 9
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airport"
+    },
+    {
+     "title": "The airport!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We are at the airport! Look at the big window!"
+    ],
+    [
+     "ellie",
+     "I see an airplane outside! It's so big!"
+    ],
+    [
+     "narrator",
+     "Can you point to the airplane?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airportplain"
+    },
+    {
+     "title": "Check-in!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "suitcase",
+     "id": "sc2",
+     "x": 0.5,
+     "y": 0.734,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "First, we give our suitcase to the airport helper."
+    ],
+    [
+     "narrator",
+     "The suitcase rides on a moving belt, and goes into the airplane,"
+    ],
+    [
+     "narrator",
+     "in a special room."
+    ],
+    [
+     "coco",
+     "Bye bye, suitcase! See you in Africa!"
+    ],
+    [
+     "narrator",
+     "Can you wave bye bye to the suitcase?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "A passport!"
+    },
+    {
+     "show": "passport",
+     "id": "pp",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.6
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "What is this blue book?"
+    ],
+    [
+     "narrator",
+     "It's a passport! A passport has your name and your picture."
+    ],
+    [
+     "narrator",
+     "When we go to another country, we show our passport. This is me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "A ticket!"
+    },
+    {
+     "show": "busticket",
+     "id": "tk",
+     "x": 0.5,
+     "y": 0.791,
+     "s": 0.5
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "And this is our ticket. It says which airplane, and which seat."
+    ],
+    [
+     "penny",
+     "Our airplane leaves from gate one!"
+    ],
+    [
+     "narrator",
+     "Let's walk to the gate! Walk, walk, walk!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airportplain"
+    },
+    {
+     "title": "Security check!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Next, the security check. We put our bags on a little moving belt."
+    ],
+    [
+     "narrator",
+     "Then we walk through a special door, one at a time. Beep! All OK!"
+    ],
+    [
+     "narrator",
+     "Can you walk slowly, one step at a time? Step... step... and stop!"
+    ],
+    [
+     "narrator",
+     "Stand still!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airport"
+    },
+    {
+     "title": "Gate 1"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We sit and wait at the gate. Look out of the window!"
+    ],
+    [
+     "coco",
+     "Planes are landing, and planes are taking off!"
+    ],
+    [
+     "narrator",
+     "Let's count the airplanes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airportplain"
+    },
+    {
+     "count": {
+      "id": "cp",
+      "art": "airplane",
+      "n": 3,
+      "x0": 0.38,
+      "dx": 0.12,
+      "y": 0.36,
+      "s": 0.25
+     }
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Three airplanes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cp"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many airplanes?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Three! Can you hold up three fingers?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airport"
+    },
+    {
+     "title": "Time to board!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Ding dong! It's time to get on the airplane!"
+    ],
+    [
+     "penny",
+     "Let's show our ticket, and walk inside!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Seat belts on!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "airplane",
+     "id": "ap",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.55
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "We find our seats. Now, put on your seat belt. Click!"
+    ],
+    [
+     "narrator",
+     "Can you click your seat belt? Click!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "ellie",
+     "Seat belts keep us safe!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hello from the pilot!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Hello, friends! This is your pilot speaking."
+    ],
+    [
+     "narrator",
+     "The pilot drives the airplane."
+    ],
+    [
+     "narrator",
+     "Today we are flying to Africa. Please sit back, and have fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Count down!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The engines go vroom, vroom! Let's count down for take off!"
+    ],
+    [
+     "narrator",
+     "Five! Four! Three! Two! One!"
+    ],
+    [
+     "narrator",
+     "Take off!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "airplane",
+     "id": "ap2",
+     "x": 0.5,
+     "y": 0.35,
+     "s": 0.55
+    },
+    {
+     "title": "Up, up, up!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Faster and faster... and up, up, up! We are flying!"
+    ],
+    [
+     "narrator",
+     "Can you fly like an airplane? Arms out wide! Zoom!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Above the clouds!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look out of the window! We are above the clouds!"
+    ],
+    [
+     "penny",
+     "The houses and cars look so tiny, way down below!"
+    ],
+    [
+     "narrator",
+     "Clouds are soft and white. What shapes can you see?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Airplane song!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the airplane song!"
+    ],
+    [
+     "narrator",
+     "Zoom, zoom, up so high,"
+    ],
+    [
+     "narrator",
+     "Airplane flying in the sky!"
+    ],
+    [
+     "narrator",
+     "Over clouds and over sea,"
+    ],
+    [
+     "narrator",
+     "Africa, here we come, whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time!"
+    ],
+    [
+     "narrator",
+     "Zoom, zoom, up so high,"
+    ],
+    [
+     "narrator",
+     "Airplane flying in the sky!"
+    ],
+    [
+     "narrator",
+     "Over clouds and over sea,"
+    ],
+    [
+     "narrator",
+     "Africa, here we come, whee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Look down!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look down! I see a big, blue sea!"
+    ],
+    [
+     "narrator",
+     "We are flying over the sea. Can you see any boats?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "Now I see sand! Lots and lots of yellow sand!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Snack time!"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Yum! A little snack, and some water."
+    ],
+    [
+     "narrator",
+     "On a long trip, we drink water, and we rest. Shh... a little nap."
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "show": "airplane",
+     "id": "ap3",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 0.55
+    },
+    {
+     "title": "Landing!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "This is your pilot speaking. We are in Africa! Time to land!"
+    ],
+    [
+     "narrator",
+     "Down, down, down... bump! We landed!"
+    ],
+    [
+     "narrator",
+     "Can you clap for the pilot? Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airport"
+    },
+    {
+     "title": "Our suitcase!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "show": "suitcase",
+     "id": "sc3",
+     "x": 0.5,
+     "y": 0.769,
+     "s": 0.4
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! My suitcase came back on the moving belt!"
+    ],
+    [
+     "penny",
+     "Now let's go on a safari!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "Africa!"
+    },
+    {
+     "enter": "penny",
+     "x": 0.3
+    },
+    {
+     "enter": "ellie",
+     "x": 0.5
+    },
+    {
+     "enter": "coco",
+     "x": 0.7
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "sfx": "bird"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Welcome to Africa! This is the savanna."
+    ],
+    [
+     "narrator",
+     "Look! Long golden grass, flat-top trees, and a waterhole."
+    ],
+    [
+     "ellie",
+     "It's so warm and sunny! Good thing we packed our sun hats!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A safari!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "A safari is a trip to see wild animals."
+    ],
+    [
+     "penny",
+     "We stay in our safari car, and we look quietly."
+    ],
+    [
+     "narrator",
+     "Let's make binoculars with our hands, and look! Look left..."
+    ],
+    [
+     "narrator",
+     "look right..."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who is the king?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has a big fluffy mane, and a very loud roar?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-lion",
+     "id": "s0",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.42
+    },
+    {
+     "title": "A lion!"
+    },
+    {
+     "sfx": "lion"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A lion! Lions are called the king of the savanna."
+    ],
+    [
+     "narrator",
+     "Daddy lions have a big, fluffy mane around their face."
+    ],
+    [
+     "narrator",
+     "And guess what? Lions sleep most of the day!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s0"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you roar like a lion? One, two, three... ROAR!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a big roar!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: lion!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does a lion say?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Roar!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who is so big?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is very big and gray, with big ears and a long trunk?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-elephant",
+     "id": "s1",
+     "x": 0.5,
+     "y": 0.754,
+     "s": 0.42
+    },
+    {
+     "title": "An elephant!"
+    },
+    {
+     "sfx": "elephant"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "An elephant! Elephants are the biggest animals on land."
+    ],
+    [
+     "narrator",
+     "Their long trunk is a nose, and a hand!"
+    ],
+    [
+     "narrator",
+     "They use it to smell, and pick up food, and drink water."
+    ],
+    [
+     "narrator",
+     "They flap their big ears to stay cool."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s1"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a trunk with your arm? Swing it, swing it! Toot toot!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great trunk!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: elephant!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What does an elephant drink with?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Its trunk!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "An elephant family!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Look! A whole elephant family is walking to the waterhole!"
+    ],
+    [
+     "penny",
+     "Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "count": {
+      "id": "ce",
+      "art": "animal-elephant",
+      "n": 3,
+      "x0": 0.38,
+      "dx": 0.12,
+      "y": 0.789,
+      "s": 0.28
+     },
+     "sfx": "elephant"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Three elephants!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ce"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many elephants?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Three! A mommy, a daddy, and a baby elephant!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who is so tall?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has a very, very long neck, and brown spots?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "giraffe",
+     "id": "s2",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.5
+    },
+    {
+     "title": "A giraffe!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A giraffe! Giraffes are the tallest animals in the world."
+    ],
+    [
+     "narrator",
+     "With their long neck, they eat leaves from the top of the trees."
+    ],
+    [
+     "narrator",
+     "They have spots all over, and a very long tongue!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s2"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you stretch up tall like a giraffe? Up on your tiptoes! Taller!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "So tall!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: giraffe!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Who has the longest neck?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The giraffe!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who has stripes?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who looks like a horse, with black and white stripes?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "zebra",
+     "id": "s3",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.5
+    },
+    {
+     "title": "A zebra!"
+    },
+    {
+     "sfx": "horse"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A zebra! Zebras have black and white stripes."
+    ],
+    [
+     "narrator",
+     "Every zebra has different stripes. No two are the same!"
+    ],
+    [
+     "narrator",
+     "Zebras live together, in a big group called a herd."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s3"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you gallop like a zebra? Gallop, gallop, gallop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great galloping!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: zebra!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What colors are a zebra's stripes?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Black and white!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "Count the zebras!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look! A herd of zebras is coming to the waterhole! Let's count them!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "count": {
+      "id": "cz",
+      "art": "zebra",
+      "n": 4,
+      "x0": 0.35,
+      "dx": 0.1,
+      "y": 0.795,
+      "s": 0.28
+     },
+     "sfx": "horse"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four zebras!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cz"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many zebras?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Can you gallop four times? One, two, three, four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who loves water?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is big and round, and stays in the water all day?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "hippo",
+     "id": "s4",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.5
+    },
+    {
+     "title": "A hippo!"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A hippo! Hippos love the water."
+    ],
+    [
+     "narrator",
+     "It is very hot in Africa, so hippos stay in the water to keep cool."
+    ],
+    [
+     "narrator",
+     "Hippos have a very, very big mouth. Look at that big yawn!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s4"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you open your mouth wide, like a hippo? A big, big yawn! Aaah!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a big yawn!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: hippo!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where do hippos stay to keep cool?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "In the water!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who is in the tree?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who climbs the big tree, and eats bananas?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "animal-monkey",
+     "id": "s5",
+     "x": 0.5,
+     "y": 0.758,
+     "s": 0.5
+    },
+    {
+     "title": "A monkey!"
+    },
+    {
+     "sfx": "monkey"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A monkey! Lots of monkeys live in Africa."
+    ],
+    [
+     "narrator",
+     "They live together in big families, and they climb,"
+    ],
+    [
+     "narrator",
+     "jump and play all day."
+    ],
+    [
+     "narrator",
+     "Baby monkeys ride on their mommy's back!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s5"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you scratch like a monkey? Ooh ooh, ah ah!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a funny monkey!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: monkey!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "What do monkeys love to eat?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Bananas!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Who has a horn?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is big and gray, with a horn on its nose?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "show": "rhino",
+     "id": "s6",
+     "x": 0.5,
+     "y": 0.763,
+     "s": 0.5
+    },
+    {
+     "title": "A rhino!"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A rhino! A rhino has a big horn, right on its nose."
+    ],
+    [
+     "narrator",
+     "Rhinos have very thick skin, like armor."
+    ],
+    [
+     "narrator",
+     "They love to roll in the mud. The mud keeps them cool!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "s6"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you make a horn on your nose with your finger?"
+    ],
+    [
+     "narrator",
+     "Now stomp like a rhino! Stomp, stomp!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great stomping!"
+    ]
+   ]
+  },
+  {
+   "do": [],
+   "say": [
+    [
+     "narrator",
+     "Say it with me: rhino!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Where is the rhino's horn?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "On its nose!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "The waterhole!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Look! All the animals come to the waterhole to drink."
+    ],
+    [
+     "penny",
+     "Animals need water, just like us! Sip, sip!"
+    ],
+    [
+     "narrator",
+     "Did you drink some water today? Let's take a sip! Ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Big and small"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which animal is the tallest? The giraffe!"
+    ],
+    [
+     "narrator",
+     "Which animal is the biggest? The elephant!"
+    ],
+    [
+     "coco",
+     "And who is the loudest? The lion! Roar!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Safari quiz!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Safari quiz time! Look at the animals, and point!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who has stripes?"
+    },
+    {
+     "show": "animal-lion",
+     "id": "q0",
+     "x": 0.36,
+     "y": 0.762,
+     "s": 0.33
+    },
+    {
+     "show": "zebra",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.38
+    },
+    {
+     "show": "hippo",
+     "id": "q2",
+     "x": 0.64,
+     "y": 0.76,
+     "s": 0.45
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has stripes?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The zebra! Black and white stripes!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who has a long neck?"
+    },
+    {
+     "show": "animal-elephant",
+     "id": "q0",
+     "x": 0.36,
+     "y": 0.784,
+     "s": 0.3
+    },
+    {
+     "show": "giraffe",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.763,
+     "s": 0.42
+    },
+    {
+     "show": "rhino",
+     "id": "q2",
+     "x": 0.64,
+     "y": 0.763,
+     "s": 0.5
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has a long neck?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The giraffe! The longest neck of all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Who has a horn on its nose?"
+    },
+    {
+     "show": "hippo",
+     "id": "q0",
+     "x": 0.36,
+     "y": 0.76,
+     "s": 0.45
+    },
+    {
+     "show": "animal-monkey",
+     "id": "q1",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.36
+    },
+    {
+     "show": "rhino",
+     "id": "q2",
+     "x": 0.64,
+     "y": 0.763,
+     "s": 0.5
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who has a horn on its nose?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q2"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The rhino! A big horn on its nose!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "Who says that?"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Listen! Who says that?"
+    ],
+    [
+     "narrator",
+     "Roar!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The lion!"
+    ],
+    [
+     "narrator",
+     "Toot toot!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The elephant!"
+    ],
+    [
+     "narrator",
+     "Ooh ooh, ah ah!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The monkey!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "Sunset!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! The sun is going down. The sky is turning orange."
+    ],
+    [
+     "penny",
+     "The animals are getting sleepy. The lion yawns... the giraffe lies down."
+    ],
+    [
+     "narrator",
+     "Can you do a big, sleepy stretch? Stretch up... and yawn! Aaah!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    },
+    {
+     "show": "animal-lion",
+     "id": "m0",
+     "x": 0.36,
+     "y": 0.762,
+     "s": 0.33
+    },
+    {
+     "show": "hippo",
+     "id": "m1",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.45
+    },
+    {
+     "show": "zebra",
+     "id": "m2",
+     "x": 0.64,
+     "y": 0.772,
+     "s": 0.38
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the lion, the hippo and the zebra."
+    ],
+    [
+     "ellie",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m1"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Erase, erase! Open your eyes!"
+    ],
+    [
+     "narrator",
+     "Who is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m1"
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "pulse": "m1"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The hippo! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savanna"
+    },
+    {
+     "title": "Safari moves!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    },
+    {
+     "sfx": "clap"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do safari moves!"
+    ],
+    [
+     "narrator",
+     "Roar like a lion! Roar!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swing your trunk like an elephant! Swing, swing!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Stretch up tall like a giraffe!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Gallop like a zebra! Gallop, gallop!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And a big hippo yawn... aaah!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Safari song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 6
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the safari song!"
+    ],
+    [
+     "narrator",
+     "Lions roar and zebras run,"
+    ],
+    [
+     "narrator",
+     "Giraffes stretch up to the sun!"
+    ],
+    [
+     "narrator",
+     "Elephants swing, hippos splash,"
+    ],
+    [
+     "narrator",
+     "Safari, safari, what a blast!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with us!"
+    ],
+    [
+     "narrator",
+     "Lions roar and zebras run,"
+    ],
+    [
+     "narrator",
+     "Giraffes stretch up to the sun!"
+    ],
+    [
+     "narrator",
+     "Elephants swing, hippos splash,"
+    ],
+    [
+     "narrator",
+     "Safari, safari, what a blast!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "What did we see?"
+    },
+    {
+     "move": "penny",
+     "x": 0.12
+    },
+    {
+     "move": "ellie",
+     "x": 0.8
+    },
+    {
+     "move": "coco",
+     "x": 0.92
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What did we see on our safari today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "animal-lion",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.378
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A lion! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "animal-elephant",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.754,
+     "s": 0.378
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "An elephant! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "giraffe",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A giraffe! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "zebra",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.744,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A zebra! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "hippo",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A hippo! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "animal-monkey",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.758,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A monkey! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "savannaplain"
+    },
+    {
+     "show": "rhino",
+     "id": "r6",
+     "x": 0.5,
+     "y": 0.763,
+     "s": 0.45
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Who is this? Say its name!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "A rhino! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "airport"
+    },
+    {
+     "title": "Fly home!"
+    },
+    {
+     "move": "penny",
+     "x": 0.3
+    },
+    {
+     "move": "ellie",
+     "x": 0.5
+    },
+    {
+     "move": "coco",
+     "x": 0.7
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "What a wonderful trip! Now we fly home on the airplane. Zoom!"
+    ],
+    [
+     "narrator",
+     "What did we do first at the airport?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "We gave our suitcase, showed our passport and ticket,"
+    ],
+    [
+     "narrator",
+     "and waited at the gate!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "road"
+    },
+    {
+     "title": "Bye bye, Africa!"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Bye bye, Africa! Bye bye, safari animals!"
+    ],
+    [
+     "narrator",
+     "What was your favorite animal on the safari?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "coco",
+     "I loved the hippo! The big yawn! Aaah!"
+    ],
+    [
+     "penny",
+     "Next time, we fly to Japan, to see pink flowers and a big mountain!"
+    ],
+    [
+     "penny",
+     "Bye bye, friends!"
+    ]
+   ]
+  }
+ ]
+}

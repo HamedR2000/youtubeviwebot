@@ -77,6 +77,10 @@
   <g id="bgArcticNight"></g>
   <g id="bgJungle"></g>
   <g id="bgJunglePlain"></g>
+  <g id="bgSavanna"></g>
+  <g id="bgSavannaPlain"></g>
+  <g id="bgAirport"></g>
+  <g id="bgAirportPlain"></g>
   <g id="bus"></g>
   <g id="draws"></g>
   <g id="props"></g>
@@ -668,6 +672,33 @@ const EXTRA_ART = {
   // a baby tooth with a face (Doodle Town ep 14: Rory's wiggly tooth)
   tooth: { back: [], fill: [['path', { d: 'M -150 -150 Q -150 -230 -70 -230 Q -25 -230 0 -200 Q 25 -230 70 -230 Q 150 -230 150 -150 Q 150 -40 110 60 Q 95 200 60 200 Q 30 200 22 100 Q 0 60 -22 100 Q -30 200 -60 200 Q -95 200 -110 60 Q -150 -40 -150 -150 Z', fill: '#FFFFFF', ...O }]],
     front: [['ellipse', { cx: -85, cy: -165, rx: 30, ry: 16, fill: '#DDEEFF', transform: 'rotate(-25 -85 -165)' }]], face: { y: -95, s: 0.55 } },
+  // ---- trip 14: airport and safari ----
+  suitcase: { back: [['path', { d: 'M -70 -190 L -70 -250 Q -70 -280 -40 -280 L 40 -280 Q 70 -280 70 -250 L 70 -190', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 26, 'stroke-linecap': 'round' }],
+      ['circle', { cx: -130, cy: 215, r: 32, fill: '#3B2B4F' }], ['circle', { cx: 130, cy: 215, r: 32, fill: '#3B2B4F' }]],
+    fill: [['rect', { x: -200, y: -200, width: 400, height: 400, rx: 50, fill: '#FF6B6B', ...O }]],
+    front: [['path', { d: 'M -100 -190 V 190 M 0 -190 V 190 M 100 -190 V 190', stroke: '#E04F5F', 'stroke-width': 16 }], ['rect', { x: -150, y: -60, width: 120, height: 80, rx: 14, fill: '#FFD23F', ...O }]], face: null },
+  passport: { back: [], fill: [['rect', { x: -150, y: -210, width: 300, height: 420, rx: 26, fill: '#2E6FD8', ...O }]],
+    front: [['circle', { cx: 0, cy: -20, r: 80, fill: 'none', stroke: '#FFD23F', 'stroke-width': 12 }], ['path', { d: 'M -80 -20 H 80 M 0 -100 Q -50 -20 0 60 Q 50 -20 0 -100', fill: 'none', stroke: '#FFD23F', 'stroke-width': 10 }],
+      ['rect', { x: -90, y: 110, width: 180, height: 22, rx: 11, fill: '#FFD23F' }], ['rect', { x: -60, y: 150, width: 120, height: 16, rx: 8, fill: '#FFD23F' }]], face: null },
+  airplane: { back: [['path', { d: 'M -260 -20 L -330 -200 L -250 -200 L -150 -40 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M -40 20 L -160 200 L -70 200 L 90 30 Z', fill: '#4D96FF', ...O }]],
+    fill: [['path', { d: 'M -330 -50 Q -330 -90 -280 -90 L 200 -90 Q 340 -90 360 0 Q 340 70 200 70 L -280 70 Q -330 70 -330 30 Z', fill: '#FFFFFF', ...O }]],
+    front: [[-210, -140, -70, 0, 70, 140].map(x => ['circle', { cx: x, cy: -25, r: 22, fill: '#8FDBFF', ...O }]), [['path', { d: 'M -330 30 L 300 30', stroke: '#FF6B6B', 'stroke-width': 14 }]]].flat(), face: { x: 270, y: -20, s: 0.28 } },
+  zebra: { back: [['path', { d: 'M 120 -60 L 170 -300 L 250 -290 L 230 -40 Z', fill: '#FFFFFF', ...O }], ['path', { d: 'M 140 -280 Q 150 -360 200 -380 L 320 -330 Q 350 -280 300 -250 L 230 -240 Z', fill: '#FFFFFF', ...O }],
+      ['path', { d: 'M 165 -300 L 120 -100', stroke: '#3B2B4F', 'stroke-width': 30, 'stroke-linecap': 'round' }], ['path', { d: 'M 175 -370 L 165 -420 L 205 -385 Z', fill: '#FFFFFF', ...O }]],
+    fill: [['path', { d: 'M -230 -50 C -230 -130 170 -130 200 -50 L 200 50 C 180 110 -210 110 -230 50 Z', fill: '#FFFFFF', ...O }],
+      ['path', { d: 'M -190 60 L -190 250 M -100 80 L -100 250 M 100 80 L 100 250 M 170 60 L 170 250', stroke: '#3B2B4F', 'stroke-width': 40, 'stroke-linecap': 'round' }],
+      ['path', { d: 'M -190 60 L -190 250 M -100 80 L -100 250 M 100 80 L 100 250 M 170 60 L 170 250', stroke: '#FFFFFF', 'stroke-width': 20, 'stroke-linecap': 'round' }]],
+    front: [-170, -100, -30, 40, 110].map(x => ['path', { d: `M ${x} -100 Q ${x + 25} -20 ${x} 70`, fill: 'none', stroke: '#3B2B4F', 'stroke-width': 24, 'stroke-linecap': 'round' }]).concat([['path', { d: 'M 175 -200 L 225 -210 M 180 -130 L 225 -140', stroke: '#3B2B4F', 'stroke-width': 18, 'stroke-linecap': 'round' }],
+      ['path', { d: 'M -230 -40 C -280 -10 -290 50 -270 90', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 12, 'stroke-linecap': 'round' }], ['ellipse', { cx: 300, cy: -275, rx: 30, ry: 22, fill: '#3B2B4F' }]]),
+    face: { x: 230, y: -330, s: 0.3 } },
+  hippo: { back: [['circle', { cx: -110, cy: -200, r: 40, fill: '#A58FC4', ...O }], ['circle', { cx: 110, cy: -200, r: 40, fill: '#A58FC4', ...O }]],
+    fill: [['ellipse', { cx: 0, cy: -40, rx: 190, ry: 170, fill: '#B9A6D6', ...O }], ['ellipse', { cx: 0, cy: 120, rx: 230, ry: 120, fill: '#B9A6D6', ...O }]],
+    front: [['ellipse', { cx: -60, cy: 90, rx: 18, ry: 26, fill: '#3B2B4F' }], ['ellipse', { cx: 60, cy: 90, rx: 18, ry: 26, fill: '#3B2B4F' }], ['path', { d: 'M -110 170 Q 0 220 110 170', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 10, 'stroke-linecap': 'round' }],
+      ['ellipse', { cx: -150, cy: 140, rx: 30, ry: 18, fill: '#FF8FA3' }], ['ellipse', { cx: 150, cy: 140, rx: 30, ry: 18, fill: '#FF8FA3' }]], face: { y: -90, s: 0.6, mouth: false } },
+  rhino: { back: [['path', { d: 'M -120 -170 L -150 -260 L -70 -200 Z', fill: '#9AA5B1', ...O }], ['path', { d: 'M 120 -170 L 150 -260 L 70 -200 Z', fill: '#9AA5B1', ...O }]],
+    fill: [['ellipse', { cx: 0, cy: 0, rx: 200, ry: 210, fill: '#AEB8C2', ...O }], ['path', { d: 'M -45 40 Q 0 -150 0 -190 Q 10 -150 45 40 Z', fill: '#F2EDE4', ...O, transform: 'translate(0 20)' }]],
+    front: [['ellipse', { cx: -45, cy: 150, rx: 14, ry: 20, fill: '#3B2B4F' }], ['ellipse', { cx: 45, cy: 150, rx: 14, ry: 20, fill: '#3B2B4F' }], ['path', { d: 'M -60 190 Q 0 215 60 190', fill: 'none', stroke: '#3B2B4F', 'stroke-width': 9, 'stroke-linecap': 'round' }]],
+    face: { y: -80, s: 0.6, mouth: false } },
   sticker: { back: [['path', { d: 'M -90 60 L -150 300 L -60 250 L -20 330 L 20 120 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M 90 60 L 150 300 L 60 250 L 20 330 L -20 120 Z', fill: '#FF6B6B', ...O }]],
     fill: [['path', { d: 'M 0 -250 L 62 -95 L 230 -85 L 100 25 L 145 190 L 0 98 L -145 190 L -100 25 L -230 -85 L -62 -95 Z', fill: '#FFD23F', ...O }]],
     front: [['path', { d: 'M -60 -150 L -20 -100', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.8 }]], face: { y: -10, s: 0.42 } },
@@ -1247,6 +1278,25 @@ function buildTown() {
     <rect x="0" y="800" width="${W}" height="280" fill="#4E9A52"/><rect x="0" y="800" width="${W}" height="12" fill="#3D8442"/>
     ${[[60, 930, -30], [330, 1010, 20], [1600, 1000, -20], [1870, 920, 30], [760, 1050, 10], [1180, 1050, -10]].map(([x, yy, r]) => `<ellipse cx="${x}" cy="${yy}" rx="120" ry="44" fill="#6BCB77" ${ol} transform="rotate(${r} ${x} ${yy})"/><path d="M ${x - 100} ${yy} H ${x + 100}" stroke="#3D8442" stroke-width="7" transform="rotate(${r} ${x} ${yy})"/>`).join('')}`;
   $('bgJunglePlain').innerHTML = $('bgJungle').innerHTML.replace(/<g id="jungleFall">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // safari (trip 15): golden grass, flat-top acacia trees and a waterhole
+  $('bgSavanna').innerHTML = `<rect width="${W}" height="${H}" fill="#FFE2A8"/><circle cx="1680" cy="170" r="95" fill="#FFB347"/><circle cx="1680" cy="170" r="135" fill="#FFB347" opacity="0.25"/>${cloud(300, 140, 0.7)}${cloud(1050, 110, 0.55)}
+    <path d="M -20 690 Q 400 620 900 670 T 1940 650 V 1080 H -20 Z" fill="#E9C46A" ${ol}/>
+    <g id="savWater"><ellipse cx="960" cy="760" rx="330" ry="55" fill="#7FC8F8" ${ol}/><ellipse cx="900" cy="752" rx="120" ry="14" fill="#FFFFFF" opacity="0.6"/></g>
+    ${[[230, 720, 1], [1690, 700, 1.15], [560, 680, 0.6], [1380, 670, 0.55]].map(([x, yy, k]) => `<g transform="translate(${x} ${yy}) scale(${k})"><path d="M 0 0 V -250 M 0 -240 Q -60 -290 -120 -320 M 0 -240 Q 60 -290 120 -320" fill="none" stroke="#8B5A3C" stroke-width="26" stroke-linecap="round"/><ellipse cx="0" cy="-330" rx="230" ry="55" fill="#7BA84A" ${ol}/></g>`).join('')}
+    <rect x="0" y="800" width="${W}" height="280" fill="#E0B24F"/><rect x="0" y="800" width="${W}" height="12" fill="#C99A3A"/>
+    ${Array.from({ length: 16 }, (_, i) => `<path d="M ${i * 125 + 20} ${890 + (i % 3) * 60} l 10 -34 l 6 30 l 10 -26 l 4 30" stroke="#B88A2E" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}`;
+  $('bgSavannaPlain').innerHTML = $('bgSavanna').innerHTML.replace(/<g id="savWater">[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
+  // airport (trip 15): a big window onto the runway, a plane outside, rows of seats
+  $('bgAirport').innerHTML = `<rect width="${W}" height="${H}" fill="#E8F1FA"/>
+    <rect x="80" y="90" width="1760" height="560" rx="30" fill="#A8DDFB" ${ol}/>${cloud(300, 220, 0.8)}${cloud(1300, 190, 0.7)}
+    <rect x="86" y="520" width="1748" height="124" fill="#9AA5B1"/>${[260, 560, 860, 1160, 1460].map(x => `<rect x="${x}" y="575" width="140" height="14" rx="7" fill="#FFFFFF"/>`).join('')}
+    <g id="apPlane" transform="translate(1250 470) scale(0.55)"><path d="M -260 -20 L -330 -200 L -250 -200 L -150 -40 Z" fill="#FF6B6B" ${ol}/><path d="M -330 -50 Q -330 -90 -280 -90 L 200 -90 Q 340 -90 360 0 Q 340 70 200 70 L -280 70 Q -330 70 -330 30 Z" fill="#FFFFFF" ${ol}/>${[-210, -140, -70, 0, 70, 140].map(x => `<circle cx="${x}" cy="-25" r="22" fill="#8FDBFF" ${ol}/>`).join('')}<path d="M -40 20 L -160 200 L -70 200 L 90 30 Z" fill="#FF6B6B" ${ol}/></g>
+    ${[440, 960, 1480].map(x => `<rect x="${x - 6}" y="90" width="12" height="560" fill="#3B2B4F"/>`).join('')}
+    <rect x="0" y="800" width="${W}" height="280" fill="#CFD8E3"/><rect x="0" y="800" width="${W}" height="12" fill="#AEB8C2"/>
+    ${Array.from({ length: 13 }, (_, i) => `<path d="M ${i * 160} 812 L ${i * 160 - 120} 1080" stroke="#B9C4D0" stroke-width="5"/>`).join('')}
+    ${[[150, 4], [1450, 4]].map(([x0, n]) => Array.from({ length: n }, (_, i) => `<rect x="${x0 + i * 85}" y="700" width="72" height="70" rx="14" fill="#4D96FF" ${ol}/><rect x="${x0 + i * 85}" y="760" width="72" height="40" rx="10" fill="#2E6FD8" ${ol}/>`).join('')).join('')}
+    <g transform="translate(960 40)"><rect x="-150" y="-10" width="300" height="60" rx="14" fill="#FFD23F" ${ol}/><text x="0" y="36" text-anchor="middle" font-family="Fredoka, Baloo 2, sans-serif" font-weight="700" font-size="40" fill="#3B2B4F">GATE 1</text></g>`;
+  $('bgAirportPlain').innerHTML = $('bgAirport').innerHTML.replace(/<g id="apPlane"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // Paris without the far-away tower, for scenes that show the Eiffel Tower prop up close
   $('bgParisPlain').innerHTML = $('bgParis').innerHTML.replace(/<g id="parisTower"[\s\S]*?<\/g>/, '').replace(/id="[^"]*"/g, '');
   // indoor swimming pool (Mama & Milo ep 15): tiled wall with windows, blue water with a ladder and floats, lifeguard chair, wet tiled deck
@@ -1434,7 +1484,7 @@ function render(t) {
   } else
   $('cam').setAttribute('transform', `translate(960 540) scale(${z}) translate(${-px} ${-py})`);
   const bg = last(S.bgs, t);
-  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop', arctic: 'bgArctic', arcticplain: 'bgArcticPlain', arcticnight: 'bgArcticNight', jungle: 'bgJungle', jungleplain: 'bgJunglePlain' }, cur = bg ? bg.bg : 'sky';
+  const BG = { sky: 'bgSky', party: 'bgParty', road: 'bgRoad', zoo: 'bgZoo', sea: 'bgSea', farm: 'bgFarm', museum: 'bgMuseum', town: 'bgTown', park: 'bgPark', beach: 'bgBeach', fire: 'bgFire', bakery: 'bgBakery', kitchen: 'bgKitchen', market: 'bgMarket', bath: 'bgBath', clinic: 'bgClinic', bedroom: 'bgBedroom', bedroomday: 'bgBedroomDay', street: 'bgStreet', busin: 'bgBusIn', rain: 'bgRain', moon: 'bgMoon', living: 'bgLiving', library: 'bgLibrary', restaurant: 'bgRestaurant', post: 'bgPost', paris: 'bgParis', parisplain: 'bgParisPlain', egypt: 'bgEgypt', egyptplain: 'bgEgyptPlain', china: 'bgChina', chinaplain: 'bgChinaPlain', aus: 'bgAus', ausplain: 'bgAusPlain', river: 'bgRiver', pool: 'bgPool', toyshop: 'bgToyShop', arctic: 'bgArctic', arcticplain: 'bgArcticPlain', arcticnight: 'bgArcticNight', jungle: 'bgJungle', jungleplain: 'bgJunglePlain', savanna: 'bgSavanna', savannaplain: 'bgSavannaPlain', airport: 'bgAirport', airportplain: 'bgAirportPlain' }, cur = bg ? bg.bg : 'sky';
   for (const [k, id] of Object.entries(BG)) $(id).style.display = k === cur ? '' : 'none';
   const onRoad = cur === 'road';
   if (onRoad) { // scrolling scenery, the bus bounces along in the middle
