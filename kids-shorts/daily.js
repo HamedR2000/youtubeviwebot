@@ -9,6 +9,9 @@ const TOPICS = require('./topics');
 const { renderTopic, getTimeline } = require('./render');
 const { renderOutro, appendOutro, OUTRO_SUBS } = require('./outro');
 
+// YouTube titles are capped at 100 characters: use the shorter form instead of cutting off the episode number
+const fitTitle = (full, short) => (full.length <= 100 ? full : short.slice(0, 100));
+
 // English captions (.srt) uploaded with each video: [{text, start, end}] in seconds
 function writeSrt(file, subs) {
   const ts = x => { const ms = Math.round(x * 1000); const p = (n, w = 2) => String(n).padStart(w, '0');
@@ -151,7 +154,7 @@ function episodeShortMetadata(ep, sounds, kind) {
 // Mama & Milo (daily, ~7 min): Mama Marker shows her little one the home and the world outside
 function homeMetadata(ep, sounds) {
   return {
-    title: `${ep.title} ${ep.emoji} ${ep.skill} | Mama & Milo Ep ${ep.episode}`.slice(0, 100),
+    title: fitTitle(`${ep.title} ${ep.emoji} ${ep.skill} | Mama & Milo Ep ${ep.episode}`, `${ep.title} ${ep.emoji} | Mama & Milo Ep ${ep.episode}`),
     description: [
       `${ep.title} ${ep.emoji} Mama & Milo, episode ${ep.episode}! ${ep.blurb}`,
       '',
@@ -173,7 +176,7 @@ function homeMetadata(ep, sounds) {
 function seriesMetadata(ep, sounds) {
   return {
     // the skill parents search for goes in the title (top videos on the channel are all one-skill learning videos)
-    title: (ep.skill ? `${ep.title} ${ep.emoji} ${ep.skill} | Doodle Town Ep ${ep.episode}` : `${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`).slice(0, 100),
+    title: ep.skill ? fitTitle(`${ep.title} ${ep.emoji} ${ep.skill} | Doodle Town Ep ${ep.episode}`, `${ep.title} ${ep.emoji} | Doodle Town Ep ${ep.episode}`) : fitTitle(`${ep.title} ${ep.emoji} Doodle Town Ep ${ep.episode} | Doodle Pals Cartoon for Kids`, `${ep.title} ${ep.emoji} | Doodle Town Ep ${ep.episode}`),
     description: [
       `${ep.title} ${ep.emoji} Doodle Town, episode ${ep.episode}! ${ep.blurb}`,
       '',
