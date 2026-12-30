@@ -81,7 +81,7 @@ const HASH = {
 
 function episodeMetadata(ep) {
   return {
-    title: `${ep.title} ${ep.emoji} | Doodle Pals Cartoon for Kids`.slice(0, 100), // short and natural (YouTube Kids quality principles)
+    title: fitTitle(`${ep.title} ${ep.emoji} | Doodle Pals Cartoon for Kids`, `${ep.title} ${ep.emoji} | Doodle Pals`), // short and natural (YouTube Kids quality principles)
     description: [
       `${ep.title} ${ep.emoji} — a new Doodle Pals story with Penny the Pencil, Ellie the Eraser and Coco the Crayon!`,
       '',
@@ -109,7 +109,7 @@ function soundCredits(sounds) {
 
 function tripMetadata(ep, sounds) {
   return {
-    title: `${ep.title} ${ep.emoji} ${ep.learn[0].replace(/\b[a-z]/g, c => c.toUpperCase())} for Kids | Doodle Pals`.slice(0, 100),
+    title: fitTitle(`${ep.title} ${ep.emoji} ${ep.learn[0].replace(/\b[a-z]/g, c => c.toUpperCase())} for Kids | Doodle Pals`, `${ep.title} ${ep.emoji} | Doodle Pals Trip for Kids`),
     description: [
       `${ep.title} ${ep.emoji} Hop on the bus with Penny the Pencil, Ellie the Eraser and Coco the Crayon!`,
       '',
