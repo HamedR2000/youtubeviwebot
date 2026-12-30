@@ -77,7 +77,7 @@ on:
         type: string
         default: "auto"
       publish_at:
-        description: "publish: HH:MM Berlin time when public videos go live today (empty = immediately, the owner's choice)"
+        description: "publish: HH:MM Berlin time when public videos go live on the batch date (empty = immediately; daily default 09:00)"
         type: string
         default: ""
       marathon_kind:

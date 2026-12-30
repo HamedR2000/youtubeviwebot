@@ -1,7 +1,7 @@
 """Upload an approved daily batch to YouTube.
 
 Usage: python3 upload.py <batch_dir> [--skip id1,id2] [--privacy public|unlisted|private] [--publish-at 17:00] [--dry-run]
---publish-at HH:MM (Europe/Berlin): public videos are uploaded as scheduled and go public at that time today
+--publish-at HH:MM (Europe/Berlin): public videos are uploaded as scheduled and go public at that time on the batch date
 (immediately if that time has passed). English captions (<video>.srt) are added when the token allows it.
 Reads <batch_dir>/batch.json (written by daily.js) and uploads each video as Made-for-Kids, Education.
 
@@ -44,9 +44,11 @@ if args.only_playlists or args.only_thumbnails or args.only_sub_links or args.on
     videos = []
 # scheduled release: upload as private with publishAt (YouTube flips it to public at that time)
 def berlin_today(hhmm):
-    """UTC publishAt for HH:MM Berlin today, or None if that is less than 15 minutes away."""
+    """UTC publishAt for HH:MM Berlin on the batch's own date (a batch made the evening before is
+    scheduled for its day), or None if that is less than 15 minutes away."""
     hh, mm = map(int, hhmm.split(':'))
-    when = dt.datetime.now(ZoneInfo('Europe/Berlin')).replace(hour=hh, minute=mm, second=0, microsecond=0)
+    day = dt.date.fromisoformat(batch['date'][:10]) if batch.get('date') else dt.datetime.now(ZoneInfo('Europe/Berlin')).date()
+    when = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=ZoneInfo('Europe/Berlin'))
     if when - dt.datetime.now(dt.timezone.utc) > dt.timedelta(minutes=15):
         return when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     return None
