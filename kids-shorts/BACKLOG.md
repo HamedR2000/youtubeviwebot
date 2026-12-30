@@ -21,17 +21,15 @@ Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
 
 ## Trips (`trips/`)
 Each new trip film runs ~12.5 minutes: two places in one trip, or one place with 7-8 animals/sights.
-1. Airport and airplane (teased at the end of trip 14): check-in, suitcase, pilot, take-off
-2. African safari: lion, giraffe, zebra, elephant
-3. Japan: cherry blossoms, Mount Fuji, sushi, bowing hello
-4. India: elephants, peacocks, colorful kites, the Taj Mahal
-5. Mexico: cacti, piñatas, maracas, the words hola and gracias
-6. Italy: pizza, gondolas in Venice, the leaning tower
-7. Canada forest: moose, beaver, maple leaves, a lake
-8. Aquarium: fish, jellyfish, octopus, a big glass tank
-9. Mountain train ride: tunnels, bridges, goats, snowy tops
-10. Orchard: apple trees, picking fruit, baskets, counting apples
-11. Science museum: magnets, bubbles, planets, a big skeleton
+1. Japan (teased at the end of trip-14): cherry blossoms, Mount Fuji, sushi, bowing hello
+2. India: elephants, peacocks, colorful kites, the Taj Mahal
+3. Mexico: cacti, piñatas, maracas, the words hola and gracias
+4. Italy: pizza, gondolas in Venice, the leaning tower
+5. Canada forest: moose, beaver, maple leaves, a lake
+6. Aquarium: fish, jellyfish, octopus, a big glass tank
+7. Mountain train ride: tunnels, bridges, goats, snowy tops
+8. Orchard: apple trees, picking fruit, baskets, counting apples
+9. Science museum: magnets, bubbles, planets, a big skeleton
 
 ## Songs (`songs/`, chant only, never sung)
 1. My Red Ball
@@ -55,6 +53,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 
 ## Done
 - Doodle Town: town-11 Taking Turns, a Wiggly Tooth & a Garden of Colors, 12 min, three stories in one (written 2026-12-30)
+- Trips: trip-14 Airport & Safari, 12 min: packing, check-in, passport, security, gate, flight, then lion, elephant, giraffe, zebra, hippo, monkey, rhino; new airport and savanna backgrounds, suitcase, passport, airplane, zebra, hippo and rhino art (2026-12-30)
 - Mama & Milo: home-25 Shoes On, Snack Time & Nap Time, 12 min, three stories in one (written 2026-12-29)
 - Songs: song-09 Pencil and Eraser (2026-12-16)
 - Mama & Milo: home-14 Farm (2026-12-17)
