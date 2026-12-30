@@ -23,6 +23,28 @@ const KINDS = {
   song: ['song-', 'Doodle Pals Songs', '🎵', '#kidssongs', 'daily routines, action words and singing along'],
 };
 
+// 15 relevant hashtags from the start, like daily.js (YouTube drops all of them above 60; 15 is the safe maximum)
+const KIND_TAGS = {
+  trip: ['fieldtrip', 'virtualfieldtrip'], home: ['mamaandmilo', 'everydaylife', 'firstwords'],
+  town: ['doodletown', 'cartoonseries'], song: ['kidssongs', 'songsforkids', 'singalong', 'toddlersongs'],
+};
+const STORY_TAGS = ['kidscartoon', 'cartoonforkids', 'toddlerlearning', 'preschoollearning', 'learnenglish', 'kidslearning', 'educationalvideos', 'kidsvideos', 'longvideoforkids', 'toddlervideos'];
+function episodeHashtags(id) {
+  for (const dir of ['trips', 'home', 'series', 'songs']) {
+    const d = path.join(__dirname, dir);
+    if (!fs.existsSync(d)) continue;
+    for (const f of fs.readdirSync(d).filter(f => f.endsWith('.json'))) {
+      try { const ep = JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')); if (ep.id === id) return ep.hashtags || []; } catch (e) { /* not an episode */ }
+    }
+  }
+  return [];
+}
+function marathonTags(kind, kindTag, ids) {
+  const tag = w => '#' + String(w).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const ws = ['kidscartoon', kindTag, 'doodlepals', 'kidsmarathon', ...ids.flatMap(episodeHashtags), ...(KIND_TAGS[kind] || []), ...STORY_TAGS];
+  return [...new Set(ws.map(tag).filter(t => t.length > 2))].slice(0, 15).join(' ');
+}
+
 function readSrt(f) {
   if (!fs.existsSync(f)) return [];
   const t = s => { const [h, m, r] = s.split(':'); const [sec, ms] = r.split(','); return +h * 3600 + +m * 60 + +sec + +ms / 1000; };
@@ -132,7 +154,7 @@ const shortName = title => title.split('|')[0].replace(/[\u{1F000}-\u{1FAFF}\u{2
       '',
       'Gentle, original 2D animation in simple English for kids aged 2–6.',
       '',
-      `#kidscartoon ${tagLine} #doodlepals`,
+      marathonTags(kind, tagLine, chosen),
     ].join('\n'),
     tags: [`${label.toLowerCase()} marathon`, 'kids cartoon', 'cartoons for toddlers', 'long video for kids', 'preschool learning', 'educational videos for kids', 'learn english for kids', 'Doodle Pals'],
     categoryId: '27', madeForKids: true,
