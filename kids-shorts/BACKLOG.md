@@ -14,10 +14,7 @@ owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Doodle Town (`series/`)
 Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
-1. Penny's kite flies away (teased at the end of town-11): following the wind, asking for help, looking high and low
-2. The music parade: loud and quiet, fast and slow, everybody plays a part
-3. Snow day in Doodle Town: warm clothes, a snowman, footprints in the snow
-4. Big feelings (owner-approved 2026-12-30): Rory gets angry, Gigi is sad, Pip is scared; take a deep breath, count to five, ask for help, a calm-down corner, say sorry
+1. Snow day in Doodle Town (teased at the end of town-12): warm clothes, a snowman, footprints in the snow
 
 ## Trips (`trips/`)
 Each new trip film runs ~12.5 minutes: two places in one trip, or one place with 7-8 animals/sights.
@@ -55,6 +52,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 
 ## Done
 - Doodle Town: town-11 Taking Turns, a Wiggly Tooth & a Garden of Colors, 12 min, three stories in one (written 2026-12-30)
+- Doodle Town: town-12 The Lost Kite, a Music Parade & Big Feelings, 12 min, three stories; new kite, drum, maracas, trumpet and xylophone art and an angry face (2026-12-30)
 - Mama & Milo: home-26 Pizza Day, a Surprise Box & Potty Time, 12 min, three stories (surprise box = format 6); new dough, tomato, mushroom, pepper, potty and toilet-roll art (2026-12-30)
 - Trips: trip-14 Airport & Safari, 12 min: packing, check-in, passport, security, gate, flight, then lion, elephant, giraffe, zebra, hippo, monkey, rhino; new airport and savanna backgrounds, suitcase, passport, airplane, zebra, hippo and rhino art (2026-12-30)
 - Mama & Milo: home-25 Shoes On, Snack Time & Nap Time, 12 min, three stories in one (written 2026-12-29)

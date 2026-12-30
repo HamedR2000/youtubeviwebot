@@ -13,6 +13,7 @@
     surprised: 'M -36 -44 Q -24 -54 -12 -46 M 12 -46 Q 24 -54 36 -44',
     cheeky: 'M -36 -40 Q -24 -36 -12 -32 M 12 -36 Q 24 -46 36 -40',
     worried: 'M -36 -32 Q -24 -34 -12 -42 M 12 -42 Q 24 -34 36 -32',
+    angry: 'M -38 -46 Q -24 -40 -10 -32 M 10 -32 Q 24 -40 38 -46',
   };
   const M_ = (d, fill = '#E63946') => `<path d="${d}" fill="${fill}" stroke="${INK}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>`;
   const MOUTHS = {
@@ -22,6 +23,7 @@
     surprised: '<ellipse cx="0" cy="36" rx="10" ry="13" fill="#E63946" stroke="#3B2B4F" stroke-width="5"/>',
     cheeky: M_('M -14 32 Q 4 46 18 26', 'none'),
     worried: M_('M -12 38 Q -6 32 0 38 Q 6 44 12 38', 'none'),
+    angry: M_('M -16 40 Q 0 30 16 40', 'none'),
   };
   // big cartoon eyes: white, a large dark pupil looking slightly up, two highlights, eyebrows; blink squashes them
   const face = (y, s = 1, blink = 1, mood = 'happy') => {

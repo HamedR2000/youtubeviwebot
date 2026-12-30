@@ -1,0 +1,4854 @@
+{
+ "id": "town-12-kite-music-feelings",
+ "title": "The Lost Kite, a Music Parade & Big Feelings",
+ "emoji": "🪁",
+ "episode": 12,
+ "series": "Doodle Town",
+ "skill": "Feelings, Music & Teamwork for Kids",
+ "blurb": "Three Doodle Town stories in one long video! First, the wind takes Penny's kite away, and her friends help her look up high and down low until they find it with teamwork. Then the whole town plays in the music parade: drum, maracas, trumpet and xylophone, loud and quiet, fast and slow. Last, Rory feels angry, Gigi feels sad and Pip feels scared, and everybody learns to breathe, count to five, hug, ask for help and say sorry.",
+ "learn": [
+  "asking for help",
+  "teamwork",
+  "up high and down low",
+  "the diamond shape",
+  "musical instruments",
+  "loud and quiet, fast and slow",
+  "listening and taking turns",
+  "naming feelings: happy, sad, angry, scared",
+  "calming down with deep breaths",
+  "saying sorry"
+ ],
+ "hashtags": [
+  "feelingsforkids",
+  "musicforkids",
+  "doodletown"
+ ],
+ "grownups": "look up high and down low for a hidden toy together, make a band with pots and spoons and play loud and quiet, and practice 'smell the flower, blow the candle' breathing when feelings get big.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "kite",
+     "id": "k",
+     "x": 0.5,
+     "y": 0.348,
+     "s": 0.362
+    },
+    {
+     "title": "Up, up, up!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Look at my kite! The wind takes it up, up, up!"
+    ],
+    [
+     "narrator",
+     "Penny's kite is flying high in the sky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: Penny's Kite Flies Away!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "k1",
+     "x": 0.5,
+     "y": 0.327,
+     "s": 0.329
+    },
+    {
+     "title": "Fly, kite, fly!"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hold the string and run! The kite goes higher and higher!"
+    ],
+    [
+     "narrator",
+     "Can you fly a pretend kite? Hold the string, and run on the spot!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "k2",
+     "x": 0.5,
+     "y": 0.327,
+     "s": 0.329
+    },
+    {
+     "title": "What colors?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What colors are on Penny's kite?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Red, yellow and blue! Say it with me: red, yellow, blue!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "k3",
+     "x": 0.5,
+     "y": 0.327,
+     "s": 0.329
+    },
+    {
+     "title": "A diamond!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A kite has a special shape. It is a diamond!"
+    ],
+    [
+     "narrator",
+     "Four sides, pointy at the top and the bottom."
+    ],
+    [
+     "narrator",
+     "Can you draw a diamond in the air with your finger?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "k4",
+     "x": 0.62,
+     "y": 0.255,
+     "s": 0.285
+    },
+    {
+     "title": "Oh no!"
+    },
+    {
+     "mood": "penny",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Oh no! A big gust of wind! The string slips out of Penny's hand!"
+    ],
+    [
+     "penny",
+     "My kite! Come back, kite!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k4"
+    },
+    {
+     "title": "It flew away!"
+    },
+    {
+     "mood": "penny",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The kite flies far, far away. Penny feels sad."
+    ],
+    [
+     "penny",
+     "My kite is gone. I feel sad."
+    ],
+    [
+     "narrator",
+     "Can you make a sad face, like Penny?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Can you help?"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Don't worry, Penny! We are your friends. We can help you look!"
+    ],
+    [
+     "penny",
+     "Thank you! Can you all help me find my kite?"
+    ],
+    [
+     "narrator",
+     "When something goes wrong, we can ask for help."
+    ],
+    [
+     "narrator",
+     "Say it with me: Can you help me?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "leaf",
+     "id": "lf",
+     "x": 0.5,
+     "y": 0.587,
+     "s": 0.883
+    },
+    {
+     "title": "Follow the wind!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Look at this leaf! The wind blows it this way."
+    ],
+    [
+     "narrator",
+     "The wind took the kite too! Let's follow the wind."
+    ],
+    [
+     "narrator",
+     "Can you blow like the wind? Whoooo!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "bench",
+     "id": "bn",
+     "x": 0.5,
+     "y": 0.774,
+     "s": 0.587
+    },
+    {
+     "title": "Down low?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Is the kite down low, under the bench? Let's look down low!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "tiny",
+     "I am small, I can look under here! No kite. Just a little ant!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Up high?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Is the kite up high, in the sky? Let's look up high!"
+    ],
+    [
+     "narrator",
+     "Put your hand over your eyes and look up!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "rory",
+     "I am tall! I can look up high. I see clouds, and birds, but no kite."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Up high, down low"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's play up high, down low! When I say up high, stretch up tall!"
+    ],
+    [
+     "narrator",
+     "Up high!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Down low! Crouch down small!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Up high!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Down low!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "What do we look for?"
+    },
+    {
+     "show": "football",
+     "id": "q120",
+     "x": 0.385,
+     "y": 0.778,
+     "s": 0.443
+    },
+    {
+     "show": "kite",
+     "id": "q121",
+     "x": 0.5,
+     "y": 0.736,
+     "s": 0.264
+    },
+    {
+     "show": "teddy",
+     "id": "q122",
+     "x": 0.615,
+     "y": 0.757,
+     "s": 0.373
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What does Penny's kite look like? Which one?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q121"
+    },
+    {
+     "title": "This one!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "This one! A diamond with red, yellow and blue!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Keep looking!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Now we know what to look for: a red, yellow and blue diamond!"
+    ],
+    [
+     "narrator",
+     "Let's keep looking, all around Doodle Town."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "kt",
+     "x": 0.5,
+     "y": 0.27,
+     "s": 0.253
+    },
+    {
+     "title": "There it is!"
+    },
+    {
+     "mood": "penny",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Look! Up there, on top of the clock tower! I see red, yellow and blue!"
+    ],
+    [
+     "penny",
+     "My kite! But it is so high up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Teamwork!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I am tall, and Pip is light. Pip, climb on my shoulders!"
+    ],
+    [
+     "pip",
+     "Up I go! I can reach it! Got it!"
+    ],
+    [
+     "narrator",
+     "When we work together, we can do big things! That's teamwork!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "kf",
+     "x": 0.5,
+     "y": 0.518,
+     "s": 0.395
+    },
+    {
+     "title": "Found it!"
+    },
+    {
+     "sfx": "kids_cheer"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "My kite! Thank you, friends! I feel happy again!"
+    ],
+    [
+     "narrator",
+     "Hooray! Can you clap for Penny's friends?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "bw",
+      "art": "kite",
+      "n": 3,
+      "x0": 0.37,
+      "dx": 0.13,
+      "y": 0.674,
+      "s": 0.395
+     }
+    },
+    {
+     "title": "Count the kites!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I want to fly a kite too! Can we make more kites?"
+    ],
+    [
+     "narrator",
+     "Let's count the kites! One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three! Three kites!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hold on tight!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "This time, I will hold the string tight with both hands."
+    ],
+    [
+     "narrator",
+     "Can you hold on tight? Make two strong fists! Squeeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "kite",
+     "id": "m210",
+     "x": 0.38,
+     "y": 0.741,
+     "s": 0.253
+    },
+    {
+     "show": "leaf",
+     "id": "m211",
+     "x": 0.5,
+     "y": 0.82,
+     "s": 0.579
+    },
+    {
+     "show": "bench",
+     "id": "m212",
+     "x": 0.62,
+     "y": 0.818,
+     "s": 0.291
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! a kite, a leaf, and a bench."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m210"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m210"
+    },
+    {
+     "pulse": "m210"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A kite! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Kite moves!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's be kites!"
+    ],
+    [
+     "narrator",
+     "Arms out wide, and fly up high!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Swoop down low!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Spin around in the wind!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And land softly on the ground. Shhh."
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "kite",
+     "id": "ks",
+     "x": 0.5,
+     "y": 0.327,
+     "s": 0.329
+    },
+    {
+     "title": "Kite song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the kite song!"
+    ],
+    [
+     "narrator",
+     "Fly, kite, fly, up in the sky,"
+    ],
+    [
+     "narrator",
+     "Red and yellow, blue so high!"
+    ],
+    [
+     "narrator",
+     "If you're lost, we'll look around,"
+    ],
+    [
+     "narrator",
+     "Up high, down low, till you are found!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Fly, kite, fly, up in the sky,"
+    ],
+    [
+     "narrator",
+     "Red and yellow, blue so high!"
+    ],
+    [
+     "narrator",
+     "If you're lost, we'll look around,"
+    ],
+    [
+     "narrator",
+     "Up high, down low, till you are found!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today Penny's kite flew away."
+    ],
+    [
+     "narrator",
+     "Her friends helped her look up high and down low,"
+    ],
+    [
+     "narrator",
+     "and they found it with teamwork!"
+    ],
+    [
+     "narrator",
+     "Who helps you when something goes wrong?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Penny's kite is safe! But listen... boom, boom! What's that sound? It's time for the music parade!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "drum",
+     "id": "d0",
+     "x": 0.5,
+     "y": 0.768,
+     "s": 0.524
+    },
+    {
+     "title": "Boom, boom!"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Boom, boom, boom! Today is the Doodle Town music parade!"
+    ],
+    [
+     "narrator",
+     "Everybody can play a part!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "drum",
+     "id": "i0",
+     "x": 0.5,
+     "y": 0.759,
+     "s": 0.577
+    },
+    {
+     "title": "The drum!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "drum"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I play the big drum! Boom, boom, boom!"
+    ],
+    [
+     "narrator",
+     "Can you play the drum? Pat your legs: boom, boom, boom!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Say it with me: drum!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "maracas",
+     "id": "i1",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.64
+    },
+    {
+     "title": "Maracas!"
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "I play the maracas! Shake, shake, shake!"
+    ],
+    [
+     "narrator",
+     "Can you shake the maracas? Shake your hands: shake, shake, shake!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Say it with me: Maracas!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "trumpet",
+     "id": "i2",
+     "x": 0.5,
+     "y": 0.751,
+     "s": 0.783
+    },
+    {
+     "title": "The trumpet!"
+    },
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "I play the trumpet! Toot, toot, toot!"
+    ],
+    [
+     "narrator",
+     "Can you play the trumpet? Hold it up and blow: toot, toot, toot!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Say it with me: trumpet!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "xylophone",
+     "id": "i3",
+     "x": 0.5,
+     "y": 0.764,
+     "s": 0.577
+    },
+    {
+     "title": "The xylophone!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "bell"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "I play the xylophone! Ding, ding, ding!"
+    ],
+    [
+     "narrator",
+     "Can you play the xylophone? Tap, tap, tap: ding, ding, ding!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Say it with me: xylophone!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "drum",
+     "id": "a0",
+     "x": 0.385,
+     "y": 0.814,
+     "s": 0.261
+    },
+    {
+     "show": "maracas",
+     "id": "a1",
+     "x": 0.462,
+     "y": 0.807,
+     "s": 0.227
+    },
+    {
+     "show": "trumpet",
+     "id": "a2",
+     "x": 0.538,
+     "y": 0.834,
+     "s": 0.189
+    },
+    {
+     "show": "xylophone",
+     "id": "a3",
+     "x": 0.615,
+     "y": 0.827,
+     "s": 0.201
+    },
+    {
+     "title": "Count them!"
+    },
+    {
+     "cam": {
+      "x": 0.5,
+      "y": 0.72,
+      "z": 1.8
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many instruments are in the parade? Let's count!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four!"
+    ],
+    [
+     "narrator",
+     "Four instruments! How many?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "drum",
+     "id": "ld",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.664
+    },
+    {
+     "title": "Loud!"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "BOOM! BOOM! This is loud!"
+    ],
+    [
+     "narrator",
+     "Can you clap loud? Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Quiet..."
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "boom... boom... This is quiet."
+    ],
+    [
+     "narrator",
+     "Now clap quiet, very quiet. Shhh. Clap, clap, clap."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Loud and quiet! Great listening!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "maracas",
+     "id": "fm",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.64
+    },
+    {
+     "title": "Fast!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Shake, shake, shake, shake, shake! This is fast!"
+    ],
+    [
+     "narrator",
+     "Can you shake your hands fast? Fast, fast, fast!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Slow..."
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Shake... shake... shake... This is slow."
+    ],
+    [
+     "narrator",
+     "Now shake slow, slow, slow..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Fast and slow! You are a music star!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "drum",
+     "id": "sm",
+     "x": 0.5,
+     "y": 0.768,
+     "s": 0.524
+    },
+    {
+     "title": "Too loud!"
+    },
+    {
+     "mood": "smudge",
+     "m": "cheeky"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "BOOM BOOM BOOM BOOM! I want to be the loudest!"
+    ],
+    [
+     "narrator",
+     "Oh no! Smudge is so loud, nobody can hear the other music."
+    ],
+    [
+     "pip",
+     "Smudge, can you play with us? Let's listen to each other."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Listen and play"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Okay! I will listen, and then I will play my part."
+    ],
+    [
+     "narrator",
+     "In a band, everybody takes turns and listens."
+    ],
+    [
+     "narrator",
+     "Can you put your hand by your ear and listen?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "xylophone",
+     "id": "tb",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.524
+    },
+    {
+     "title": "Take turns!"
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's take turns! First the drum: boom, boom!"
+    ],
+    [
+     "narrator",
+     "Then the maracas: shake, shake!"
+    ],
+    [
+     "narrator",
+     "Then the trumpet: toot, toot!"
+    ],
+    [
+     "narrator",
+     "Then the xylophone: ding, ding!"
+    ],
+    [
+     "narrator",
+     "And all together! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Shake it!"
+    },
+    {
+     "show": "drum",
+     "id": "q140",
+     "x": 0.385,
+     "y": 0.792,
+     "s": 0.387
+    },
+    {
+     "show": "maracas",
+     "id": "q141",
+     "x": 0.5,
+     "y": 0.781,
+     "s": 0.337
+    },
+    {
+     "show": "xylophone",
+     "id": "q142",
+     "x": 0.615,
+     "y": 0.811,
+     "s": 0.298
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which one do we shake?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q141"
+    },
+    {
+     "title": "The maracas!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The maracas! Shake, shake, shake!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Blow it!"
+    },
+    {
+     "show": "maracas",
+     "id": "q160",
+     "x": 0.385,
+     "y": 0.781,
+     "s": 0.337
+    },
+    {
+     "show": "drum",
+     "id": "q161",
+     "x": 0.5,
+     "y": 0.792,
+     "s": 0.387
+    },
+    {
+     "show": "trumpet",
+     "id": "q162",
+     "x": 0.615,
+     "y": 0.821,
+     "s": 0.28
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which one do we blow?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q162"
+    },
+    {
+     "title": "The trumpet!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The trumpet! Toot, toot!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Bang it!"
+    },
+    {
+     "show": "drum",
+     "id": "q180",
+     "x": 0.385,
+     "y": 0.792,
+     "s": 0.387
+    },
+    {
+     "show": "trumpet",
+     "id": "q181",
+     "x": 0.5,
+     "y": 0.821,
+     "s": 0.28
+    },
+    {
+     "show": "maracas",
+     "id": "q182",
+     "x": 0.615,
+     "y": 0.781,
+     "s": 0.337
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which one do we bang with sticks?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q180"
+    },
+    {
+     "title": "The drum!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The drum! Boom, boom!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "drum",
+     "id": "m210",
+     "x": 0.38,
+     "y": 0.789,
+     "s": 0.402
+    },
+    {
+     "show": "trumpet",
+     "id": "m211",
+     "x": 0.5,
+     "y": 0.819,
+     "s": 0.294
+    },
+    {
+     "show": "xylophone",
+     "id": "m212",
+     "x": 0.62,
+     "y": 0.808,
+     "s": 0.313
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! a drum, a trumpet, and a xylophone."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m212"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m212"
+    },
+    {
+     "pulse": "m212"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A xylophone! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "title": "Parade time!"
+    },
+    {
+     "sfx": "drum"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "The parade starts now! Everybody march!"
+    ],
+    [
+     "narrator",
+     "Stand up and march with the band! Knees up high!"
+    ],
+    [
+     "narrator",
+     "Left, right, left, right!"
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Wave to your friends!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Freeze!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "When the music stops, freeze like a statue! March, march, march..."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Freeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "March again! March, march..."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Freeze!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Great freezing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "drum",
+     "id": "s0",
+     "x": 0.4,
+     "y": 0.792,
+     "s": 0.385
+    },
+    {
+     "show": "maracas",
+     "id": "s1",
+     "x": 0.6,
+     "y": 0.765,
+     "s": 0.404
+    },
+    {
+     "title": "Parade song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the parade song!"
+    ],
+    [
+     "narrator",
+     "Boom goes the drum, shake goes the shaker,"
+    ],
+    [
+     "narrator",
+     "Toot goes the trumpet, we're the music makers!"
+    ],
+    [
+     "narrator",
+     "Loud and quiet, fast and slow,"
+    ],
+    [
+     "narrator",
+     "March in the parade, here we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Play your pretend drum!"
+    ],
+    [
+     "narrator",
+     "Boom goes the drum, shake goes the shaker,"
+    ],
+    [
+     "narrator",
+     "Toot goes the trumpet, we're the music makers!"
+    ],
+    [
+     "narrator",
+     "Loud and quiet, fast and slow,"
+    ],
+    [
+     "narrator",
+     "March in the parade, here we go!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we played in the music parade."
+    ],
+    [
+     "narrator",
+     "Loud and quiet, fast and slow, and everybody played a part!"
+    ],
+    [
+     "narrator",
+     "Which instrument do you like best?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What a fun parade! But oh... what's happening at the park? Let's go and see."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "blocks",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.587
+    },
+    {
+     "title": "Crash!"
+    },
+    {
+     "sfx": "crash"
+    },
+    {
+     "mood": "rory",
+     "m": "angry"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Crash! Rory's big block tower falls down!"
+    ],
+    [
+     "rory",
+     "Grrr! My tower! I am so angry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Angry"
+    },
+    {
+     "mood": "rory",
+     "m": "angry"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Rory feels angry. His face is tight. His hands are fists."
+    ],
+    [
+     "narrator",
+     "He wants to stomp!"
+    ],
+    [
+     "narrator",
+     "Can you make an angry face? Grrr!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "It's okay to feel angry"
+    },
+    {
+     "mood": "rory",
+     "m": "angry"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Rory, it's okay to feel angry. Everybody feels angry sometimes."
+    ],
+    [
+     "narrator",
+     "But we don't hit, and we don't throw. We can calm our body down."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "flower",
+     "id": "fl",
+     "x": 0.5,
+     "y": 0.741,
+     "s": 0.682
+    },
+    {
+     "title": "Smell the flower"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's take a deep breath. Smell the flower."
+    ],
+    [
+     "ellie",
+     "Breathe in through your nose..."
+    ],
+    [
+     "pause",
+     "3"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "candle",
+     "id": "cd",
+     "x": 0.5,
+     "y": 0.772,
+     "s": 0.636
+    },
+    {
+     "title": "Blow the candle"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Now blow out the candle. Breathe out slowly... whooo."
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Let's do it again! Smell the flower..."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Blow the candle... whooo."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Count to five"
+    },
+    {
+     "mood": "rory",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Now let's count slowly with Rory. One... two... three... four... five."
+    ],
+    [
+     "pause",
+     "1"
+    ],
+    [
+     "rory",
+     "I feel calmer now. My hands are soft again."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "tw",
+      "art": "blocks",
+      "n": 3,
+      "x0": 0.38,
+      "dx": 0.12,
+      "y": 0.78,
+      "s": 0.375
+     }
+    },
+    {
+     "title": "Try again!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Tiny, can you help me build it again?"
+    ],
+    [
+     "tiny",
+     "Yes! Let's build it together. One, two, three!"
+    ],
+    [
+     "narrator",
+     "When we feel calm, we can try again, and ask for help!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "rain"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "easel",
+     "id": "es",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.492
+    },
+    {
+     "title": "Sad"
+    },
+    {
+     "mood": "gigi",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Oh! Now Gigi feels sad. The rain made her painting all wet and blurry."
+    ],
+    [
+     "gigi",
+     "My painting is ruined. I feel sad."
+    ],
+    [
+     "narrator",
+     "Can you make a sad face? Your mouth goes down."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What helps?"
+    },
+    {
+     "mood": "gigi",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "It's okay to feel sad. It's okay to cry. What can help Gigi feel better?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "coco",
+     "A hug! Gigi, do you want a hug?"
+    ],
+    [
+     "gigi",
+     "Yes, please."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A big hug"
+    },
+    {
+     "mood": "gigi",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Coco gives Gigi a big, warm hug. Can you hug yourself? Squeeze!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "coco",
+     "We can paint a new picture together, when the rain stops."
+    ],
+    [
+     "gigi",
+     "Thank you, Coco. I feel a little better."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Scared"
+    },
+    {
+     "sfx": "dog"
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Woof! Woof! A big dog barks, and Pip feels scared."
+    ],
+    [
+     "pip",
+     "Oh no! I'm scared! My tummy feels wobbly."
+    ],
+    [
+     "narrator",
+     "Can you make a scared face? Eyes big, shoulders up."
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hold my hand"
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Pip, you can hold my hand. And we can tell a grown-up."
+    ],
+    [
+     "narrator",
+     "When we feel scared, we hold a hand, and we tell a grown-up we trust."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "animal-dog",
+     "id": "dg",
+     "x": 0.5,
+     "y": 0.734,
+     "s": 0.593
+    },
+    {
+     "title": "Safe now"
+    },
+    {
+     "mood": "pip",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! It's a friendly little dog. It was just saying hello! Woof!"
+    ],
+    [
+     "pip",
+     "Phew! I feel safe now. Thank you for holding my hand, Penny."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "pillow",
+     "id": "pw",
+     "x": 0.42,
+     "y": 0.801,
+     "s": 0.505
+    },
+    {
+     "show": "teddy",
+     "id": "td",
+     "x": 0.58,
+     "y": 0.748,
+     "s": 0.404
+    },
+    {
+     "title": "Calm-down corner"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's make a calm-down corner!"
+    ],
+    [
+     "ellie",
+     "A soft pillow, a cuddly teddy, and a quiet place."
+    ],
+    [
+     "narrator",
+     "When feelings are big,"
+    ],
+    [
+     "narrator",
+     "we can rest in the calm-down corner until we feel better."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Say sorry"
+    },
+    {
+     "mood": "smudge",
+     "m": "sad"
+    },
+    {
+     "mood": "tiny",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Smudge felt angry and pushed Tiny. Tiny is sad."
+    ],
+    [
+     "smudge",
+     "I'm sorry, Tiny. I felt angry, but pushing is not okay. Are you okay?"
+    ],
+    [
+     "tiny",
+     "Thank you for saying sorry, Smudge. I'm okay."
+    ],
+    [
+     "narrator",
+     "When we hurt someone, we say sorry, and we make it better."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "mood": "rory",
+     "m": "angry"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "mood": "tiny",
+     "m": "happy"
+    },
+    {
+     "title": "How does Rory feel?"
+    },
+    {
+     "cam": {
+      "x": 0.69,
+      "y": 0.68,
+      "z": 2.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How does Rory feel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Angry! His face is tight. Grrr!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "mood": "gigi",
+     "m": "sad"
+    },
+    {
+     "title": "How does Gigi feel?"
+    },
+    {
+     "cam": {
+      "x": 0.77,
+      "y": 0.68,
+      "z": 2.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How does Gigi feel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Sad! Her mouth goes down."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "title": "How does Pip feel?"
+    },
+    {
+     "cam": {
+      "x": 0.86,
+      "y": 0.68,
+      "z": 2.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How does Pip feel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Scared! Eyes big, shoulders up."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "title": "How does Coco feel?"
+    },
+    {
+     "cam": {
+      "x": 0.33,
+      "y": 0.68,
+      "z": 2.2
+     }
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How does Coco feel?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Happy! A big smile!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Feelings faces!"
+    },
+    {
+     "mood": "rory",
+     "m": "happy"
+    },
+    {
+     "mood": "gigi",
+     "m": "happy"
+    },
+    {
+     "mood": "pip",
+     "m": "happy"
+    },
+    {
+     "mood": "coco",
+     "m": "happy"
+    },
+    {
+     "mood": "smudge",
+     "m": "happy"
+    },
+    {
+     "mood": "tiny",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's play the feelings faces game! Show me happy!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Show me sad!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Show me angry!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Show me scared!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And happy again! Big smile!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Breathe with me"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time, let's breathe together. Smell the flower..."
+    ],
+    [
+     "pause",
+     "3"
+    ],
+    [
+     "narrator",
+     "Blow the candle... whooo."
+    ],
+    [
+     "pause",
+     "3"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "flower",
+     "id": "sf",
+     "x": 0.42,
+     "y": 0.767,
+     "s": 0.537
+    },
+    {
+     "show": "candle",
+     "id": "sc",
+     "x": 0.58,
+     "y": 0.791,
+     "s": 0.501
+    },
+    {
+     "title": "Feelings song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the feelings song!"
+    ],
+    [
+     "narrator",
+     "When I feel angry, I stop and breathe,"
+    ],
+    [
+     "narrator",
+     "Smell the flower, blow the candle, one, two, three!"
+    ],
+    [
+     "narrator",
+     "When I feel sad, a hug helps me,"
+    ],
+    [
+     "narrator",
+     "Big feelings, little me, I'm okay, you'll see!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "When I feel angry, I stop and breathe,"
+    ],
+    [
+     "narrator",
+     "Smell the flower, blow the candle, one, two, three!"
+    ],
+    [
+     "narrator",
+     "When I feel sad, a hug helps me,"
+    ],
+    [
+     "narrator",
+     "Big feelings, little me, I'm okay, you'll see!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we learned about big feelings. Angry, sad and scared are okay."
+    ],
+    [
+     "narrator",
+     "We breathe, we count, we hug, we ask for help, and we say sorry."
+    ],
+    [
+     "narrator",
+     "How do you feel today?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "tiny",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Next time, a snow day in Doodle Town! Brrr!"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Bye bye, friends! Remember to breathe!"
+    ],
+    [
+     "gigi",
+     "Bye bye!"
+    ]
+   ]
+  }
+ ]
+}
