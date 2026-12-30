@@ -1,0 +1,4471 @@
+{
+ "id": "home-26-pizza-surprise-potty",
+ "title": "Pizza Day, a Surprise Box & Potty Time!",
+ "emoji": "🍕",
+ "episode": 26,
+ "series": "Mama & Milo",
+ "skill": "Cooking, Guessing Games & Potty Training for Toddlers",
+ "blurb": "One fun day in three stories! Milo and Mama make a pizza: wash hands, push the dough, red sauce, yellow cheese, colorful toppings, and wait while the hot oven bakes it. Then a surprise box: guess from the clues, open it, and build a block tower. Last, potty time: listening to your body, the potty steps one by one, washing hands, and why little accidents are okay.",
+ "learn": [
+  "making a pizza step by step",
+  "colors of food",
+  "oven safety",
+  "guessing from clues",
+  "counting to 5",
+  "potty steps",
+  "washing hands",
+  "trying again"
+ ],
+ "hashtags": [
+  "pottytraining",
+  "pizza",
+  "toddlerlearning"
+ ],
+ "grownups": "cook something simple together and name the colors, play a guess-what's-in-the-box game with toys, and use the potty steps from the song; praise telling you in time, and keep accidents calm.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "show": "pizza",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.701,
+     "s": 0.6
+    },
+    {
+     "title": "Yum! What's this?"
+    },
+    {
+     "sfx": "crunch"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "move": "milo",
+     "x": 0.8
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Round and warm, with cheese on top. What is it?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "Pizza! Mama, can we make a pizza?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "sky"
+    },
+    {
+     "title": "Mama & Milo!"
+    },
+    {
+     "enter": "mama",
+     "x": 0.4
+    },
+    {
+     "enter": "milo",
+     "x": 0.6
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "song": true
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama and Milo, learning every day!"
+    ],
+    [
+     "narrator",
+     "At home and outside, come along and play!"
+    ],
+    [
+     "milo",
+     "Hi! I'm Milo!"
+    ],
+    [
+     "mama",
+     "And I'm Mama! Hello, friends!"
+    ]
+   ],
+   "min": 10
+  },
+  {
+   "do": [
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "A fun day!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Today we make a pizza together. Then a surprise!"
+    ],
+    [
+     "mama",
+     "And then, something very grown-up."
+    ],
+    [
+     "milo",
+     "Pizza, a surprise, and something grown-up! Let's go!"
+    ],
+    [
+     "narrator",
+     "Three stories in one day! Come along!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Chef hats on!"
+    },
+    {
+     "show": "chefhat",
+     "id": "ch",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.738
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "First, chef hats on! Real cooks wear a hat in the kitchen."
+    ],
+    [
+     "milo",
+     "I'm a chef! Chef Milo!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Wash our hands!"
+    },
+    {
+     "show": "soap",
+     "id": "sp",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Before we touch food, we always wash our hands."
+    ],
+    [
+     "mama",
+     "Water, soap, scrub, rinse, dry!"
+    ],
+    [
+     "narrator",
+     "Can you scrub your hands with me? Scrub, scrub, scrub!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "The dough!"
+    },
+    {
+     "show": "dough",
+     "id": "dg",
+     "x": 0.5,
+     "y": 0.733,
+     "s": 0.777
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "This is dough. We make it with flour, water, and a little oil."
+    ],
+    [
+     "milo",
+     "It's soft and squishy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "dg"
+    },
+    {
+     "title": "Squish and push!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Can you push the dough with your hands? Push, push, push!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Now roll it flat! Roll, roll, roll!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A big circle!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We make the dough flat, into a big circle."
+    ],
+    [
+     "narrator",
+     "Can you draw a circle in the air with your finger? Round and round!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Red sauce!"
+    },
+    {
+     "show": "tomato",
+     "id": "tm",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Next, tomato sauce. Tomatoes are red and juicy."
+    ],
+    [
+     "milo",
+     "We spread it with a spoon, round and round!"
+    ],
+    [
+     "narrator",
+     "What color is the tomato?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Yellow cheese!"
+    },
+    {
+     "show": "cheese",
+     "id": "cz",
+     "x": 0.5,
+     "y": 0.762,
+     "s": 0.725
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now the cheese! Sprinkle, sprinkle, sprinkle!"
+    ],
+    [
+     "narrator",
+     "Can you sprinkle with your fingers? Sprinkle, sprinkle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "What color is the cheese? Yellow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Toppings!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Now the toppings! What can we put on top, Mama?"
+    ],
+    [
+     "mama",
+     "Let's choose colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Green pepper!"
+    },
+    {
+     "show": "pepper",
+     "id": "tp0",
+     "x": 0.5,
+     "y": 0.738,
+     "s": 0.563
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "A green pepper. Crunchy and fresh!"
+    ],
+    [
+     "narrator",
+     "Say it with me: green!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Brown mushrooms!"
+    },
+    {
+     "show": "mushroom",
+     "id": "tp1",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.592
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Little brown mushrooms. Soft and yummy!"
+    ],
+    [
+     "narrator",
+     "Say it with me: brown!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "More tomatoes!"
+    },
+    {
+     "show": "tomato",
+     "id": "tp2",
+     "x": 0.5,
+     "y": 0.745,
+     "s": 0.55
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And red tomato slices, on top!"
+    ],
+    [
+     "narrator",
+     "Say it with me: red!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Count the mushrooms!"
+    },
+    {
+     "count": {
+      "id": "cm",
+      "art": "mushroom",
+      "n": 4,
+      "x0": 0.29,
+      "dx": 0.14,
+      "y": 0.756,
+      "s": 0.375
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "milo",
+     "Four mushrooms on my pizza!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "cm"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many mushrooms?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Four! Can you clap four times? One, two, three, four!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Into the oven!"
+    },
+    {
+     "show": "stove",
+     "id": "ov",
+     "x": 0.5,
+     "y": 0.72,
+     "s": 0.697
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Now the pizza goes into the oven. Only grown-ups touch the oven."
+    ],
+    [
+     "mama",
+     "The oven is very hot! Hot, hot, hot! We stay back."
+    ],
+    [
+     "narrator",
+     "Can you say: hot! Stay back!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Waiting..."
+    },
+    {
+     "pulse": "ov"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Is it ready? Is it ready now?"
+    ],
+    [
+     "mama",
+     "Not yet! We wait. Let's count to ten while we wait."
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five, six, seven, eight, nine, ten!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Ding! Ready!"
+    },
+    {
+     "show": "pizza",
+     "id": "pz",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.568
+    },
+    {
+     "sfx": "bell"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Ding! The pizza is ready! Mama takes it out with big oven gloves."
+    ],
+    [
+     "milo",
+     "It smells so good! Mmm!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Set the table!"
+    },
+    {
+     "count": {
+      "id": "pl",
+      "art": "plate",
+      "n": 3,
+      "x0": 0.34,
+      "dx": 0.16,
+      "y": 0.791,
+      "s": 0.469
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "While the pizza bakes, let's set the table. A plate for everyone!"
+    ],
+    [
+     "narrator",
+     "How many plates? One for Milo, one for Mama, one for Daddy."
+    ],
+    [
+     "narrator",
+     "Three plates!"
+    ],
+    [
+     "milo",
+     "I can help! Plates on the table!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Cut the pizza!"
+    },
+    {
+     "count": {
+      "id": "cs",
+      "art": "pizzaslice",
+      "n": 4,
+      "x0": 0.29,
+      "dx": 0.14,
+      "y": 0.745,
+      "s": 0.385
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Mama cuts the pizza into slices. One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Four slices of pizza!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Let's share!"
+    },
+    {
+     "pulse": "cs"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "One for me, one for Mama, one for Daddy, and one for you!"
+    ],
+    [
+     "mama",
+     "Sharing makes food taste even better!"
+    ],
+    [
+     "narrator",
+     "Blow on it first. It's hot! Whoo, whoo!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Which is red?"
+    },
+    {
+     "show": "pepper",
+     "id": "q220",
+     "x": 0.3,
+     "y": 0.742,
+     "s": 0.545
+    },
+    {
+     "show": "tomato",
+     "id": "q221",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.532
+    },
+    {
+     "show": "mushroom",
+     "id": "q222",
+     "x": 0.7,
+     "y": 0.743,
+     "s": 0.572
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which one is red?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q221"
+    },
+    {
+     "title": "The tomato!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The tomato! Red and juicy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Which is hot?"
+    },
+    {
+     "show": "chefhat",
+     "id": "q240",
+     "x": 0.3,
+     "y": 0.769,
+     "s": 0.669
+    },
+    {
+     "show": "dough",
+     "id": "q241",
+     "x": 0.5,
+     "y": 0.747,
+     "s": 0.69
+    },
+    {
+     "show": "stove",
+     "id": "q242",
+     "x": 0.7,
+     "y": 0.764,
+     "s": 0.481
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Which one is very hot? Don't touch!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q242"
+    },
+    {
+     "title": "The oven!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The oven! Only grown-ups touch the oven!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Pizza shapes!"
+    },
+    {
+     "show": "pizza",
+     "id": "shp",
+     "x": 0.5,
+     "y": 0.726,
+     "s": 0.505
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Look! A whole pizza is a circle. Round, round, round!"
+    ],
+    [
+     "narrator",
+     "And one slice is a triangle! Three sides, three corners."
+    ],
+    [
+     "narrator",
+     "Can you make a triangle with your fingers?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Which is green?"
+    },
+    {
+     "show": "mushroom",
+     "id": "q270",
+     "x": 0.3,
+     "y": 0.743,
+     "s": 0.572
+    },
+    {
+     "show": "tomato",
+     "id": "q271",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.532
+    },
+    {
+     "show": "pepper",
+     "id": "q272",
+     "x": 0.7,
+     "y": 0.742,
+     "s": 0.545
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Which one is green?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q272"
+    },
+    {
+     "title": "The green pepper!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The green pepper! Crunchy and fresh!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "tomato",
+     "id": "k300",
+     "x": 0.33,
+     "y": 0.768,
+     "s": 0.44
+    },
+    {
+     "show": "mushroom",
+     "id": "k301",
+     "x": 0.5,
+     "y": 0.763,
+     "s": 0.473
+    },
+    {
+     "show": "pepper",
+     "id": "k302",
+     "x": 0.67,
+     "y": 0.763,
+     "s": 0.451
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the tomato, the mushroom, and the pepper."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k301"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k301"
+    },
+    {
+     "pulse": "k301"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The mushroom! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Pizza moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's be pizza chefs! Push the dough! Push, push!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Toss the pizza up high! Whee!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sprinkle the cheese! Sprinkle, sprinkle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And rub your tummy! Yum, yum!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "kitchen"
+    },
+    {
+     "title": "Pizza song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "pizza",
+     "id": "ps",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.473
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the pizza song!"
+    ],
+    [
+     "narrator",
+     "Push the dough and roll it round,"
+    ],
+    [
+     "narrator",
+     "Red sauce, cheese, and toppings down!"
+    ],
+    [
+     "narrator",
+     "In the oven, wait and see,"
+    ],
+    [
+     "narrator",
+     "Pizza for you, and pizza for me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "ps"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Push the dough and roll it round,"
+    ],
+    [
+     "narrator",
+     "Red sauce, cheese, and toppings down!"
+    ],
+    [
+     "narrator",
+     "In the oven, wait and see,"
+    ],
+    [
+     "narrator",
+     "Pizza for you, and pizza for me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Your favorite?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "My favorite topping is mushrooms! What is your favorite?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "mama",
+     "Mine is green pepper! Every pizza can be different."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Yum, yum!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Yum! Thank you, Mama!"
+    ],
+    [
+     "mama",
+     "You're welcome, Chef Milo! Now, are you ready for a surprise?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A surprise box!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "mb",
+     "x": 0.5,
+     "y": 0.701,
+     "s": 0.669
+    },
+    {
+     "sfx": "knock"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Knock, knock! A big box with a question mark! What's inside?"
+    ],
+    [
+     "mama",
+     "Surprises! Let's guess before we open it."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "show": "mysterybox",
+     "id": "bx0",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.634
+    },
+    {
+     "pulse": "bx0"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's round, and it bounces!"
+    ],
+    [
+     "narrator",
+     "What is it? Can you guess?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A ball!"
+    },
+    {
+     "show": "football",
+     "id": "in0",
+     "x": 0.5,
+     "y": 0.722,
+     "s": 0.721
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A ball!"
+    ],
+    [
+     "milo",
+     "Say it with me: ball!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you bounce like a ball? Bounce, bounce, bounce!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "show": "mysterybox",
+     "id": "bx1",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.634
+    },
+    {
+     "pulse": "bx1"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's yellow, and it says quack!"
+    ],
+    [
+     "narrator",
+     "What is it? Can you guess?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A rubber duck!"
+    },
+    {
+     "show": "rubberduck",
+     "id": "in1",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.713
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "duck"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A rubber duck!"
+    ],
+    [
+     "milo",
+     "Say it with me: duck!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you quack like a duck? Quack, quack!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "show": "mysterybox",
+     "id": "bx2",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.634
+    },
+    {
+     "pulse": "bx2"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It has four wheels, and goes vroom!"
+    ],
+    [
+     "narrator",
+     "What is it? Can you guess?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A toy car!"
+    },
+    {
+     "show": "toycar",
+     "id": "in2",
+     "x": 0.5,
+     "y": 0.734,
+     "s": 1.031
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A toy car!"
+    ],
+    [
+     "milo",
+     "Say it with me: car!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you drive a car? Hands on the wheel. Vroom, vroom!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "show": "mysterybox",
+     "id": "bx3",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.634
+    },
+    {
+     "pulse": "bx3"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "We blow, and it makes bubbles!"
+    ],
+    [
+     "narrator",
+     "What is it? Can you guess?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A bubble wand!"
+    },
+    {
+     "show": "bubblewand",
+     "id": "in3",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.535
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A bubble wand!"
+    ],
+    [
+     "milo",
+     "Say it with me: bubbles!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you blow bubbles? Blow softly. Whoo!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What's inside?"
+    },
+    {
+     "show": "mysterybox",
+     "id": "bx4",
+     "x": 0.5,
+     "y": 0.71,
+     "s": 0.634
+    },
+    {
+     "pulse": "bx4"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "It's soft, and brown, and loves hugs!"
+    ],
+    [
+     "narrator",
+     "What is it? Can you guess?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "A teddy bear!"
+    },
+    {
+     "show": "teddy",
+     "id": "in4",
+     "x": 0.5,
+     "y": 0.719,
+     "s": 0.499
+    },
+    {
+     "confetti": 2
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A teddy bear!"
+    ],
+    [
+     "milo",
+     "Say it with me: teddy!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "narrator",
+     "Can you give a big hug? Hug yourself tight!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "One more!"
+    },
+    {
+     "show": "blocks",
+     "id": "bl",
+     "x": 0.5,
+     "y": 0.724,
+     "s": 0.624
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "And the last surprise: building blocks!"
+    ],
+    [
+     "milo",
+     "Let's build a tall tower! Let's count the blocks!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "count": {
+      "id": "cb",
+      "art": "blocks",
+      "n": 5,
+      "x0": 0.26,
+      "dx": 0.12,
+      "y": 0.763,
+      "s": 0.321
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "milo",
+     "Five blocks! A tall tower!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Crash!"
+    },
+    {
+     "pulse": "cb"
+    },
+    {
+     "sfx": "crash"
+    },
+    {
+     "mood": "milo",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Uh oh! Crash! The tower fell down!"
+    ],
+    [
+     "mama",
+     "That's okay! We can build it again. Try, try again!"
+    ],
+    [
+     "milo",
+     "I can do it!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Toy colors!"
+    },
+    {
+     "show": "rubberduck",
+     "id": "c1",
+     "x": 0.3,
+     "y": 0.777,
+     "s": 0.497
+    },
+    {
+     "show": "toycar",
+     "id": "c2",
+     "x": 0.5,
+     "y": 0.784,
+     "s": 0.625
+    },
+    {
+     "show": "football",
+     "id": "c3",
+     "x": 0.7,
+     "y": 0.764,
+     "s": 0.503
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's name the colors! What color is the duck?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ],
+    [
+     "mama",
+     "And the ball? Can you find something round?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "The ball is round, round, round!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Hide and guess!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, now it's my turn! I hide a toy, and you guess!"
+    ],
+    [
+     "mama",
+     "Okay! Give me a clue!"
+    ],
+    [
+     "milo",
+     "It's yellow, and it floats in the bath!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "The rubber duck!"
+    ],
+    [
+     "milo",
+     "Yes! You're right!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Which one bounces?"
+    },
+    {
+     "show": "teddy",
+     "id": "q540",
+     "x": 0.3,
+     "y": 0.736,
+     "s": 0.439
+    },
+    {
+     "show": "football",
+     "id": "q541",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.634
+    },
+    {
+     "show": "toycar",
+     "id": "q542",
+     "x": 0.7,
+     "y": 0.779,
+     "s": 0.668
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which one bounces?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q541"
+    },
+    {
+     "title": "The ball!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The ball! Bounce, bounce!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Which one says quack?"
+    },
+    {
+     "show": "rubberduck",
+     "id": "q560",
+     "x": 0.3,
+     "y": 0.769,
+     "s": 0.545
+    },
+    {
+     "show": "blocks",
+     "id": "q561",
+     "x": 0.5,
+     "y": 0.74,
+     "s": 0.548
+    },
+    {
+     "show": "bubblewand",
+     "id": "q562",
+     "x": 0.7,
+     "y": 0.744,
+     "s": 0.47
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Which one says quack?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q560"
+    },
+    {
+     "title": "The rubber duck!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The rubber duck! Quack, quack!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Which one is soft?"
+    },
+    {
+     "show": "blocks",
+     "id": "q580",
+     "x": 0.3,
+     "y": 0.74,
+     "s": 0.548
+    },
+    {
+     "show": "teddy",
+     "id": "q581",
+     "x": 0.5,
+     "y": 0.736,
+     "s": 0.439
+    },
+    {
+     "show": "toycar",
+     "id": "q582",
+     "x": 0.7,
+     "y": 0.779,
+     "s": 0.668
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Which one is soft and cuddly?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q581"
+    },
+    {
+     "title": "The teddy bear!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The teddy bear! Soft and cuddly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Pop the bubbles!"
+    },
+    {
+     "show": "bubblewand",
+     "id": "bw",
+     "x": 0.5,
+     "y": 0.728,
+     "s": 0.535
+    },
+    {
+     "sfx": "bubbles"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Look, bubbles everywhere! Let's pop them!"
+    ],
+    [
+     "narrator",
+     "Pop! Pop! Pop! Can you clap to pop the bubbles?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "mama",
+     "Bubbles float up, up, up... and pop!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "toycar",
+     "id": "k620",
+     "x": 0.33,
+     "y": 0.795,
+     "s": 0.535
+    },
+    {
+     "show": "rubberduck",
+     "id": "k621",
+     "x": 0.5,
+     "y": 0.787,
+     "s": 0.436
+    },
+    {
+     "show": "teddy",
+     "id": "k622",
+     "x": 0.67,
+     "y": 0.758,
+     "s": 0.363
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the car, the duck, and the teddy."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k620"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k620"
+    },
+    {
+     "pulse": "k620"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The toy car! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Tidy up!"
+    },
+    {
+     "show": "mysterybox",
+     "id": "tb",
+     "x": 0.5,
+     "y": 0.722,
+     "s": 0.581
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Playtime is over. Let's put the toys back in the box!"
+    ],
+    [
+     "narrator",
+     "Ball in the box! Duck in the box! Car in the box!"
+    ],
+    [
+     "milo",
+     "Clean up, clean up, everybody clean up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "Surprise song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "mysterybox",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.735,
+     "s": 0.529
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the surprise song!"
+    ],
+    [
+     "narrator",
+     "Knock, knock, what's inside?"
+    ],
+    [
+     "narrator",
+     "Guess, guess, open wide!"
+    ],
+    [
+     "narrator",
+     "A ball, a duck, a car, a bear,"
+    ],
+    [
+     "narrator",
+     "Surprise, surprise, let's all share!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time!"
+    ],
+    [
+     "narrator",
+     "Knock, knock, what's inside?"
+    ],
+    [
+     "narrator",
+     "Guess, guess, open wide!"
+    ],
+    [
+     "narrator",
+     "A ball, a duck, a car, a bear,"
+    ],
+    [
+     "narrator",
+     "Surprise, surprise, let's all share!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Oh!"
+    },
+    {
+     "mood": "milo",
+     "m": "worried"
+    },
+    {
+     "move": "milo",
+     "x": 0.75
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama! Mama! I need to go pee!"
+    ],
+    [
+     "mama",
+     "Good job telling me, Milo! Let's go to the bathroom, quickly!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Potty time!"
+    },
+    {
+     "show": "potty",
+     "id": "pt",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.56
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When our body says I need to go, we go to the potty."
+    ],
+    [
+     "milo",
+     "My own potty! Blue, like the sky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Listen to your body!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Sometimes our tummy feels full, and we need to pee or poo. That's okay!"
+    ],
+    [
+     "mama",
+     "Everybody does it."
+    ],
+    [
+     "narrator",
+     "When you need to go, what do you say?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "I need to go potty!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Step by step!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Let's learn the potty steps, one by one!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Pants down!"
+    },
+    {
+     "show": "pants",
+     "id": "st0",
+     "x": 0.5,
+     "y": 0.726,
+     "s": 0.699
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step one!"
+    ],
+    [
+     "mama",
+     "First, pants down."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Sit down!"
+    },
+    {
+     "show": "potty",
+     "id": "st1",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.543
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step two!"
+    ],
+    [
+     "mama",
+     "Then, sit on the potty. Nice and still."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Pee or poo!"
+    },
+    {
+     "show": "potty",
+     "id": "st2",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.543
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step three!"
+    ],
+    [
+     "mama",
+     "Now, we wait, and go pee or poo. Take your time."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Wipe!"
+    },
+    {
+     "show": "toiletroll",
+     "id": "st3",
+     "x": 0.5,
+     "y": 0.726,
+     "s": 0.564
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step four!"
+    ],
+    [
+     "mama",
+     "Then, wipe with toilet paper."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Pants up!"
+    },
+    {
+     "show": "pants",
+     "id": "st4",
+     "x": 0.5,
+     "y": 0.726,
+     "s": 0.699
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step five!"
+    ],
+    [
+     "mama",
+     "Pants up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Flush!"
+    },
+    {
+     "show": "potty",
+     "id": "st5",
+     "x": 0.5,
+     "y": 0.746,
+     "s": 0.543
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step six!"
+    ],
+    [
+     "mama",
+     "Grown-ups help to empty and flush. Whoosh! Bye bye!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Wash hands!"
+    },
+    {
+     "show": "soap",
+     "id": "st6",
+     "x": 0.5,
+     "y": 0.767,
+     "s": 0.861
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Step seven!"
+    ],
+    [
+     "mama",
+     "And last, wash our hands with soap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "I did it!"
+    },
+    {
+     "show": "sticker",
+     "id": "sk",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 0.58
+    },
+    {
+     "confetti": 5
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I did it! I used the potty!"
+    ],
+    [
+     "mama",
+     "I'm so proud of you, Milo! Here's a star sticker!"
+    ],
+    [
+     "narrator",
+     "Hooray! Can you give Milo a big clap?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Oops is okay!"
+    },
+    {
+     "mood": "milo",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Mama, yesterday I had an oops. My pants got wet."
+    ],
+    [
+     "mama",
+     "That's okay, Milo. Little accidents happen when we're learning."
+    ],
+    [
+     "mama",
+     "We clean up, and try again next time."
+    ],
+    [
+     "milo",
+     "Try again next time!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Count the stickers!"
+    },
+    {
+     "count": {
+      "id": "ck",
+      "art": "sticker",
+      "n": 3,
+      "x0": 0.34,
+      "dx": 0.16,
+      "y": 0.738,
+      "s": 0.305
+     },
+     "sfx": "drum"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "mama",
+     "Three stickers this week! Great job!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ck"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many stickers?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Three! Can you jump three times? One, two, three!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Big toilet too!"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Some kids use a little potty."
+    ],
+    [
+     "mama",
+     "Some use the big toilet, with a small seat on top, and a step to climb up."
+    ],
+    [
+     "milo",
+     "Both are okay! Little potty, or big toilet!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Out and about!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "At the park or the shop, when you need to go, tell a grown-up."
+    ],
+    [
+     "mama",
+     "We find a bathroom together."
+    ],
+    [
+     "narrator",
+     "What do you say?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "I need to go potty, please!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "potty",
+     "id": "k860",
+     "x": 0.33,
+     "y": 0.775,
+     "s": 0.407
+    },
+    {
+     "show": "toiletroll",
+     "id": "k861",
+     "x": 0.5,
+     "y": 0.76,
+     "s": 0.423
+    },
+    {
+     "show": "soap",
+     "id": "k862",
+     "x": 0.67,
+     "y": 0.803,
+     "s": 0.535
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look at the potty, the toilet paper, and the soap."
+    ],
+    [
+     "milo",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "k861"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "Open your eyes!"
+    ],
+    [
+     "narrator",
+     "What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "k861"
+    },
+    {
+     "pulse": "k861"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The toilet paper! Did you remember?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Drink water!"
+    },
+    {
+     "show": "waterbottle",
+     "id": "wb",
+     "x": 0.5,
+     "y": 0.737,
+     "s": 0.54
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Drinking water is good for our body."
+    ],
+    [
+     "mama",
+     "And when the body is full, it tells us: time to go potty!"
+    ],
+    [
+     "narrator",
+     "Let's drink some water! Sip, sip, ahh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Wash and sing!"
+    },
+    {
+     "show": "soap",
+     "id": "ws",
+     "x": 0.5,
+     "y": 0.773,
+     "s": 0.807
+    },
+    {
+     "sfx": "splash"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "When we wash our hands, we scrub for a long time."
+    ],
+    [
+     "mama",
+     "Let's count to ten while we scrub!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five, six, seven, eight, nine, ten!"
+    ],
+    [
+     "narrator",
+     "Rinse, and dry!"
+    ],
+    [
+     "milo",
+     "Clean hands! Bye bye, germs!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "What do we use to wipe?"
+    },
+    {
+     "show": "soap",
+     "id": "q910",
+     "x": 0.3,
+     "y": 0.788,
+     "s": 0.668
+    },
+    {
+     "show": "toiletroll",
+     "id": "q911",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.511
+    },
+    {
+     "show": "rubberduck",
+     "id": "q912",
+     "x": 0.7,
+     "y": 0.769,
+     "s": 0.545
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "What do we use to wipe?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q911"
+    },
+    {
+     "title": "Toilet paper!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Toilet paper! Wipe, then pants up!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "What comes last?"
+    },
+    {
+     "show": "football",
+     "id": "q930",
+     "x": 0.3,
+     "y": 0.739,
+     "s": 0.634
+    },
+    {
+     "show": "pizza",
+     "id": "q931",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.458
+    },
+    {
+     "show": "soap",
+     "id": "q932",
+     "x": 0.7,
+     "y": 0.788,
+     "s": 0.668
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "After the potty, what do we always do?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q932"
+    },
+    {
+     "title": "Wash our hands with soap!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Wash our hands with soap!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "What comes next?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Can you remember the potty steps? Pants down, sit, go, wipe..."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Pants up, flush, and wash our hands!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Potty song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "show": "potty",
+     "id": "pg",
+     "x": 0.5,
+     "y": 0.754,
+     "s": 0.509
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the potty song!"
+    ],
+    [
+     "narrator",
+     "Pants down, sit down, potty time,"
+    ],
+    [
+     "narrator",
+     "Wipe and flush, I'm doing fine!"
+    ],
+    [
+     "narrator",
+     "Pants up, wash with soap and sing,"
+    ],
+    [
+     "narrator",
+     "I can do this grown-up thing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "pg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with Mama and Milo!"
+    ],
+    [
+     "narrator",
+     "Pants down, sit down, potty time,"
+    ],
+    [
+     "narrator",
+     "Wipe and flush, I'm doing fine!"
+    ],
+    [
+     "narrator",
+     "Pants up, wash with soap and sing,"
+    ],
+    [
+     "narrator",
+     "I can do this grown-up thing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "title": "Potty moves!"
+    },
+    {
+     "move": "mama",
+     "x": 0.4
+    },
+    {
+     "move": "milo",
+     "x": 0.6
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's do a happy dance! Wiggle your hips!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Clap your hands! Clap, clap!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And a big proud jump! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "What did we learn?"
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "mama",
+     "Milo, what did we do today?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "pizza",
+     "id": "r0",
+     "x": 0.5,
+     "y": 0.718,
+     "s": 0.537
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "We made a pizza!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "stove",
+     "id": "r1",
+     "x": 0.5,
+     "y": 0.747,
+     "s": 0.564
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "The oven is hot, stay back!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "mysterybox",
+     "id": "r2",
+     "x": 0.5,
+     "y": 0.718,
+     "s": 0.599
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "We opened the surprise box!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "blocks",
+     "id": "r3",
+     "x": 0.5,
+     "y": 0.719,
+     "s": 0.643
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "Try, try again!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "potty",
+     "id": "r4",
+     "x": 0.5,
+     "y": 0.739,
+     "s": 0.577
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "I used the potty!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "show": "soap",
+     "id": "r5",
+     "x": 0.5,
+     "y": 0.761,
+     "s": 0.914
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is this?"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "We washed our hands!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "living"
+    },
+    {
+     "title": "All done!"
+    },
+    {
+     "mood": "milo",
+     "m": "joy"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "move": "mama",
+     "x": 0.13
+    },
+    {
+     "move": "milo",
+     "x": 0.87
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "milo",
+     "I made a pizza, I guessed the surprises, and I used the potty all by myself!"
+    ],
+    [
+     "mama",
+     "What a big day! Great job, Milo!"
+    ],
+    [
+     "narrator",
+     "When you need to go, remember to tell a grown-up!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "milo",
+     "Next time, my morning and my bedtime, step by step! Bye bye, friends!"
+    ],
+    [
+     "mama",
+     "Bye bye! See you soon!"
+    ]
+   ]
+  }
+ ]
+}
