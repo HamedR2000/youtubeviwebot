@@ -1,0 +1,5565 @@
+{
+ "id": "town-11-swing-tooth-garden",
+ "title": "Taking Turns, a Wiggly Tooth & a Garden of Colors",
+ "emoji": "🌼",
+ "episode": 11,
+ "series": "Doodle Town",
+ "skill": "Taking Turns, Brushing Teeth & Colors for Kids",
+ "blurb": "Three Doodle Town stories in one long video! First, Pip and Coco both want the same swing: they breathe, use kind words and take turns. Then Rory's wiggly tooth falls out, he is brave at the dentist, and everybody learns to brush up and down, round and round. Last, Gigi plants a garden of red, yellow, blue, purple and orange flowers, and a busy bee comes to visit.",
+ "learn": [
+  "taking turns and kind words",
+  "calming down with slow breathing",
+  "waiting patiently",
+  "being brave at the dentist",
+  "how to brush teeth",
+  "foods that are good for teeth",
+  "what plants need: soil, water and sun",
+  "colors of flowers",
+  "counting to 10"
+ ],
+ "hashtags": [
+  "takingturns",
+  "brushteeth",
+  "doodletown"
+ ],
+ "grownups": "practice asking 'Can I have a turn, please?' and count to ten while you wait, brush teeth together with the up-and-down, round-and-round song, and plant a seed in a cup to watch it grow.",
+ "beats": [
+  {
+   "do": [
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "title": "Mine!"
+    },
+    {
+     "mood": "pip",
+     "m": "worried"
+    },
+    {
+     "mood": "coco",
+     "m": "worried"
+    },
+    {
+     "enter": "pip",
+     "x": 0.36
+    },
+    {
+     "enter": "coco",
+     "x": 0.64
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "The swing is mine!"
+    ],
+    [
+     "coco",
+     "No, it's mine! I was here first!"
+    ],
+    [
+     "narrator",
+     "Uh oh! Two friends want the same swing. What can they do?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "title": "Doodle Town!"
+    },
+    {
+     "song": true
+    },
+    {
+     "enter": "penny",
+     "x": 0.08
+    },
+    {
+     "enter": "ellie",
+     "x": 0.2
+    },
+    {
+     "enter": "tiny",
+     "x": 0.32
+    },
+    {
+     "enter": "coco",
+     "x": 0.44
+    },
+    {
+     "enter": "rory",
+     "x": 0.62
+    },
+    {
+     "enter": "gigi",
+     "x": 0.74
+    },
+    {
+     "enter": "pip",
+     "x": 0.84
+    },
+    {
+     "enter": "smudge",
+     "x": 0.94
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Doodle Town, Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Come and play with your friends in Doodle Town!"
+    ],
+    [
+     "narrator",
+     "Today: Taking Turns on the Swing!"
+    ]
+   ],
+   "min": 8
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "The park!"
+    },
+    {
+     "mood": "penny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Hooray, the park! There is a slide, a bench, a sandbox, and a swing!"
+    ],
+    [
+     "narrator",
+     "What do you like to play with at the park?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "slide",
+     "id": "pk0",
+     "x": 0.5,
+     "y": 0.713,
+     "s": 0.515
+    },
+    {
+     "title": "The slide!"
+    },
+    {
+     "mood": "tiny",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Climb up the steps, sit down, and whoosh, down we go!"
+    ],
+    [
+     "narrator",
+     "Say it with me: slide!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "sandbucket",
+     "id": "pk1",
+     "x": 0.5,
+     "y": 0.752,
+     "s": 0.589
+    },
+    {
+     "title": "The sandbox!"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Fill the bucket with sand, pat, pat, pat, and make a sand cake!"
+    ],
+    [
+     "narrator",
+     "Say it with me: sandbox!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "bench",
+     "id": "pk2",
+     "x": 0.5,
+     "y": 0.726,
+     "s": 0.919
+    },
+    {
+     "title": "The bench!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "When we are tired, we sit on the bench and rest."
+    ],
+    [
+     "narrator",
+     "Say it with me: bench!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Only one swing"
+    },
+    {
+     "mood": "pip",
+     "m": "sad"
+    },
+    {
+     "mood": "coco",
+     "m": "sad"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "But there is only one swing, and Pip and Coco both want it."
+    ],
+    [
+     "pip",
+     "I want to swing now!"
+    ],
+    [
+     "coco",
+     "Me too! Now, now, now!"
+    ],
+    [
+     "narrator",
+     "How do Pip and Coco feel?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Cross and sad. Grrr! Nobody is having fun."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Stop and breathe"
+    },
+    {
+     "mood": "gigi",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Pip, Coco, let's stop, and take a big breath together."
+    ],
+    [
+     "narrator",
+     "Breathe in, like smelling a flower."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And breathe out, like blowing a candle."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pip",
+     "I feel calmer now."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Kind words"
+    },
+    {
+     "mood": "coco",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Now use kind words. You can say: can I have a turn, please?"
+    ],
+    [
+     "coco",
+     "Pip, can I have a turn, please?"
+    ],
+    [
+     "pip",
+     "Yes! You go first, Coco, and then it's my turn."
+    ],
+    [
+     "narrator",
+     "Can you say it too? Can I have a turn, please?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Taking turns!"
+    },
+    {
+     "mood": "coco",
+     "m": "joy"
+    },
+    {
+     "move": "coco",
+     "x": 0.5
+    },
+    {
+     "move": "pip",
+     "x": 0.4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Taking turns means: one friend plays, and the other friend waits."
+    ],
+    [
+     "narrator",
+     "Then we swap!"
+    ],
+    [
+     "coco",
+     "My turn first! Pip, can you push me, gently?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Count the pushes!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Coco gets ten pushes. Let's count together!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five!"
+    ],
+    [
+     "narrator",
+     "Six, seven, eight, nine, ten!"
+    ],
+    [
+     "coco",
+     "Wheee! Ten pushes! Now it's your turn, Pip!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Your turn!"
+    },
+    {
+     "mood": "pip",
+     "m": "joy"
+    },
+    {
+     "move": "coco",
+     "x": 0.4
+    },
+    {
+     "move": "pip",
+     "x": 0.5
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "My turn! Thank you, Coco!"
+    ],
+    [
+     "narrator",
+     "Let's count Pip's ten pushes!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five, six, seven, eight, nine, ten!"
+    ],
+    [
+     "pip",
+     "Wheee! Taking turns is fun!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Waiting is hard"
+    },
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "I want a turn too! But waiting is so hard!"
+    ],
+    [
+     "penny",
+     "While you wait, you can sing a song, or count, or play in the sand."
+    ],
+    [
+     "narrator",
+     "What can you do while you wait?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Safe swinging"
+    },
+    {
+     "mood": "rory",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "And remember: when we wait, we stand far away from the swing,"
+    ],
+    [
+     "rory",
+     "so it doesn't bump us."
+    ],
+    [
+     "narrator",
+     "Wait over here, not in front of the swing! Safe and smart!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "High and low"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The swing goes up, up, high! And down, down, low!"
+    ],
+    [
+     "narrator",
+     "Can you reach up high? And bend down low?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "High! Low! High! Low!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Fast and slow"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Now swing your arms slowly, slowly."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And now fast, fast, fast!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And slow again. Well done!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Where do we swing?"
+    },
+    {
+     "show": "slide",
+     "id": "q160",
+     "x": 0.385,
+     "y": 0.775,
+     "s": 0.3
+    },
+    {
+     "show": "swing",
+     "id": "q161",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.316
+    },
+    {
+     "show": "bench",
+     "id": "q162",
+     "x": 0.615,
+     "y": 0.82,
+     "s": 0.277
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which one do we swing on?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q161"
+    },
+    {
+     "title": "The swing!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The swing! Wheee!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Where do we rest?"
+    },
+    {
+     "show": "sandbucket",
+     "id": "q180",
+     "x": 0.385,
+     "y": 0.788,
+     "s": 0.392
+    },
+    {
+     "show": "slide",
+     "id": "q181",
+     "x": 0.5,
+     "y": 0.775,
+     "s": 0.3
+    },
+    {
+     "show": "bench",
+     "id": "q182",
+     "x": 0.615,
+     "y": 0.82,
+     "s": 0.277
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Where do we sit down and rest?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q182"
+    },
+    {
+     "title": "The bench!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The bench! Ahh, a little rest."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "What do we say?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "You want a turn on the swing. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Can I have a turn, please?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "What do we say?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Your friend gives you a turn. What do you say?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Thank you!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "slide",
+     "id": "m230",
+     "x": 0.38,
+     "y": 0.77,
+     "s": 0.315
+    },
+    {
+     "show": "swing",
+     "id": "m231",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.331
+    },
+    {
+     "show": "sandbucket",
+     "id": "m232",
+     "x": 0.62,
+     "y": 0.791,
+     "s": 0.376
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! the slide, the swing, and the sand bucket."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m232"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m232"
+    },
+    {
+     "pulse": "m232"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The sand bucket! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Swing dance!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's dance like a swing!"
+    ],
+    [
+     "narrator",
+     "Swing your arms, forward and back!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Sway to the left, and sway to the right!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Climb the slide steps! Step, step, step!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And whoosh, down the slide!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Taking turns song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the taking turns song!"
+    ],
+    [
+     "narrator",
+     "Your turn, my turn, that's the way,"
+    ],
+    [
+     "narrator",
+     "Taking turns is how we play!"
+    ],
+    [
+     "narrator",
+     "Ask with kind words, wait and see,"
+    ],
+    [
+     "narrator",
+     "One for you and one for me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Your turn, my turn, that's the way,"
+    ],
+    [
+     "narrator",
+     "Taking turns is how we play!"
+    ],
+    [
+     "narrator",
+     "Ask with kind words, wait and see,"
+    ],
+    [
+     "narrator",
+     "One for you and one for me!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "swing",
+     "id": "sw",
+     "x": 0.5,
+     "y": 0.662,
+     "s": 0.694,
+     "scenery": true
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Everybody swings!"
+    },
+    {
+     "mood": "smudge",
+     "m": "joy"
+    },
+    {
+     "move": "smudge",
+     "x": 0.5
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "My turn! Thank you for waiting with me, friends!"
+    ],
+    [
+     "narrator",
+     "Now everybody had a turn, and everybody is happy!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we learned to take turns."
+    ],
+    [
+     "narrator",
+     "We breathe, we use kind words, and we wait."
+    ],
+    [
+     "narrator",
+     "Who can you take turns with today?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "rory",
+     "Oh! Friends, something feels funny in my mouth!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "show": "tooth",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.743,
+     "s": 0.611
+    },
+    {
+     "title": "Wiggle, wiggle!"
+    },
+    {
+     "pulse": "hk"
+    },
+    {
+     "enter": "rory",
+     "x": 0.7
+    },
+    {
+     "mood": "rory",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Wiggle, wiggle! Friends, my tooth is wiggly!"
+    ],
+    [
+     "narrator",
+     "Rory has a wiggly tooth! What will happen?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "A wiggly tooth"
+    },
+    {
+     "mood": "rory",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "My tooth moves when I push it with my tongue. Is that okay?"
+    ],
+    [
+     "gigi",
+     "Yes, Rory! It's a baby tooth."
+    ],
+    [
+     "gigi",
+     "When you grow, baby teeth fall out, and a big new tooth grows."
+    ],
+    [
+     "narrator",
+     "Do you have a wiggly tooth? Open your mouth and smile!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "apple",
+     "id": "ap",
+     "x": 0.5,
+     "y": 0.749,
+     "s": 0.616
+    },
+    {
+     "title": "Crunch!"
+    },
+    {
+     "sfx": "crunch"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "I'm hungry. A big crunchy apple! Crunch!"
+    ],
+    [
+     "narrator",
+     "Oh! What was that?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "hide": "ap"
+    },
+    {
+     "show": "tooth",
+     "id": "t1",
+     "x": 0.5,
+     "y": 0.77,
+     "s": 0.469
+    },
+    {
+     "title": "The tooth came out!"
+    },
+    {
+     "mood": "rory",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "My tooth came out! Look, a tiny tooth!"
+    ],
+    [
+     "penny",
+     "Wow, Rory! You are growing up!"
+    ],
+    [
+     "narrator",
+     "How does Rory feel? Surprised! Wow!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "A gap!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Now I have a gap in my smile! Look!"
+    ],
+    [
+     "gigi",
+     "Let's go to the dentist."
+    ],
+    [
+     "gigi",
+     "The dentist will check that your teeth are healthy."
+    ],
+    [
+     "rory",
+     "The dentist? I feel a little scared."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Being brave"
+    },
+    {
+     "mood": "rory",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "It's okay to feel scared, Rory. We will come with you."
+    ],
+    [
+     "narrator",
+     "Being brave means: you feel a little scared, but you try anyway."
+    ],
+    [
+     "narrator",
+     "Can you make a brave face?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "The dentist!"
+    },
+    {
+     "mood": "rory",
+     "m": "happy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Hello! I'm the dentist. I help keep teeth clean and strong."
+    ],
+    [
+     "narrator",
+     "Rory, can you open wide, and say: ahh?"
+    ],
+    [
+     "rory",
+     "Ahhh!"
+    ],
+    [
+     "narrator",
+     "Can you open wide too? Ahhh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "ct",
+      "art": "tooth",
+      "n": 5,
+      "x0": 0.365,
+      "dx": 0.0675,
+      "y": 0.793,
+      "s": 0.347
+     }
+    },
+    {
+     "title": "Count the teeth!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The dentist counts Rory's teeth. Let's count some too!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "narrator",
+     "Five shiny teeth!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "How many?"
+    },
+    {
+     "pulse": "ct"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "How many teeth?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Five! You counted them all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Strong and healthy!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Great news, Rory! Your teeth are strong and healthy."
+    ],
+    [
+     "narrator",
+     "And soon, a big new tooth will grow!"
+    ],
+    [
+     "rory",
+     "Hooray! That wasn't scary at all!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "sticker",
+     "id": "st",
+     "x": 0.5,
+     "y": 0.688,
+     "s": 0.549
+    },
+    {
+     "title": "A sticker!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "You were so brave, Rory. Here is a sticker for you!"
+    ],
+    [
+     "rory",
+     "A star sticker! I was brave!"
+    ],
+    [
+     "narrator",
+     "Give Rory a big clap! Clap, clap, clap!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "tb",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "title": "Brush your teeth!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The dentist says: brush your teeth every morning, and every night!"
+    ],
+    [
+     "gigi",
+     "Let's learn how! First, a tiny bit of toothpaste, as small as a pea."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "b0",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "pulse": "b0"
+    },
+    {
+     "title": "Up and down!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Brush up and down, up and down, on the front teeth."
+    ],
+    [
+     "narrator",
+     "Can you do it too, with a pretend toothbrush?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "b1",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "pulse": "b1"
+    },
+    {
+     "title": "Round and round!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Little circles on the side teeth. Round and round!"
+    ],
+    [
+     "narrator",
+     "Can you do it too, with a pretend toothbrush?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "b2",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "pulse": "b2"
+    },
+    {
+     "title": "Scrub the top!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Scrub the tops of the back teeth. Scrub, scrub, scrub!"
+    ],
+    [
+     "narrator",
+     "Can you do it too, with a pretend toothbrush?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "b3",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "pulse": "b3"
+    },
+    {
+     "title": "Spit and rinse!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Now spit out the toothpaste, and rinse. All clean!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Shiny smile!"
+    },
+    {
+     "mood": "rory",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "rory",
+     "Look at my shiny smile! And my little gap!"
+    ],
+    [
+     "narrator",
+     "Show me your shiny smile!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Good for teeth?"
+    },
+    {
+     "show": "apple",
+     "id": "q180",
+     "x": 0.385,
+     "y": 0.784,
+     "s": 0.422
+    },
+    {
+     "show": "cake",
+     "id": "q181",
+     "x": 0.5,
+     "y": 0.805,
+     "s": 0.316
+    },
+    {
+     "show": "cup",
+     "id": "q182",
+     "x": 0.615,
+     "y": 0.782,
+     "s": 0.428
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which one is good for our teeth: an apple, or a big sweet cake?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q180"
+    },
+    {
+     "title": "The apple!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "The apple! Crunchy fruit is good for our teeth."
+    ],
+    [
+     "narrator",
+     "Cake is just for a treat."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "What do we drink?"
+    },
+    {
+     "show": "milk",
+     "id": "q200",
+     "x": 0.385,
+     "y": 0.764,
+     "s": 0.372
+    },
+    {
+     "show": "cake",
+     "id": "q201",
+     "x": 0.5,
+     "y": 0.805,
+     "s": 0.316
+    },
+    {
+     "show": "apple",
+     "id": "q202",
+     "x": 0.615,
+     "y": 0.784,
+     "s": 0.422
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What is the best drink for our teeth?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q200"
+    },
+    {
+     "title": "Milk, and water!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Milk, and water! Good for strong teeth."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "What cleans our teeth?"
+    },
+    {
+     "show": "sticker",
+     "id": "q220",
+     "x": 0.385,
+     "y": 0.746,
+     "s": 0.366
+    },
+    {
+     "show": "toothbrush",
+     "id": "q221",
+     "x": 0.5,
+     "y": 0.847,
+     "s": 0.277
+    },
+    {
+     "show": "apple",
+     "id": "q222",
+     "x": 0.615,
+     "y": 0.784,
+     "s": 0.422
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What do we use to clean our teeth?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "pulse": "q221"
+    },
+    {
+     "title": "A toothbrush!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A toothbrush! Brush, brush, brush!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "clinic"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "tooth",
+     "id": "m250",
+     "x": 0.38,
+     "y": 0.77,
+     "s": 0.469
+    },
+    {
+     "show": "toothbrush",
+     "id": "m251",
+     "x": 0.5,
+     "y": 0.846,
+     "s": 0.291
+    },
+    {
+     "show": "sticker",
+     "id": "m252",
+     "x": 0.62,
+     "y": 0.75,
+     "s": 0.351
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! a tooth, a toothbrush, and a sticker."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m252"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m252"
+    },
+    {
+     "pulse": "m252"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A sticker! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Tooth dance!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do the tooth dance!"
+    ],
+    [
+     "narrator",
+     "Wiggle like a wiggly tooth! Wiggle, wiggle!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Brush up and down! Up, down, up, down!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Open wide! Ahhh!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "And a big shiny smile!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "bath"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "toothbrush",
+     "id": "sg",
+     "x": 0.5,
+     "y": 0.822,
+     "s": 0.77
+    },
+    {
+     "title": "Brushing song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the brushing song!"
+    ],
+    [
+     "narrator",
+     "Brush, brush, up and down,"
+    ],
+    [
+     "narrator",
+     "Round and round, all around!"
+    ],
+    [
+     "narrator",
+     "Morning, night, I brush my teeth,"
+    ],
+    [
+     "narrator",
+     "A shiny smile for all to see!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "pulse": "sg"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Brush along with us!"
+    ],
+    [
+     "narrator",
+     "Brush, brush, up and down,"
+    ],
+    [
+     "narrator",
+     "Round and round, all around!"
+    ],
+    [
+     "narrator",
+     "Morning, night, I brush my teeth,"
+    ],
+    [
+     "narrator",
+     "A shiny smile for all to see!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "tooth",
+     "id": "end",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 0.489
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today Rory lost a baby tooth, and was brave at the dentist."
+    ],
+    [
+     "narrator",
+     "We learned to brush up and down, round and round, morning and night."
+    ],
+    [
+     "narrator",
+     "When will you brush your teeth today?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "pause",
+     "1.5"
+    ],
+    [
+     "gigi",
+     "What a big day! Now let's make Doodle Town bright, with a garden full of flowers!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "show": "animal-bee",
+     "id": "hk",
+     "x": 0.5,
+     "y": 0.547,
+     "s": 0.5
+    },
+    {
+     "title": "Buzz, buzz!"
+    },
+    {
+     "sfx": "bee"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Buzz, buzz! A busy bee is looking for flowers!"
+    ],
+    [
+     "gigi",
+     "Don't worry, little bee. I will grow you a garden full of colors!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Let's plant!"
+    },
+    {
+     "mood": "gigi",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Friends, let's plant a flower garden! What do plants need to grow?"
+    ],
+    [
+     "narrator",
+     "Can you guess? What do plants need?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "soilhole",
+     "id": "g0",
+     "x": 0.5,
+     "y": 0.766,
+     "s": 1.496
+    },
+    {
+     "title": "Soil!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "First, we dig little holes in the soil. Dig, dig, dig!"
+    ],
+    [
+     "narrator",
+     "Can you do it too?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "seed",
+     "id": "g1",
+     "x": 0.5,
+     "y": 0.73,
+     "s": 1.118
+    },
+    {
+     "title": "Seeds!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "coco",
+     "Then, one tiny seed in each hole. Plop!"
+    ],
+    [
+     "narrator",
+     "Can you do it too?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "show": "wateringcan",
+     "id": "g2",
+     "x": 0.5,
+     "y": 0.758,
+     "s": 1.019
+    },
+    {
+     "title": "Water!"
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "sfx": "splash"
+    }
+   ],
+   "say": [
+    [
+     "pip",
+     "Then, water! Not too much, just a little. Splish, splash!"
+    ],
+    [
+     "narrator",
+     "Can you do it too?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "And sunshine!"
+    },
+    {
+     "mood": "ellie",
+     "m": "joy"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "And plants need sunshine! The warm sun helps them grow."
+    ],
+    [
+     "narrator",
+     "Soil, water, and sun! Say it with me: soil, water, sun!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "gh",
+      "art": "soilhole",
+      "n": 5,
+      "x0": 0.365,
+      "dx": 0.0675,
+      "y": 0.838,
+      "s": 0.354
+     },
+     "label": false
+    },
+    {
+     "title": "Wait and see"
+    },
+    {
+     "mood": "smudge",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "smudge",
+     "Where are the flowers? I want them now!"
+    ],
+    [
+     "gigi",
+     "We need to wait, Smudge. Plants grow slowly, day by day."
+    ],
+    [
+     "narrator",
+     "Let's wait together. Count slowly: one, two, three, four, five."
+    ],
+    [
+     "pause",
+     "1"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "sp",
+      "art": "sprout",
+      "n": 5,
+      "x0": 0.365,
+      "dx": 0.0675,
+      "y": 0.822,
+      "s": 0.354
+     }
+    },
+    {
+     "title": "Little sprouts!"
+    },
+    {
+     "sfx": "pop"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! Little green sprouts!"
+    ],
+    [
+     "narrator",
+     "One!"
+    ],
+    [
+     "narrator",
+     "Two!"
+    ],
+    [
+     "narrator",
+     "Three!"
+    ],
+    [
+     "narrator",
+     "Four!"
+    ],
+    [
+     "narrator",
+     "Five!"
+    ],
+    [
+     "smudge",
+     "Five little sprouts! They are growing!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Growing taller"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's grow like a plant! Crouch down small, like a seed."
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Now grow, grow, slowly taller, and open your arms like a flower!"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "fl",
+      "art": "flower",
+      "n": 5,
+      "x0": 0.365,
+      "dx": 0.0675,
+      "y": 0.792,
+      "s": 0.391,
+      "label": false
+     },
+     "tint": {
+      "id": "fl",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF",
+       "#9B5DE5",
+       "#FF8A1F"
+      ]
+     }
+    },
+    {
+     "title": "Flowers!"
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Red!"
+    ],
+    [
+     "narrator",
+     "Yellow!"
+    ],
+    [
+     "narrator",
+     "Blue!"
+    ],
+    [
+     "narrator",
+     "Purple!"
+    ],
+    [
+     "narrator",
+     "Orange!"
+    ],
+    [
+     "gigi",
+     "A garden full of colors! Hooray!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "c0",
+      "art": "flower",
+      "n": 1,
+      "x0": 0.5,
+      "dx": 0.25,
+      "y": 0.709,
+      "s": 0.868,
+      "label": false
+     },
+     "tint": {
+      "id": "c0",
+      "colors": [
+       "#FF3B3B"
+      ]
+     }
+    },
+    {
+     "title": "Red!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this flower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Red, like a strawberry!"
+    ],
+    [
+     "narrator",
+     "Say it with me: red!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "c1",
+      "art": "flower",
+      "n": 1,
+      "x0": 0.5,
+      "dx": 0.25,
+      "y": 0.709,
+      "s": 0.868,
+      "label": false
+     },
+     "tint": {
+      "id": "c1",
+      "colors": [
+       "#FFD23F"
+      ]
+     }
+    },
+    {
+     "title": "Yellow!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this flower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Yellow, like the sun!"
+    ],
+    [
+     "narrator",
+     "Say it with me: yellow!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "c2",
+      "art": "flower",
+      "n": 1,
+      "x0": 0.5,
+      "dx": 0.25,
+      "y": 0.709,
+      "s": 0.868,
+      "label": false
+     },
+     "tint": {
+      "id": "c2",
+      "colors": [
+       "#3A86FF"
+      ]
+     }
+    },
+    {
+     "title": "Blue!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this flower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Blue, like the sky!"
+    ],
+    [
+     "narrator",
+     "Say it with me: blue!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "c3",
+      "art": "flower",
+      "n": 1,
+      "x0": 0.5,
+      "dx": 0.25,
+      "y": 0.709,
+      "s": 0.868,
+      "label": false
+     },
+     "tint": {
+      "id": "c3",
+      "colors": [
+       "#9B5DE5"
+      ]
+     }
+    },
+    {
+     "title": "Purple!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this flower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Purple, like grapes!"
+    ],
+    [
+     "narrator",
+     "Say it with me: purple!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "c4",
+      "art": "flower",
+      "n": 1,
+      "x0": 0.5,
+      "dx": 0.25,
+      "y": 0.709,
+      "s": 0.868,
+      "label": false
+     },
+     "tint": {
+      "id": "c4",
+      "colors": [
+       "#FF8A1F"
+      ]
+     }
+    },
+    {
+     "title": "Orange!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "What color is this flower?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Orange, like an orange!"
+    ],
+    [
+     "narrator",
+     "Say it with me: orange!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "pk",
+      "art": "flower",
+      "n": 3,
+      "x0": 0.39,
+      "dx": 0.11,
+      "y": 0.759,
+      "s": 0.579,
+      "label": false
+     },
+     "tint": {
+      "id": "pk",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF"
+      ]
+     }
+    },
+    {
+     "title": "Which one is blue?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which flower is blue? Can you point?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "This one! The blue flower, like the sky!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Which one is red?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Which flower is red?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "This one! The red flower, like a strawberry!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "bf",
+      "art": "flower",
+      "n": 3,
+      "x0": 0.39,
+      "dx": 0.11,
+      "y": 0.767,
+      "s": 0.537,
+      "label": false
+     },
+     "tint": {
+      "id": "bf",
+      "colors": [
+       "#FF77C8",
+       "#FFD23F",
+       "#9B5DE5"
+      ]
+     }
+    },
+    {
+     "show": "animal-bee",
+     "id": "bee",
+     "x": 0.62,
+     "y": 0.505,
+     "s": 0.25
+    },
+    {
+     "title": "The bee is back!"
+    },
+    {
+     "sfx": "bee"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Buzz, buzz! The bee is back! It visits the flowers."
+    ],
+    [
+     "rory",
+     "Bees help flowers grow. We watch bees, but we don't touch them."
+    ],
+    [
+     "narrator",
+     "Can you buzz like a bee? Bzzzz!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Smell the flowers"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "ellie",
+     "Let's smell the flowers. Breathe in slowly through your nose."
+    ],
+    [
+     "pause",
+     "2.5"
+    ],
+    [
+     "narrator",
+     "Mmm! And breathe out. Ahhh!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "dp",
+      "art": "flower",
+      "n": 3,
+      "x0": 0.39,
+      "dx": 0.11,
+      "y": 0.767,
+      "s": 0.537,
+      "label": false
+     },
+     "tint": {
+      "id": "dp",
+      "colors": [
+       "#FF3B3B",
+       "#3A86FF",
+       "#FFD23F"
+      ]
+     }
+    },
+    {
+     "title": "Be gentle"
+    },
+    {
+     "mood": "tiny",
+     "m": "worried"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "tiny",
+     "Can I pick a flower?"
+    ],
+    [
+     "gigi",
+     "Let's leave them in the garden, so everybody can enjoy them,"
+    ],
+    [
+     "gigi",
+     "and the bees too."
+    ],
+    [
+     "narrator",
+     "We look, we smell, and we are gentle with flowers."
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "cf",
+      "art": "flower",
+      "n": 6,
+      "x0": 0.365,
+      "dx": 0.054000000000000006,
+      "y": 0.806,
+      "s": 0.313,
+      "label": false
+     },
+     "tint": {
+      "id": "cf",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF",
+       "#9B5DE5",
+       "#FF8A1F",
+       "#FF77C8"
+      ]
+     }
+    },
+    {
+     "title": "Count the flowers!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's count all the flowers!"
+    ],
+    [
+     "narrator",
+     "One, two, three, four, five, six!"
+    ],
+    [
+     "narrator",
+     "Six flowers! How many flowers?"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Six!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Memory game!"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Memory game time! Look carefully!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "title": "Look carefully!"
+    },
+    {
+     "show": "seed",
+     "id": "m230",
+     "x": 0.38,
+     "y": 0.778,
+     "s": 0.704
+    },
+    {
+     "show": "wateringcan",
+     "id": "m231",
+     "x": 0.5,
+     "y": 0.819,
+     "s": 0.411
+    },
+    {
+     "show": "sprout",
+     "id": "m232",
+     "x": 0.62,
+     "y": 0.794,
+     "s": 0.604
+    },
+    {
+     "cam": "wide"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Look! a seed, a watering can, and a sprout."
+    ],
+    [
+     "narrator",
+     "Close your eyes!"
+    ],
+    [
+     "pause",
+     "1.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "erase": "m231"
+    },
+    {
+     "title": "What is missing?"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Open your eyes! What is missing?"
+    ],
+    [
+     "pause",
+     "2.5"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "unerase": "m231"
+    },
+    {
+     "pulse": "m231"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "A watering can! Great memory!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "Garden dance!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Everybody stand up! Let's do the garden dance!"
+    ],
+    [
+     "narrator",
+     "Dig, dig, dig in the soil!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Water the seeds! Splish, splash!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Grow up tall like a flower!"
+    ],
+    [
+     "pause",
+     "2"
+    ],
+    [
+     "narrator",
+     "Buzz around like a bee! Bzzz!"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "park"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "count": {
+      "id": "sg",
+      "art": "flower",
+      "n": 5,
+      "x0": 0.365,
+      "dx": 0.0675,
+      "y": 0.792,
+      "s": 0.391,
+      "label": false
+     },
+     "tint": {
+      "id": "sg",
+      "colors": [
+       "#FF3B3B",
+       "#FFD23F",
+       "#3A86FF",
+       "#9B5DE5",
+       "#FF8A1F"
+      ]
+     }
+    },
+    {
+     "title": "Garden song!"
+    },
+    {
+     "song": true
+    },
+    {
+     "confetti": 3
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Let's sing the garden song!"
+    ],
+    [
+     "narrator",
+     "Soil and water, sun so bright,"
+    ],
+    [
+     "narrator",
+     "Little seeds grow day and night!"
+    ],
+    [
+     "narrator",
+     "Red and yellow, blue and pink,"
+    ],
+    [
+     "narrator",
+     "A rainbow garden, what do you think?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Sing again!"
+    },
+    {
+     "song": true
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "One more time! Sing with your friends!"
+    ],
+    [
+     "narrator",
+     "Soil and water, sun so bright,"
+    ],
+    [
+     "narrator",
+     "Little seeds grow day and night!"
+    ],
+    [
+     "narrator",
+     "Red and yellow, blue and pink,"
+    ],
+    [
+     "narrator",
+     "A rainbow garden, what do you think?"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "clear": true
+    },
+    {
+     "bg": "town"
+    },
+    {
+     "move": "penny",
+     "x": 0.05
+    },
+    {
+     "move": "ellie",
+     "x": 0.14
+    },
+    {
+     "move": "tiny",
+     "x": 0.23
+    },
+    {
+     "move": "coco",
+     "x": 0.31
+    },
+    {
+     "move": "rory",
+     "x": 0.69
+    },
+    {
+     "move": "gigi",
+     "x": 0.77
+    },
+    {
+     "move": "pip",
+     "x": 0.86
+    },
+    {
+     "move": "smudge",
+     "x": 0.95
+    },
+    {
+     "title": "We learned!"
+    },
+    {
+     "sfx": "clap"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "narrator",
+     "Today we planted a garden."
+    ],
+    [
+     "narrator",
+     "Plants need soil, water and sun, and we wait while they grow."
+    ],
+    [
+     "narrator",
+     "What color flower do you like best?"
+    ],
+    [
+     "pause",
+     "2"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Next time in Doodle Town..."
+    },
+    {
+     "mood": "penny",
+     "m": "surprised"
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "penny",
+     "Next time, my kite flies away! Can you help me find it?"
+    ],
+    [
+     "narrator",
+     "Find out next time, in Doodle Town!"
+    ]
+   ]
+  },
+  {
+   "do": [
+    {
+     "title": "Bye bye!"
+    },
+    {
+     "confetti": 4
+    },
+    {
+     "cam": "wide"
+    }
+   ],
+   "say": [
+    [
+     "gigi",
+     "Bye bye, friends! Buzz, buzz!"
+    ],
+    [
+     "smudge",
+     "Bye bye! I can wait now!"
+    ]
+   ]
+  }
+ ]
+}

@@ -665,6 +665,9 @@ const EXTRA_ART = {
   bandage: { back: [], fill: [['rect', { x: -300, y: -95, width: 600, height: 190, rx: 95, fill: '#F7C59F', ...O, transform: 'rotate(-12)' }]],
     front: [['rect', { x: -95, y: -80, width: 190, height: 160, rx: 26, fill: '#FFE8D6', stroke: '#3B2B4F', 'stroke-width': 10, transform: 'rotate(-12)' }],
       ...[[-200, -10], [-240, 25], [-180, 40], [200, -40], [240, -5], [180, 10]].map(([cx, cy]) => ['circle', { cx, cy, r: 9, fill: '#D99A6C', transform: 'rotate(-12)' }])], face: { y: 0, s: 0.36 } },
+  // a baby tooth with a face (Doodle Town ep 14: Rory's wiggly tooth)
+  tooth: { back: [], fill: [['path', { d: 'M -150 -150 Q -150 -230 -70 -230 Q -25 -230 0 -200 Q 25 -230 70 -230 Q 150 -230 150 -150 Q 150 -40 110 60 Q 95 200 60 200 Q 30 200 22 100 Q 0 60 -22 100 Q -30 200 -60 200 Q -95 200 -110 60 Q -150 -40 -150 -150 Z', fill: '#FFFFFF', ...O }]],
+    front: [['ellipse', { cx: -85, cy: -165, rx: 30, ry: 16, fill: '#DDEEFF', transform: 'rotate(-25 -85 -165)' }]], face: { y: -95, s: 0.55 } },
   sticker: { back: [['path', { d: 'M -90 60 L -150 300 L -60 250 L -20 330 L 20 120 Z', fill: '#4D96FF', ...O }], ['path', { d: 'M 90 60 L 150 300 L 60 250 L 20 330 L -20 120 Z', fill: '#FF6B6B', ...O }]],
     fill: [['path', { d: 'M 0 -250 L 62 -95 L 230 -85 L 100 25 L 145 190 L 0 98 L -145 190 L -100 25 L -230 -85 L -62 -95 Z', fill: '#FFD23F', ...O }]],
     front: [['path', { d: 'M -60 -150 L -20 -100', stroke: '#FFFFFF', 'stroke-width': 18, 'stroke-linecap': 'round', opacity: 0.8 }]], face: { y: -10, s: 0.42 } },
