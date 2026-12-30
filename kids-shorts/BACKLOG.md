@@ -10,10 +10,7 @@ top; strike them out (move them to "Done") once the script is merged. Ideas appr
 owner on 2026-12-16 go after the items already promised in episode teasers.
 
 ## Mama & Milo (`home/`)
-1. Make a pizza with Mama (teased at the end of ep 25): wash hands, dough, sauce, toppings by color, count, wait while it bakes (oven is hot)
-2. Surprise box day (format 6): a mystery box with a new surprise in each story
-3. Potty time (owner-approved 2026-12-30, high demand for ages 2-3): I need to go, potty or toilet, wipe, flush, wash hands, little accidents are OK, a proud sticker
-4. Morning and bedtime routine (format 8): wake up, breakfast, get dressed, brush teeth; bath, pajamas, story, sleep. A repeating routine chant
+1. Morning and bedtime routine (format 8, teased at the end of ep 26): wake up, breakfast, get dressed, brush teeth; bath, pajamas, story, sleep. A repeating routine chant
 
 ## Doodle Town (`series/`)
 Next long episode = three new stories joined (merge_eps.py, ~12.5 min):
@@ -58,6 +55,7 @@ Ideas from the most-viewed toddler videos (formats only: our own characters, wor
 
 ## Done
 - Doodle Town: town-11 Taking Turns, a Wiggly Tooth & a Garden of Colors, 12 min, three stories in one (written 2026-12-30)
+- Mama & Milo: home-26 Pizza Day, a Surprise Box & Potty Time, 12 min, three stories (surprise box = format 6); new dough, tomato, mushroom, pepper, potty and toilet-roll art (2026-12-30)
 - Trips: trip-14 Airport & Safari, 12 min: packing, check-in, passport, security, gate, flight, then lion, elephant, giraffe, zebra, hippo, monkey, rhino; new airport and savanna backgrounds, suitcase, passport, airplane, zebra, hippo and rhino art (2026-12-30)
 - Mama & Milo: home-25 Shoes On, Snack Time & Nap Time, 12 min, three stories in one (written 2026-12-29)
 - Songs: song-09 Pencil and Eraser (2026-12-16)
