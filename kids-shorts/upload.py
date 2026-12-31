@@ -183,21 +183,22 @@ def add_captions(entry):
 
 
 thumb_ok = True
+THUMB_VERSION = 2  # 2: topic thumbnails (the episode's own drawings); videos with an older one get the new one
 
 
 def set_thumbnail(entry):
     """Custom thumbnail for one uploaded video (needs a phone-verified channel)."""
     global thumb_ok
     v = next((x for x in batch['videos'] if x['id'] == entry['id']), {})
-    cands = [os.path.join(args.batch_dir, v['thumbnail'])] if v.get('thumbnail') else []
-    if args.thumb_dir:
-        cands.append(os.path.join(args.thumb_dir, entry['id'] + '.jpg'))
+    cands = [os.path.join(args.thumb_dir, entry['id'] + '.jpg')] if args.thumb_dir else []  # freshly rendered first
+    if v.get('thumbnail'):
+        cands.append(os.path.join(args.batch_dir, v['thumbnail']))
     jpg = next((c for c in cands if os.path.exists(c)), None)
-    if not thumb_ok or entry.get('thumbnail') or not jpg:
+    if not thumb_ok or entry.get('thumbnail') == THUMB_VERSION or not jpg:
         return
     try:
         yt.thumbnails().set(videoId=entry['youtube_id'], media_body=MediaFileUpload(jpg, mimetype='image/jpeg')).execute()
-        entry['thumbnail'] = True
+        entry['thumbnail'] = THUMB_VERSION
         print(f"    + thumbnail for {entry['id']}")
     except HttpError as e:
         if e.resp.status in (401, 403):
