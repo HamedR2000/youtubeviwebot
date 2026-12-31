@@ -173,19 +173,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install google-api-python-client google-auth
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: |
+          pip install google-api-python-client google-auth
+          npm ci
+          npx playwright install --with-deps chromium
       - name: Download approved batch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           test -n "${{ inputs.date }}" || { echo "date is required for publish"; exit 1; }
           gh release download "shorts-${{ inputs.date }}" --dir batch
+      - name: Topic thumbnails with the current design
+        run: node tools/topic_thumbs.js batch thumbs || echo "(thumbnails - keeping the ones in the Release)"
       - name: Upload to YouTube
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: python3 upload.py batch --skip "${{ inputs.skip }}" --privacy "${{ inputs.privacy }}" --publish-at "${{ inputs.publish_at }}"
+        run: python3 upload.py batch --skip "${{ inputs.skip }}" --privacy "${{ inputs.privacy }}" --publish-at "${{ inputs.publish_at }}" --thumb-dir thumbs
       - name: Mark Release as published
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -310,11 +319,7 @@ jobs:
           pip install google-api-python-client google-auth
           npm ci
           npx playwright install --with-deps chromium
-      - name: Render a thumbnail for every episode script
-        run: |
-          mkdir -p thumbs
-          for f in episodes/*.json; do id=$(basename "$f" .json); node thumbnail.js "$f" "thumbs/episode-$id.jpg"; done
-      - name: Set thumbnails on every published episode
+      - name: Set topic thumbnails on every published long video
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -326,11 +331,11 @@ jobs:
             gh release download "$tag" --dir "$d" -p batch.json -p uploaded.json 2>/dev/null || continue
             [ -f "$d/uploaded.json" ] || continue
             gh release download "$tag" --dir "$d" -p '*.jpg' 2>/dev/null || true
-            node tools/marathon_thumbs.js "$d" thumbs
+            node tools/topic_thumbs.js "$d" thumbs
             python3 upload.py "$d" --only-thumbnails --thumb-dir thumbs
             gh release upload "$tag" "$d/uploaded.json" --clobber  # remembers which videos have their thumbnail
           done
-          for d in state/backfill/*/; do python3 upload.py "$d" --only-thumbnails --thumb-dir thumbs; done
+          for d in state/backfill/*/; do node tools/topic_thumbs.js "$d" thumbs; python3 upload.py "$d" --only-thumbnails --thumb-dir thumbs; done
 
   mega:
     if: inputs.mode == 'mega'
