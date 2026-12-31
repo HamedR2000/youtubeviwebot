@@ -89,7 +89,8 @@ permissions:
   contents: write   # create the Release and commit kids-shorts/state/used.json
 
 concurrency:
-  group: kids-shorts
+  # thumbnails only touch published videos, so they don't wait behind a long render
+  group: kids-shorts${{ inputs.mode == 'thumbnails' && '-thumbnails' || '' }}
   cancel-in-progress: false
 
 jobs:
@@ -324,7 +325,10 @@ jobs:
             d="tb/$tag"; mkdir -p "$d"
             gh release download "$tag" --dir "$d" -p batch.json -p uploaded.json 2>/dev/null || continue
             [ -f "$d/uploaded.json" ] || continue
+            gh release download "$tag" --dir "$d" -p '*.jpg' 2>/dev/null || true
+            node tools/marathon_thumbs.js "$d" thumbs
             python3 upload.py "$d" --only-thumbnails --thumb-dir thumbs
+            gh release upload "$tag" "$d/uploaded.json" --clobber  # remembers which videos have their thumbnail
           done
           for d in state/backfill/*/; do python3 upload.py "$d" --only-thumbnails --thumb-dir thumbs; done
 
@@ -437,4 +441,4 @@ jobs:
           id=$(basename "$f" .json)
           gh release download "shorts-$DATE" --dir day -p batch.json
           python3 -c "import json;b=json.load(open('day/batch.json'));m=json.load(open('$f'));b['videos']=[v for v in b['videos'] if v['id']!=m['id']]+[m];json.dump(b,open('day/batch.json','w'),indent=2)"
-          gh release upload "shorts-$DATE" "out/$id.mp4" "out/$id.srt" day/batch.json --clobber
+          gh release upload "shorts-$DATE" "out/$id.mp4" "out/$id.srt" $(ls "out/$id.jpg" 2>/dev/null) day/batch.json --clobber

@@ -11,6 +11,7 @@ const path = require('path');
 const fs = require('fs');
 const { shot, ff, dur } = require('./compile');
 const { renderOutro, OUTRO_SUBS } = require('./outro');
+const { renderThumbnail, marathonThumbEp } = require('./thumbnail');
 
 const END_CARD = 6.8; // seconds of end card at the end of every long video (outro.html DURATION)
 const HARD_LIMIT = 14.5 * 60; // YouTube rejects videos over 15 min until the channel has "intermediate features"
@@ -112,7 +113,8 @@ const shortName = title => title.split('|')[0].replace(/[\u{1F000}-\u{1FAFF}\u{2
 
   const introWav = path.join(work, 'intro.wav'), introPng = path.join(work, 'intro.png'), introMp4 = path.join(work, 'intro.mp4');
   execFileSync('python3', [path.join(__dirname, 'audio', 'card_audio.py'), introWav, String(INTRO), `Hi friends! ${chosen.length} ${label} episodes in a row! Let's watch together!`], { stdio: 'inherit' });
-  await shot(browser, { mode: 'intro', title: `${label} Marathon!`, sub: names.join(' • '), hue: 200 }, introPng);
+  await shot(browser, { mode: 'intro', title: `${label} Marathon!`, sub: `${chosen.length} episodes in a row!`, hue: 200 }, introPng); // the names overflow the card
+  await renderThumbnail(marathonThumbEp(id, label, chosen.length), path.join(OUT, `${id}.jpg`), browser);
   ff(['-loop', '1', '-framerate', '30', '-i', introPng, '-i', introWav, '-t', String(INTRO), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '44100', '-ac', '2', introMp4]);
   parts.push(introMp4); subs.push(...JSON.parse(fs.readFileSync(introWav + '.subs.json', 'utf8')));
   chapters.push([0, 'Intro']);
@@ -142,7 +144,7 @@ const shortName = title => title.split('|')[0].replace(/[\u{1F000}-\u{1FAFF}\u{2
   const ts = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
   const realMin = Math.round(dur(out) / 60);
   const meta = {
-    id, file: path.basename(out), captions: `${id}.srt`, long: true, compiled: chosen,
+    id, file: path.basename(out), captions: `${id}.srt`, thumbnail: `${id}.jpg`, long: true, compiled: chosen,
     title: [`${label} Marathon ${emoji} ${names.map(n => n.replace(/!$/, '')).join(' + ')} | ${realMin} Minutes for Kids`,
       `${label} Marathon ${emoji} ${chosen.length} Episodes in a Row | ${realMin} Minutes for Kids`].find(x => [...x].length <= 100) || `${label} Marathon ${emoji}`,
     description: [

@@ -24,7 +24,10 @@ async function renderThumbnail(ep, out, browser) {
   return out;
 }
 
-module.exports = { renderThumbnail, thumbText };
+// a marathon: '<Label> Marathon!' as the headline, the episode count below; Mama & Milo marathons (marathon-home-*) show Mama and Milo
+const marathonThumbEp = (id, label, n) => ({ id: id.startsWith('marathon-home-') ? `home-${id}` : id, title: `${label.replace(/^Doodle Pals /, '')} Marathon! ${n} Episodes in a Row` });
+
+module.exports = { renderThumbnail, thumbText, marathonThumbEp };
 
 if (require.main === module) {
   const [epFile, out] = process.argv.slice(2);
