@@ -33,6 +33,15 @@ Files: `scenes/marble.html` (matter-js physics, simulated once at load), `audio/
 Add an entry to `topics.js`: the shape outline(s) Penny draws (`strokes`), the colour `fill`, `face` position,
 and `back`/`front` decoration elements. Preview it with `render.js --preview`.
 
+## Instagram (@doodlepals2027)
+
+`.github/workflows/kids_instagram.yml` posts each day's Shorts as Reels at 09:00 Berlin, when the same batch
+goes public on YouTube (`instagram.py`). Only batches already published to YouTube are posted (reviewed and
+approved); what was posted is kept in the Release's `instagram.json`, so nothing is posted twice.
+Token: repository secret `DOODLE_IG_TOKEN` (system user `doodlepals-bot` of the Doodle Pals business portfolio,
+app "Doodle Pals Publisher", never expires). Do not confuse it with `IG_ACCESS_TOKEN`, which belongs to the
+gold-signals bot in `instagram_bot/`. Read-only check of both tokens: `.github/workflows/ig_check.yml`.
+
 ## YouTube credentials (one-time)
 Follow the steps in `get_token.py`, then add repo secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 Note: until the Google API project passes YouTube's API audit, videos uploaded through the API are locked to private.

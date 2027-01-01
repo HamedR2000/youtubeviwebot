@@ -1,0 +1,45 @@
+name: Kids Instagram (Doodle Pals Reels)
+
+# Posts the day's Doodle Pals Shorts to Instagram (@doodlepals2027) as Reels at 09:00 Berlin,
+# the time the same batch goes public on YouTube. Only batches already published to YouTube
+# (reviewed and approved) are posted; kids-shorts/instagram.py never posts a Reel twice.
+on:
+  schedule:
+    - cron: "2 7,8 * * *"   # 09:02 Berlin in summer (07 UTC) and winter (08 UTC); the early twin is skipped, a late one finds nothing new
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Batch date YYYY-MM-DD (default: today in Berlin)"
+        default: ""
+      only:
+        description: "Only these ids (comma separated)"
+        default: ""
+      dry_run:
+        description: "yes = only print what would be posted"
+        default: "no"
+
+concurrency:
+  group: kids-instagram
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # instagram.json (what was posted) is stored on the day's Release
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: kids-shorts
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post Reels
+        env:
+          DOODLE_IG_TOKEN: ${{ secrets.DOODLE_IG_TOKEN }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Berlin date +%H)" \< "09" ]; then
+            echo "before 09:00 in Berlin (the DST twin of the schedule) - skipping"; exit 0
+          fi
+          python3 instagram.py --date "${{ inputs.date }}" --only "${{ inputs.only }}" ${{ inputs.dry_run == 'yes' && '--dry-run' || '' }}
