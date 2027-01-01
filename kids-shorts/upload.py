@@ -201,7 +201,7 @@ def set_thumbnail(entry):
         entry['thumbnail'] = THUMB_VERSION
         print(f"    + thumbnail for {entry['id']}")
     except HttpError as e:
-        if e.resp.status in (401, 403):
+        if e.resp.status in (401, 403, 429):  # 429: too many thumbnails lately; the rest go on the next run
             thumb_ok = False
             print(f'  (thumbnails skipped: {e})')
         else:

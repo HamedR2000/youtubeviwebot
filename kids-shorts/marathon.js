@@ -113,7 +113,7 @@ const shortName = title => title.split('|')[0].replace(/[\u{1F000}-\u{1FAFF}\u{2
 
   const introWav = path.join(work, 'intro.wav'), introPng = path.join(work, 'intro.png'), introMp4 = path.join(work, 'intro.mp4');
   execFileSync('python3', [path.join(__dirname, 'audio', 'card_audio.py'), introWav, String(INTRO), `Hi friends! ${chosen.length} ${label} episodes in a row! Let's watch together!`], { stdio: 'inherit' });
-  await shot(browser, { mode: 'intro', title: `${label} Marathon!`, sub: `${chosen.length} episodes in a row!`, hue: 200 }, introPng); // the names overflow the card
+  await shot(browser, { mode: 'intro', title: `${label} Marathon!`, sub: `${chosen.length} episodes in a row!`, hue: 200, ...(kind === 'home' ? { cast: 'mama' } : {}) }, introPng); // the names overflow the card
   await renderThumbnail(marathonThumbEp(id, label, chosen.length, chosen), path.join(OUT, `${id}.jpg`), browser);
   ff(['-loop', '1', '-framerate', '30', '-i', introPng, '-i', introWav, '-t', String(INTRO), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ar', '44100', '-ac', '2', introMp4]);
   parts.push(introMp4); subs.push(...JSON.parse(fs.readFileSync(introWav + '.subs.json', 'utf8')));
