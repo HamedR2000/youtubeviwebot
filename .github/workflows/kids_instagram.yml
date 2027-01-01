@@ -1,19 +1,17 @@
 name: Kids Instagram (Doodle Pals Reels)
 
-# Posts the day's Doodle Pals Shorts to Instagram (@doodlepals2027) as Reels at 09:00 Berlin,
-# the time the same batch goes public on YouTube. Only batches already published to YouTube
-# (reviewed and approved) are posted; kids-shorts/instagram.py never posts a Reel twice.
+# Posts one Doodle Pals Short to Instagram (@doodlepals2027) as a Reel at 09:00, 14:00 and 19:00 Berlin
+# (kids-shorts/instagram.py): 09:00 = the Short of today's episode (public on YouTube at 09:00 too),
+# 14:00 / 19:00 = the back catalogue in turn. Only Shorts live on YouTube; none twice; each ends with a
+# "watch more on YouTube - link in bio" card. Standing approval from the owner (2027-01-01): post and report.
 on:
   schedule:
-    - cron: "2 7,8 * * *"   # 09:02 Berlin in summer (07 UTC) and winter (08 UTC); the early twin is skipped, a late one finds nothing new
+    - cron: "2 7,8,12,13,17,18 * * *"   # both DST offsets; runs outside 09/14/19 Berlin exit early
   workflow_dispatch:
     inputs:
-      date:
-        description: "Batch date YYYY-MM-DD (default: today in Berlin)"
-        default: ""
-      only:
-        description: "Only these ids (comma separated)"
-        default: ""
+      slot:
+        description: "auto (by the clock), new (today's episode Short) or archive (back catalogue)"
+        default: "auto"
       dry_run:
         description: "yes = only print what would be posted"
         default: "no"
@@ -23,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write   # instagram.json (what was posted) is stored on the day's Release
+  contents: write   # the Reel is hosted on the instagram-reels Release while Instagram fetches it; posted.json lives there
 
 jobs:
   post:
@@ -34,12 +32,10 @@ jobs:
         working-directory: kids-shorts
     steps:
       - uses: actions/checkout@v4
-      - name: Post Reels
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Post a Reel
         env:
           DOODLE_IG_TOKEN: ${{ secrets.DOODLE_IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(TZ=Europe/Berlin date +%H)" \< "09" ]; then
-            echo "before 09:00 in Berlin (the DST twin of the schedule) - skipping"; exit 0
-          fi
-          python3 instagram.py --date "${{ inputs.date }}" --only "${{ inputs.only }}" ${{ inputs.dry_run == 'yes' && '--dry-run' || '' }}
+        run: python3 instagram.py --slot "${{ inputs.slot || 'auto' }}" ${{ inputs.dry_run == 'yes' && '--dry-run' || '' }}

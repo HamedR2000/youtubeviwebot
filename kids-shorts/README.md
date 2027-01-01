@@ -35,12 +35,14 @@ and `back`/`front` decoration elements. Preview it with `render.js --preview`.
 
 ## Instagram (@doodlepals2027)
 
-`.github/workflows/kids_instagram.yml` posts each day's Shorts as Reels at 09:00 Berlin, when the same batch
-goes public on YouTube (`instagram.py`). Only batches already published to YouTube are posted (reviewed and
-approved); what was posted is kept in the Release's `instagram.json`, so nothing is posted twice.
-Token: repository secret `DOODLE_IG_TOKEN` (system user `doodlepals-bot` of the Doodle Pals business portfolio,
-app "Doodle Pals Publisher", never expires). Do not confuse it with `IG_ACCESS_TOKEN`, which belongs to the
-gold-signals bot in `instagram_bot/`. Read-only check of both tokens: `.github/workflows/ig_check.yml`.
+`.github/workflows/kids_instagram.yml` runs `instagram.py` at 09:00, 14:00 and 19:00 Berlin and posts one Reel
+each time: 09:00 the Short of today's episode (public on YouTube at the same time), 14:00/19:00 the back
+catalogue (episode Shorts, marble races, learning Shorts in turn, newest first). Only Shorts that are live on
+YouTube (in their Release's uploaded.json); nothing twice (`posted.json` on the `instagram-reels` Release). Every
+Reel ends with a 3 s card (`branding/ig_endcard.png` from `ig_endcard.html`): links in Reels are not clickable,
+so it points to the link in bio. Owner's standing approval (2027-01-01): post without asking, then report.
+Token: secret `DOODLE_IG_TOKEN` (system user `doodlepals-bot`, app "Doodle Pals Publisher", never expires).
+Not `IG_ACCESS_TOKEN`: that is the gold-signals bot in `instagram_bot/`. Read-only check: `ig_check.yml`.
 
 ## YouTube credentials (one-time)
 Follow the steps in `get_token.py`, then add repo secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
