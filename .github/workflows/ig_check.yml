@@ -2,7 +2,7 @@ name: Instagram token check (read-only)
 
 # Manual, read-only check of the two Instagram tokens. It never publishes anything.
 #  - IG_ACCESS_TOKEN + IG_USER_ID: the gold-signals bot (instagram_bot/)
-#  - DOODLE_IG_TOKEN: the Doodle Pals kids channel (kids-shorts/)
+#  - DOODLE_IG_TOKEN: the Doodle Pals kids channel (kids-shorts/), Instagram account @doodlepals2027 = 17841445696567390
 on:
   workflow_dispatch:
 
@@ -44,7 +44,7 @@ jobs:
               return sorted(set(ig_ids))
 
           for name, token, known in [("GOLD (IG_ACCESS_TOKEN)", os.environ["GOLD_TOKEN"], os.environ["GOLD_ID"]),
-                                     ("DOODLE (DOODLE_IG_TOKEN)", os.environ["DOODLE_TOKEN"], "")]:
+                                     ("DOODLE (DOODLE_IG_TOKEN)", os.environ["DOODLE_TOKEN"], "17841445696567390")]:
               print(f"== {name}")
               if not token:
                   print("  (secret is empty or missing)"); continue
