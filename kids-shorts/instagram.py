@@ -39,6 +39,7 @@ p = argparse.ArgumentParser()
 p.add_argument('--slot', default='auto', choices=['auto', 'new', 'archive'])
 p.add_argument('--date', default='')
 p.add_argument('--dry-run', action='store_true', help='only print what would be posted')
+p.add_argument('--mark', default='', help='record these Short ids (comma separated) as posted by hand, post nothing')
 p.add_argument('--render-only', default='', help='render the chosen Reel (with end card) into this folder, post nothing')
 args = p.parse_args()
 repo = os.environ.get('GITHUB_REPOSITORY', 'HamedR2000/youtubeviwebot')
@@ -85,6 +86,20 @@ if state_rel:
     a = next((a for a in state_rel['assets'] if a['name'] == 'posted.json'), None)
     if a:
         posted = json.loads(asset_bytes(a['id']))
+if args.mark:  # Reels the owner posted by hand: never post them again
+    for mid in [m.strip() for m in args.mark.split(',') if m.strip()]:
+        if mid not in {e['id'] for e in posted}:
+            posted.append({'id': mid, 'kind': 'manual', 'slot': 'by-owner', 'date': today, 'media': '', 'link': '',
+                           'at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')})
+            print('marked as posted:', mid)
+    path = os.path.join(tempfile.mkdtemp(), 'posted.json')
+    with open(path, 'w') as f:
+        json.dump(posted, f, indent=1)
+    if not state_rel:
+        gh('release', 'create', STATE_TAG, '--repo', repo, '--prerelease', '--title', 'Instagram Reels (Doodle Pals)',
+           '--notes', 'Bookkeeping for kids-shorts/instagram.py: posted.json lists every Reel posted to @doodlepals2027.')
+    gh('release', 'upload', STATE_TAG, path, '--repo', repo, '--clobber')
+    sys.exit(0)
 if any(e.get('date') == today and e.get('slot') == slot_key for e in posted):
     print(f'slot {slot_key} of {today} is already posted - nothing to do')
     sys.exit(0)

@@ -15,6 +15,9 @@ on:
       dry_run:
         description: "yes = only print what would be posted"
         default: "no"
+      mark:
+        description: "Short ids the owner posted by hand (comma separated): recorded as posted, nothing is posted"
+        default: ""
 
 concurrency:
   group: kids-instagram
@@ -38,4 +41,4 @@ jobs:
         env:
           DOODLE_IG_TOKEN: ${{ secrets.DOODLE_IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 instagram.py --slot "${{ inputs.slot || 'auto' }}" ${{ inputs.dry_run == 'yes' && '--dry-run' || '' }}
+        run: python3 instagram.py --slot "${{ inputs.slot || 'auto' }}" ${{ inputs.dry_run == 'yes' && '--dry-run' || '' }} --mark "${{ inputs.mark }}"
