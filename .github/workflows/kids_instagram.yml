@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write   # the Reel is hosted on the instagram-reels Release while Instagram fetches it; posted.json lives there
+  contents: write   # posted.json (what was posted) lives on the instagram-reels Release
 
 jobs:
   post:

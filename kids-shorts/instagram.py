@@ -7,8 +7,8 @@ takes the other kind. Only Shorts that are published on YouTube (listed in their
 are posted; every Reel ends with a 3 s card "Watch more Doodle Pals on YouTube - link in bio".
 
 Usage: python3 instagram.py [--slot auto|new|archive] [--date YYYY-MM-DD] [--dry-run] [--render-only DIR]
-State (what was posted, per slot) lives in posted.json on the `instagram-reels` Release, where the
-rendered Reel is also hosted while Instagram fetches it (Instagram only takes a public URL).
+State (what was posted, per slot) lives in posted.json on the `instagram-reels` Release. The rendered Reel
+is sent with Meta's resumable upload (rupload.facebook.com).
 Env: DOODLE_IG_TOKEN (system user doodlepals-bot, app "Doodle Pals Publisher"), GH_TOKEN, GITHUB_REPOSITORY.
 Never IG_ACCESS_TOKEN: that is the gold-signals bot's token (instagram_bot/).
 """
@@ -157,8 +157,9 @@ def render(src, out):
           + a0 + '[2:a]atrim=0:3,asetpts=PTS-STARTPTS[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', src, '-loop', '1', '-t', '3', '-i', END_CARD,
                     '-f', 'lavfi', '-t', '3', '-i', 'anullsrc=r=44100:cl=stereo', '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
-                    '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-profile:v', 'high', '-pix_fmt', 'yuv420p',
-                    '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out], check=True)
+                    '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '8M', '-bufsize', '16M', '-bf', '0', '-g', '60',
+                    '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-r', '30',
+                    '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', out], check=True)
 
 
 work = args.render_only or tempfile.mkdtemp()
@@ -172,30 +173,43 @@ if args.render_only:
 if not token:
     sys.exit('DOODLE_IG_TOKEN is not set')
 
-# host the Reel on the state Release while Instagram fetches it
-if not state_rel:
-    gh('release', 'create', STATE_TAG, '--repo', repo, '--prerelease', '--title', 'Instagram Reels (Doodle Pals)',
-       '--notes', 'Bookkeeping for kids-shorts/instagram.py: posted.json lists every Reel posted to @doodlepals2027.')
-gh('release', 'upload', STATE_TAG, reel, '--repo', repo, '--clobber')
-url = f'https://github.com/{repo}/releases/download/{STATE_TAG}/{os.path.basename(reel)}'
+# resumable upload straight to Meta (no public URL needed; a video_url container kept failing media_publish
+# with the undocumented 'Fatal' 2207085, which other projects fixed this way)
+c = graph('POST', f'{IG_USER}/media', media_type='REELS', upload_type='resumable', caption=cap, share_to_feed='true')['id']
+size = os.path.getsize(reel)
+with open(reel, 'rb') as f:
+    req = urllib.request.Request(f'https://rupload.facebook.com/ig-api-upload/v21.0/{c}', data=f.read(), method='POST',
+                                 headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)})
 try:
-    c = graph('POST', f'{IG_USER}/media', media_type='REELS', video_url=url, caption=cap, share_to_feed='true')['id']
-    for _ in range(60):  # Instagram downloads and processes the video: 30 s to a few minutes
-        st = graph('GET', c, fields='status_code').get('status_code')
-        if st == 'FINISHED':
-            break
-        if st in ('ERROR', 'EXPIRED'):
-            raise RuntimeError(f'{v["id"]}: Instagram could not process the video ({st})')
-        time.sleep(10)
-    else:
-        raise RuntimeError(f'{v["id"]}: still processing after 10 minutes')
-    media = graph('POST', f'{IG_USER}/media_publish', creation_id=c)['id']
-finally:
-    gh('release', 'delete-asset', STATE_TAG, os.path.basename(reel), '--repo', repo, '--yes')
+    with urllib.request.urlopen(req, timeout=300) as r:
+        print('uploaded', size, 'bytes:', json.load(r))
+except urllib.error.HTTPError as e:
+    raise RuntimeError(f'upload failed: {e.code} {e.read()[:300]!r}')
+for _ in range(60):  # Instagram processes the video: 30 s to a few minutes
+    st = graph('GET', c, fields='status_code,status')
+    if st.get('status_code') == 'FINISHED':
+        break
+    if st.get('status_code') in ('ERROR', 'EXPIRED'):
+        raise RuntimeError(f'{v["id"]}: Instagram could not process the video ({st})')
+    time.sleep(10)
+else:
+    raise RuntimeError(f'{v["id"]}: still processing after 10 minutes')
+for attempt in range(3):  # media_publish can fail right after FINISHED: wait a little and retry
+    try:
+        media = graph('POST', f'{IG_USER}/media_publish', creation_id=c)['id']
+        break
+    except RuntimeError as e:
+        print(f'media_publish attempt {attempt + 1}: {e}')
+        if attempt == 2:
+            raise
+        time.sleep(30)
 link = graph('GET', media, fields='permalink').get('permalink', '')
 print(f'+ instagram {v["id"]}: {link}')
 posted.append({'id': v['id'], 'tag': v['tag'], 'kind': kind, 'slot': slot_key, 'date': today, 'media': media, 'link': link,
                'at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')})
 with open(os.path.join(work, 'posted.json'), 'w') as f:
     json.dump(posted, f, indent=1)
+if not state_rel:
+    gh('release', 'create', STATE_TAG, '--repo', repo, '--prerelease', '--title', 'Instagram Reels (Doodle Pals)',
+       '--notes', 'Bookkeeping for kids-shorts/instagram.py: posted.json lists every Reel posted to @doodlepals2027.')
 gh('release', 'upload', STATE_TAG, os.path.join(work, 'posted.json'), '--repo', repo, '--clobber')
