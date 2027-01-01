@@ -21,7 +21,8 @@
     <radialGradient id="bub" cx="0.35" cy="0.3" r="0.7"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="0.6" stop-color="#E8F7FF" stop-opacity="0.55"/><stop offset="1" stop-color="#B9E4FF" stop-opacity="0.35"/></radialGradient>
     <filter id="depth" x="-15%" y="-15%" width="130%" height="135%" color-interpolation-filters="sRGB">
       <!-- rounded, lit look that keeps the crisp outline: a thin light rim top-left, a soft shade bottom-right, a drop shadow -->
-      <feMorphology in="SourceAlpha" operator="erode" radius="6" result="inside"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="ib"/>
+      <feComponentTransfer in="ib" result="inside"><feFuncA type="linear" slope="20" intercept="-18.6"/></feComponentTransfer>
       <feGaussianBlur in="inside" stdDeviation="6" result="b"/>
       <feOffset in="b" dx="-9" dy="-12" result="o1"/><feComposite in="inside" in2="o1" operator="out" result="edgeDark"/>
       <feFlood flood-color="#2A1B4A" flood-opacity="0.22"/><feComposite in2="edgeDark" operator="in" result="shade"/>

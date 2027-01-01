@@ -23,7 +23,9 @@
     <clipPath id="win2"><rect x="140" y="-300" width="190" height="150" rx="26"/></clipPath>
     <filter id="depth" x="-15%" y="-15%" width="130%" height="135%" color-interpolation-filters="sRGB">
       <!-- rounded, lit look that keeps the crisp outline: a thin light rim top-left, a soft shade bottom-right, a drop shadow -->
-      <feMorphology in="SourceAlpha" operator="erode" radius="6" result="inside"/>
+      <!-- "inside" = the shape shrunk by ~6 px; a blur + threshold does this at half the cost of feMorphology erode (the render bottleneck) -->
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="ib"/>
+      <feComponentTransfer in="ib" result="inside"><feFuncA type="linear" slope="20" intercept="-18.6"/></feComponentTransfer>
       <feGaussianBlur in="inside" stdDeviation="6" result="b"/>
       <feOffset in="b" dx="-9" dy="-12" result="o1"/><feComposite in="inside" in2="o1" operator="out" result="edgeDark"/>
       <feFlood flood-color="#2A1B4A" flood-opacity="0.22"/><feComposite in2="edgeDark" operator="in" result="shade"/>
