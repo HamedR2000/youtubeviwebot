@@ -175,11 +175,14 @@ if not token:
 
 # resumable upload straight to Meta (no public URL needed; a video_url container kept failing media_publish
 # with the undocumented 'Fatal' 2207085, which other projects fixed this way)
-c = graph('POST', f'{IG_USER}/media', media_type='REELS', upload_type='resumable', caption=cap, share_to_feed='true')['id']
+made = graph('POST', f'{IG_USER}/media', media_type='REELS', upload_type='resumable', caption=cap, share_to_feed='true')
+c = made['id']
+print('container:', {k: v for k, v in made.items() if k != 'id'})
 size = os.path.getsize(reel)
 with open(reel, 'rb') as f:
-    req = urllib.request.Request(f'https://rupload.facebook.com/ig-api-upload/v21.0/{c}', data=f.read(), method='POST',
-                                 headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)})
+    req = urllib.request.Request(made.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v21.0/{c}', data=f.read(), method='POST',
+                                 headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size),
+                                          'Content-Type': 'application/octet-stream'})
 try:
     with urllib.request.urlopen(req, timeout=300) as r:
         print('uploaded', size, 'bytes:', json.load(r))
