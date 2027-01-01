@@ -173,21 +173,42 @@ if args.render_only:
 if not token:
     sys.exit('DOODLE_IG_TOKEN is not set')
 
-# resumable upload straight to Meta (no public URL needed; a video_url container kept failing media_publish
-# with the undocumented 'Fatal' 2207085, which other projects fixed this way)
-made = graph('POST', f'{IG_USER}/media', media_type='REELS', upload_type='resumable', caption=cap, share_to_feed='true')
-c = made['id']
-print('container:', {k: v for k, v in made.items() if k != 'id'})
-size = os.path.getsize(reel)
-with open(reel, 'rb') as f:
-    req = urllib.request.Request(made.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v21.0/{c}', data=f.read(), method='POST',
-                                 headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size),
-                                          'Content-Type': 'application/octet-stream'})
+
+
+def container_resumable():
+    """Send the bytes straight to Meta (no public URL needed)."""
+    made = graph('POST', f'{IG_USER}/media', media_type='REELS', upload_type='resumable', caption=cap, share_to_feed='true')
+    with open(reel, 'rb') as f:
+        req = urllib.request.Request(made.get('uri') or f'https://rupload.facebook.com/ig-api-upload/v21.0/{made["id"]}', data=f.read(),
+                                     method='POST', headers={'Authorization': f'OAuth {token}', 'offset': '0',
+                                                             'file_size': str(os.path.getsize(reel)), 'Content-Type': 'application/octet-stream'})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            print('uploaded:', json.load(r))
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'upload failed: {e.code} {e.read()[:300]!r}')
+    return made['id']
+
+
+def container_url():
+    """Host the Reel on the state Release and let Instagram fetch it."""
+    global state_rel
+    if not state_rel:
+        gh('release', 'create', STATE_TAG, '--repo', repo, '--prerelease', '--title', 'Instagram Reels (Doodle Pals)',
+           '--notes', 'Bookkeeping for kids-shorts/instagram.py: posted.json lists every Reel posted to @doodlepals2027.')
+        state_rel = {'assets': []}
+    gh('release', 'upload', STATE_TAG, reel, '--repo', repo, '--clobber')
+    url = f'https://github.com/{repo}/releases/download/{STATE_TAG}/{os.path.basename(reel)}'
+    return graph('POST', f'{IG_USER}/media', media_type='REELS', video_url=url, caption=cap, share_to_feed='true')['id']
+
+
+# both ways are tried: on 2027-01-01 the new account got 'Fatal' 2207085 at media_publish with video_url and
+# 'ProcessingFailedError' from the resumable upload (undocumented; other projects fixed it with one or the other)
 try:
-    with urllib.request.urlopen(req, timeout=300) as r:
-        print('uploaded', size, 'bytes:', json.load(r))
-except urllib.error.HTTPError as e:
-    raise RuntimeError(f'upload failed: {e.code} {e.read()[:300]!r}')
+    c = container_resumable()
+except RuntimeError as e:
+    print(f'resumable upload refused ({e}); trying a public URL')
+    c = container_url()
 for _ in range(60):  # Instagram processes the video: 30 s to a few minutes
     st = graph('GET', c, fields='status_code,status')
     if st.get('status_code') == 'FINISHED':
@@ -206,6 +227,7 @@ for attempt in range(3):  # media_publish can fail right after FINISHED: wait a 
         if attempt == 2:
             raise
         time.sleep(30)
+subprocess.run(['gh', 'release', 'delete-asset', STATE_TAG, os.path.basename(reel), '--repo', repo, '--yes'], capture_output=True)
 link = graph('GET', media, fields='permalink').get('permalink', '')
 print(f'+ instagram {v["id"]}: {link}')
 posted.append({'id': v['id'], 'tag': v['tag'], 'kind': kind, 'slot': slot_key, 'date': today, 'media': media, 'link': link,
