@@ -1,0 +1,55 @@
+name: Instagram token check (read-only)
+
+# Manual, read-only check of the two Instagram tokens. It never publishes anything.
+#  - IG_ACCESS_TOKEN + IG_USER_ID: the gold-signals bot (instagram_bot/)
+#  - DOODLE_IG_TOKEN: the Doodle Pals kids channel (kids-shorts/)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check tokens
+        env:
+          GOLD_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GOLD_ID: ${{ secrets.IG_USER_ID }}
+          DOODLE_TOKEN: ${{ secrets.DOODLE_IG_TOKEN }}
+        shell: python
+        run: |
+          import json, os, urllib.request, urllib.parse
+          G = "https://graph.facebook.com/v21.0/"
+
+          def get(path, token, **params):
+              params["access_token"] = token
+              try:
+                  with urllib.request.urlopen(G + path + "?" + urllib.parse.urlencode(params), timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  body = json.loads(e.read() or b"{}")
+                  return {"error": body.get("error", {}).get("message", str(e))}
+
+          def scopes(token):
+              d = get("debug_token", token, input_token=token).get("data", {})
+              print("  valid:", d.get("is_valid"), "| app:", d.get("application"), "| expires:", d.get("expires_at") or "never")
+              ig_ids = []
+              for s in d.get("granular_scopes", []):
+                  print("  scope:", s.get("scope"), "targets:", s.get("target_ids", "all"))
+                  if s.get("scope", "").startswith("instagram") and s.get("target_ids"):
+                      ig_ids += s["target_ids"]
+              return sorted(set(ig_ids))
+
+          for name, token, known in [("GOLD (IG_ACCESS_TOKEN)", os.environ["GOLD_TOKEN"], os.environ["GOLD_ID"]),
+                                     ("DOODLE (DOODLE_IG_TOKEN)", os.environ["DOODLE_TOKEN"], "")]:
+              print(f"== {name}")
+              if not token:
+                  print("  (secret is empty or missing)"); continue
+              ids = scopes(token)
+              for ig in ([known] if known else []) + [i for i in ids if i != known]:
+                  r = get(ig, token, fields="id,username,name,followers_count,media_count")
+                  print(f"  account {ig}:", r)
+              print("  recent media:", get(f"{known or (ids[0] if ids else 'me')}/media", token, fields="id,timestamp", limit=2))
