@@ -31,7 +31,7 @@ GRAPH = 'https://graph.facebook.com/v21.0/'
 STATE_TAG = 'instagram-reels'
 HERE = os.path.dirname(os.path.abspath(__file__))
 END_CARD = os.path.join(HERE, 'branding', 'ig_endcard.png')
-SLOTS = {9: ('09', 'new'), 10: ('09', 'new'), 14: ('14', 'archive'), 15: ('14', 'archive'), 19: ('19', 'archive'), 20: ('19', 'archive')}  # Berlin hour -> slot (a late cron still counts)
+SLOTS = {h: ('09', 'new') for h in range(9, 14)} | {h: ('14', 'archive') for h in range(14, 19)} | {h: ('19', 'archive') for h in range(19, 24)}  # Berlin hour -> slot; GitHub often drops or delays scheduled runs, so any run in the window counts
 TYPE_CYCLE = ['episode', 'marble', 'learn']
 HASHTAGS = '#doodlepals #kidslearning #toddlerlearning #preschoollearning #kidscartoon #learningisfun #earlylearning #toddleractivities #kidsvideos #parentsofinstagram'
 
@@ -74,7 +74,7 @@ if args.slot != 'auto':
 elif now.hour in SLOTS:
     slot_key, kind = SLOTS[now.hour]
 else:
-    print(f'{now:%H:%M} Berlin is not a posting slot (09, 14, 19) - nothing to do')
+    print(f'{now:%H:%M} Berlin is before the first slot (09:00) - nothing to do')
     sys.exit(0)
 
 # ---- state + catalogue --------------------------------------------------------------------------------

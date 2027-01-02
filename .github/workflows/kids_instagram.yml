@@ -6,7 +6,9 @@ name: Kids Instagram (Doodle Pals Reels)
 # "watch more on YouTube - link in bio" card. Standing approval from the owner (2027-01-01): post and report.
 on:
   schedule:
-    - cron: "2 7,8,12,13,17,18 * * *"   # both DST offsets; runs outside 09/14/19 Berlin exit early
+    # hourly: GitHub drops or delays many scheduled runs, so each slot (09-13, 14-18, 19-23 Berlin) gets several
+    # chances; a slot that is already posted is skipped
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       slot:
