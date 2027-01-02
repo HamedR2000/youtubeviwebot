@@ -138,6 +138,9 @@ jobs:
         run: |
           DATE="${{ inputs.date }}"; DATE="${DATE:-$(date -u +%F)}"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
+          # a queued run checks out main as it was at dispatch: take the newest topic state, or it repeats
+          # what a run before it used (2027-01-02 rendered 01-03's topics again)
+          git fetch -q origin main && git checkout -q origin/main -- state/used.json
           KOKORO_DIR=~/kokoro node daily.js --count "${{ inputs.count }}" --episodes "${{ inputs.episodes }}" --compilations "${{ inputs.compilations }}" --trips "${{ inputs.trips }}" --songs "${{ inputs.songs }}" --series "${{ inputs.series }}" --home "${{ inputs.home }}" ${{ inputs.outro == 'no' && '--no-outro' || '' }} --bedtime "${{ inputs.bedtime }}" --short-of "${{ inputs.short_of }}" --full-url "${{ inputs.full_url }}" --marbles "${{ inputs.marbles }}" --marble-mix "${{ inputs.marble_mix }}" --date "$DATE" --out out
       - name: Publish Release for review
         env:
@@ -154,11 +157,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/used.json
-          git diff --cached --quiet && exit 0
-          git commit -m "chore: kids-shorts used topics ${{ steps.render.outputs.date }} [skip ci]"
-          # main may have moved while rendering (other bots commit too): rebase and retry
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push && exit 0; sleep $((i * 5)); done
+          # merge our new entries into main's newest used.json (another run may have committed meanwhile), then push
+          cp state/used.json /tmp/used-ours.json
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -c "import json; a=json.load(open('state/used.json')); a.update(json.load(open('/tmp/used-ours.json'))); open('state/used.json','w').write(json.dumps(a, indent=2) + chr(10))"
+            git add state/used.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "chore: kids-shorts used topics ${{ steps.render.outputs.date }} [skip ci]"
+            git push -q origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
           exit 1
 
   publish:
