@@ -18,7 +18,7 @@ p = argparse.ArgumentParser()
 p.add_argument('batch_dir')
 p.add_argument('--skip', default='')
 p.add_argument('--privacy', default='public', choices=['public', 'unlisted', 'private'])
-p.add_argument('--publish-at', default='', help='HH:MM Europe/Berlin: schedule public videos for this time today')
+p.add_argument('--publish-at', default='', help='HH:MM Europe/Berlin on the batch date, or "YYYY-MM-DD HH:MM" for another day')
 p.add_argument('--dry-run', action='store_true')
 p.add_argument('--only-playlists', action='store_true', help='just file already-uploaded videos into playlists')
 p.add_argument('--only-thumbnails', action='store_true', help='just set custom thumbnails on already-uploaded videos')
@@ -46,8 +46,11 @@ if args.only_playlists or args.only_thumbnails or args.only_sub_links or args.on
 def berlin_today(hhmm):
     """UTC publishAt for HH:MM Berlin on the batch's own date (a batch made the evening before is
     scheduled for its day), or None if that is less than 15 minutes away."""
+    # "YYYY-MM-DD HH:MM" schedules a batch for another day (e.g. a batch moved to the next morning)
+    day_s, _, hhmm = hhmm.strip().rpartition(' ')
     hh, mm = map(int, hhmm.split(':'))
-    day = dt.date.fromisoformat(batch['date'][:10]) if batch.get('date') else dt.datetime.now(ZoneInfo('Europe/Berlin')).date()
+    day = (dt.date.fromisoformat(day_s) if day_s else dt.date.fromisoformat(batch['date'][:10]) if batch.get('date')
+           else dt.datetime.now(ZoneInfo('Europe/Berlin')).date())
     when = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=ZoneInfo('Europe/Berlin'))
     if when - dt.datetime.now(dt.timezone.utc) > dt.timedelta(minutes=15):
         return when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
