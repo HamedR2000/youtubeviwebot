@@ -113,12 +113,14 @@ def type_of(vid):
 cands = []  # every Short that is live on YouTube and not yet on Instagram
 for r in releases:
     m = re.fullmatch(r'shorts-(\d{4}-\d{2}-\d{2})(-.*)?', r['tag_name'])
-    if not m or m.group(1) > today:
+    if not m:
         continue
     names = {a['name']: a for a in r['assets']}
     if 'batch.json' not in names or 'uploaded.json' not in names:
         continue
-    live = {u['id'] for u in json.loads(asset_bytes(names['uploaded.json']['id']))}
+    # public on YouTube already: uploaded, and not still waiting for a scheduled publishAt
+    utc_now = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    live = {u['id'] for u in json.loads(asset_bytes(names['uploaded.json']['id'])) if (u.get('publishAt') or '') <= utc_now}
     for v in json.loads(asset_bytes(names['batch.json']['id']))['videos']:
         if not v.get('long') and v['id'] in live and v['id'] not in done and v['file'] in names:
             cands.append({**v, 'tag': r['tag_name'], 'day': m.group(1), 'asset': names[v['file']]['id']})
@@ -127,16 +129,18 @@ cands = [c for c in sorted(cands, key=lambda c: c['day'], reverse=True) if not (
 print(f'{len(cands)} Shorts live on YouTube and not yet on Instagram ({len(done)} posted so far)')
 
 
+newest_ep = next((c for c in cands if type_of(c['id']) == 'episode'), None)  # the latest episode Short live on YouTube
+
+
 def pick_new():
-    todays = [c for c in cands if c['day'] == today]
-    return next((c for c in todays if type_of(c['id']) == 'episode'), None) or (todays[0] if todays else None)
+    return newest_ep or (cands[0] if cands else None)
 
 
 def pick_archive():
     last = next((type_of(e['id']) for e in reversed(posted) if e.get('kind') == 'archive'), TYPE_CYCLE[-1])
     order = TYPE_CYCLE[TYPE_CYCLE.index(last) + 1:] + TYPE_CYCLE[:TYPE_CYCLE.index(last) + 1]
-    for t in order:  # newest first within a type; today's episode Short is kept for its own 09:00 slot
-        c = next((c for c in cands if type_of(c['id']) == t and not (c['day'] == today and t == 'episode')), None)
+    for t in order:  # newest first within a type; the newest episode Short is kept for the 09:00 slot
+        c = next((c for c in cands if type_of(c['id']) == t and c is not newest_ep), None)
         if c:
             return c
     return None
