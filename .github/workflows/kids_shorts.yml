@@ -89,8 +89,8 @@ permissions:
   contents: write   # create the Release and commit kids-shorts/state/used.json
 
 concurrency:
-  # thumbnails only touch published videos, so they don't wait behind a long render
-  group: kids-shorts${{ inputs.mode == 'thumbnails' && '-thumbnails' || '' }}
+  # thumbnails and publish only touch videos that are already rendered, so they don't wait behind a long render
+  group: kids-shorts${{ inputs.mode == 'thumbnails' && '-thumbnails' || inputs.mode == 'publish' && '-publish' || '' }}
   cancel-in-progress: false
 
 jobs:
